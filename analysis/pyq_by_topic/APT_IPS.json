@@ -1,0 +1,407 @@
+[
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 4,
+  "q": "Which one of the following is not a decision making technique?",
+  "options": [
+   "Brain storming",
+   "Expert systems",
+   "Emotional intelligence",
+   "SWOT (Strengths, Weaknesses, Opportunities and Threats) Analysis"
+  ],
+  "format": "negative",
+  "topic": "APT_IPS",
+  "subtopic": "Decision making techniques"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 13,
+  "q": "A routine, repetitive decision which can be handled by a simple rule or procedure, is called",
+  "options": [
+   "Non-programmed decision",
+   "Programmed decision",
+   "Strategic decision",
+   "Policy decision"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Types of decisions"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 18,
+  "q": "Which one of the following is the first step in decision making?",
+  "options": [
+   "Identifying the problem",
+   "Evaluating alternatives",
+   "Implementing a solution",
+   "Choosing a solution"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Decision making process steps"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 24,
+  "q": "A situation, in which a decision maker knows all possible outcomes with their probabilities of occurrences, is called",
+  "options": [
+   "Certainty",
+   "Risk",
+   "Uncertainty",
+   "Ambiguity"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Decision environments"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 40,
+  "q": "Arrange the following communication barriers from individual level to societal level in ascending order: 1. Cultural barriers 2. Organisational barriers 3. Psychological barriers 4. Semantic barriers",
+  "options": [
+   "3, 4, 2, 1",
+   "2, 3, 4, 1",
+   "4, 3, 2, 1",
+   "3, 2, 4, 1"
+  ],
+  "format": "chronology",
+  "topic": "APT_IPS",
+  "subtopic": "Communication barriers"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 46,
+  "q": "\"Communication is a continuous process of action and interaction towards a desired goal\" this concept represents which fundamental characteristic?",
+  "options": [
+   "Communication as context-independent activity",
+   "Communication as a static phenomenon",
+   "Communication as a dynamic process",
+   "Communication as uni-directional flow"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Nature of communication"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 59,
+  "q": "A teacher decides to form six groups of students and assigns a sub-theme to each group for discussion and reporting. Which type of communication model will best describe his strategy in this regard?",
+  "options": [
+   "Transactional Model",
+   "Linear Model",
+   "Horizontal Model",
+   "Interactional Model"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "communication models"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 65,
+  "q": "The decision making style that involves a lengthy analysis of options with a focus on the best possible outcome, is said to be",
+  "options": [
+   "Behavioral",
+   "Directive",
+   "Conceptual",
+   "Analytical"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "decision making styles"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 76,
+  "q": "\"The belief that one's own culture is superior to others\" creating communication barrier, is said to be",
+  "options": [
+   "Cultural relativism",
+   "Prejudice",
+   "Stereotyping",
+   "Ethnocentrism"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "communication barriers"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 8,
+  "q": "It is a form of body language and most important aspect in the communication process",
+  "options": [
+   "Speech",
+   "Eye contact",
+   "Selectivity",
+   "Both (A) and (B)"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Non-verbal communication - eye contact"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 15,
+  "q": "Selection criteria for marketing manager: (I) graduate with at least 55%; (II) at least 40% in selection interview; (III) post-qualification work experience of at least 5 years in marketing division; (IV) at least 45% in selection examination; (V) PG degree/diploma in marketing management with at least 60%. Exceptions: (i) if II not met but at least 60% in selection examination, refer to VP-Marketing; (ii) if III not met but at least 3 years as Deputy Marketing Manager, refer to GM-Marketing. Rakesh has secured 56% marks in B.B.A. He has been working in the Marketing division of an organisation for the past seven years after completing his Post Graduate degree in marketing with 62% marks. He has secured 62% marks in the selection examination and 38% marks in the selection interview.",
+  "options": [
+   "Candidate is to be selected",
+   "Candidate is not to be selected",
+   "Case is to be referred to GM - Marketing",
+   "Case is to be referred to VP - Marketing"
+  ],
+  "format": "passage",
+  "topic": "APT_IPS",
+  "subtopic": "Decision making - selection criteria"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 16,
+  "q": "Selection criteria for marketing manager: (I) graduate with at least 55%; (II) at least 40% in selection interview; (III) post-qualification work experience of at least 5 years in marketing division; (IV) at least 45% in selection examination; (V) PG degree/diploma in marketing management with at least 60%. Exceptions: (i) if II not met but at least 60% in selection examination, refer to VP-Marketing; (ii) if III not met but at least 3 years as Deputy Marketing Manager, refer to GM-Marketing. Varsha has secured 59% marks in B.A. She has secured 42% marks in the selection interview and 48% marks in the selection examination. She has been working in the Marketing division of an organization for the past 7 years after completing her PG in Marketing Management with 75% marks.",
+  "options": [
+   "Candidate is to be selected",
+   "Candidate is not to be selected",
+   "Case is to be referred to GM - Marketing",
+   "Case is to be referred to VP - Marketing"
+  ],
+  "format": "passage",
+  "topic": "APT_IPS",
+  "subtopic": "Decision making - selection criteria"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 17,
+  "q": "Selection criteria for marketing manager: (I) graduate with at least 55%; (II) at least 40% in selection interview; (III) post-qualification work experience of at least 5 years in marketing division; (IV) at least 45% in selection examination; (V) PG degree/diploma in marketing management with at least 60%. Exceptions: (i) if II not met but at least 60% in selection examination, refer to VP-Marketing; (ii) if III not met but at least 3 years as Deputy Marketing Manager, refer to GM-Marketing. Nidhi secured 60% marks in the selection interview and 40% marks in the selection examination. She has been working in the Marketing Division of an organisation for the past eight year after completing her Post Graduate degree in Marketing Management with 65% marks. She has secured 59% marks in B.Sc.",
+  "options": [
+   "Candidate is to be selected",
+   "Candidate is not to be selected",
+   "Case is to be referred to GM - Marketing",
+   "Case is to be referred to VP - Marketing"
+  ],
+  "format": "passage",
+  "topic": "APT_IPS",
+  "subtopic": "Decision making - selection criteria"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 19,
+  "q": "Which of the following statement is not true about listening?",
+  "options": [
+   "We listen to learn.",
+   "We listen to build and maintain relationships.",
+   "We listen to resolve conflicts.",
+   "Listening happens only when you don't respond."
+  ],
+  "format": "negative",
+  "topic": "APT_IPS",
+  "subtopic": "Listening skills"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 21,
+  "q": "It is the study of body language used for non-verbal communication",
+  "options": [
+   "Haptics",
+   "Proxemics",
+   "Kinesics",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Non-verbal communication - kinesics"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 26,
+  "q": "It makes a person happier, helps build and maintain relationships and increases one's chances of success",
+  "options": [
+   "Physical health",
+   "Positive attitude",
+   "Mental health",
+   "Both (A) and (C)"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Positive attitude / soft skills"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 33,
+  "q": "It indicates traits such as outgoing, talkative, assertive and energetic behaviour",
+  "options": [
+   "Adaptability",
+   "Optimistic",
+   "Extraversion",
+   "Neuroticism"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Personality traits - extraversion"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 35,
+  "q": "The ability to listen with an open mind and in turn send a convincing message",
+  "options": [
+   "Social skill",
+   "Communication",
+   "Adaptability",
+   "Counselling"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Communication skill definition"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 44,
+  "q": "This involves the ability to negotiate and resolve disagreements",
+  "options": [
+   "Leadership",
+   "Creative thinking",
+   "Conflict management",
+   "Critical thinking"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Conflict management"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 46,
+  "q": "Effective communication skills include which of the following?",
+  "options": [
+   "Written communication",
+   "Active listening",
+   "Conflict resolution",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Communication skills components"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 48,
+  "q": "Which of the following is not a social skill?",
+  "options": [
+   "Building bond",
+   "Collaboration",
+   "Communication",
+   "Creative thinking"
+  ],
+  "format": "negative",
+  "topic": "APT_IPS",
+  "subtopic": "Social skills"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 50,
+  "q": "The best kind of listening which happens when you hear, understand, respond and remember what is being said is",
+  "options": [
+   "Passive listening",
+   "Active listening",
+   "Selective listening",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Active listening"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 52,
+  "q": "It is the ability to share someone's feelings or experiences by imagining what it would be like to be in that person's situation",
+  "options": [
+   "Sympathy",
+   "Empathy",
+   "Attention",
+   "Listening"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "interpersonal skills: empathy"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 54,
+  "q": "The essential component that is the result of a positive flow in our thought process to communicate well with others is",
+  "options": [
+   "Demanding",
+   "Assertiveness",
+   "Micromanagement",
+   "Attitude"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "communication skills"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 61,
+  "q": "Lack of communication skills can result in which of the following?",
+  "options": [
+   "Confusion",
+   "Frustration",
+   "Missed opportunities",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "communication skills"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 64,
+  "q": "Which of the following is not an example of soft skills?",
+  "options": [
+   "Ability to communicate with clients, co-workers",
+   "Leading a team",
+   "Social media marketing",
+   "Negotiating a contract"
+  ],
+  "format": "negative",
+  "topic": "APT_IPS",
+  "subtopic": "soft skills"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 65,
+  "q": "This is the ability to persuade others to our point of view",
+  "options": [
+   "Influence",
+   "Aptitude",
+   "Inspiration",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "interpersonal skills: influence"
+ }
+]

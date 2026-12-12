@@ -1,0 +1,730 @@
+[
+ {
+  "topic": "POL",
+  "subtopic": "Presidential electoral college",
+  "format": "negative",
+  "difficulty": 1,
+  "q": {
+   "en": "Which of the following does NOT form part of the electoral college for the election of the President of India?",
+   "hi": "निम्नलिखित में से कौन भारत के राष्ट्रपति के निर्वाचन हेतु निर्वाचक मंडल का भाग नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Elected members of the Rajya Sabha",
+    "hi": "राज्यसभा के निर्वाचित सदस्य"
+   },
+   {
+    "en": "Elected members of the Legislative Assembly of Delhi",
+    "hi": "दिल्ली विधानसभा के निर्वाचित सदस्य"
+   },
+   {
+    "en": "Nominated members of the Rajya Sabha",
+    "hi": "राज्यसभा के मनोनीत सदस्य"
+   },
+   {
+    "en": "Elected members of the Legislative Assemblies of the States",
+    "hi": "राज्यों की विधानसभाओं के निर्वाचित सदस्य"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Under Article 54 only elected members of both Houses of Parliament and of the State Legislative Assemblies vote; nominated members and members of Legislative Councils are excluded. The 70th Amendment (1992) added the elected MLAs of Delhi and Puducherry.",
+   "hi": "अनुच्छेद 54 के अनुसार केवल संसद के दोनों सदनों तथा राज्य विधानसभाओं के निर्वाचित सदस्य मतदान करते हैं; मनोनीत सदस्य और विधान परिषदों के सदस्य शामिल नहीं हैं। 70वें संशोधन (1992) द्वारा दिल्ली और पुडुचेरी के निर्वाचित विधायकों को जोड़ा गया।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Impeachment of President Art 61",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements regarding the impeachment of the President of India under Article 61:",
+   "hi": "अनुच्छेद 61 के अंतर्गत भारत के राष्ट्रपति पर महाभियोग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "The charge may be preferred by either House of Parliament.",
+    "hi": "आरोप संसद के किसी भी सदन द्वारा लगाया जा सकता है।"
+   },
+   {
+    "en": "The resolution can be moved only after at least 14 days' written notice signed by not less than one-fourth of the total number of members of the House.",
+    "hi": "संकल्प सदन की कुल सदस्य संख्या के कम से कम एक-चौथाई सदस्यों द्वारा हस्ताक्षरित कम से कम 14 दिन की लिखित सूचना के बाद ही प्रस्तावित किया जा सकता है।"
+   },
+   {
+    "en": "The resolution must be passed by a two-thirds majority of the members present and voting.",
+    "hi": "संकल्प को उपस्थित और मतदान करने वाले सदस्यों के दो-तिहाई बहुमत से पारित होना आवश्यक है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Either House may prefer the charge after 14 days' notice signed by one-fourth of its total members. The resolution needs a majority of not less than two-thirds of the total membership of the House, not of members present and voting; the other House then investigates the charge.",
+   "hi": "कोई भी सदन अपनी कुल सदस्य संख्या के एक-चौथाई सदस्यों द्वारा हस्ताक्षरित 14 दिन की सूचना के बाद आरोप लगा सकता है। संकल्प के लिए सदन की कुल सदस्य संख्या का कम से कम दो-तिहाई बहुमत चाहिए, उपस्थित और मतदान करने वालों का नहीं; इसके बाद दूसरा सदन आरोप की जाँच करता है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Pardoning power Art 72 vs 161",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following powers is available to the President under Article 72 but NOT to the Governor of a State under Article 161?",
+   "hi": "निम्नलिखित में से कौन सी शक्ति अनुच्छेद 72 के अंतर्गत राष्ट्रपति को प्राप्त है, किंतु अनुच्छेद 161 के अंतर्गत राज्य के राज्यपाल को प्राप्त नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Commuting a sentence of death",
+    "hi": "मृत्युदंड का लघुकरण करना"
+   },
+   {
+    "en": "Remitting a sentence for an offence against a State law",
+    "hi": "राज्य विधि के विरुद्ध अपराध के दंड का परिहार करना"
+   },
+   {
+    "en": "Suspending a sentence for an offence against a State law",
+    "hi": "राज्य विधि के विरुद्ध अपराध के दंड का निलंबन करना"
+   },
+   {
+    "en": "Granting pardon to a person sentenced by a court-martial",
+    "hi": "सेना न्यायालय (कोर्ट-मार्शल) द्वारा दंडित व्यक्ति को क्षमा प्रदान करना"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Article 72 expressly covers sentences by a court-martial, which the Governor cannot touch. The President alone can grant a full pardon of a death sentence, though a Governor may suspend, remit or commute it.",
+   "hi": "अनुच्छेद 72 में सेना न्यायालय द्वारा दिए गए दंड स्पष्ट रूप से शामिल हैं, जिन पर राज्यपाल की शक्ति नहीं है। मृत्युदंड की पूर्ण क्षमा केवल राष्ट्रपति दे सकता है, यद्यपि राज्यपाल उसका निलंबन, परिहार या लघुकरण कर सकता है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Ordinance Art 123",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "An ordinance promulgated by the President under Article 123, if not replaced earlier, ceases to operate at the expiration of:",
+   "hi": "अनुच्छेद 123 के अंतर्गत राष्ट्रपति द्वारा प्रख्यापित अध्यादेश, यदि पहले प्रतिस्थापित न हो, तो किस अवधि की समाप्ति पर प्रभावहीन हो जाता है?"
+  },
+  "options": [
+   {
+    "en": "Six weeks from the reassembly of Parliament",
+    "hi": "संसद के पुनः समवेत होने से छह सप्ताह"
+   },
+   {
+    "en": "Six weeks from the date of promulgation",
+    "hi": "प्रख्यापन की तिथि से छह सप्ताह"
+   },
+   {
+    "en": "Six months from the date of promulgation",
+    "hi": "प्रख्यापन की तिथि से छह माह"
+   },
+   {
+    "en": "Six months from the reassembly of Parliament",
+    "hi": "संसद के पुनः समवेत होने से छह माह"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Article 123(2) says an ordinance lapses six weeks after Parliament reassembles, unless both Houses disapprove it earlier. Since the gap between two sessions cannot exceed six months, an ordinance can last at most about six months and six weeks.",
+   "hi": "अनुच्छेद 123(2) के अनुसार अध्यादेश संसद के पुनः समवेत होने के छह सप्ताह बाद समाप्त हो जाता है, जब तक दोनों सदन पहले ही उसे अस्वीकृत न कर दें। दो सत्रों के बीच अंतर छह माह से अधिक नहीं हो सकता, अतः अध्यादेश अधिकतम लगभग छह माह छह सप्ताह तक चल सकता है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Vice-President resignation Art 67(a), 2025",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "C.P. Radhakrishnan was elected the 15th Vice-President of India in September 2025 after Jagdeep Dhankhar resigned in July 2025. Under Article 67(a), to whom does the Vice-President address his resignation?",
+   "hi": "सितंबर 2025 में सी.पी. राधाकृष्णन भारत के 15वें उपराष्ट्रपति निर्वाचित हुए, जब जुलाई 2025 में जगदीप धनखड़ ने त्यागपत्र दे दिया था। अनुच्छेद 67(क) के अंतर्गत उपराष्ट्रपति अपना त्यागपत्र किसे संबोधित करता है?"
+  },
+  "options": [
+   {
+    "en": "The Chief Justice of India",
+    "hi": "भारत के मुख्य न्यायाधीश"
+   },
+   {
+    "en": "The Speaker of the Lok Sabha",
+    "hi": "लोकसभा अध्यक्ष"
+   },
+   {
+    "en": "The President",
+    "hi": "राष्ट्रपति"
+   },
+   {
+    "en": "The Prime Minister",
+    "hi": "प्रधानमंत्री"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Article 67(a): the Vice-President may resign by writing under his hand addressed to the President; Dhankhar did so on 21 July 2025 citing health. Radhakrishnan won the election of 9 September 2025 with 452 votes against B. Sudershan Reddy's 300.",
+   "hi": "अनुच्छेद 67(क): उपराष्ट्रपति राष्ट्रपति को संबोधित स्वहस्ताक्षरित लेख द्वारा पद त्याग सकता है; धनखड़ ने स्वास्थ्य कारणों से 21 जुलाई 2025 को ऐसा किया। 9 सितंबर 2025 के चुनाव में राधाकृष्णन ने 452 मत पाकर बी. सुदर्शन रेड्डी (300 मत) को हराया।"
+  },
+  "asOf": "September 2025",
+  "src": "https://www.businesstoday.in/india/story/vice-president-elections-2025-cp-radhakrishnan-becomes-15th-v-p-of-india-defeats-justice-sudershan-reddy-by-152-votes-493282-2025-09-09"
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Collective responsibility Art 75(3)",
+  "format": "assertion_reason",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following Assertion (A) and Reason (R) and choose the correct answer using the code given below:",
+   "hi": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए तथा नीचे दिए गए कूट से सही उत्तर चुनिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): If a no-confidence motion is passed in the Lok Sabha, the entire Council of Ministers, including ministers who are members of the Rajya Sabha, has to resign.",
+    "hi": "अभिकथन (A): यदि लोकसभा में अविश्वास प्रस्ताव पारित हो जाए, तो राज्यसभा के सदस्य मंत्रियों सहित संपूर्ण मंत्रिपरिषद को त्यागपत्र देना पड़ता है।"
+   },
+   {
+    "en": "Reason (R): Under Article 75(3), the Council of Ministers is collectively responsible to the House of the People.",
+    "hi": "कारण (R): अनुच्छेद 75(3) के अंतर्गत मंत्रिपरिषद सामूहिक रूप से लोकसभा के प्रति उत्तरदायी है।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both A and R are true, and R is the correct explanation of A.",
+    "hi": "A और R दोनों सही हैं, तथा R, A की सही व्याख्या है।"
+   },
+   {
+    "en": "Both A and R are true, but R is not the correct explanation of A.",
+    "hi": "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है।"
+   },
+   {
+    "en": "A is true, but R is false.",
+    "hi": "A सही है, परंतु R गलत है।"
+   },
+   {
+    "en": "A is false, but R is true.",
+    "hi": "A गलत है, परंतु R सही है।"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "Collective responsibility under Article 75(3) means the ministry stands or falls together in the Lok Sabha, so a defeat binds every minister, whichever House he belongs to. Individual responsibility, by contrast, flows from Article 75(2): ministers hold office during the President's pleasure.",
+   "hi": "अनुच्छेद 75(3) के सामूहिक उत्तरदायित्व का अर्थ है कि मंत्रिपरिषद लोकसभा में एक साथ टिकती या गिरती है, अतः पराजय हर मंत्री पर लागू होती है, चाहे वह किसी भी सदन का सदस्य हो। व्यक्तिगत उत्तरदायित्व अनुच्छेद 75(2) से आता है: मंत्री राष्ट्रपति के प्रसादपर्यंत पद धारण करते हैं।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Attorney General Art 76, 88",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Under which Article of the Constitution does the Attorney General of India have the right to speak in and take part in the proceedings of either House of Parliament, without the right to vote?",
+   "hi": "संविधान के किस अनुच्छेद के अंतर्गत भारत के महान्यायवादी को संसद के किसी भी सदन की कार्यवाही में बोलने और भाग लेने का अधिकार है, किंतु मत देने का अधिकार नहीं?"
+  },
+  "options": [
+   {
+    "en": "Article 76",
+    "hi": "अनुच्छेद 76"
+   },
+   {
+    "en": "Article 88",
+    "hi": "अनुच्छेद 88"
+   },
+   {
+    "en": "Article 105",
+    "hi": "अनुच्छेद 105"
+   },
+   {
+    "en": "Article 165",
+    "hi": "अनुच्छेद 165"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Article 88 gives every Minister and the Attorney General this right. Article 76 creates the office: the AG must be qualified to be appointed a Judge of the Supreme Court; Article 165 is about the Advocate General of a State.",
+   "hi": "अनुच्छेद 88 प्रत्येक मंत्री और महान्यायवादी को यह अधिकार देता है। अनुच्छेद 76 पद का सृजन करता है: महान्यायवादी उच्चतम न्यायालय का न्यायाधीश बनने की योग्यता रखने वाला व्यक्ति होना चाहिए; अनुच्छेद 165 राज्य के महाधिवक्ता से संबंधित है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Governor Articles 155-163",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the Articles in Column – I with the provisions about the Governor in Column – II.",
+   "hi": "कॉलम – I के अनुच्छेदों को कॉलम – II में राज्यपाल संबंधी प्रावधानों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Article 155",
+     "hi": "अनुच्छेद 155"
+    },
+    {
+     "en": "Article 157",
+     "hi": "अनुच्छेद 157"
+    },
+    {
+     "en": "Article 158",
+     "hi": "अनुच्छेद 158"
+    },
+    {
+     "en": "Article 163",
+     "hi": "अनुच्छेद 163"
+    }
+   ],
+   "right": [
+    {
+     "en": "Conditions of the Governor's office",
+     "hi": "राज्यपाल के पद के लिए शर्तें"
+    },
+    {
+     "en": "Appointment of the Governor",
+     "hi": "राज्यपाल की नियुक्ति"
+    },
+    {
+     "en": "Council of Ministers to aid and advise the Governor",
+     "hi": "राज्यपाल को सहायता और सलाह देने के लिए मंत्रिपरिषद"
+    },
+    {
+     "en": "Qualifications for appointment as Governor",
+     "hi": "राज्यपाल नियुक्त होने के लिए अर्हताएँ"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-b, 2-a, 3-d, 4-c",
+    "hi": "1-b, 2-a, 3-d, 4-c"
+   },
+   {
+    "en": "1-a, 2-d, 3-b, 4-c",
+    "hi": "1-a, 2-d, 3-b, 4-c"
+   },
+   {
+    "en": "1-b, 2-d, 3-c, 4-a",
+    "hi": "1-b, 2-d, 3-c, 4-a"
+   },
+   {
+    "en": "1-b, 2-d, 3-a, 4-c",
+    "hi": "1-b, 2-d, 3-a, 4-c"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Article 157 requires a citizen of India who has completed 35 years; Article 158 bars him from being a member of a legislature or holding an office of profit. Article 163 keeps the Governor's discretion where the Constitution so requires, and the Governor's decision on what is discretionary is final.",
+   "hi": "अनुच्छेद 157 के अनुसार राज्यपाल भारत का नागरिक हो और 35 वर्ष की आयु पूरी कर चुका हो; अनुच्छेद 158 उसे किसी विधानमंडल का सदस्य होने या लाभ का पद धारण करने से रोकता है। अनुच्छेद 163 संविधान द्वारा अपेक्षित मामलों में राज्यपाल का विवेक सुरक्षित रखता है और कौन सा मामला विवेकाधीन है, इस पर उसका निर्णय अंतिम है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Rajya Sabha special powers Art 249, 312",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about the special powers of the Rajya Sabha:",
+   "hi": "राज्यसभा की विशेष शक्तियों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Under Article 249, the Rajya Sabha may, by a resolution supported by two-thirds of the members present and voting, declare it necessary in the national interest that Parliament make laws on a State List matter.",
+    "hi": "अनुच्छेद 249 के अंतर्गत राज्यसभा उपस्थित और मतदान करने वाले सदस्यों के दो-तिहाई बहुमत से समर्थित संकल्प द्वारा यह घोषित कर सकती है कि राष्ट्रीय हित में संसद द्वारा राज्य सूची के किसी विषय पर विधि बनाना आवश्यक है।"
+   },
+   {
+    "en": "A resolution under Article 249 remains in force for a maximum of two years and cannot be extended.",
+    "hi": "अनुच्छेद 249 के अंतर्गत संकल्प अधिकतम दो वर्ष तक प्रभावी रहता है और उसे बढ़ाया नहीं जा सकता।"
+   },
+   {
+    "en": "Under Article 312, a similar resolution of the Rajya Sabha enables Parliament to create new All India Services common to the Union and the States.",
+    "hi": "अनुच्छेद 312 के अंतर्गत राज्यसभा के ऐसे ही संकल्प से संसद संघ और राज्यों के लिए सामान्य नई अखिल भारतीय सेवाओं का सृजन कर सकती है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1 and 3 only",
+    "hi": "केवल 1 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "An Article 249 resolution stays in force for up to one year and can be renewed any number of times, one year at a time; the law made under it lapses six months after the resolution ceases. Both powers belong to the Rajya Sabha alone as the House representing the States.",
+   "hi": "अनुच्छेद 249 का संकल्प अधिकतम एक वर्ष तक प्रभावी रहता है और एक-एक वर्ष के लिए कितनी भी बार बढ़ाया जा सकता है; उसके अधीन बनी विधि संकल्प समाप्त होने के छह माह बाद प्रभावहीन हो जाती है। राज्यों का प्रतिनिधि सदन होने के नाते ये दोनों शक्तियाँ केवल राज्यसभा को प्राप्त हैं।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Money Bill Art 110",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following statements about a Money Bill is NOT correct?",
+   "hi": "धन विधेयक के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"
+  },
+  "options": [
+   {
+    "en": "It can be introduced only in the Lok Sabha.",
+    "hi": "इसे केवल लोकसभा में ही पुरःस्थापित किया जा सकता है।"
+   },
+   {
+    "en": "It can be introduced only on the recommendation of the President.",
+    "hi": "इसे केवल राष्ट्रपति की सिफारिश पर ही पुरःस्थापित किया जा सकता है।"
+   },
+   {
+    "en": "The Rajya Sabha must return it within 14 days, with or without recommendations.",
+    "hi": "राज्यसभा को इसे 14 दिनों के भीतर, सिफारिशों सहित या रहित, लौटाना होता है।"
+   },
+   {
+    "en": "The Lok Sabha is bound to accept the recommendations made by the Rajya Sabha.",
+    "hi": "लोकसभा राज्यसभा द्वारा की गई सिफारिशों को स्वीकार करने के लिए बाध्य है।"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Under Article 109 the Lok Sabha may accept or reject all or any of the Rajya Sabha's recommendations; if the Bill is not returned within 14 days it is deemed passed by both Houses. Whether a Bill is a Money Bill under Article 110 is decided finally by the Speaker.",
+   "hi": "अनुच्छेद 109 के अंतर्गत लोकसभा राज्यसभा की सभी या किसी भी सिफारिश को स्वीकार या अस्वीकार कर सकती है; 14 दिनों में न लौटाए जाने पर विधेयक दोनों सदनों द्वारा पारित माना जाता है। कोई विधेयक अनुच्छेद 110 के अंतर्गत धन विधेयक है या नहीं, इसका अंतिम निर्णय अध्यक्ष करता है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Parliamentary devices",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the parliamentary devices in Column – I with their descriptions in Column – II.",
+   "hi": "कॉलम – I के संसदीय साधनों को कॉलम – II में उनके विवरण से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Zero Hour",
+     "hi": "शून्य काल"
+    },
+    {
+     "en": "Starred question",
+     "hi": "तारांकित प्रश्न"
+    },
+    {
+     "en": "Adjournment motion",
+     "hi": "स्थगन प्रस्ताव"
+    },
+    {
+     "en": "Cut motion",
+     "hi": "कटौती प्रस्ताव"
+    }
+   ],
+   "right": [
+    {
+     "en": "Requires an oral answer and allows supplementary questions",
+     "hi": "मौखिक उत्तर अपेक्षित तथा अनुपूरक प्रश्न पूछे जा सकते हैं"
+    },
+    {
+     "en": "Time just after Question Hour, not mentioned in the Rules of Procedure",
+     "hi": "प्रश्नकाल के ठीक बाद का समय, जिसका प्रक्रिया नियमों में उल्लेख नहीं है"
+    },
+    {
+     "en": "Seeks to reduce the amount of a demand for grant",
+     "hi": "अनुदान की माँग की राशि घटाने का प्रस्ताव"
+    },
+    {
+     "en": "Interrupts normal business to discuss a definite matter of urgent public importance",
+     "hi": "अविलंबनीय लोक महत्व के निश्चित विषय पर चर्चा हेतु सामान्य कार्य रोकना"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-b, 2-a, 3-d, 4-c",
+    "hi": "1-b, 2-a, 3-d, 4-c"
+   },
+   {
+    "en": "1-a, 2-b, 3-d, 4-c",
+    "hi": "1-a, 2-b, 3-d, 4-c"
+   },
+   {
+    "en": "1-b, 2-a, 3-c, 4-d",
+    "hi": "1-b, 2-a, 3-c, 4-d"
+   },
+   {
+    "en": "1-d, 2-a, 3-b, 4-c",
+    "hi": "1-d, 2-a, 3-b, 4-c"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Zero Hour is an Indian innovation that follows the Question Hour (usually the first hour of a sitting). An unstarred question gets a written answer with no supplementaries, and an adjournment motion needs the support of 50 members.",
+   "hi": "शून्य काल एक भारतीय नवाचार है जो प्रश्नकाल (सामान्यतः बैठक का पहला घंटा) के बाद आता है। अतारांकित प्रश्न का लिखित उत्तर दिया जाता है और अनुपूरक प्रश्न नहीं पूछे जाते, तथा स्थगन प्रस्ताव के लिए 50 सदस्यों का समर्थन आवश्यक है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Financial committees of Parliament",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following pairs is correctly matched?",
+   "hi": "निम्नलिखित में से कौन सा युग्म सही सुमेलित है?"
+  },
+  "options": [
+   {
+    "en": "Estimates Committee – 15 members from Lok Sabha and 7 from Rajya Sabha",
+    "hi": "प्राक्कलन समिति – लोकसभा से 15 और राज्यसभा से 7 सदस्य"
+   },
+   {
+    "en": "Public Accounts Committee – 22 members: 15 from Lok Sabha and 7 from Rajya Sabha",
+    "hi": "लोक लेखा समिति – 22 सदस्य: लोकसभा से 15 और राज्यसभा से 7"
+   },
+   {
+    "en": "Committee on Public Undertakings – 30 members, all from Lok Sabha",
+    "hi": "सार्वजनिक उपक्रम समिति – 30 सदस्य, सभी लोकसभा से"
+   },
+   {
+    "en": "Public Accounts Committee – Chairman appointed by the Chairman of Rajya Sabha",
+    "hi": "लोक लेखा समिति – अध्यक्ष की नियुक्ति राज्यसभा के सभापति द्वारा"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "The Estimates Committee has 30 members, all from the Lok Sabha, while the Committee on Public Undertakings has 22 (15 + 7). The Speaker appoints the PAC chairman, by convention since 1967 from the Opposition; a Minister cannot be a member of these committees.",
+   "hi": "प्राक्कलन समिति में 30 सदस्य होते हैं, सभी लोकसभा से, जबकि सार्वजनिक उपक्रम समिति में 22 (15 + 7) सदस्य होते हैं। लोक लेखा समिति के अध्यक्ष की नियुक्ति लोकसभा अध्यक्ष करता है, 1967 से परंपरानुसार विपक्ष से; कोई मंत्री इन समितियों का सदस्य नहीं हो सकता।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Speaker removal Art 94, pro tem Speaker",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about the Speaker of the Lok Sabha:",
+   "hi": "लोकसभा अध्यक्ष के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "The Speaker can be removed by a resolution passed by a majority of all the then members of the Lok Sabha, moved after at least 14 days' notice.",
+    "hi": "अध्यक्ष को लोकसभा के तत्कालीन समस्त सदस्यों के बहुमत से पारित संकल्प द्वारा हटाया जा सकता है, जो कम से कम 14 दिन की सूचना के बाद प्रस्तावित किया गया हो।"
+   },
+   {
+    "en": "The Speaker presides over the House while a resolution for his removal is under consideration.",
+    "hi": "जब अध्यक्ष को हटाने का संकल्प विचाराधीन हो, तब वह सदन की अध्यक्षता करता है।"
+   },
+   {
+    "en": "The pro tem Speaker is appointed by the President and administers the oath to newly elected members.",
+    "hi": "अस्थायी (प्रोटेम) अध्यक्ष की नियुक्ति राष्ट्रपति करता है और वह नवनिर्वाचित सदस्यों को शपथ दिलाता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "Only 3",
+    "hi": "केवल 3"
+   },
+   {
+    "en": "1 and 3 only",
+    "hi": "केवल 1 और 3"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "Article 94(c) provides for removal by an effective majority after 14 days' notice. Under Article 96 the Speaker cannot preside during such a resolution but may speak and vote in the first instance, though not on a tie. The pro tem Speaker, usually the senior-most member, is sworn in by the President.",
+   "hi": "अनुच्छेद 94(ग) 14 दिन की सूचना के बाद प्रभावी बहुमत से हटाने का प्रावधान करता है। अनुच्छेद 96 के अनुसार ऐसे संकल्प के दौरान अध्यक्ष पीठासीन नहीं हो सकता, परंतु बोल सकता है और प्रथमतः मत दे सकता है, निर्णायक मत नहीं। प्रोटेम अध्यक्ष, सामान्यतः वरिष्ठतम सदस्य, को राष्ट्रपति शपथ दिलाता है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Anti-defection law chronology",
+  "format": "chronology",
+  "difficulty": 3,
+  "q": {
+   "en": "Arrange the following events in chronological order:",
+   "hi": "निम्नलिखित घटनाओं को कालानुक्रम में व्यवस्थित कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Supreme Court judgment in Kihoto Hollohan v. Zachillhu",
+    "hi": "किहोतो होलोहन बनाम ज़ाचिल्हू मामले में उच्चतम न्यायालय का निर्णय"
+   },
+   {
+    "en": "91st Constitutional Amendment deleting the 'split' exception from the Tenth Schedule",
+    "hi": "दसवीं अनुसूची से 'विभाजन' अपवाद हटाने वाला 91वाँ संविधान संशोधन"
+   },
+   {
+    "en": "52nd Constitutional Amendment adding the Tenth Schedule",
+    "hi": "दसवीं अनुसूची जोड़ने वाला 52वाँ संविधान संशोधन"
+   },
+   {
+    "en": "61st Constitutional Amendment lowering the voting age from 21 to 18 years",
+    "hi": "मतदान की आयु 21 से घटाकर 18 वर्ष करने वाला 61वाँ संविधान संशोधन"
+   }
+  ],
+  "options": [
+   {
+    "en": "4, 3, 1, 2",
+    "hi": "4, 3, 1, 2"
+   },
+   {
+    "en": "3, 1, 4, 2",
+    "hi": "3, 1, 4, 2"
+   },
+   {
+    "en": "3, 4, 1, 2",
+    "hi": "3, 4, 1, 2"
+   },
+   {
+    "en": "3, 4, 2, 1",
+    "hi": "3, 4, 2, 1"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "52nd Amendment 1985, 61st Amendment 1988 (in force 1989), Kihoto Hollohan 1992 and 91st Amendment 2003. In Kihoto Hollohan the Court upheld the Tenth Schedule but held that the Speaker's decision on disqualification is subject to judicial review.",
+   "hi": "52वाँ संशोधन 1985, 61वाँ संशोधन 1988 (1989 से प्रभावी), किहोतो होलोहन 1992 तथा 91वाँ संशोधन 2003। किहोतो होलोहन में न्यायालय ने दसवीं अनुसूची को वैध माना, परंतु कहा कि निरर्हता पर अध्यक्ष का निर्णय न्यायिक पुनर्विलोकन के अधीन है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Legislative Council Art 169",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Under Article 169, Parliament may create or abolish the Legislative Council of a State if the State Legislative Assembly passes a resolution to that effect by:",
+   "hi": "अनुच्छेद 169 के अंतर्गत संसद किसी राज्य की विधान परिषद का सृजन या उत्सादन कर सकती है, यदि राज्य विधानसभा इस आशय का संकल्प किस बहुमत से पारित करे?"
+  },
+  "options": [
+   {
+    "en": "A simple majority of members present and voting",
+    "hi": "उपस्थित और मतदान करने वाले सदस्यों का साधारण बहुमत"
+   },
+   {
+    "en": "A majority of its total membership and two-thirds of members present and voting",
+    "hi": "कुल सदस्य संख्या का बहुमत तथा उपस्थित और मतदान करने वाले सदस्यों का दो-तिहाई"
+   },
+   {
+    "en": "Two-thirds of its total membership",
+    "hi": "कुल सदस्य संख्या का दो-तिहाई"
+   },
+   {
+    "en": "Three-fourths of members present and voting",
+    "hi": "उपस्थित और मतदान करने वाले सदस्यों का तीन-चौथाई"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Parliament then acts by an ordinary law, which is not treated as an amendment under Article 368. As of late 2026 only six States have a Council: Andhra Pradesh, Telangana, Uttar Pradesh, Bihar, Maharashtra and Karnataka; Jammu and Kashmir's was abolished in 2019.",
+   "hi": "इसके बाद संसद साधारण विधि बनाती है, जिसे अनुच्छेद 368 के अंतर्गत संशोधन नहीं माना जाता। 2026 के अंत तक केवल छह राज्यों में विधान परिषद है: आंध्र प्रदेश, तेलंगाना, उत्तर प्रदेश, बिहार, महाराष्ट्र और कर्नाटक; जम्मू-कश्मीर की परिषद 2019 में समाप्त कर दी गई।"
+  },
+  "asOf": "November 2026",
+  "src": "https://www.drishtiias.com/daily-updates/daily-news-analysis/legislative-council-vidhan-parishad-role-and-relevance"
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Advisory jurisdiction Art 143",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Under which Article of the Constitution can the President refer a question of law or fact of public importance to the Supreme Court for its opinion?",
+   "hi": "संविधान के किस अनुच्छेद के अंतर्गत राष्ट्रपति लोक महत्व के किसी विधि या तथ्य के प्रश्न को उच्चतम न्यायालय की राय के लिए निर्दिष्ट कर सकता है?"
+  },
+  "options": [
+   {
+    "en": "Article 143",
+    "hi": "अनुच्छेद 143"
+   },
+   {
+    "en": "Article 131",
+    "hi": "अनुच्छेद 131"
+   },
+   {
+    "en": "Article 136",
+    "hi": "अनुच्छेद 136"
+   },
+   {
+    "en": "Article 32",
+    "hi": "अनुच्छेद 32"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Article 143 gives the Supreme Court advisory jurisdiction, and its opinion is not binding on the President. Article 131 is its original jurisdiction over disputes between the Union and States, and Article 136 provides special leave to appeal.",
+   "hi": "अनुच्छेद 143 उच्चतम न्यायालय को परामर्शी क्षेत्राधिकार देता है और उसकी राय राष्ट्रपति पर बाध्यकारी नहीं है। अनुच्छेद 131 संघ और राज्यों के बीच विवादों पर मूल क्षेत्राधिकार है, तथा अनुच्छेद 136 विशेष अनुमति याचिका का प्रावधान करता है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Removal of SC judge, Judges (Inquiry) Act",
+  "format": "direct",
+  "difficulty": 3,
+  "q": {
+   "en": "Under the Judges (Inquiry) Act, 1968, once a motion for the removal of a Supreme Court judge is admitted, the charges are investigated by a committee consisting of:",
+   "hi": "न्यायाधीश (जाँच) अधिनियम, 1968 के अंतर्गत उच्चतम न्यायालय के न्यायाधीश को हटाने का प्रस्ताव स्वीकार होने पर आरोपों की जाँच किस समिति द्वारा की जाती है?"
+  },
+  "options": [
+   {
+    "en": "Two Supreme Court judges and the Attorney General",
+    "hi": "उच्चतम न्यायालय के दो न्यायाधीश तथा महान्यायवादी"
+   },
+   {
+    "en": "The Chief Justice of India, the Speaker and the Chairman of the Rajya Sabha",
+    "hi": "भारत के मुख्य न्यायाधीश, लोकसभा अध्यक्ष तथा राज्यसभा के सभापति"
+   },
+   {
+    "en": "A Supreme Court judge, a Chief Justice of a High Court and a distinguished jurist",
+    "hi": "उच्चतम न्यायालय का एक न्यायाधीश, किसी उच्च न्यायालय का मुख्य न्यायाधीश तथा एक प्रतिष्ठित विधिवेत्ता"
+   },
+   {
+    "en": "Three senior-most judges of the Supreme Court",
+    "hi": "उच्चतम न्यायालय के तीन वरिष्ठतम न्यायाधीश"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "The motion needs the signatures of 100 Lok Sabha or 50 Rajya Sabha members; removal under Article 124(4) is on proved misbehaviour or incapacity by a special majority in each House. Appointments, by contrast, follow the collegium system laid down in the Second Judges case (1993).",
+   "hi": "प्रस्ताव पर लोकसभा के 100 या राज्यसभा के 50 सदस्यों के हस्ताक्षर आवश्यक हैं; अनुच्छेद 124(4) के अंतर्गत सिद्ध कदाचार या असमर्थता के आधार पर प्रत्येक सदन के विशेष बहुमत से हटाया जाता है। नियुक्तियाँ दूसरे न्यायाधीश मामले (1993) में स्थापित कॉलेजियम प्रणाली से होती हैं।"
+  }
+ }
+]

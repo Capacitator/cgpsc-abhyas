@@ -1,0 +1,498 @@
+[
+ {
+  "topic": "CG_ECO",
+  "subtopic": "ISFR 2023 forest cover rank",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "According to the India State of Forest Report (ISFR) 2023, what is Chhattisgarh's rank among Indian states in terms of forest cover area?",
+   "hi": "भारत वन स्थिति रिपोर्ट (ISFR) 2023 के अनुसार, वनावरण क्षेत्रफल की दृष्टि से भारत के राज्यों में छत्तीसगढ़ का स्थान कौन सा है?"
+  },
+  "options": [
+   {
+    "en": "First",
+    "hi": "प्रथम"
+   },
+   {
+    "en": "Second",
+    "hi": "द्वितीय"
+   },
+   {
+    "en": "Third",
+    "hi": "तृतीय"
+   },
+   {
+    "en": "Fourth",
+    "hi": "चतुर्थ"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "ISFR 2023 (released December 2024) puts Chhattisgarh's forest cover at about 55,812 sq km, third after Madhya Pradesh (77,073 sq km) and Arunachal Pradesh (65,882 sq km).",
+   "hi": "ISFR 2023 (दिसंबर 2024 में जारी) के अनुसार छत्तीसगढ़ का वनावरण लगभग 55,812 वर्ग किमी है, जो मध्य प्रदेश (77,073 वर्ग किमी) और अरुणाचल प्रदेश (65,882 वर्ग किमी) के बाद तीसरे स्थान पर है।"
+  },
+  "asOf": "December 2024",
+  "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2086742"
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "ISFR 2023 highest increase in forest and tree cover",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "As per ISFR 2023, which state recorded the highest increase in forest and tree cover (combined) compared with ISFR 2021?",
+   "hi": "ISFR 2023 के अनुसार, ISFR 2021 की तुलना में वन एवं वृक्षावरण (संयुक्त) में सर्वाधिक वृद्धि किस राज्य में दर्ज की गई?"
+  },
+  "options": [
+   {
+    "en": "Uttar Pradesh",
+    "hi": "उत्तर प्रदेश"
+   },
+   {
+    "en": "Chhattisgarh",
+    "hi": "छत्तीसगढ़"
+   },
+   {
+    "en": "Odisha",
+    "hi": "ओडिशा"
+   },
+   {
+    "en": "Rajasthan",
+    "hi": "राजस्थान"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Chhattisgarh's forest plus tree cover rose by about 684 sq km, the highest of any state; its forest cover alone rose by about 94.75 sq km.",
+   "hi": "छत्तीसगढ़ के वन एवं वृक्षावरण में लगभग 684 वर्ग किमी की वृद्धि हुई, जो सभी राज्यों में सर्वाधिक है; केवल वनावरण में लगभग 94.75 वर्ग किमी की वृद्धि हुई।"
+  },
+  "asOf": "December 2024",
+  "src": "https://www.drishtiias.com/state-pcs-current-affairs/chhattisgarh-tops-in-forest-and-tree-cover-growth-isfr"
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Champion-Seth forest type groups",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "According to the Champion and Seth classification (1968), the forests of Chhattisgarh belong to which two forest type groups?",
+   "hi": "चैंपियन एवं सेठ वर्गीकरण (1968) के अनुसार छत्तीसगढ़ के वन किन दो वन प्रकार समूहों से संबंधित हैं?"
+  },
+  "options": [
+   {
+    "en": "Tropical wet evergreen and tropical semi-evergreen",
+    "hi": "उष्णकटिबंधीय आर्द्र सदाबहार एवं उष्णकटिबंधीय अर्ध-सदाबहार"
+   },
+   {
+    "en": "Tropical dry deciduous and tropical thorn",
+    "hi": "उष्णकटिबंधीय शुष्क पर्णपाती एवं उष्णकटिबंधीय कंटीले"
+   },
+   {
+    "en": "Subtropical broadleaved hill and tropical dry evergreen",
+    "hi": "उपोष्ण चौड़ी पत्ती वाले पहाड़ी एवं उष्णकटिबंधीय शुष्क सदाबहार"
+   },
+   {
+    "en": "Tropical moist deciduous and tropical dry deciduous",
+    "hi": "उष्णकटिबंधीय आर्द्र पर्णपाती एवं उष्णकटिबंधीय शुष्क पर्णपाती"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The ISFR state chapter places Chhattisgarh's forests in two type groups, tropical moist deciduous and tropical dry deciduous, with sal and teak as the two main species. Thorn forests typical of drier western India are not a type group here.",
+   "hi": "ISFR के राज्य अध्याय के अनुसार छत्तीसगढ़ के वन दो प्रकार समूहों, उष्णकटिबंधीय आर्द्र पर्णपाती और उष्णकटिबंधीय शुष्क पर्णपाती, में आते हैं; साल और सागौन दो प्रमुख प्रजातियाँ हैं। शुष्क पश्चिमी भारत के कंटीले वन यहाँ का प्रकार समूह नहीं हैं।"
+  },
+  "src": "https://fsi.nic.in/isfr19/vol2/isfr-2019-vol-ii-chhattisgarh.pdf"
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Sal belts of Chhattisgarh",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "In which parts of Chhattisgarh are sal (Shorea robusta) dominated forests most extensive?",
+   "hi": "छत्तीसगढ़ के किन भागों में साल (शोरिया रोबस्टा) प्रधान वन सर्वाधिक विस्तृत हैं?"
+  },
+  "options": [
+   {
+    "en": "Northern hills (Surguja–Jashpur) and the Bastar plateau in the south",
+    "hi": "उत्तरी पहाड़ी क्षेत्र (सरगुजा–जशपुर) तथा दक्षिण में बस्तर का पठार"
+   },
+   {
+    "en": "Mahanadi plains of Raipur, Durg and Bemetara",
+    "hi": "रायपुर, दुर्ग और बेमेतरा के महानदी मैदान"
+   },
+   {
+    "en": "Seonath–Kharun doab of the central plain",
+    "hi": "मध्य मैदान का शिवनाथ–खारुन दोआब"
+   },
+   {
+    "en": "Mungeli and Baloda Bazar plains",
+    "hi": "मुंगेली और बलौदाबाजार के मैदान"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Sal, which needs more rainfall and good drainage, dominates the northern hills and the Bastar plateau, while teak is more common in the drier western and south-western forests. The central Mahanadi plains are mostly cleared for paddy cultivation.",
+   "hi": "अधिक वर्षा और अच्छे जल-निकास वाला साल उत्तरी पहाड़ी क्षेत्र और बस्तर पठार में प्रधान है, जबकि सागौन अपेक्षाकृत शुष्क पश्चिमी एवं दक्षिण-पश्चिमी वनों में अधिक मिलता है। मध्य महानदी मैदान अधिकांशतः धान की खेती हेतु साफ़ किए जा चुके हैं।"
+  }
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Legal classes of recorded forest area",
+  "format": "chronology",
+  "difficulty": 3,
+  "q": {
+   "en": "Arrange the following legal classes of Chhattisgarh's recorded forest area in descending order of their area (as per ISFR 2019):",
+   "hi": "ISFR 2019 के अनुसार छत्तीसगढ़ के अभिलिखित वन क्षेत्र के निम्नलिखित वैधानिक वर्गों को उनके क्षेत्रफल के अवरोही क्रम में व्यवस्थित कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Protected forest",
+    "hi": "संरक्षित वन"
+   },
+   {
+    "en": "Unclassed forest",
+    "hi": "अवर्गीकृत वन"
+   },
+   {
+    "en": "Reserved forest",
+    "hi": "आरक्षित वन"
+   }
+  ],
+  "tail": {
+   "en": "Select the correct order using the code given below:",
+   "hi": "नीचे दिए गए कूट का प्रयोग कर सही क्रम चुनिए:"
+  },
+  "options": [
+   {
+    "en": "1, 3, 2",
+    "hi": "1, 3, 2"
+   },
+   {
+    "en": "3, 2, 1",
+    "hi": "3, 2, 1"
+   },
+   {
+    "en": "3, 1, 2",
+    "hi": "3, 1, 2"
+   },
+   {
+    "en": "1, 2, 3",
+    "hi": "1, 2, 3"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Of the 59,772 sq km recorded forest area, reserved forest is 25,786 sq km (about 43%), protected forest 24,034 sq km (about 40%) and unclassed forest 9,952 sq km (about 17%). Reserved and protected shares are close, which makes this a common trap.",
+   "hi": "59,772 वर्ग किमी अभिलिखित वन क्षेत्र में आरक्षित वन 25,786 वर्ग किमी (लगभग 43%), संरक्षित वन 24,034 वर्ग किमी (लगभग 40%) और अवर्गीकृत वन 9,952 वर्ग किमी (लगभग 17%) हैं। आरक्षित और संरक्षित वनों का हिस्सा निकट होने से यह भ्रम का सामान्य बिंदु है।"
+  },
+  "asOf": "2019",
+  "src": "https://fsi.nic.in/isfr19/vol2/isfr-2019-vol-ii-chhattisgarh.pdf"
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Tendu patta collection rate",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about tendu leaf (tendu patta) collection in Chhattisgarh:",
+   "hi": "छत्तीसगढ़ में तेंदूपत्ता संग्रहण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "A standard bag (manak bora) consists of 1,000 bundles, each of about 50 leaves.",
+    "hi": "एक मानक बोरा 1,000 गड्डियों का होता है, जिसमें प्रत्येक गड्डी में लगभग 50 पत्ते होते हैं।"
+   },
+   {
+    "en": "The collection rate was raised from Rs 4,000 to Rs 5,500 per standard bag.",
+    "hi": "संग्रहण दर को ₹4,000 से बढ़ाकर ₹5,500 प्रति मानक बोरा किया गया।"
+   },
+   {
+    "en": "Collection is organised by the Chhattisgarh State Cooperative Marketing Federation (Markfed).",
+    "hi": "संग्रहण का कार्य छत्तीसगढ़ राज्य सहकारी विपणन संघ (मार्कफेड) द्वारा संचालित किया जाता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Statements 1 and 2 are correct: the rate of Rs 5,500 per standard bag is paid to collectors by direct bank transfer. Statement 3 is wrong: collection is run by the Chhattisgarh Rajya Laghu Vanopaj (Vyapar evam Vikas) Sahakari Sangh through primary forest produce cooperative societies; Markfed handles paddy procurement.",
+   "hi": "कथन 1 और 2 सही हैं: ₹5,500 प्रति मानक बोरा की दर संग्राहकों को सीधे बैंक खाते में दी जाती है। कथन 3 गलत है: संग्रहण छत्तीसगढ़ राज्य लघु वनोपज (व्यापार एवं विकास) सहकारी संघ द्वारा प्राथमिक वनोपज सहकारी समितियों के माध्यम से होता है; मार्कफेड धान उपार्जन देखता है।"
+  },
+  "asOf": "May 2026",
+  "src": "https://www.lokmattimes.com/national/chhattisgarh-govt-raises-remuneration-on-tendu-leaf-collection-by-rs-1500-per-bag"
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Nationalised minor forest produce",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about the trade in minor forest produce in Chhattisgarh:",
+   "hi": "छत्तीसगढ़ में लघु वनोपज के व्यापार के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Trade in tendu leaves is nationalised, so collectors sell them only through the state agency.",
+    "hi": "तेंदूपत्ता का व्यापार राष्ट्रीयकृत है, इसलिए संग्राहक इसे केवल राज्य की एजेंसी के माध्यम से बेचते हैं।"
+   },
+   {
+    "en": "Sal seed and harra are regulated forest produce under the Van Upaj (Vyapar Viniyaman) Adhiniyam, 1969 inherited from Madhya Pradesh.",
+    "hi": "साल बीज और हर्रा, मध्य प्रदेश से प्राप्त वनोपज (व्यापार विनियमन) अधिनियम, 1969 के अंतर्गत विनियमित वनोपज हैं।"
+   },
+   {
+    "en": "Tendu leaves are used mainly for rolling bidis.",
+    "hi": "तेंदूपत्ते का उपयोग मुख्यतः बीड़ी बनाने में होता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "All three are correct. Tendu leaf trade was nationalised in undivided Madhya Pradesh in 1964, and the 1969 Van Upaj Act brought produce such as sal seed and harra under state-controlled trade; both regimes continued in Chhattisgarh after 2000.",
+   "hi": "तीनों कथन सही हैं। अविभाजित मध्य प्रदेश में 1964 में तेंदूपत्ता व्यापार का राष्ट्रीयकरण हुआ और 1969 के वनोपज अधिनियम ने साल बीज, हर्रा जैसी उपज को राज्य-नियंत्रित व्यापार में लाया; 2000 के बाद छत्तीसगढ़ में दोनों व्यवस्थाएँ जारी रहीं।"
+  },
+  "src": "https://india.mongabay.com/2022/06/low-prices-offered-by-the-government-pushes-tendu-leaf-collectors-to-explore-open-market/"
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Van Dhan Yojana launch in Chhattisgarh",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The Pradhan Mantri Van Dhan Yojana, under which Van Dhan Vikas Kendras process minor forest produce, was launched by the Prime Minister on 14 April 2018 from which district of Chhattisgarh?",
+   "hi": "प्रधानमंत्री वन धन योजना, जिसके अंतर्गत वन धन विकास केंद्र लघु वनोपज का प्रसंस्करण करते हैं, का शुभारंभ प्रधानमंत्री द्वारा 14 अप्रैल 2018 को छत्तीसगढ़ के किस जिले से किया गया?"
+  },
+  "options": [
+   {
+    "en": "Bijapur",
+    "hi": "बीजापुर"
+   },
+   {
+    "en": "Dantewada",
+    "hi": "दंतेवाड़ा"
+   },
+   {
+    "en": "Kanker",
+    "hi": "कांकेर"
+   },
+   {
+    "en": "Jashpur",
+    "hi": "जशपुर"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The scheme was launched at Bijapur on Ambedkar Jayanti 2018. It builds on the MSP for MFP scheme of the Ministry of Tribal Affairs, with TRIFED as the national nodal agency; in Chhattisgarh procurement runs through the Laghu Vanopaj Sangh and its haat-bazaar collection centres.",
+   "hi": "इस योजना का शुभारंभ अंबेडकर जयंती 2018 को बीजापुर में हुआ। यह जनजातीय कार्य मंत्रालय की लघु वनोपज हेतु न्यूनतम समर्थन मूल्य योजना पर आधारित है, जिसकी राष्ट्रीय नोडल एजेंसी ट्राइफेड है; छत्तीसगढ़ में खरीदी लघु वनोपज संघ और उसके हाट-बाज़ार संग्रहण केंद्रों से होती है।"
+  },
+  "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1633222"
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Kusmi lac host tree",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The 'Kusmi' strain of lac, which gives the best quality lac in Chhattisgarh, takes its name from which host tree?",
+   "hi": "छत्तीसगढ़ में सर्वोत्तम गुणवत्ता की लाख देने वाली 'कुसुमी' लाख का नाम किस पोषक वृक्ष से पड़ा है?"
+  },
+  "options": [
+   {
+    "en": "Palas",
+    "hi": "पलाश"
+   },
+   {
+    "en": "Ber",
+    "hi": "बेर"
+   },
+   {
+    "en": "Arjun",
+    "hi": "अर्जुन"
+   },
+   {
+    "en": "Kusum",
+    "hi": "कुसुम"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Kusmi lac is named after the kusum tree (Schleichera oleosa); the other main strain, rangeeni, is grown chiefly on palas and ber. Arjun is a host of the tasar silkworm, not a principal lac host.",
+   "hi": "कुसुमी लाख का नाम कुसुम वृक्ष (श्लाइकेरा ओलियोसा) से पड़ा है; दूसरी प्रमुख किस्म रंगीनी मुख्यतः पलाश और बेर पर पाली जाती है। अर्जुन टसर रेशमकीट का पोषक वृक्ष है, लाख का प्रमुख पोषक नहीं।"
+  }
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Tasar (kosa) sericulture",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "en": "With reference to tasar (kosa) sericulture in Chhattisgarh, which of the following pairs is NOT correctly matched?",
+   "hi": "छत्तीसगढ़ में टसर (कोसा) रेशम उत्पादन के संदर्भ में निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Arjun – food plant of the tasar silkworm",
+    "hi": "अर्जुन – टसर रेशमकीट का खाद्य पौधा"
+   },
+   {
+    "en": "Saja – food plant of the tasar silkworm",
+    "hi": "साजा – टसर रेशमकीट का खाद्य पौधा"
+   },
+   {
+    "en": "Mulberry – food plant of the tasar silkworm",
+    "hi": "शहतूत – टसर रेशमकीट का खाद्य पौधा"
+   },
+   {
+    "en": "Champa – kosa silk weaving centre",
+    "hi": "चांपा – कोसा वस्त्र बुनाई केंद्र"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "The tasar silkworm (Antheraea mylitta) feeds on arjun, saja (asan) and sal; mulberry feeds the mulberry silkworm (Bombyx mori), a different silk. Champa in Janjgir-Champa district is famed for kosa saris.",
+   "hi": "टसर रेशमकीट (एन्थेरिया मिलिट्टा) अर्जुन, साजा (आसन) और साल पर पलता है; शहतूत पर शहतूती रेशमकीट (बॉम्बिक्स मोरी) पलता है, जो अलग रेशम है। जांजगीर-चांपा जिले का चांपा कोसा साड़ियों के लिए प्रसिद्ध है।"
+  }
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Bamboo resources and law",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about bamboo, an important forest resource of Chhattisgarh:",
+   "hi": "छत्तीसगढ़ के एक महत्वपूर्ण वन संसाधन बाँस के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Botanically, bamboo is a grass and not a tree.",
+    "hi": "वनस्पति विज्ञान की दृष्टि से बाँस एक घास है, वृक्ष नहीं।"
+   },
+   {
+    "en": "The Indian Forest (Amendment) Act, 2017 removed bamboo grown outside forest areas from the definition of 'tree'.",
+    "hi": "भारतीय वन (संशोधन) अधिनियम, 2017 ने वन क्षेत्रों के बाहर उगाए गए बाँस को 'वृक्ष' की परिभाषा से बाहर कर दिया।"
+   },
+   {
+    "en": "Under the same amendment, bamboo growing inside reserved forests also ceased to be treated as a tree.",
+    "hi": "इसी संशोधन के अंतर्गत आरक्षित वनों के भीतर उगने वाला बाँस भी वृक्ष नहीं माना गया।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Statements 1 and 2 are correct. The 2017 amendment freed only bamboo grown outside forests from transit-permit rules to help farmers' incomes; bamboo inside forests stays regulated. The restructured National Bamboo Mission (2018-19) supports plantation and bamboo crafts in the state.",
+   "hi": "कथन 1 और 2 सही हैं। 2017 के संशोधन ने किसानों की आय बढ़ाने हेतु केवल वनों के बाहर उगे बाँस को पारगमन अनुज्ञा नियमों से मुक्त किया; वनों के भीतर का बाँस विनियमित ही है। पुनर्गठित राष्ट्रीय बाँस मिशन (2018-19) राज्य में बाँस रोपण और बाँस शिल्प को सहायता देता है।"
+  }
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Community Forest Resource rights and JFM",
+  "format": "assertion_reason",
+  "difficulty": 2,
+  "q": {
+   "en": "Read the following Assertion and Reason and choose the correct answer:",
+   "hi": "निम्नलिखित अभिकथन और कारण को पढ़िए तथा सही उत्तर चुनिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): In Chhattisgarh, Gram Sabhas of forest villages can be given rights to protect, regenerate, conserve and manage their community forest resource.",
+    "hi": "अभिकथन (A): छत्तीसगढ़ में वन ग्रामों की ग्राम सभाओं को अपने सामुदायिक वन संसाधन की सुरक्षा, पुनरुत्पादन, संरक्षण और प्रबंधन के अधिकार दिए जा सकते हैं।"
+   },
+   {
+    "en": "Reason (R): Section 3(1)(i) of the Forest Rights Act, 2006 provides the right to protect, regenerate, conserve or manage any community forest resource.",
+    "hi": "कारण (R): वन अधिकार अधिनियम, 2006 की धारा 3(1)(i) किसी भी सामुदायिक वन संसाधन की सुरक्षा, पुनरुत्पादन, संरक्षण या प्रबंधन का अधिकार प्रदान करती है।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "hi": "(A) और (R) दोनों सही हैं, तथा (R), (A) की सही व्याख्या है।"
+   },
+   {
+    "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+    "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है।"
+   },
+   {
+    "en": "(A) is true, but (R) is false.",
+    "hi": "(A) सही है, परंतु (R) गलत है।"
+   },
+   {
+    "en": "(A) is false, but (R) is true.",
+    "hi": "(A) गलत है, परंतु (R) सही है।"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "CFR rights flow from Section 3(1)(i) of the FRA, a statute, so (R) explains (A). Joint Forest Management committees, by contrast, are formed under Forest Department resolutions that follow the National Forest Policy, 1988, not under any Act.",
+   "hi": "सामुदायिक वन संसाधन अधिकार वन अधिकार अधिनियम की धारा 3(1)(i) से मिलते हैं, अतः (R), (A) की व्याख्या है। इसके विपरीत संयुक्त वन प्रबंधन समितियाँ राष्ट्रीय वन नीति, 1988 के अनुरूप वन विभाग के संकल्पों से बनती हैं, किसी अधिनियम से नहीं।"
+  }
+ }
+]

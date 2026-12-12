@@ -1,0 +1,524 @@
+[
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Agro-climatic zones",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Chhattisgarh is divided into three agro-climatic zones. Which of the following districts lies in the Bastar Plateau zone?",
+   "hi": "छत्तीसगढ़ को तीन कृषि-जलवायु क्षेत्रों में बाँटा गया है। निम्नलिखित में से कौन सा जिला बस्तर पठार क्षेत्र में स्थित है?"
+  },
+  "options": [
+   {
+    "en": "Mahasamund",
+    "hi": "महासमुंद"
+   },
+   {
+    "en": "Kondagaon",
+    "hi": "कोंडागांव"
+   },
+   {
+    "en": "Jashpur",
+    "hi": "जशपुर"
+   },
+   {
+    "en": "Mungeli",
+    "hi": "मुंगेली"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "The three zones are the Chhattisgarh Plains, the Bastar Plateau and the Northern Hills. Kondagaon is a Bastar Plateau district; Mahasamund and Mungeli lie in the Chhattisgarh Plains, and Jashpur in the Northern Hills.",
+   "hi": "तीन क्षेत्र हैं: छत्तीसगढ़ का मैदान, बस्तर का पठार और उत्तरी पहाड़ी क्षेत्र। कोंडागांव बस्तर पठार का जिला है; महासमुंद और मुंगेली छत्तीसगढ़ के मैदान में तथा जशपुर उत्तरी पहाड़ी क्षेत्र में आते हैं।"
+  }
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Local soil types",
+  "format": "match",
+  "difficulty": 3,
+  "q": {
+   "en": "Match the local soil types of Chhattisgarh in Column – I with their characteristics in Column – II.",
+   "hi": "कॉलम – I में दी गई छत्तीसगढ़ की स्थानीय मिट्टियों को कॉलम – II में दी गई उनकी विशेषताओं से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Kanhar",
+     "hi": "कन्हार"
+    },
+    {
+     "en": "Matasi",
+     "hi": "मटासी"
+    },
+    {
+     "en": "Dorsa",
+     "hi": "डोरसा"
+    },
+    {
+     "en": "Bhata",
+     "hi": "भाठा"
+    }
+   ],
+   "right": [
+    {
+     "en": "Reddish, gravelly lateritic soil of uplands with low water-holding capacity",
+     "hi": "उच्च भूमि की लाल, कंकरीली लैटेराइटी मिट्टी, जिसकी जलधारण क्षमता कम है"
+    },
+    {
+     "en": "Deep, heavy clayey dark soil of low-lying land with high water retention",
+     "hi": "निचली भूमि की गहरी, भारी चिकनी काली मिट्टी, जिसकी जलधारण क्षमता अधिक है"
+    },
+    {
+     "en": "Clay-loam soil intermediate between Matasi and Kanhar",
+     "hi": "मटासी और कन्हार के बीच की दोमट-चिकनी मिट्टी"
+    },
+    {
+     "en": "Yellowish sandy-loam soil, less fertile than Kanhar",
+     "hi": "पीली बलुई-दोमट मिट्टी, जो कन्हार से कम उपजाऊ है"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-a, 2-d, 3-c, 4-b",
+    "hi": "1-a, 2-d, 3-c, 4-b"
+   },
+   {
+    "en": "1-b, 2-c, 3-d, 4-a",
+    "hi": "1-b, 2-c, 3-d, 4-a"
+   },
+   {
+    "en": "1-b, 2-d, 3-c, 4-a",
+    "hi": "1-b, 2-d, 3-c, 4-a"
+   },
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Kanhar is the heavy black clay of low land, Matasi the yellowish sandy loam, Dorsa the intermediate clay loam and Bhata the gravelly lateritic upland soil. Kanhar holds the most moisture, so it suits paddy and rabi crops on residual moisture.",
+   "hi": "कन्हार निचली भूमि की भारी काली चिकनी मिट्टी, मटासी पीली बलुई दोमट, डोरसा बीच की दोमट-चिकनी और भाठा उच्च भूमि की कंकरीली लैटेराइटी मिट्टी है। कन्हार में नमी सबसे अधिक रहती है, इसलिए यह धान और अवशिष्ट नमी पर रबी फसलों के लिए उपयुक्त है।"
+  }
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Aromatic paddy varieties",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about the indigenous paddy varieties of Chhattisgarh:",
+   "hi": "छत्तीसगढ़ की देशी धान किस्मों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Jeeraphool, an aromatic short-grain rice of Surguja, has received a Geographical Indication (GI) tag.",
+    "hi": "सरगुजा के सुगंधित छोटे दाने वाले चावल जीराफूल को भौगोलिक संकेतक (GI) टैग मिला है।"
+   },
+   {
+    "en": "Nagri Dubraj, which has also received a GI tag, takes its name from Nagri in Dhamtari district.",
+    "hi": "नगरी दुबराज, जिसे भी GI टैग मिला है, का नाम धमतरी जिले के नगरी से जुड़ा है।"
+   },
+   {
+    "en": "Badshahbhog and Vishnubhog are coarse, non-aromatic varieties grown mainly for parboiled rice.",
+    "hi": "बादशाहभोग और विष्णुभोग मोटे दाने वाली, गैर-सुगंधित किस्में हैं, जो मुख्यतः उसना चावल के लिए उगाई जाती हैं।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1 and 3 only",
+    "hi": "केवल 1 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "asOf": "December 2026",
+  "exp": {
+   "en": "Jeeraphool (GI, 2019) was the state's first agricultural GI and Nagri Dubraj the second. Badshahbhog and Vishnubhog are fine-grained aromatic varieties, so statement 3 is wrong.",
+   "hi": "जीराफूल (GI, 2019) राज्य का पहला कृषि GI और नगरी दुबराज दूसरा है। बादशाहभोग और विष्णुभोग पतले दाने वाली सुगंधित किस्में हैं, इसलिए कथन 3 गलत है।"
+  }
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "IGKV Raipur",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Indira Gandhi Krishi Vishwavidyalaya, Raipur came into existence in 1987 after being separated from which university?",
+   "hi": "इंदिरा गांधी कृषि विश्वविद्यालय, रायपुर वर्ष 1987 में किस विश्वविद्यालय से पृथक होकर अस्तित्व में आया?"
+  },
+  "options": [
+   {
+    "en": "Pt. Ravishankar Shukla University, Raipur",
+    "hi": "पं. रविशंकर शुक्ल विश्वविद्यालय, रायपुर"
+   },
+   {
+    "en": "Guru Ghasidas Vishwavidyalaya, Bilaspur",
+    "hi": "गुरु घासीदास विश्वविद्यालय, बिलासपुर"
+   },
+   {
+    "en": "Rajmata Vijayaraje Scindia Krishi Vishwavidyalaya, Gwalior",
+    "hi": "राजमाता विजयाराजे सिंधिया कृषि विश्वविद्यालय, ग्वालियर"
+   },
+   {
+    "en": "Jawaharlal Nehru Krishi Vishwavidyalaya, Jabalpur",
+    "hi": "जवाहरलाल नेहरू कृषि विश्वविद्यालय, जबलपुर"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "IGKV was formed on 20 January 1987 by bifurcating JNKVV, Jabalpur. Its rice germplasm bank, built around Dr R.H. Richharia's collection of Chhattisgarh landraces, holds over 20,000 accessions. The Gwalior university was set up only in 2008.",
+   "hi": "इंदिरा गांधी कृषि विश्वविद्यालय 20 जनवरी 1987 को जवाहरलाल नेहरू कृषि विश्वविद्यालय, जबलपुर के विभाजन से बना। डॉ. आर.एच. रिछारिया द्वारा संकलित छत्तीसगढ़ की देशी किस्मों पर आधारित इसके धान जननद्रव्य बैंक में 20,000 से अधिक प्रविष्टियाँ हैं। ग्वालियर का विश्वविद्यालय 2008 में बना।"
+  },
+  "src": "https://indiaagronet.com/Agri-Universities/Indira-Gandhi-Krishi-Vishwavidyalaya.html"
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Irrigation potential",
+  "format": "direct",
+  "difficulty": 3,
+  "q": {
+   "en": "According to the Water Resources Department of Chhattisgarh, the irrigation potential created in the State at its formation (1 November 2000) was about what percentage of the gross sown area?",
+   "hi": "छत्तीसगढ़ जल संसाधन विभाग के अनुसार, राज्य गठन (1 नवंबर 2000) के समय सृजित सिंचाई क्षमता सकल बोए गए क्षेत्र का लगभग कितना प्रतिशत थी?"
+  },
+  "options": [
+   {
+    "en": "13 percent",
+    "hi": "13 प्रतिशत"
+   },
+   {
+    "en": "23 percent",
+    "hi": "23 प्रतिशत"
+   },
+   {
+    "en": "33 percent",
+    "hi": "33 प्रतिशत"
+   },
+   {
+    "en": "43 percent",
+    "hi": "43 प्रतिशत"
+   }
+  ],
+  "answer": 1,
+  "asOf": "March 2012",
+  "src": "https://cgwrd.in/organisation/activities/irrigation-potential",
+  "exp": {
+   "en": "Potential at formation was 13.28 lakh hectares, about 23% of the gross sown area; by March 2012 it had risen to 18.44 lakh hectares, about 33.15%. The department estimates that about 75% of the gross sown area could eventually be irrigated.",
+   "hi": "राज्य गठन के समय सिंचाई क्षमता 13.28 लाख हेक्टेयर, यानी सकल बोए क्षेत्र का लगभग 23% थी; मार्च 2012 तक यह 18.44 लाख हेक्टेयर (लगभग 33.15%) हो गई। विभाग के अनुसार अंततः लगभग 75% सकल बोए क्षेत्र को सिंचित किया जा सकता है।"
+  }
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Irrigation projects and rivers",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the irrigation projects in Column – I with the rivers in Column – II.",
+   "hi": "कॉलम – I की सिंचाई परियोजनाओं को कॉलम – II की नदियों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Minimata (Hasdeo) Bango",
+     "hi": "मिनीमाता (हसदेव) बांगो"
+    },
+    {
+     "en": "Gangrel (Ravishankar Sagar)",
+     "hi": "गंगरेल (रविशंकर सागर)"
+    },
+    {
+     "en": "Sikasar",
+     "hi": "सिकासार"
+    },
+    {
+     "en": "Mongra Barrage",
+     "hi": "मोंगरा बैराज"
+    }
+   ],
+   "right": [
+    {
+     "en": "Mahanadi",
+     "hi": "महानदी"
+    },
+    {
+     "en": "Shivnath",
+     "hi": "शिवनाथ"
+    },
+    {
+     "en": "Hasdeo",
+     "hi": "हसदेव"
+    },
+    {
+     "en": "Pairi",
+     "hi": "पैरी"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-a, 3-d, 4-b",
+    "hi": "1-c, 2-a, 3-d, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   },
+   {
+    "en": "1-a, 2-c, 3-d, 4-b",
+    "hi": "1-a, 2-c, 3-d, 4-b"
+   },
+   {
+    "en": "1-c, 2-a, 3-b, 4-d",
+    "hi": "1-c, 2-a, 3-b, 4-d"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Bango dam (Korba) is on the Hasdeo, Gangrel (Dhamtari) on the Mahanadi, Sikasar (Gariaband) on the Pairi and Mongra barrage (Rajnandgaon region) on the Shivnath. The Kodar reservoir in Mahasamund is on the Kodar, a Mahanadi tributary.",
+   "hi": "बांगो बांध (कोरबा) हसदेव पर, गंगरेल (धमतरी) महानदी पर, सिकासार (गरियाबंद) पैरी पर और मोंगरा बैराज (राजनांदगांव क्षेत्र) शिवनाथ पर है। महासमुंद का कोडार जलाशय महानदी की सहायक कोडार नदी पर है।"
+  }
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Paddy procurement 2026-27",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about paddy procurement in Chhattisgarh for Kharif marketing year 2026-27:",
+   "hi": "खरीफ विपणन वर्ष 2026-27 के लिए छत्तीसगढ़ में धान उपार्जन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Paddy is procured from farmers at Rs 3,100 per quintal.",
+    "hi": "किसानों से धान 3,100 रुपये प्रति क्विंटल की दर से खरीदा जाता है।"
+   },
+   {
+    "en": "The procurement limit is 20 quintals per acre.",
+    "hi": "उपार्जन की सीमा 20 क्विंटल प्रति एकड़ है।"
+   },
+   {
+    "en": "Procurement began on 15 November, observed as Janjatiya Gaurav Diwas.",
+    "hi": "उपार्जन 15 नवंबर से शुरू हुआ, जिसे जनजातीय गौरव दिवस के रूप में मनाया जाता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "1 and 3 only",
+    "hi": "केवल 1 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "asOf": "November 2026",
+  "src": "https://indianmasterminds.com/news/chhattisgarh-paddy-procurement-november-15-2026-farmers-249875/",
+  "exp": {
+   "en": "The limit is 21 quintals per acre, not 20. Procurement at Rs 3,100 per quintal started on 15 November 2026 at about 3,100 centres, the same rate and limit as in 2025-26.",
+   "hi": "सीमा 20 नहीं, 21 क्विंटल प्रति एकड़ है। 3,100 रुपये प्रति क्विंटल पर उपार्जन 15 नवंबर 2026 से लगभग 3,100 केंद्रों पर शुरू हुआ; दर और सीमा 2025-26 जैसी ही हैं।"
+  }
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Krishak Unnati Yojana",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "In November 2026, the crop-diversification assistance under the Krishak Unnati Yojana for farmers who grow other crops in place of paddy was raised to how much per acre?",
+   "hi": "नवंबर 2026 में कृषक उन्नति योजना के अंतर्गत धान के स्थान पर अन्य फसलें लेने वाले किसानों की फसल विविधीकरण सहायता बढ़ाकर प्रति एकड़ कितनी की गई?"
+  },
+  "options": [
+   {
+    "en": "Rs 11,000",
+    "hi": "11,000 रुपये"
+   },
+   {
+    "en": "Rs 12,000",
+    "hi": "12,000 रुपये"
+   },
+   {
+    "en": "Rs 13,000",
+    "hi": "13,000 रुपये"
+   },
+   {
+    "en": "Rs 15,000",
+    "hi": "15,000 रुपये"
+   }
+  ],
+  "answer": 3,
+  "asOf": "November 2026",
+  "src": "https://indianmasterminds.com/news/chhattisgarh-paddy-procurement-november-15-2026-farmers-249875/",
+  "exp": {
+   "en": "The aid was raised from Rs 11,000 to Rs 15,000 per acre. The scheme, launched on 12 March 2024 at Balod, pays paddy farmers the difference between the MSP and Rs 3,100 per quintal as input assistance.",
+   "hi": "यह सहायता 11,000 से बढ़ाकर 15,000 रुपये प्रति एकड़ की गई। 12 मार्च 2024 को बालोद से शुरू यह योजना धान किसानों को MSP और 3,100 रुपये प्रति क्विंटल के अंतर की राशि आदान सहायता के रूप में देती है।"
+  }
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Bhumiheen Krishi Mazdoor Kalyan Yojana",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following statements about the Deendayal Upadhyay Bhumiheen Krishi Mazdoor Kalyan Yojana of Chhattisgarh is NOT correct?",
+   "hi": "छत्तीसगढ़ की दीनदयाल उपाध्याय भूमिहीन कृषि मजदूर कल्याण योजना के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"
+  },
+  "options": [
+   {
+    "en": "It gives each beneficiary Rs 7,000 a year.",
+    "hi": "यह प्रत्येक हितग्राही को प्रति वर्ष 7,000 रुपये देती है।"
+   },
+   {
+    "en": "It was launched by Chief Minister Vishnu Deo Sai on 20 January 2025.",
+    "hi": "इसका शुभारंभ मुख्यमंत्री विष्णु देव साय ने 20 जनवरी 2025 को किया।"
+   },
+   {
+    "en": "It replaced the Rajiv Gandhi Gramin Bhumiheen Krishi Mazdoor Nyay Yojana.",
+    "hi": "इसने राजीव गांधी ग्रामीण भूमिहीन कृषि मजदूर न्याय योजना का स्थान लिया।"
+   },
+   {
+    "en": "Its beneficiaries are landless agricultural labour families.",
+    "hi": "इसके हितग्राही भूमिहीन कृषि मजदूर परिवार हैं।"
+   }
+  ],
+  "answer": 0,
+  "asOf": "March 2026",
+  "src": "https://organiser.org/2025/01/21/274379/bharat/chhattisgarh-cm-launches-scheme-to-provide-rs-10000-annual-aid-to-landless-labourers/",
+  "exp": {
+   "en": "The scheme gives Rs 10,000 a year; Rs 7,000 was the amount under the earlier Rajiv Gandhi Nyay scheme. Its second instalment of about Rs 496 crore was paid on 25 March 2026.",
+   "hi": "यह योजना प्रति वर्ष 10,000 रुपये देती है; 7,000 रुपये पूर्ववर्ती राजीव गांधी न्याय योजना की राशि थी। इसकी दूसरी किस्त लगभग 496 करोड़ रुपये 25 मार्च 2026 को दी गई।"
+  }
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Chhattisgarh Millet Mission",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Which institute was the technical partner of the Chhattisgarh Millet Mission launched in 2021 to promote kodo, kutki and ragi?",
+   "hi": "कोदो, कुटकी और रागी को बढ़ावा देने के लिए 2021 में शुरू किए गए छत्तीसगढ़ मिलेट मिशन का तकनीकी भागीदार कौन सा संस्थान था?"
+  },
+  "options": [
+   {
+    "en": "ICAR-National Rice Research Institute, Cuttack",
+    "hi": "भा.कृ.अनु.प.-राष्ट्रीय चावल अनुसंधान संस्थान, कटक"
+   },
+   {
+    "en": "ICAR-Indian Institute of Millets Research, Hyderabad",
+    "hi": "भा.कृ.अनु.प.-भारतीय कदन्न (मिलेट) अनुसंधान संस्थान, हैदराबाद"
+   },
+   {
+    "en": "ICAR-Central Research Institute for Dryland Agriculture, Hyderabad",
+    "hi": "भा.कृ.अनु.प.-केंद्रीय शुष्क भूमि कृषि अनुसंधान संस्थान, हैदराबाद"
+   },
+   {
+    "en": "ICAR-Indian Agricultural Research Institute, New Delhi",
+    "hi": "भा.कृ.अनु.प.-भारतीय कृषि अनुसंधान संस्थान, नई दिल्ली"
+   }
+  ],
+  "answer": 1,
+  "src": "https://en.vikaspedia.in/health/nutrition/state-missions-and-initiatives-to-promote-millets/chhattisgarh-millet-mission",
+  "exp": {
+   "en": "ICAR-IIMR signed agreements with 14 district administrations on 10 September 2021 for seed, productivity and processing support. Kodo, kutki and ragi are grown mainly in the tribal districts, and the state was named best emerging state for millet promotion at the Poshak Anaj Award 2022.",
+   "hi": "भा.कृ.अनु.प.-IIMR ने 10 सितंबर 2021 को 14 जिला प्रशासनों के साथ बीज, उत्पादकता और प्रसंस्करण सहयोग हेतु अनुबंध किए। कोदो, कुटकी और रागी मुख्यतः आदिवासी जिलों में उगाए जाते हैं, और पोषक अनाज पुरस्कार 2022 में राज्य को मिलेट प्रोत्साहन हेतु सर्वश्रेष्ठ उभरता राज्य घोषित किया गया।"
+  }
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "PM Fasal Bima Yojana premium",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Under the Pradhan Mantri Fasal Bima Yojana, what is the maximum premium payable by a farmer for Rabi food-grain and oilseed crops?",
+   "hi": "प्रधानमंत्री फसल बीमा योजना के अंतर्गत रबी की खाद्यान्न और तिलहन फसलों के लिए किसान द्वारा देय अधिकतम प्रीमियम कितना है?"
+  },
+  "options": [
+   {
+    "en": "2 percent of the sum insured",
+    "hi": "बीमित राशि का 2 प्रतिशत"
+   },
+   {
+    "en": "5 percent of the sum insured",
+    "hi": "बीमित राशि का 5 प्रतिशत"
+   },
+   {
+    "en": "1.5 percent of the sum insured",
+    "hi": "बीमित राशि का 1.5 प्रतिशत"
+   },
+   {
+    "en": "2.5 percent of the sum insured",
+    "hi": "बीमित राशि का 2.5 प्रतिशत"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Farmers pay at most 1.5% for Rabi crops, 2% for Kharif crops and 5% for annual commercial and horticultural crops; the rest of the premium is shared by the Centre and the State.",
+   "hi": "किसान रबी फसलों के लिए अधिकतम 1.5%, खरीफ फसलों के लिए 2% और वार्षिक वाणिज्यिक व उद्यानिकी फसलों के लिए 5% प्रीमियम देते हैं; शेष प्रीमियम केंद्र और राज्य वहन करते हैं।"
+  }
+ },
+ {
+  "topic": "CG_ECO",
+  "subtopic": "Regional horticulture and livestock",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following pairs is NOT correctly matched?",
+   "hi": "निम्नलिखित में से कौन सा युग्म सुमेलित नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Sarudih (Jashpur) – Tea garden",
+    "hi": "सारूडीह (जशपुर) – चाय बागान"
+   },
+   {
+    "en": "Ludeg – Tomato",
+    "hi": "लुड़ेग – टमाटर"
+   },
+   {
+    "en": "Jashpur – Litchi",
+    "hi": "जशपुर – लीची"
+   },
+   {
+    "en": "Kosali cattle – Bastar plateau",
+    "hi": "कोसली गोवंश – बस्तर पठार"
+   }
+  ],
+  "answer": 3,
+  "src": "https://icar.org.in/en/node/15142",
+  "exp": {
+   "en": "Kosali, the only registered cattle breed of Chhattisgarh (registered 2012), is a small draught breed of the central plains (Raipur, Durg, Bilaspur, Janjgir), not Bastar. Jashpur is known for its Sarudih tea garden, litchi and the tomato market of Ludeg.",
+   "hi": "कोसली छत्तीसगढ़ की एकमात्र पंजीकृत गोवंश नस्ल (2012 में पंजीकृत) है; यह मध्य मैदानी क्षेत्र (रायपुर, दुर्ग, बिलासपुर, जांजगीर) की छोटी भारवाही नस्ल है, बस्तर की नहीं। जशपुर सारूडीह चाय बागान, लीची और लुड़ेग की टमाटर मंडी के लिए प्रसिद्ध है।"
+  }
+ }
+]

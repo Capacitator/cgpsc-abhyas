@@ -1,0 +1,822 @@
+[
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 63,
+  "q": "Consider the following statements: I. 75 Gram Panchayats of Surajpur district in Chhattisgarh declared as child marriage free Gram Panchayats. II. This achievement is the outcome of district's flagship programme 'healthy woman, empowered families'. Which of the statements given above is/are correct?",
+  "options": [
+   "Only (I)",
+   "Only (II)",
+   "Both (I) and (II)",
+   "Neither (I) nor (II)"
+  ],
+  "format": "statements",
+  "topic": "CG_CA",
+  "subtopic": "Child marriage free panchayats Surajpur"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 67,
+  "q": "Based on the Chhattisgarh SDG District Level Progress Report 2023, match the SDG goals in Column-I with the top-performing districts in Column-II. Column-I: 1. Goal 05, 2. Goal 08, 3. Goal 10, 4. Goal 13. Column-II: a. Kabirdham, b. Raipur, c. Bilaspur, d. Raigarh.",
+  "options": [
+   "1-a, 2-b, 3-d, 4-c",
+   "1-b, 2-a, 3-c, 4-d",
+   "1-c, 2-b, 3-a, 4-d",
+   "1-d, 2-c, 3-b, 4-a"
+  ],
+  "format": "match",
+  "topic": "CG_CA",
+  "subtopic": "SDG district progress report 2023"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 74,
+  "q": "Which of the following statements is/are correct regarding the Chief Minister Amrit Yojana? 1. This scheme has been operational since 2016. 2. This scheme is being implemented as a Pilot Project in Kabirdham and Bastar districts. 3. Under this scheme, flavored soy milk is provided. 4. This scheme is being implemented in 2554 primary and 1165 secondary schools in the districts identified for the Pilot Project.",
+  "options": [
+   "Only 1",
+   "Only 2",
+   "Only 3",
+   "All of the above"
+  ],
+  "format": "statements",
+  "topic": "CG_CA",
+  "subtopic": "Mukhyamantri Amrit Yojana"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 76,
+  "q": "What is the period for providing temporary shelter at Sakhi One Stop Centre?",
+  "options": [
+   "Upto 05 days",
+   "Upto 07 days",
+   "Upto 15 days",
+   "Upto 21 days"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Sakhi One Stop Centre"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 80,
+  "q": "Assertion (A): Chhattisgarh Accelerated Learning for Knowledge Economy (CHAK) is being implemented to improve school education in Chhattisgarh. Reason (R): The School Education Department is making arrangements to provide education to the students based on their mother tongue at the primary level.",
+  "options": [
+   "Both (A) and (R) are correct and the (R) is the correct explanation of the (A)",
+   "Both (A) and (R) are correct, but the (R) is not correct explanation of the (A)",
+   "The (A) is correct, but the (R) is incorrect",
+   "The (A) is incorrect, but the (R) is correct"
+  ],
+  "format": "assertion_reason",
+  "topic": "CG_CA",
+  "subtopic": "CHAK school education"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 81,
+  "q": "In the State Budget of Chhattisgarh 2025-26, the budget allocation respectively for PM-JANMAN Road Construction Yojana and Mukhya Mantri Samagra Grameen Yojana was",
+  "options": [
+   "Rs. 500 Crores and Rs. 200 Crores",
+   "Rs. 3,200 Crores and Rs. 5,500 Crores",
+   "Rs. 875 Crores and Rs. 738 Crores",
+   "Rs. 3,500 Crores and Rs. 1,850 Crores"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "State budget 2025-26 allocations"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 82,
+  "q": "Which of the following statements are not correct in the context of P.M. KUSUM Scheme? i. This Scheme is to make the agriculture sector diesel free. ii. A provision of Rs. 326 crore has been made for this Scheme in the current budget (2025-26) of Chhattisgarh. iii. The Central Government provides subsidy upto 30% or 60% of the total cost for this Scheme. iv. Under this Scheme, Farmers can install solar power plants to 2 MW on barren/fallow land.",
+  "options": [
+   "(iii) and (iv)",
+   "(ii) and (iv)",
+   "(i) and (iv)",
+   "(ii) and (iii)"
+  ],
+  "format": "negative",
+  "topic": "CG_CA",
+  "subtopic": "PM-KUSUM in CG budget"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 79,
+  "q": "\"Maa Bamleshwari Devi\" temple, Dongargarh is being developed under which scheme?",
+  "options": [
+   "Pradhan Mantri Adarsh Gram Yojana",
+   "Prasad Yojana",
+   "Sansad Adarsh Gram Yojana",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Bamleshwari temple PRASAD scheme"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 94,
+  "q": "Which University of Chhattisgarh has received A++ grade from NAAC?",
+  "options": [
+   "Guru Ghasidas Central University",
+   "Sant Gahira Guru University",
+   "Pandit Ravishankar Shukla University",
+   "Khairagarh Music and Arts University"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "NAAC A++ university"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 95,
+  "q": "As per the Chhattisgarh State budget 2024-25 the focus of economic development is",
+  "options": [
+   "GYAN",
+   "VIGYAN",
+   "PRAGYAN",
+   "PRAMAN"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "CG budget 2024-25 theme GYAN"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 56,
+  "q": "Roka-Chheka Abhiyan 2023 in Chhattisgarh is started",
+  "options": [
+   "5 June",
+   "5 July",
+   "6 June",
+   "6 July"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Roka-Chheka Abhiyan start date"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 59,
+  "q": "Who is the winner of the IACP International Award of first female IPS of Chhattisgarh?",
+  "options": [
+   "Richa Sharma",
+   "Lalita Mehar",
+   "Ankita Sharma",
+   "Bhavana Gupta"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "IACP award female IPS"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 73,
+  "q": "Who is the first Deputy Chief Minister of Chhattisgarh?",
+  "options": [
+   "Arun Sao",
+   "Mohan Markam",
+   "T. S. Singhdeo",
+   "Vijay Sharma"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "First Deputy CM"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 84,
+  "q": "Who is awarded with Rohini Nayyer Award 2023?",
+  "options": [
+   "Amolkar Sangam",
+   "Deenanath Rajput",
+   "Neil Shanker",
+   "Surya Charan"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Rohini Nayyar Award 2023"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 51,
+  "q": "Match the following in the reference of the organization of Chhattisgarhiya Olympics, 2022: (a) Rajiv Yuva Mitan Club Level (b) Zone Level (c) Block Level (d) Zila Level -- (i) 6 October to 11 October, 2022 (ii) 27 October to 10 November, 2022 (iii) 15 October to 20 October, 2022 (iv) 17 November to 26 November, 2022",
+  "options": [
+   "(a)(i) (b)(iii) (c)(ii) (d)(iv)",
+   "(a)(i) (b)(ii) (c)(iii) (d)(iv)",
+   "(a)(i) (b)(iv) (c)(iii) (d)(ii)",
+   "(a)(iii) (b)(ii) (c)(iv) (d)(i)"
+  ],
+  "format": "match",
+  "topic": "CG_CA",
+  "subtopic": "Chhattisgarhiya Olympics 2022 schedule"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 52,
+  "q": "In the reference of Chhattisgarhiya Olympics, 2022, which statements are true? (i) There are total 14 sports events. (ii) In Gilli-Danda event, length of Gilli is used to 10.5 cm. (iii) In the event of Gilli-Danda, two referees are there named Susiriya. (iv) Billas event was also a part of the Olympics",
+  "options": [
+   "(i), (ii), (iii), (iv)",
+   "Only (i), (ii), (iii)",
+   "Only (i), (ii), (iv)",
+   "Only (ii), (iii)"
+  ],
+  "format": "statements",
+  "topic": "CG_CA",
+  "subtopic": "Chhattisgarhiya Olympics 2022 rules"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 53,
+  "q": "Which statements are true about participated countries in National Tribal Dance Festival, 2022 of Chhattisgarh? (i) Artists of ten countries have participated (ii) Togo, Mozambique, Mongolia, Rwanda, Serbia (iii) Indonesia, Maldives, New Zealand, Russia, Egypt (iv) Burundi, Uganda, Senegal, Ethiopia",
+  "options": [
+   "(i), (ii), (iii), (iv)",
+   "Only (i), (ii), (iv)",
+   "Only (i), (iii), (iv)",
+   "Only (i), (ii), (iii)"
+  ],
+  "format": "statements",
+  "topic": "CG_CA",
+  "subtopic": "National Tribal Dance Festival 2022 countries"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 54,
+  "q": "Match the following Dances and States related to National Tribal Dance Festival, 2022 of Chhattisgarh: (a) Chirag (b) Harun (c) Dholu Kunia (d) Lawa -- (i) Uttarakhand (ii) Lakshadweep (iii) Mizoram (iv) Karnataka",
+  "options": [
+   "(a)(ii) (b)(iv) (c)(i) (d)(iii)",
+   "(a)(i) (b)(ii) (c)(iv) (d)(iii)",
+   "(a)(iii) (b)(i) (c)(iv) (d)(ii)",
+   "(a)(iv) (b)(ii) (c)(i) (d)(iii)"
+  ],
+  "format": "match",
+  "topic": "CG_CA",
+  "subtopic": "National Tribal Dance Festival 2022 dances-states"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 55,
+  "q": "Under Mukhyamantri Bhent Mulaqat of Honorable Chief Minister Shri Bhupesh Baghel following caste/castes was/were announced to be included in Scheduled Tribes during his stay in Dongargarh: (i) Marar (ii) Pardhi (iii) Gond (iv) Santhal",
+  "options": [
+   "Only (i), (ii) and (iii)",
+   "Only (iii) and (iv)",
+   "Only (ii)",
+   "Only (ii), (iii) and (iv)"
+  ],
+  "format": "statements",
+  "topic": "CG_CA",
+  "subtopic": "Bhent Mulaqat Dongargarh ST inclusion"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 56,
+  "q": "How many Vyaktigat Van Adhikar Patras were uploaded to the Bhuiyan Portal up to 4 July, 2022?",
+  "options": [
+   "183604",
+   "283710",
+   "173604",
+   "283502"
+  ],
+  "format": "numeric",
+  "topic": "CG_CA",
+  "subtopic": "Forest rights pattas on Bhuiyan portal"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 57,
+  "q": "During Bhent Mulaqat Programme of Honorable Chief Minister when was the Bhent Mulakat Programme organized in Rajnandgaon Assembly Constituency?",
+  "options": [
+   "20 November, 2022",
+   "21 November, 2022",
+   "22 November, 2022",
+   "24 November, 2022"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Bhent Mulaqat Rajnandgaon date"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 58,
+  "q": "Which Gauthan was visited by Ex RBI Governor Shri Raghuram Rajan during Godhan Nyay Yojana, 2022?",
+  "options": [
+   "Loharsi",
+   "Thanaud",
+   "Nawagaon (L)",
+   "Chirmi"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Raghuram Rajan gauthan visit"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 59,
+  "q": "Match the honours and dignitaries given in Chhattisgarh Rajyotsava, 2022: (a) Pt. Lakhan Lal Mishra Samman (b) Gundadhur Samman (c) Guru Ghasidas Samman (d) Thakur Pyarelal Samman -- (i) Amitesh Mishra (ii) Khemchand Bharti (iii) Ashok Agrawal (iv) Laxmi Prasad Jaiswal",
+  "options": [
+   "(a)(i) (b)(ii) (c)(iii) (d)(iv)",
+   "(a)(iv) (b)(i) (c)(ii) (d)(iii)",
+   "(a)(iii) (b)(iv) (c)(ii) (d)(i)",
+   "(a)(ii) (b)(i) (c)(iii) (d)(iv)"
+  ],
+  "format": "match",
+  "topic": "CG_CA",
+  "subtopic": "Rajyotsava 2022 state honours"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 81,
+  "q": "Who is the present Chairman of Chhattisgarh State Scheduled Caste Commission?",
+  "options": [
+   "Dr. Vinod Khandekar",
+   "Shri Ram Ji Bharti",
+   "Smt. Padma Manhar",
+   "Shri K. P. Khande"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "SC Commission chairman"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 47,
+  "q": "What is/are true about 'Mukhyamantri Vriksharopan Protsahan Yojana'?\n(i) This scheme was started on 1st July, 2021\n(ii) Principal Chief Conservator of Forests is the Chairman of State Level Monitoring Committee formed for the implementation of this scheme\n(iii) Under this scheme, for installation of High tech Nursery for tree plantation, CAMPA fund can be utilized",
+  "options": [
+   "(i), (ii) and (iii)",
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "Only (iii)"
+  ],
+  "format": "statements",
+  "topic": "CG_CA",
+  "subtopic": "Mukhyamantri Vriksharopan Protsahan Yojana"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 48,
+  "q": "Match the following in reference to Rajya Alankaran Purashkar, 2021:\n(a) Gundadhur Samman - (i) Kumari Rohani Sahu\n(b) Dr. Khubchand Baghel Samman - (ii) Mukesh Chaudhury\n(c) Saheed Veer Narayan Singh Award - (iii) Janki Prasad Pulast\n(d) Minimata Award - (iv) Dr. Kalpana Deshmukh",
+  "options": [
+   "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+   "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+  ],
+  "format": "match",
+  "topic": "CG_CA",
+  "subtopic": "Rajya Alankaran Puraskar 2021"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 49,
+  "q": "Which of the following pairs is not matched correctly?\nImportant Scheme - Related Department\n(i) Sanskar Abhiyan - Health Department\n(ii) Mukhyamantri Swavalamban Yojana - Panchayat and Rural Development Department\n(iii) Mukhyamantri Suposhan Abhiyan - Women and Child Development Department\n(iv) Tirath Barat Yojana - Urban Administration Department\n(v) Samarthya Vikas Yojana - Agriculture Department",
+  "options": [
+   "(i), (ii), (iii), (iv)",
+   "(iv), (v), (i), (ii)",
+   "(ii), (iii), (iv), (v)",
+   "(iii), (iv), (v), (i)"
+  ],
+  "format": "pair",
+  "topic": "CG_CA",
+  "subtopic": "State schemes and departments",
+  "note": "Options as printed are four-number sequences (a)-(d) unusual for a 'not matched' stem; the printed paper lists them as (a) (i)(ii)(iii)(iv), (b) (iv)(v)(i)(ii), (c) (ii)(iii)(iv)(v), (d) (iii)(iv)(v)(i)."
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 72,
+  "q": "On which date was Chhattisgarh Godhan Nyay Yojana started?",
+  "options": [
+   "1 August, 2020",
+   "1 July, 2020",
+   "20 July, 2020",
+   "21 August, 2020"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Godhan Nyay Yojana launch date"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 73,
+  "q": "Through which scheme Narva, Garuva, Ghuruva and Bari have been campaigned by the Chhattisgarh Government?",
+  "options": [
+   "Pashudhan Mitra Yojana",
+   "Pauni Pasari Yojana",
+   "Kisan Nyay Yojana",
+   "Suraji Gaon Yojana"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Narva Garuva Ghuruva Bari scheme"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 95,
+  "q": "Which two Kho-Kho players of Chhattisgarh have been selected for 'National Training Camp'?\n(i) Nitin Kumar Netam\n(ii) Vedoarayan Sahoo\n(iii) Bhuwaneshwar Sahoo\n(iv) Sikandar",
+  "options": [
+   "(i) and (ii)",
+   "(ii) and (iii)",
+   "(iii) and (iv)",
+   "(i) and (iv)"
+  ],
+  "format": "statements",
+  "topic": "CG_CA",
+  "subtopic": "Kho-Kho national training camp players"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 97,
+  "q": "'Chakmak Abhiyan aur Sajag Karyakrama' is the scheme of which department?",
+  "options": [
+   "Department of Panchayat and Rural Development",
+   "Department of Women and Child Development",
+   "Department of School Education",
+   "Department of Public Health and Family Welfare"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Chakmak Abhiyan scheme department"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 64,
+  "q": "Krishak Jeevan Jyoti Yojana was implemented in Chhattisgarh from",
+  "options": [
+   "2nd October 2012",
+   "2nd October 2011",
+   "2nd October 2010",
+   "2nd October 2009"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Krishak Jeevan Jyoti Yojana start"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 75,
+  "q": "When was the Chief Minister Ward Office Yojana started in Chhattisgarh?",
+  "options": [
+   "Republic Day 2019",
+   "Gandhi Jayanti 2018",
+   "Independence Day 2019",
+   "Good Governance Day 2019"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Mukhyamantri Ward Karyalay Yojana start",
+  "note": "English print lists (b) as 'Gandhi Jayanti 2019' but Hindi says 2018; Hindi version followed"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 76,
+  "q": "Who was given the 'Minimata Samman' for women's upliftment at Rajyotsav 2019 of Chhattisgarh?",
+  "options": [
+   "Kamta Prasad Tripathi",
+   "Kuleshwar Tamrakar",
+   "Rukhmani Chaturvedi",
+   "Sita Ram Agrawal"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Minimata Samman Rajyotsav 2019"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 77,
+  "q": "On which date was the 'Mukhyamantri Haat Bazaar Clinic Yojana' launched in Chhattisgarh?",
+  "options": [
+   "2nd October, 2019",
+   "24th January, 2019",
+   "10th October 2019",
+   "1st December 2019"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Haat Bazaar Clinic Yojana launch"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 79,
+  "q": "Which daughter of Chhattisgarh was honoured with the President's Award for National Service Scheme (NSS) 2017-18?",
+  "options": [
+   "Kusumlata",
+   "Pushpalata",
+   "Priyanka Bissa",
+   "Ragini Bissa"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "NSS President's Award 2017-18"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 56,
+  "q": "Kishor Sahu Samman awarded by the Chhattisgarh Government is for which of the following fields?",
+  "options": [
+   "Film",
+   "Painting",
+   "Sculpture",
+   "Literature"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Kishor Sahu Samman field"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 75,
+  "q": "Match the List-A with List-B :\nList-A (Name-MLA): A. Rudra Kumar Guru; B. Devendra Bahadur Singh; C. Dr. Laxmi Dhruw; D. Dharamjeet Singh\nList-B (Constituency): i. Sihawa; ii. Lormi; iii. Bana; iv. Ahiwara\nCode : A B C D",
+  "options": [
+   "i iv ii iii",
+   "ii iii i iv",
+   "iii i iv ii",
+   "iv iii i ii"
+  ],
+  "format": "match",
+  "topic": "CG_CA",
+  "subtopic": "MLAs and their constituencies",
+  "note": "Hindi list-B names Basna (iii) and the English names Bana; Hindi lists Ahiwara as iv"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 76,
+  "q": "Shri Rampukar Singh, appointed as Protem Speaker in the newly constituted Legislative Assembly, represents which constituency?",
+  "options": [
+   "Kunkkri",
+   "Dharamjaygarh",
+   "Pathalgaon",
+   "Narayanpur"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Protem speaker Chhattisgarh 2018"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 77,
+  "q": "Which member of the newly constituted Chhattisgarh Legislative Assembly was previously professor of Political Science?",
+  "options": [
+   "Umesh Patel",
+   "Ashish Kumar Chhabra",
+   "Laxmi Dhruw",
+   "Sarita Tekam"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "MLA former political science professor"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 78,
+  "q": "In the first phase of Chhattisgarh Assembly Election 2018, how many constituencies were being polled?",
+  "options": [
+   "16",
+   "18",
+   "20",
+   "24"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Assembly election 2018 phase 1"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 79,
+  "q": "In September, 2018 which New Broad Gauge Electrified Railway Line was approved by the Union Cabinet in Chhattisgarh?",
+  "options": [
+   "Ambikapur - Jashpur",
+   "Manendragarh - Dalli Rajhara",
+   "Dalli Rajhara - Chirmiri",
+   "Katghora - Dongargarh"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "New railway line approved 2018"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 80,
+  "q": "Who was selected as India's Miss Trans Queen of Mandir Hasaud Raipur in October, 2018?",
+  "options": [
+   "Parima Mandal",
+   "Veena Sendre",
+   "Manki bothare",
+   "Selbi"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Miss Trans Queen India 2018"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 81,
+  "q": "Who administered the oath of the office of Anandi Ben Patel who was given additional charge of Governor of Chhattisgarh state?",
+  "options": [
+   "Justice Ajay Kumar Tripathi",
+   "Justice Prashant Mishra",
+   "Justice M.M. Shrivastava",
+   "Justice Sanjay K. Agrawal"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Governor oath Anandiben Patel"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 82,
+  "q": "How many female MLA are elected in Chhattisgarh Assembly in December, 2018?",
+  "options": [
+   "18",
+   "10",
+   "13",
+   "11"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Women MLAs 2018"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 83,
+  "q": "Which candidate from Chhattisgarh has scored 99.9% in CAT for the admission in Indian Institute of Management?",
+  "options": [
+   "Mohit Sharma",
+   "Jaishri Bansal",
+   "Rakesh Padmavat",
+   "Rashi Shrishrimal"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "CAT topper from Chhattisgarh"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 84,
+  "q": "In which district was the Chhattisgarh Swadesh Darshan Scheme inaugurated by tourism board in September, 2018?",
+  "options": [
+   "Raipur",
+   "Jashpur",
+   "Dhamtari",
+   "Dantewada"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Swadesh Darshan scheme inauguration"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 57,
+  "q": "From which year 'Subsidy Yojana on Agriculture Mechanism' is implemented in Chhattisgarh State?",
+  "options": [
+   "2012-13",
+   "2013-14",
+   "2014-15",
+   "2015-16",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Agricultural mechanisation subsidy scheme"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 65,
+  "q": "In which state, the first 'Yoga Commission of Nation' is established?",
+  "options": [
+   "Uttarakhand",
+   "Bihar",
+   "Chhattisgarh",
+   "Gujarat",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Yoga Commission established in CG"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 80,
+  "q": "How much loan amount will be granted by bank under 'Pradhan Mantri Mudra Yojana' for industry, business and service under 'Kishor enterprise'?",
+  "options": [
+   "Rs. 50,000",
+   "More than Rs. 50,000 and upto Rs. 1,00,000",
+   "More than Rs. 1,00,000 and upto Rs. 5,00,000",
+   "More than Rs. 50,000 and upto Rs. 5,00,000",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Mudra Yojana Kishor category"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 86,
+  "q": "How many 'Prayas Aawasiya Vidyalaya' are established to provide special coaching for IIT, JEE, NEET, PET and CLAT competitive examinations to students affected from Naxalite Districts of Chhattisgarh State?",
+  "options": [
+   "05",
+   "06",
+   "07",
+   "08",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Prayas Awasiya Vidyalaya count"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 87,
+  "q": "From which year 'Skill Development Scheme' is implemented in Chhattisgarh state?",
+  "options": [
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Kaushal Vikas Yojana start year"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 88,
+  "q": "When 'Tendu Leaves Bonus Festival 2017' was celebrated in Chhattisgarh State?",
+  "options": [
+   "3 December to 12 December 2017",
+   "2 December to 11 December 2017",
+   "1 December to 11 December 2017",
+   "4 December to 13 December 2017",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Tendu Patta Bonus Tihar 2017"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 89,
+  "q": "What amount is given annually as financial aid to students admitted in IIT in Chhattisgarh State?",
+  "options": [
+   "Rs. 40,000",
+   "Rs. 50,000",
+   "Rs. 60,000",
+   "Rs. 30,000",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Financial aid for IIT students"
+ }
+]

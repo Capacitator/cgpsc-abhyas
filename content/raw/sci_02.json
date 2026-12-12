@@ -1,0 +1,510 @@
+[
+ {
+  "topic": "SCI",
+  "subtopic": "Cell organelles - lysosome, mitochondria, ribosome",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Which cell organelle contains hydrolytic enzymes and is called the 'suicide bag' of the cell?",
+   "hi": "कौन सा कोशिकांग जल-अपघटनी (हाइड्रोलाइटिक) एंजाइम रखता है और कोशिका की 'आत्मघाती थैली' कहलाता है?"
+  },
+  "options": [
+   {
+    "en": "Mitochondrion",
+    "hi": "माइटोकॉन्ड्रिया"
+   },
+   {
+    "en": "Lysosome",
+    "hi": "लाइसोसोम"
+   },
+   {
+    "en": "Ribosome",
+    "hi": "राइबोसोम"
+   },
+   {
+    "en": "Golgi apparatus",
+    "hi": "गॉल्जी काय"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Lysosomes digest worn-out organelles and foreign material; if they burst, their enzymes can digest the cell itself. Mitochondria make ATP (the 'powerhouse') and ribosomes are the sites of protein synthesis.",
+   "hi": "लाइसोसोम पुराने कोशिकांगों व बाहरी पदार्थों का पाचन करते हैं; फटने पर इनके एंजाइम स्वयं कोशिका को पचा सकते हैं। माइटोकॉन्ड्रिया ATP बनाते हैं ('पावरहाउस') और राइबोसोम प्रोटीन संश्लेषण के स्थल हैं।"
+  }
+ },
+ {
+  "topic": "SCI",
+  "subtopic": "Blood groups - universal recipient and donor",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Why is a person with blood group AB called a universal recipient?",
+   "hi": "रक्त समूह AB वाले व्यक्ति को सर्वग्राही (यूनिवर्सल रिसिपिएंट) क्यों कहा जाता है?"
+  },
+  "options": [
+   {
+    "en": "Its red blood cells carry no A or B antigen",
+    "hi": "इसकी लाल रक्त कणिकाओं पर न तो प्रतिजन A होता है और न ही प्रतिजन B"
+   },
+   {
+    "en": "Its plasma contains anti-A as well as anti-B antibodies",
+    "hi": "इसके प्लाज्मा में एंटी-A और एंटी-B दोनों प्रतिरक्षी होते हैं"
+   },
+   {
+    "en": "Its red blood cells lack the Rh factor",
+    "hi": "इसकी लाल रक्त कणिकाओं में Rh कारक नहीं होता"
+   },
+   {
+    "en": "Its plasma contains no anti-A or anti-B antibody",
+    "hi": "इसके प्लाज्मा में न तो एंटी-A और न ही एंटी-B प्रतिरक्षी होते हैं"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "With no anti-A or anti-B antibodies in its plasma, AB blood does not clump donor red cells of A, B or O groups. Group O negative is the universal donor because its red cells carry no A, B or Rh antigen.",
+   "hi": "AB रक्त के प्लाज्मा में एंटी-A या एंटी-B प्रतिरक्षी न होने से यह A, B या O समूह की दाता कणिकाओं का अभिश्लेषण (क्लम्पिंग) नहीं करता। O निगेटिव सर्वदाता है क्योंकि उसकी कणिकाओं पर A, B या Rh प्रतिजन नहीं होता।"
+  }
+ },
+ {
+  "topic": "SCI",
+  "subtopic": "Human heart - double circulation",
+  "format": "chronology",
+  "difficulty": 2,
+  "q": {
+   "en": "Arrange the following in the correct order in which blood passes through them after leaving the right atrium of the human heart (the lungs lie between two of them):",
+   "hi": "मानव हृदय के दायें आलिंद से निकलने के बाद रक्त निम्नलिखित से जिस क्रम में गुजरता है, उसे सही क्रम में व्यवस्थित कीजिए (इनमें से दो के बीच फेफड़े आते हैं):"
+  },
+  "statements": [
+   {
+    "en": "Left ventricle",
+    "hi": "बायाँ निलय"
+   },
+   {
+    "en": "Pulmonary vein",
+    "hi": "फुफ्फुसीय शिरा"
+   },
+   {
+    "en": "Right ventricle",
+    "hi": "दायाँ निलय"
+   },
+   {
+    "en": "Left atrium",
+    "hi": "बायाँ आलिंद"
+   }
+  ],
+  "tail": {
+   "en": "Select the correct order using the code given below:",
+   "hi": "नीचे दिए गए कूट का प्रयोग कर सही क्रम चुनिए:"
+  },
+  "options": [
+   {
+    "en": "3, 4, 2, 1",
+    "hi": "3, 4, 2, 1"
+   },
+   {
+    "en": "3, 1, 2, 4",
+    "hi": "3, 1, 2, 4"
+   },
+   {
+    "en": "3, 2, 4, 1",
+    "hi": "3, 2, 4, 1"
+   },
+   {
+    "en": "2, 3, 4, 1",
+    "hi": "2, 3, 4, 1"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Right ventricle pumps blood via the pulmonary artery to the lungs; oxygenated blood returns by the pulmonary veins to the left atrium and then the left ventricle, which pumps it into the aorta. Blood passing through the heart twice per round is called double circulation.",
+   "hi": "दायाँ निलय फुफ्फुसीय धमनी द्वारा रक्त फेफड़ों में भेजता है; ऑक्सीजनित रक्त फुफ्फुसीय शिराओं से बायें आलिंद और फिर बायें निलय में आता है, जो उसे महाधमनी में पंप करता है। एक चक्र में रक्त का दो बार हृदय से गुजरना दोहरा परिसंचरण कहलाता है।"
+  }
+ },
+ {
+  "topic": "SCI",
+  "subtopic": "Digestive enzymes - pepsin, trypsin, amylase",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following digestive enzymes works best in a strongly acidic medium?",
+   "hi": "निम्नलिखित में से कौन सा पाचक एंजाइम प्रबल अम्लीय माध्यम में सर्वाधिक सक्रिय रहता है?"
+  },
+  "options": [
+   {
+    "en": "Pepsin",
+    "hi": "पेप्सिन"
+   },
+   {
+    "en": "Trypsin",
+    "hi": "ट्रिप्सिन"
+   },
+   {
+    "en": "Salivary amylase",
+    "hi": "लार एमाइलेज"
+   },
+   {
+    "en": "Pancreatic lipase",
+    "hi": "अग्न्याशयी लाइपेज"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Pepsin digests proteins in the stomach, where hydrochloric acid keeps the pH near 2. Trypsin and pancreatic lipase act in the alkaline small intestine, and salivary amylase (ptyalin) starts starch digestion in the near-neutral mouth.",
+   "hi": "पेप्सिन आमाशय में प्रोटीन का पाचन करता है, जहाँ हाइड्रोक्लोरिक अम्ल pH को लगभग 2 रखता है। ट्रिप्सिन और अग्न्याशयी लाइपेज क्षारीय छोटी आँत में कार्य करते हैं, तथा लार एमाइलेज (टायलिन) लगभग उदासीन मुख में स्टार्च का पाचन आरंभ करता है।"
+  }
+ },
+ {
+  "topic": "SCI",
+  "subtopic": "Endocrine glands and hormones",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following statements about human hormones is NOT correct?",
+   "hi": "मानव हार्मोनों के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Insulin is secreted by the beta cells of the islets of Langerhans.",
+    "hi": "इंसुलिन लैंगरहैंस की द्वीपिकाओं की बीटा कोशिकाओं द्वारा स्रावित होता है।"
+   },
+   {
+    "en": "Adrenaline is secreted by the adrenal medulla.",
+    "hi": "एड्रिनेलिन अधिवृक्क मध्यांश (एड्रिनल मेडुला) द्वारा स्रावित होता है।"
+   },
+   {
+    "en": "Thyroxine contains iodine.",
+    "hi": "थायरॉक्सिन में आयोडीन होता है।"
+   },
+   {
+    "en": "Growth hormone is secreted by the posterior pituitary.",
+    "hi": "वृद्धि हार्मोन पश्च पीयूष ग्रंथि द्वारा स्रावित होता है।"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Growth hormone (somatotropin) comes from the anterior pituitary; its excess in childhood causes gigantism and its deficiency dwarfism. The posterior pituitary releases oxytocin and vasopressin (ADH).",
+   "hi": "वृद्धि हार्मोन (सोमैटोट्रॉपिन) अग्र पीयूष ग्रंथि से स्रावित होता है; बचपन में इसकी अधिकता से अतिकायता और कमी से बौनापन होता है। पश्च पीयूष ग्रंथि ऑक्सीटोसिन और वैसोप्रेसिन (ADH) मुक्त करती है।"
+  }
+ },
+ {
+  "topic": "SCI",
+  "subtopic": "Mineral deficiency - iodine and iron",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "'Double fortified salt' is meant to fight both goitre and anaemia. Which two minerals does it supply?",
+   "hi": "'डबल फोर्टिफाइड नमक' का उद्देश्य घेंघा और रक्ताल्पता दोनों से लड़ना है। यह किन दो खनिजों की आपूर्ति करता है?"
+  },
+  "options": [
+   {
+    "en": "Iodine and zinc",
+    "hi": "आयोडीन और जिंक"
+   },
+   {
+    "en": "Calcium and iron",
+    "hi": "कैल्शियम और आयरन"
+   },
+   {
+    "en": "Iodine and iron",
+    "hi": "आयोडीन और आयरन"
+   },
+   {
+    "en": "Iodine and calcium",
+    "hi": "आयोडीन और कैल्शियम"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Iodine is needed to make thyroxine, so its lack causes goitre; iron is part of haemoglobin, so its lack causes anaemia. Calcium deficiency instead weakens bones and teeth.",
+   "hi": "थायरॉक्सिन बनाने के लिए आयोडीन आवश्यक है, अतः इसकी कमी से घेंघा होता है; आयरन हीमोग्लोबिन का घटक है, अतः इसकी कमी से रक्ताल्पता होती है। कैल्शियम की कमी से हड्डियाँ और दाँत कमजोर होते हैं।"
+  }
+ },
+ {
+  "topic": "SCI",
+  "subtopic": "Diseases by pathogen type",
+  "format": "match",
+  "difficulty": 1,
+  "q": {
+   "en": "Match the diseases in Column – I with the type of pathogen that causes them in Column – II.",
+   "hi": "कॉलम – I के रोगों को कॉलम – II में उनके रोगजनक के प्रकार से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Tuberculosis",
+     "hi": "क्षय रोग (तपेदिक)"
+    },
+    {
+     "en": "Malaria",
+     "hi": "मलेरिया"
+    },
+    {
+     "en": "Polio",
+     "hi": "पोलियो"
+    },
+    {
+     "en": "Ringworm",
+     "hi": "दाद (रिंगवर्म)"
+    }
+   ],
+   "right": [
+    {
+     "en": "Virus",
+     "hi": "विषाणु"
+    },
+    {
+     "en": "Fungus",
+     "hi": "कवक"
+    },
+    {
+     "en": "Bacterium",
+     "hi": "जीवाणु"
+    },
+    {
+     "en": "Protozoan",
+     "hi": "प्रोटोजोआ"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-a, 3-d, 4-b",
+    "hi": "1-c, 2-a, 3-d, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   },
+   {
+    "en": "1-a, 2-d, 3-c, 4-b",
+    "hi": "1-a, 2-d, 3-c, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Tuberculosis is caused by the bacterium Mycobacterium tuberculosis, malaria by the protozoan Plasmodium, polio by the poliovirus and ringworm by fungi (dermatophytes), despite its name.",
+   "hi": "क्षय रोग जीवाणु माइकोबैक्टीरियम ट्यूबरकुलोसिस से, मलेरिया प्रोटोजोआ प्लाज्मोडियम से, पोलियो पोलियो विषाणु से और दाद (नाम के बावजूद) कवक (डर्मेटोफाइट) से होता है।"
+  }
+ },
+ {
+  "topic": "SCI",
+  "subtopic": "Active immunity - BCG vaccine",
+  "format": "assertion_reason",
+  "difficulty": 2,
+  "q": {
+   "en": "Read the following Assertion (A) and Reason (R) and choose the correct answer:",
+   "hi": "निम्नलिखित अभिकथन (A) और कारण (R) को पढ़िए तथा सही उत्तर चुनिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): BCG vaccination gives a child active immunity against tuberculosis.",
+    "hi": "अभिकथन (A): बीसीजी टीकाकरण बच्चे को क्षय रोग के विरुद्ध सक्रिय प्रतिरक्षा प्रदान करता है।"
+   },
+   {
+    "en": "Reason (R): A vaccine makes the body's own immune system produce antibodies and memory cells.",
+    "hi": "कारण (R): टीका शरीर के अपने प्रतिरक्षा तंत्र से प्रतिरक्षी और स्मृति कोशिकाएँ बनवाता है।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"
+   },
+   {
+    "en": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+   },
+   {
+    "en": "(A) is true but (R) is false",
+    "hi": "(A) सही है परंतु (R) गलत है"
+   },
+   {
+    "en": "(A) is false but (R) is true",
+    "hi": "(A) गलत है परंतु (R) सही है"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "BCG (Bacillus Calmette-Guérin) is a weakened strain of Mycobacterium bovis; the body responds by making its own antibodies and memory cells, which is active immunity. Passive immunity is ready-made antibodies received from outside, e.g. from mother's milk or an antiserum.",
+   "hi": "बीसीजी (बैसिलस कालमेट-गुएरिन) माइकोबैक्टीरियम बोविस का दुर्बल स्ट्रेन है; शरीर स्वयं प्रतिरक्षी और स्मृति कोशिकाएँ बनाता है, यही सक्रिय प्रतिरक्षा है। निष्क्रिय प्रतिरक्षा में बने-बनाए प्रतिरक्षी बाहर से मिलते हैं, जैसे माँ के दूध या प्रतिविष (एंटीसीरम) से।"
+  }
+ },
+ {
+  "topic": "SCI",
+  "subtopic": "Mendel's monohybrid cross and sex determination",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements:",
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "In Mendel's monohybrid cross between pure tall and pure dwarf pea plants, tall and dwarf plants appear in the F2 generation in the ratio 3 : 1.",
+    "hi": "मेंडल के शुद्ध लंबे और शुद्ध बौने मटर के पौधों के एकसंकर संकरण में F2 पीढ़ी में लंबे और बौने पौधे 3 : 1 के अनुपात में आते हैं।"
+   },
+   {
+    "en": "The genotypic ratio in the F2 generation of this cross is 1 : 2 : 1.",
+    "hi": "इस संकरण की F2 पीढ़ी में जीनप्ररूपी अनुपात 1 : 2 : 1 होता है।"
+   },
+   {
+    "en": "In humans, the sex of a child is decided by the sex chromosome received from the mother.",
+    "hi": "मनुष्य में संतान का लिंग माता से प्राप्त लिंग गुणसूत्र द्वारा निर्धारित होता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "2 and 3",
+    "hi": "2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "F2 gives TT : Tt : tt = 1 : 2 : 1, which shows as 3 tall : 1 dwarf. Statement 3 is wrong: the mother gives only X, while the father gives X or Y, so the father's sperm decides the sex of the child.",
+   "hi": "F2 में TT : Tt : tt = 1 : 2 : 1 होता है, जो 3 लंबे : 1 बौना के रूप में दिखता है। कथन 3 गलत है: माता केवल X देती है जबकि पिता X या Y देता है, अतः पिता का शुक्राणु संतान का लिंग तय करता है।"
+  }
+ },
+ {
+  "topic": "SCI",
+  "subtopic": "Plant hormones - ethylene and fruit ripening",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Calcium carbide, banned for artificially ripening mangoes, gives off acetylene gas when moist. The acetylene acts like which natural plant hormone?",
+   "hi": "आमों को कृत्रिम रूप से पकाने के लिए प्रतिबंधित कैल्शियम कार्बाइड नमी पाकर एसिटिलीन गैस छोड़ता है। यह एसिटिलीन किस प्राकृतिक पादप हार्मोन की तरह कार्य करती है?"
+  },
+  "options": [
+   {
+    "en": "Auxin",
+    "hi": "ऑक्सिन"
+   },
+   {
+    "en": "Gibberellin",
+    "hi": "जिबरेलिन"
+   },
+   {
+    "en": "Ethylene",
+    "hi": "एथिलीन"
+   },
+   {
+    "en": "Abscisic acid",
+    "hi": "एब्सिसिक अम्ल"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Ethylene is the gaseous plant hormone that hastens fruit ripening. Auxin causes apical dominance, gibberellin promotes stem elongation, and abscisic acid closes stomata and induces dormancy.",
+   "hi": "एथिलीन गैसीय पादप हार्मोन है जो फलों के पकने की गति बढ़ाता है। ऑक्सिन शीर्ष प्रभाविता लाता है, जिबरेलिन तने की लंबाई बढ़ाता है और एब्सिसिक अम्ल रंध्रों को बंद करता है तथा प्रसुप्ति लाता है।"
+  }
+ },
+ {
+  "topic": "SCI",
+  "subtopic": "Crop diseases - wheat rust, citrus canker, rice tungro",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about crop diseases:",
+   "hi": "फसल रोगों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Rust of wheat is caused by fungi of the genus Puccinia.",
+    "hi": "गेहूँ का रतुआ (रस्ट) रोग पक्सीनिया वंश के कवकों से होता है।"
+   },
+   {
+    "en": "Citrus canker is a viral disease.",
+    "hi": "नींबू वर्गीय फलों का कैंकर एक विषाणु जनित रोग है।"
+   },
+   {
+    "en": "Rice tungro disease is spread mainly by the green leafhopper.",
+    "hi": "धान का टुंग्रो रोग मुख्यतः हरे पत्ती फुदके (ग्रीन लीफहॉपर) द्वारा फैलता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "2 and 3",
+    "hi": "2 और 3"
+   },
+   {
+    "en": "1 and 3",
+    "hi": "1 और 3"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "Citrus canker is bacterial, caused by Xanthomonas citri. Rice tungro is caused by two viruses transmitted by the green leafhopper (Nephotettix), and wheat rusts (black, brown, yellow) are caused by Puccinia species.",
+   "hi": "नींबू का कैंकर जीवाणु जैन्थोमोनास सिट्री से होता है। धान का टुंग्रो दो विषाणुओं से होता है जिन्हें हरा पत्ती फुदका (नेफोटेटिक्स) फैलाता है, और गेहूँ के काले, भूरे व पीले रतुआ पक्सीनिया प्रजातियों से होते हैं।"
+  }
+ },
+ {
+  "topic": "SCI",
+  "subtopic": "Scientific names - wild water buffalo, tiger, peafowl",
+  "format": "pair",
+  "difficulty": 3,
+  "q": {
+   "en": "Which of the following pairs (animal – scientific name) is correctly matched?",
+   "hi": "निम्नलिखित में से कौन सा युग्म (प्राणी – वैज्ञानिक नाम) सही सुमेलित है?"
+  },
+  "options": [
+   {
+    "en": "Wild water buffalo – Bubalus arnee",
+    "hi": "वन भैंसा – बुबालस अर्नी (Bubalus arnee)"
+   },
+   {
+    "en": "Tiger – Panthera pardus",
+    "hi": "बाघ – पैंथेरा पार्डस (Panthera pardus)"
+   },
+   {
+    "en": "Indian peafowl – Gallus gallus",
+    "hi": "भारतीय मोर – गैलस गैलस (Gallus gallus)"
+   },
+   {
+    "en": "Gaur – Gracula religiosa",
+    "hi": "गौर – ग्रैकुला रिलीजिओसा (Gracula religiosa)"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The wild water buffalo, Chhattisgarh's state animal, is Bubalus arnee. The tiger is Panthera tigris (Panthera pardus is the leopard), the Indian peafowl is Pavo cristatus, the gaur is Bos gaurus and Gracula religiosa is the hill myna, the state bird.",
+   "hi": "छत्तीसगढ़ का राजकीय पशु वन भैंसा Bubalus arnee है। बाघ Panthera tigris है (Panthera pardus तेंदुआ है), भारतीय मोर Pavo cristatus, गौर Bos gaurus है तथा Gracula religiosa पहाड़ी मैना (राजकीय पक्षी) है।"
+  },
+  "asOf": "December 2026",
+  "src": "https://en.wikipedia.org/wiki/List_of_Indian_state_symbols"
+ }
+]

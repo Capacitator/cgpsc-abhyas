@@ -1,0 +1,214 @@
+[
+  {
+    "topic": "APT_REASON",
+    "subtopic": "Direction sense - final facing direction",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {"en": "Sonu is standing facing West. He turns 90° clockwise, then 180°, then 90° anticlockwise and finally 45° clockwise. In which direction is he facing now?", "hi": "सोनू पश्चिम की ओर मुँह करके खड़ा है। वह 90° दक्षिणावर्त घूमता है, फिर 180° घूमता है, फिर 90° वामावर्त घूमता है और अंत में 45° दक्षिणावर्त घूमता है। अब उसका मुँह किस दिशा में है?"},
+    "options": [
+      {"en": "North-East", "hi": "उत्तर-पूर्व"},
+      {"en": "North-West", "hi": "उत्तर-पश्चिम"},
+      {"en": "South-West", "hi": "दक्षिण-पश्चिम"},
+      {"en": "South-East", "hi": "दक्षिण-पूर्व"}
+    ],
+    "answer": 3,
+    "exp": {"en": "West → 90° clockwise = North → 180° = South → 90° anticlockwise = East → 45° clockwise = South-East. Clockwise follows N → E → S → W.", "hi": "पश्चिम → 90° दक्षिणावर्त = उत्तर → 180° = दक्षिण → 90° वामावर्त = पूर्व → 45° दक्षिणावर्त = दक्षिण-पूर्व। दक्षिणावर्त क्रम उ → पू → द → प होता है।"}
+  },
+  {
+    "topic": "APT_REASON",
+    "subtopic": "Direction sense - distance from starting point",
+    "format": "numeric",
+    "difficulty": 1,
+    "q": {"en": "Meena walks 9 km towards North from her village. She turns right and walks 4 km, turns right again and walks 3 km, then turns left and walks 4 km. How far and in which direction is she now from her village?", "hi": "मीना अपने गाँव से उत्तर की ओर 9 किमी चलती है। वह दाएँ मुड़कर 4 किमी चलती है, फिर दाएँ मुड़कर 3 किमी चलती है, फिर बाएँ मुड़कर 4 किमी चलती है। अब वह अपने गाँव से कितनी दूर और किस दिशा में है?"},
+    "options": [
+      {"en": "10 km, North-East", "hi": "10 किमी, उत्तर-पूर्व"},
+      {"en": "10 km, South-East", "hi": "10 किमी, दक्षिण-पूर्व"},
+      {"en": "14 km, North-East", "hi": "14 किमी, उत्तर-पूर्व"},
+      {"en": "8 km, North", "hi": "8 किमी, उत्तर"}
+    ],
+    "answer": 0,
+    "exp": {"en": "Net northward = 9 − 3 = 6 km; net eastward = 4 + 4 = 8 km. Distance = √(6² + 8²) = 10 km, and she is to the North-East of the village.", "hi": "कुल उत्तर की ओर = 9 − 3 = 6 किमी; कुल पूर्व की ओर = 4 + 4 = 8 किमी। दूरी = √(6² + 8²) = 10 किमी, और वह गाँव के उत्तर-पूर्व में है।"}
+  },
+  {
+    "topic": "APT_REASON",
+    "subtopic": "Row ranking - exchange of places",
+    "format": "numeric",
+    "difficulty": 2,
+    "q": {"en": "In a row of students, Anil is 14th from the left end and Bharat is 9th from the right end. When they exchange their places, Bharat becomes 17th from the right end. How many students are there in the row?", "hi": "विद्यार्थियों की एक पंक्ति में अनिल बाएँ छोर से 14वें और भरत दाएँ छोर से 9वें स्थान पर है। जब वे अपने स्थान आपस में बदल लेते हैं, तो भरत दाएँ छोर से 17वें स्थान पर हो जाता है। पंक्ति में कुल कितने विद्यार्थी हैं?"},
+    "options": [
+      {"en": "26", "hi": "26"},
+      {"en": "29", "hi": "29"},
+      {"en": "30", "hi": "30"},
+      {"en": "31", "hi": "31"}
+    ],
+    "answer": 2,
+    "exp": {"en": "After the exchange Bharat occupies Anil's old place, which is 14th from the left and 17th from the right. Total = 14 + 17 − 1 = 30.", "hi": "स्थान बदलने के बाद भरत, अनिल के पुराने स्थान पर है जो बाएँ से 14वाँ और दाएँ से 17वाँ है। कुल = 14 + 17 − 1 = 30।"}
+  },
+  {
+    "topic": "APT_REASON",
+    "subtopic": "Blood relations - family puzzle",
+    "format": "pair",
+    "difficulty": 2,
+    "q": {"en": "In a family, K and L are a married couple, K being the husband. M (male) and N (female) are their only two children. O is the wife of M, and P is the son of M and O. Which of the following pairs is correctly matched?", "hi": "एक परिवार में K और L पति-पत्नी हैं, K पति है। M (पुरुष) और N (महिला) उनकी केवल दो संतानें हैं। O, M की पत्नी है और P, M और O का पुत्र है। निम्नलिखित में से कौन सा युग्म सही सुमेलित है?"},
+    "options": [
+      {"en": "O – Sister of N", "hi": "O – N की बहन"},
+      {"en": "N – Paternal aunt of P", "hi": "N – P की बुआ"},
+      {"en": "L – Maternal grandmother of P", "hi": "L – P की नानी"},
+      {"en": "K – Father of O", "hi": "K – O का पिता"}
+    ],
+    "answer": 1,
+    "exp": {"en": "N is the sister of P's father M, so she is P's paternal aunt (bua). O is N's sister-in-law, L is P's paternal grandmother (dadi) and K is O's father-in-law.", "hi": "N, P के पिता M की बहन है, अतः वह P की बुआ है। O, N की भाभी है, L, P की दादी है और K, O का ससुर है।"}
+  },
+  {
+    "topic": "APT_REASON",
+    "subtopic": "Calendar - day of week across years",
+    "format": "numeric",
+    "difficulty": 3,
+    "q": {"en": "1 March 2003 was a Saturday. What day of the week was 1 March 2011?", "hi": "1 मार्च 2003 को शनिवार था। 1 मार्च 2011 को सप्ताह का कौन सा दिन था?"},
+    "options": [
+      {"en": "Monday", "hi": "सोमवार"},
+      {"en": "Wednesday", "hi": "बुधवार"},
+      {"en": "Sunday", "hi": "रविवार"},
+      {"en": "Tuesday", "hi": "मंगलवार"}
+    ],
+    "answer": 3,
+    "exp": {"en": "From 1 March 2003 to 1 March 2011 there are 8 years containing two 29 Februaries (2004 and 2008), so odd days = 8 + 2 = 10 = 3 (mod 7). Saturday + 3 = Tuesday.", "hi": "1 मार्च 2003 से 1 मार्च 2011 तक 8 वर्ष हैं जिनमें दो 29 फरवरी (2004 और 2008) आती हैं, अतः विषम दिन = 8 + 2 = 10, 7 से भाग देने पर शेष 3। शनिवार + 3 = मंगलवार।"}
+  },
+  {
+    "topic": "APT_REASON",
+    "subtopic": "Calendar - weekday count in a month",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {"en": "In a month of 31 days, the 10th day is a Sunday. Consider the following statements about that month:", "hi": "31 दिनों वाले एक महीने में 10 तारीख को रविवार है। उस महीने के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+    "statements": [
+      {"en": "The month has five Fridays.", "hi": "महीने में पाँच शुक्रवार हैं।"},
+      {"en": "The month has five Mondays.", "hi": "महीने में पाँच सोमवार हैं।"},
+      {"en": "The last day of the month is a Sunday.", "hi": "महीने का अंतिम दिन रविवार है।"}
+    ],
+    "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+    "options": [
+      {"en": "Only 1", "hi": "केवल 1"},
+      {"en": "1 and 3", "hi": "1 और 3"},
+      {"en": "2 and 3", "hi": "2 और 3"},
+      {"en": "1, 2 and 3", "hi": "1, 2 और 3"}
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {"en": "10th is Sunday, so 3rd is Sunday and 1st is Friday. In a 31-day month the weekdays of the 1st, 2nd and 3rd (Friday, Saturday, Sunday) occur five times, so there are five Fridays but only four Mondays (4, 11, 18, 25). The 31st is 21 days after the 10th, hence a Sunday.", "hi": "10 तारीख रविवार है, अतः 3 तारीख रविवार और 1 तारीख शुक्रवार है। 31 दिन के महीने में 1, 2 और 3 तारीख वाले दिन (शुक्रवार, शनिवार, रविवार) पाँच बार आते हैं, इसलिए पाँच शुक्रवार हैं पर सोमवार केवल चार (4, 11, 18, 25)। 31 तारीख, 10 तारीख से 21 दिन बाद है, अतः रविवार है।"}
+  },
+  {
+    "topic": "APT_REASON",
+    "subtopic": "Clock - hands at right angle",
+    "format": "numeric",
+    "difficulty": 2,
+    "q": {"en": "Between 4 o'clock and 5 o'clock, at what time will the hour hand and the minute hand of a clock be at right angles to each other for the second time?", "hi": "4 बजे और 5 बजे के बीच, घड़ी की घंटे की सुई और मिनट की सुई दूसरी बार किस समय एक-दूसरे से समकोण पर होंगी?"},
+    "options": [
+      {"en": "38 2/11 minutes past 4", "hi": "4 बजकर 38 2/11 मिनट"},
+      {"en": "5 5/11 minutes past 4", "hi": "4 बजकर 5 5/11 मिनट"},
+      {"en": "21 9/11 minutes past 4", "hi": "4 बजकर 21 9/11 मिनट"},
+      {"en": "32 8/11 minutes past 4", "hi": "4 बजकर 32 8/11 मिनट"}
+    ],
+    "answer": 0,
+    "exp": {"en": "Angle = |30H − 5.5M|. With H = 4: 120 − 5.5M = −90 gives M = 210/5.5 = 38 2/11. The first right angle is at 120 − 5.5M = 90, i.e. 5 5/11 minutes past 4; at 21 9/11 minutes past 4 the hands coincide.", "hi": "कोण = |30H − 5.5M|। H = 4 पर: 120 − 5.5M = −90 से M = 210/5.5 = 38 2/11। पहला समकोण 120 − 5.5M = 90 पर, अर्थात 4 बजकर 5 5/11 मिनट पर बनता है; 4 बजकर 21 9/11 मिनट पर सुइयाँ संपाती होती हैं।"}
+  },
+  {
+    "topic": "APT_REASON",
+    "subtopic": "Syllogism",
+    "format": "statements",
+    "difficulty": 1,
+    "q": {"en": "Two statements are given below, followed by four conclusions. Taking the statements to be true, decide which conclusions logically follow.", "hi": "नीचे दो कथन दिए गए हैं, जिनके बाद चार निष्कर्ष दिए गए हैं। कथनों को सत्य मानते हुए तय कीजिए कि कौन से निष्कर्ष तार्किक रूप से निकलते हैं।"},
+    "statements": [
+      {"en": "Some pens are books.", "hi": "कुछ कलम पुस्तकें हैं।"},
+      {"en": "All books are tables.", "hi": "सभी पुस्तकें मेज़ हैं।"}
+    ],
+    "tail": {"en": "Conclusions: I. Some tables are pens. II. All pens are tables. III. Some books are pens. IV. No table is a pen. Which of the conclusions follow?", "hi": "निष्कर्ष: I. कुछ मेज़ कलम हैं। II. सभी कलम मेज़ हैं। III. कुछ पुस्तकें कलम हैं। IV. कोई भी मेज़ कलम नहीं है। कौन से निष्कर्ष निकलते हैं?"},
+    "options": [
+      {"en": "Only I", "hi": "केवल I"},
+      {"en": "Only III", "hi": "केवल III"},
+      {"en": "Only I and III", "hi": "केवल I और III"},
+      {"en": "Only II and IV", "hi": "केवल II और IV"}
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {"en": "The pens that are books are also tables, so some pens are tables, i.e. some tables are pens (I). III is the converse of statement 1. II need not be true, and IV contradicts I.", "hi": "जो कलम पुस्तकें हैं वे मेज़ भी हैं, अतः कुछ कलम मेज़ हैं, अर्थात कुछ मेज़ कलम हैं (I)। III कथन 1 का परिवर्तन (converse) है। II आवश्यक रूप से सत्य नहीं है और IV, I के विपरीत है।"}
+  },
+  {
+    "topic": "APT_REASON",
+    "subtopic": "Statement and conclusions",
+    "format": "statements",
+    "difficulty": 1,
+    "q": {"en": "A statement is given below, followed by two conclusions. Decide which of the conclusions logically follow from the statement.", "hi": "नीचे एक कथन दिया गया है, जिसके बाद दो निष्कर्ष दिए गए हैं। तय कीजिए कि कौन से निष्कर्ष कथन से तार्किक रूप से निकलते हैं।"},
+    "statements": [
+      {"en": "Statement: \"Only those students who have paid the examination fee will be allowed to sit in the annual examination.\" – Notice issued by a college principal", "hi": "कथन: \"केवल वे विद्यार्थी ही वार्षिक परीक्षा में बैठ सकेंगे जिन्होंने परीक्षा शुल्क जमा किया है।\" – एक महाविद्यालय के प्राचार्य द्वारा जारी सूचना"}
+    ],
+    "tail": {"en": "Conclusions: I. Every student who has paid the fee will pass the annual examination. II. Paying the examination fee is a necessary condition for sitting in the annual examination.", "hi": "निष्कर्ष: I. शुल्क जमा करने वाला प्रत्येक विद्यार्थी वार्षिक परीक्षा में उत्तीर्ण होगा। II. वार्षिक परीक्षा में बैठने के लिए परीक्षा शुल्क जमा करना एक आवश्यक शर्त है।"},
+    "options": [
+      {"en": "Only conclusion I follows", "hi": "केवल निष्कर्ष I निकलता है"},
+      {"en": "Only conclusion II follows", "hi": "केवल निष्कर्ष II निकलता है"},
+      {"en": "Both I and II follow", "hi": "I और II दोनों निकलते हैं"},
+      {"en": "Neither I nor II follows", "hi": "न तो I और न ही II निकलता है"}
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {"en": "The word 'only' makes fee payment a necessary condition to appear, so II follows. The notice says nothing about passing, so I does not follow.", "hi": "'केवल' शब्द शुल्क जमा करने को परीक्षा में बैठने की आवश्यक शर्त बनाता है, अतः II निकलता है। सूचना में उत्तीर्ण होने के बारे में कुछ नहीं कहा गया, अतः I नहीं निकलता।"}
+  },
+  {
+    "topic": "APT_REASON",
+    "subtopic": "Circular seating arrangement",
+    "format": "negative",
+    "difficulty": 3,
+    "q": {"en": "Six friends P, Q, R, S, T and U are sitting around a circular table, all facing the centre. Q sits second to the right of P. T sits to the immediate left of Q. S sits exactly opposite P. U is not an immediate neighbour of P. Which of the following is NOT true?", "hi": "छह मित्र P, Q, R, S, T और U एक गोल मेज़ के चारों ओर केंद्र की ओर मुँह करके बैठे हैं। Q, P के दाएँ से दूसरे स्थान पर बैठा है। T, Q के ठीक बाएँ बैठा है। S, P के ठीक सामने बैठा है। U, P का निकटतम पड़ोसी नहीं है। निम्नलिखित में से कौन सा सत्य नहीं है?"},
+    "options": [
+      {"en": "S sits second to the right of R.", "hi": "S, R के दाएँ से दूसरे स्थान पर बैठा है।"},
+      {"en": "R sits to the immediate left of P.", "hi": "R, P के ठीक बाएँ बैठा है।"},
+      {"en": "U sits exactly opposite T.", "hi": "U, T के ठीक सामने बैठा है।"},
+      {"en": "Q sits between S and T.", "hi": "Q, S और T के बीच बैठा है।"}
+    ],
+    "answer": 0,
+    "exp": {"en": "Going to the left (clockwise) from P the order is P, R, U, S, Q, T. So P's immediate right is T and second right is Q; S is opposite P, U is opposite T and Q is between S and T. S is second to the left of R, not to the right (second to the right of R is T).", "hi": "P से बाईं ओर (दक्षिणावर्त) क्रम P, R, U, S, Q, T है। अतः P के ठीक दाएँ T और दाएँ से दूसरा Q है; S, P के सामने, U, T के सामने और Q, S और T के बीच है। S, R के बाएँ से दूसरे स्थान पर है, दाएँ से नहीं (R के दाएँ से दूसरा T है)।"}
+  },
+  {
+    "topic": "APT_REASON",
+    "subtopic": "Mathematical operations - interchange of signs and numbers",
+    "format": "numeric",
+    "difficulty": 2,
+    "q": {"en": "If the signs + and × are interchanged and the numbers 3 and 6 are interchanged, which of the following equations becomes correct?", "hi": "यदि + और × चिह्नों को आपस में बदल दिया जाए तथा संख्याओं 3 और 6 को आपस में बदल दिया जाए, तो निम्नलिखित में से कौन सा समीकरण सही हो जाएगा?"},
+    "options": [
+      {"en": "6 + 4 × 3 = 22", "hi": "6 + 4 × 3 = 22"},
+      {"en": "3 + 5 × 6 = 21", "hi": "3 + 5 × 6 = 21"},
+      {"en": "6 × 3 + 4 = 27", "hi": "6 × 3 + 4 = 27"},
+      {"en": "3 × 6 + 5 = 29", "hi": "3 × 6 + 5 = 29"}
+    ],
+    "answer": 2,
+    "exp": {"en": "6 × 3 + 4 becomes 3 + 6 × 4 = 3 + 24 = 27 (multiplication first). The others become 3 × 4 + 6 = 18, 6 × 5 + 3 = 33 and 6 + 3 × 5 = 21, which do not match.", "hi": "6 × 3 + 4 बदलकर 3 + 6 × 4 = 3 + 24 = 27 हो जाता है (पहले गुणा)। अन्य बदलकर 3 × 4 + 6 = 18, 6 × 5 + 3 = 33 और 6 + 3 × 5 = 21 होते हैं, जो मेल नहीं खाते।"}
+  },
+  {
+    "topic": "APT_REASON",
+    "subtopic": "Venn diagram - relationship among three classes",
+    "format": "match",
+    "difficulty": 2,
+    "q": {"en": "Match the groups of classes in Column – I with the Venn diagrams that best represent them in Column – II.", "hi": "कॉलम – I के वर्ग-समूहों को कॉलम – II के उन वेन आरेखों से सुमेलित कीजिए जो उन्हें सर्वोत्तम रूप से दर्शाते हैं।"},
+    "match": {
+      "left": [
+        {"en": "Mothers, Women, Doctors", "hi": "माताएँ, महिलाएँ, डॉक्टर"},
+        {"en": "Residents of Raipur, Residents of Chhattisgarh, Indians", "hi": "रायपुर के निवासी, छत्तीसगढ़ के निवासी, भारतीय"},
+        {"en": "Dogs, Cats, Animals", "hi": "कुत्ते, बिल्लियाँ, जानवर"},
+        {"en": "Teachers, Singers, Painters", "hi": "शिक्षक, गायक, चित्रकार"}
+      ],
+      "right": [
+        {"en": "Three circles one inside another", "hi": "एक के अंदर एक तीन वृत्त"},
+        {"en": "Two separate circles, both inside a larger circle", "hi": "दो अलग-अलग वृत्त, दोनों एक बड़े वृत्त के अंदर"},
+        {"en": "One circle inside a second, and a third circle overlapping both", "hi": "एक वृत्त दूसरे के अंदर, और तीसरा वृत्त दोनों को काटता हुआ"},
+        {"en": "Three mutually overlapping circles", "hi": "परस्पर एक-दूसरे को काटते हुए तीन वृत्त"}
+      ]
+    },
+    "options": [
+      {"en": "1-b, 2-a, 3-c, 4-d", "hi": "1-b, 2-a, 3-c, 4-d"},
+      {"en": "1-c, 2-b, 3-a, 4-d", "hi": "1-c, 2-b, 3-a, 4-d"},
+      {"en": "1-d, 2-a, 3-b, 4-c", "hi": "1-d, 2-a, 3-b, 4-c"},
+      {"en": "1-c, 2-a, 3-b, 4-d", "hi": "1-c, 2-a, 3-b, 4-d"}
+    ],
+    "answer": 3,
+    "exp": {"en": "All mothers are women and some of each are doctors (c); Raipur ⊂ Chhattisgarh ⊂ India (a); dogs and cats are separate but both animals (b); a person can be any combination of teacher, singer and painter (d).", "hi": "सभी माताएँ महिलाएँ हैं और दोनों में से कुछ डॉक्टर हैं (c); रायपुर ⊂ छत्तीसगढ़ ⊂ भारत (a); कुत्ते और बिल्लियाँ अलग हैं पर दोनों जानवर हैं (b); कोई व्यक्ति शिक्षक, गायक और चित्रकार का कोई भी संयोजन हो सकता है (d)।"}
+  }
+]

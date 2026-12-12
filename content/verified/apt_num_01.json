@@ -1,0 +1,494 @@
+[
+ {
+  "topic": "APT_NUM",
+  "subtopic": "Divisibility rule of 11",
+  "format": "numeric",
+  "difficulty": 1,
+  "q": {
+   "en": "If the seven-digit number 58x4739 is exactly divisible by 11, what is the value of the digit x?",
+   "hi": "यदि सात अंकों की संख्या 58x4739, 11 से पूर्णतः विभाज्य है, तो अंक x का मान क्या है?"
+  },
+  "options": [
+   {
+    "en": "3",
+    "hi": "3"
+   },
+   {
+    "en": "5",
+    "hi": "5"
+   },
+   {
+    "en": "7",
+    "hi": "7"
+   },
+   {
+    "en": "9",
+    "hi": "9"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Sum of digits in odd places from the right = 9 + 7 + x + 5 = 21 + x; in even places = 3 + 4 + 8 = 15. The difference 6 + x must be 0 or a multiple of 11, so x = 5 (5854739 = 11 × 532249).",
+   "hi": "दाईं ओर से विषम स्थानों के अंकों का योग = 9 + 7 + x + 5 = 21 + x तथा सम स्थानों का योग = 3 + 4 + 8 = 15। अंतर 6 + x शून्य या 11 का गुणज होना चाहिए, अतः x = 5 (5854739 = 11 × 532249)।"
+  }
+ },
+ {
+  "topic": "APT_NUM",
+  "subtopic": "HCF x LCM = product of two numbers",
+  "format": "numeric",
+  "difficulty": 2,
+  "q": {
+   "en": "The HCF and LCM of two numbers are 6 and 180 respectively, and the difference between the numbers is 42. What is the sum of the two numbers?",
+   "hi": "दो संख्याओं का म.स.प. (HCF) और ल.स.प. (LCM) क्रमशः 6 और 180 है तथा उन संख्याओं का अंतर 42 है। दोनों संख्याओं का योग क्या है?"
+  },
+  "options": [
+   {
+    "en": "66",
+    "hi": "66"
+   },
+   {
+    "en": "78",
+    "hi": "78"
+   },
+   {
+    "en": "96",
+    "hi": "96"
+   },
+   {
+    "en": "102",
+    "hi": "102"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Let the numbers be 6a and 6b with a, b co-prime; then 6ab = 180, so ab = 30. Co-prime pairs: (1, 30), (2, 15), (3, 10), (5, 6); only (3, 10) gives a difference of 6 × 7 = 42. The numbers are 18 and 60, sum 78 (check: 18 × 60 = 1080 = 6 × 180).",
+   "hi": "माना संख्याएँ 6a और 6b हैं, जहाँ a, b सह-अभाज्य हैं; तब 6ab = 180, अतः ab = 30। सह-अभाज्य युग्म (1, 30), (2, 15), (3, 10), (5, 6) में केवल (3, 10) से अंतर 6 × 7 = 42 आता है। संख्याएँ 18 और 60 हैं, योग 78 (जाँच: 18 × 60 = 1080 = 6 × 180)।"
+  }
+ },
+ {
+  "topic": "APT_NUM",
+  "subtopic": "Arranging fractions in ascending order",
+  "format": "chronology",
+  "difficulty": 2,
+  "q": {
+   "en": "Arrange the following fractions in ascending order:",
+   "hi": "निम्नलिखित भिन्नों को आरोही क्रम में व्यवस्थित कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "5/8",
+    "hi": "5/8"
+   },
+   {
+    "en": "7/11",
+    "hi": "7/11"
+   },
+   {
+    "en": "3/5",
+    "hi": "3/5"
+   },
+   {
+    "en": "9/14",
+    "hi": "9/14"
+   }
+  ],
+  "tail": {
+   "en": "Select the correct order using the code given below:",
+   "hi": "नीचे दिए गए कूट का प्रयोग कर सही क्रम चुनिए:"
+  },
+  "options": [
+   {
+    "en": "3, 1, 2, 4",
+    "hi": "3, 1, 2, 4"
+   },
+   {
+    "en": "3, 2, 1, 4",
+    "hi": "3, 2, 1, 4"
+   },
+   {
+    "en": "1, 3, 2, 4",
+    "hi": "1, 3, 2, 4"
+   },
+   {
+    "en": "3, 1, 4, 2",
+    "hi": "3, 1, 4, 2"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "Cross-multiplying: 3/5 < 5/8 (24 < 25), 5/8 < 7/11 (55 < 56) and 7/11 < 9/14 (98 < 99). So the order is 3/5, 5/8, 7/11, 9/14. In decimals: 0.600, 0.625, 0.636, 0.643.",
+   "hi": "वज्र-गुणन से: 3/5 < 5/8 (24 < 25), 5/8 < 7/11 (55 < 56) तथा 7/11 < 9/14 (98 < 99)। अतः क्रम 3/5, 5/8, 7/11, 9/14 है। दशमलव में: 0.600, 0.625, 0.636, 0.643।"
+  }
+ },
+ {
+  "topic": "APT_NUM",
+  "subtopic": "Laws of exponents",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements:",
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "3²⁰ + 3²⁰ + 3²⁰ = 3²¹",
+    "hi": "3²⁰ + 3²⁰ + 3²⁰ = 3²¹"
+   },
+   {
+    "en": "2¹⁰ + 2¹⁰ = 4¹⁰",
+    "hi": "2¹⁰ + 2¹⁰ = 4¹⁰"
+   },
+   {
+    "en": "(5⁴)³ ÷ 5¹⁰ = 25",
+    "hi": "(5⁴)³ ÷ 5¹⁰ = 25"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "1 and 3",
+    "hi": "1 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "1: 3 × 3²⁰ = 3²¹, correct. 2: 2 × 2¹⁰ = 2¹¹, whereas 4¹⁰ = 2²⁰, so it is wrong. 3: (5⁴)³ = 5¹², and 5¹² ÷ 5¹⁰ = 5² = 25, correct. Adding equal powers multiplies by the count; it does not add the exponents.",
+   "hi": "1: 3 × 3²⁰ = 3²¹, सही। 2: 2 × 2¹⁰ = 2¹¹, जबकि 4¹⁰ = 2²⁰, अतः गलत। 3: (5⁴)³ = 5¹² तथा 5¹² ÷ 5¹⁰ = 5² = 25, सही। समान घातों को जोड़ने पर उनकी संख्या से गुणा होता है, घातांक नहीं जुड़ते।"
+  }
+ },
+ {
+  "topic": "APT_NUM",
+  "subtopic": "Algebraic identity a^2 + b^2",
+  "format": "assertion_reason",
+  "difficulty": 1,
+  "q": {
+   "en": "Consider the following Assertion (A) and Reason (R):",
+   "hi": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): If a + b = 9 and ab = 14, then a² + b² = 53.",
+    "hi": "अभिकथन (A): यदि a + b = 9 और ab = 14 है, तो a² + b² = 53 होगा।"
+   },
+   {
+    "en": "Reason (R): (a + b)² = a² + b² + 2ab.",
+    "hi": "कारण (R): (a + b)² = a² + b² + 2ab।"
+   }
+  ],
+  "tail": {
+   "en": "Select the correct answer using the code given below:",
+   "hi": "नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:"
+  },
+  "options": [
+   {
+    "en": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"
+   },
+   {
+    "en": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+   },
+   {
+    "en": "(A) is true but (R) is false",
+    "hi": "(A) सही है, परंतु (R) गलत है"
+   },
+   {
+    "en": "(A) is false but (R) is true",
+    "hi": "(A) गलत है, परंतु (R) सही है"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "From R, a² + b² = (a + b)² − 2ab = 81 − 28 = 53, so A is true and follows directly from R (indeed a = 7, b = 2: 49 + 4 = 53).",
+   "hi": "R से, a² + b² = (a + b)² − 2ab = 81 − 28 = 53, अतः A सही है और सीधे R से प्राप्त होता है (वास्तव में a = 7, b = 2: 49 + 4 = 53)।"
+  }
+ },
+ {
+  "topic": "APT_NUM",
+  "subtopic": "Successive percentage change",
+  "format": "negative",
+  "difficulty": 1,
+  "q": {
+   "en": "The price of a cooler is first increased by 20% and the new price is then decreased by 20%. Which of the following statements is NOT correct?",
+   "hi": "एक कूलर के मूल्य में पहले 20% की वृद्धि की जाती है और फिर नए मूल्य में 20% की कमी की जाती है। निम्नलिखित में से कौन सा कथन सही नहीं है?"
+  },
+  "options": [
+   {
+    "en": "The net effect is a 4% decrease in price",
+    "hi": "शुद्ध प्रभाव मूल्य में 4% की कमी है"
+   },
+   {
+    "en": "The final price is 96% of the original price",
+    "hi": "अंतिम मूल्य, मूल मूल्य का 96% है"
+   },
+   {
+    "en": "If the original price is ₹3,000, the final price is ₹2,880",
+    "hi": "यदि मूल मूल्य ₹3,000 है, तो अंतिम मूल्य ₹2,880 है"
+   },
+   {
+    "en": "The final price is equal to the original price",
+    "hi": "अंतिम मूल्य, मूल मूल्य के बराबर है"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Net change = 20 − 20 − (20 × 20)/100 = −4%, so the final price is 96% of the original (₹3,000 → ₹3,600 → ₹2,880). The 20% cut applies to a larger base, so the price does not come back to the original.",
+   "hi": "शुद्ध परिवर्तन = 20 − 20 − (20 × 20)/100 = −4%, अतः अंतिम मूल्य मूल का 96% है (₹3,000 → ₹3,600 → ₹2,880)। 20% की कमी बड़े आधार पर लगती है, इसलिए मूल्य मूल मूल्य पर वापस नहीं आता।"
+  }
+ },
+ {
+  "topic": "APT_NUM",
+  "subtopic": "Mark-up, discount and net profit",
+  "format": "numeric",
+  "difficulty": 2,
+  "q": {
+   "en": "A shopkeeper marks an article 30% above its cost price and then allows a discount of 10% on the marked price. What is his profit percentage?",
+   "hi": "एक दुकानदार किसी वस्तु का अंकित मूल्य उसके क्रय मूल्य से 30% अधिक रखता है और फिर अंकित मूल्य पर 10% की छूट देता है। उसका लाभ प्रतिशत क्या है?"
+  },
+  "options": [
+   {
+    "en": "13%",
+    "hi": "13%"
+   },
+   {
+    "en": "15%",
+    "hi": "15%"
+   },
+   {
+    "en": "17%",
+    "hi": "17%"
+   },
+   {
+    "en": "20%",
+    "hi": "20%"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Take CP = 100; MP = 130. SP = 90% of 130 = 117, so the profit is 17%. Subtracting 30 − 10 = 20% is the common mistake: the 10% discount is on the marked price (13), not on the cost price.",
+   "hi": "माना क्रय मूल्य = 100; अंकित मूल्य = 130। विक्रय मूल्य = 130 का 90% = 117, अतः लाभ 17% है। 30 − 10 = 20% घटाना सामान्य भूल है: 10% की छूट अंकित मूल्य पर (13) लगती है, क्रय मूल्य पर नहीं।"
+  }
+ },
+ {
+  "topic": "APT_NUM",
+  "subtopic": "Difference between CI and SI for 2 years",
+  "format": "match",
+  "difficulty": 3,
+  "q": {
+   "en": "Match the principal and annual rate in Column – I with the difference between compound interest (compounded annually) and simple interest for 2 years in Column – II.",
+   "hi": "कॉलम – I के मूलधन एवं वार्षिक दर को कॉलम – II में 2 वर्ष के चक्रवृद्धि ब्याज (वार्षिक संयोजित) और साधारण ब्याज के अंतर से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "₹10,000 at 10%",
+     "hi": "₹10,000, 10% पर"
+    },
+    {
+     "en": "₹20,000 at 5%",
+     "hi": "₹20,000, 5% पर"
+    },
+    {
+     "en": "₹5,000 at 4%",
+     "hi": "₹5,000, 4% पर"
+    },
+    {
+     "en": "₹40,000 at 6%",
+     "hi": "₹40,000, 6% पर"
+    }
+   ],
+   "right": [
+    {
+     "en": "₹50",
+     "hi": "₹50"
+    },
+    {
+     "en": "₹144",
+     "hi": "₹144"
+    },
+    {
+     "en": "₹100",
+     "hi": "₹100"
+    },
+    {
+     "en": "₹8",
+     "hi": "₹8"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-b, 3-d, 4-a",
+    "hi": "1-c, 2-b, 3-d, 4-a"
+   },
+   {
+    "en": "1-a, 2-c, 3-d, 4-b",
+    "hi": "1-a, 2-c, 3-d, 4-b"
+   },
+   {
+    "en": "1-c, 2-a, 3-b, 4-d",
+    "hi": "1-c, 2-a, 3-b, 4-d"
+   },
+   {
+    "en": "1-c, 2-a, 3-d, 4-b",
+    "hi": "1-c, 2-a, 3-d, 4-b"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "For 2 years, CI − SI = P × (R/100)². So 10,000 × 0.01 = ₹100; 20,000 × 0.0025 = ₹50; 5,000 × 0.0016 = ₹8; 40,000 × 0.0036 = ₹144. The difference is just the interest earned in year 2 on the first year's interest.",
+   "hi": "2 वर्ष के लिए, चक्रवृद्धि ब्याज − साधारण ब्याज = P × (R/100)²। अतः 10,000 × 0.01 = ₹100; 20,000 × 0.0025 = ₹50; 5,000 × 0.0016 = ₹8; 40,000 × 0.0036 = ₹144। यह अंतर दूसरे वर्ष में पहले वर्ष के ब्याज पर मिला ब्याज ही है।"
+  }
+ },
+ {
+  "topic": "APT_NUM",
+  "subtopic": "Income ratio with percentage savings",
+  "format": "numeric",
+  "difficulty": 2,
+  "q": {
+   "en": "The monthly incomes of Ramesh and Suresh are in the ratio 5 : 4. Ramesh spends 60% of his income and Suresh spends 50% of his income. If their total monthly savings are ₹8,000, what is the monthly income of Ramesh?",
+   "hi": "रमेश और सुरेश की मासिक आय का अनुपात 5 : 4 है। रमेश अपनी आय का 60% और सुरेश अपनी आय का 50% व्यय करता है। यदि दोनों की कुल मासिक बचत ₹8,000 है, तो रमेश की मासिक आय क्या है?"
+  },
+  "options": [
+   {
+    "en": "₹8,000",
+    "hi": "₹8,000"
+   },
+   {
+    "en": "₹10,000",
+    "hi": "₹10,000"
+   },
+   {
+    "en": "₹12,000",
+    "hi": "₹12,000"
+   },
+   {
+    "en": "₹15,000",
+    "hi": "₹15,000"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Let the incomes be 5x and 4x. Savings = 40% of 5x + 50% of 4x = 2x + 2x = 4x = 8,000, so x = 2,000. Ramesh earns ₹10,000 and Suresh ₹8,000; each saves ₹4,000 although their incomes differ.",
+   "hi": "माना आय 5x और 4x हैं। बचत = 5x का 40% + 4x का 50% = 2x + 2x = 4x = 8,000, अतः x = 2,000। रमेश की आय ₹10,000 और सुरेश की ₹8,000 है; आय भिन्न होने पर भी प्रत्येक ₹4,000 बचाता है।"
+  }
+ },
+ {
+  "topic": "APT_NUM",
+  "subtopic": "Partnership with unequal periods",
+  "format": "numeric",
+  "difficulty": 2,
+  "q": {
+   "en": "A starts a business with ₹60,000. After 5 months, B joins him with ₹80,000. At the end of the year, the total profit is ₹48,000. What is B's share of the profit?",
+   "hi": "A ₹60,000 लगाकर एक व्यवसाय आरंभ करता है। 5 माह बाद B ₹80,000 लगाकर उसमें सम्मिलित हो जाता है। वर्ष के अंत में कुल लाभ ₹48,000 है। लाभ में B का हिस्सा कितना है?"
+  },
+  "options": [
+   {
+    "en": "₹21,000",
+    "hi": "₹21,000"
+   },
+   {
+    "en": "₹24,000",
+    "hi": "₹24,000"
+   },
+   {
+    "en": "₹27,000",
+    "hi": "₹27,000"
+   },
+   {
+    "en": "₹28,000",
+    "hi": "₹28,000"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Capital × time: A = 60,000 × 12 = 7,20,000; B = 80,000 × 7 = 5,60,000. Ratio 9 : 7, so B gets 48,000 × 7/16 = ₹21,000 and A gets ₹27,000.",
+   "hi": "पूँजी × समय: A = 60,000 × 12 = 7,20,000; B = 80,000 × 7 = 5,60,000। अनुपात 9 : 7, अतः B को 48,000 × 7/16 = ₹21,000 और A को ₹27,000 मिलेंगे।"
+  }
+ },
+ {
+  "topic": "APT_NUM",
+  "subtopic": "Average change on replacement",
+  "format": "numeric",
+  "difficulty": 1,
+  "q": {
+   "en": "The average weight of 8 persons increases by 2.5 kg when one of them, weighing 65 kg, is replaced by a new person. What is the weight of the new person?",
+   "hi": "8 व्यक्तियों का औसत भार 2.5 किग्रा बढ़ जाता है, जब उनमें से 65 किग्रा भार वाले एक व्यक्ति के स्थान पर एक नया व्यक्ति आ जाता है। नए व्यक्ति का भार कितना है?"
+  },
+  "options": [
+   {
+    "en": "80 kg",
+    "hi": "80 किग्रा"
+   },
+   {
+    "en": "82.5 kg",
+    "hi": "82.5 किग्रा"
+   },
+   {
+    "en": "85 kg",
+    "hi": "85 किग्रा"
+   },
+   {
+    "en": "87.5 kg",
+    "hi": "87.5 किग्रा"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Total weight rises by 8 × 2.5 = 20 kg, so the new person weighs 65 + 20 = 85 kg. Adding only 2.5 kg to 65 kg ignores that the rise is spread over all 8 persons.",
+   "hi": "कुल भार 8 × 2.5 = 20 किग्रा बढ़ता है, अतः नए व्यक्ति का भार 65 + 20 = 85 किग्रा है। केवल 2.5 किग्रा जोड़ना गलत है क्योंकि वृद्धि सभी 8 व्यक्तियों पर बँटी है।"
+  }
+ },
+ {
+  "topic": "APT_NUM",
+  "subtopic": "Problems on ages",
+  "format": "numeric",
+  "difficulty": 2,
+  "q": {
+   "en": "The present ages of Meena and Rekha are in the ratio 4 : 5. After 6 years, the ratio of their ages will be 5 : 6. What is Rekha's present age?",
+   "hi": "मीना और रेखा की वर्तमान आयु का अनुपात 4 : 5 है। 6 वर्ष बाद उनकी आयु का अनुपात 5 : 6 होगा। रेखा की वर्तमान आयु क्या है?"
+  },
+  "options": [
+   {
+    "en": "24 years",
+    "hi": "24 वर्ष"
+   },
+   {
+    "en": "25 years",
+    "hi": "25 वर्ष"
+   },
+   {
+    "en": "28 years",
+    "hi": "28 वर्ष"
+   },
+   {
+    "en": "30 years",
+    "hi": "30 वर्ष"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "(4x + 6)/(5x + 6) = 5/6 gives 24x + 36 = 25x + 30, so x = 6. Meena is 24 and Rekha 30 years; after 6 years, 30 : 36 = 5 : 6. 24 years is Meena's age, not Rekha's.",
+   "hi": "(4x + 6)/(5x + 6) = 5/6 से 24x + 36 = 25x + 30, अतः x = 6। मीना 24 वर्ष और रेखा 30 वर्ष की है; 6 वर्ष बाद 30 : 36 = 5 : 6। 24 वर्ष मीना की आयु है, रेखा की नहीं।"
+  }
+ }
+]

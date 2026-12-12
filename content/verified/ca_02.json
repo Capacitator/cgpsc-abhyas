@@ -1,0 +1,594 @@
+[
+  {
+    "topic": "CA",
+    "subtopic": "GST rate rationalisation 2025",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {
+      "en": "Consider the following statements about the GST rate rationalisation approved by the 56th GST Council meeting in September 2025:",
+      "hi": "सितंबर 2025 में 56वीं जीएसटी परिषद की बैठक द्वारा अनुमोदित जीएसटी दर युक्तिकरण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Most goods and services were placed in two main slabs of 5% and 18%.",
+        "hi": "अधिकांश वस्तुओं और सेवाओं को 5% और 18% के दो मुख्य स्लैबों में रखा गया।"
+      },
+      {
+        "en": "A special rate of 40% was fixed for sin and luxury goods.",
+        "hi": "अहितकर (सिन) और विलासिता वस्तुओं के लिए 40% की विशेष दर निर्धारित की गई।"
+      },
+      {
+        "en": "The new rates came into effect from 1 October 2025.",
+        "hi": "नई दरें 1 अक्टूबर 2025 से प्रभावी हुईं।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1 and 2",
+        "hi": "केवल 1 और 2"
+      },
+      {
+        "en": "Only 2 and 3",
+        "hi": "केवल 2 और 3"
+      },
+      {
+        "en": "Only 1 and 3",
+        "hi": "केवल 1 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "exp": {
+      "en": "The 56th GST Council (3 September 2025) approved a two-rate structure of 5% and 18% plus a 40% rate for sin/luxury goods. The new rates took effect on 22 September 2025, not 1 October, so statement 3 is wrong. Individual life and health insurance were exempted.",
+      "hi": "56वीं जीएसटी परिषद (3 सितंबर 2025) ने 5% और 18% की दो-दर संरचना तथा अहितकर/विलासिता वस्तुओं हेतु 40% दर को स्वीकृति दी। नई दरें 22 सितंबर 2025 से लागू हुईं, 1 अक्टूबर से नहीं, अतः कथन 3 गलत है। व्यक्तिगत जीवन एवं स्वास्थ्य बीमा को छूट दी गई।"
+    },
+    "asOf": "September 2025",
+    "src": "https://www.livelaw.in/tax-cases/gst-council-announces-revised-slabs-of-5-18-and-40-cuts-rates-on-small-cars-acs-302932"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Union Budget 2026-27",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "What fiscal deficit target (as a percentage of GDP) was set for 2026-27 in the Union Budget presented on 1 February 2026?",
+      "hi": "1 फरवरी 2026 को प्रस्तुत केंद्रीय बजट में वर्ष 2026-27 के लिए राजकोषीय घाटे का लक्ष्य (जीडीपी के प्रतिशत के रूप में) कितना रखा गया?"
+    },
+    "options": [
+      {
+        "en": "4.4%",
+        "hi": "4.4%"
+      },
+      {
+        "en": "4.3%",
+        "hi": "4.3%"
+      },
+      {
+        "en": "4.5%",
+        "hi": "4.5%"
+      },
+      {
+        "en": "4.0%",
+        "hi": "4.0%"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "The Budget 2026-27 targets a fiscal deficit of 4.3% of GDP, down from 4.4% (revised estimate) in 2025-26. Capital expenditure was set at about Rs 12.2 lakh crore and gross market borrowing at Rs 17.2 lakh crore.",
+      "hi": "बजट 2026-27 में राजकोषीय घाटे का लक्ष्य जीडीपी का 4.3% रखा गया, जो 2025-26 के संशोधित अनुमान 4.4% से कम है। पूंजीगत व्यय लगभग 12.2 लाख करोड़ रुपये और सकल बाजार उधारी 17.2 लाख करोड़ रुपये रखी गई।"
+    },
+    "asOf": "February 2026",
+    "src": "https://prsindia.org/budgets/parliament/union-budget-2026-27-analysis"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "New GDP series base year",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "The new series of India's GDP released in February 2026 uses which base year?",
+      "hi": "फरवरी 2026 में जारी भारत के सकल घरेलू उत्पाद (जीडीपी) की नई श्रृंखला का आधार वर्ष कौन सा है?"
+    },
+    "options": [
+      {
+        "en": "2017-18",
+        "hi": "2017-18"
+      },
+      {
+        "en": "2020-21",
+        "hi": "2020-21"
+      },
+      {
+        "en": "2022-23",
+        "hi": "2022-23"
+      },
+      {
+        "en": "2023-24",
+        "hi": "2023-24"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "The new GDP series released on 27 February 2026 has 2022-23 as its base year, replacing 2011-12. Under it, growth for 2025-26 was estimated at 7.6%.",
+      "hi": "27 फरवरी 2026 को जारी नई जीडीपी श्रृंखला का आधार वर्ष 2022-23 है, जिसने 2011-12 का स्थान लिया। इसके अनुसार 2025-26 की वृद्धि दर 7.6% अनुमानित की गई।"
+    },
+    "asOf": "February 2026",
+    "src": "https://theprint.in/economy/new-gdp-series-projects-higher-growth-rate-at-7-6-pc-in-fy26-7-8-pc-in-oct-dec/2865778"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "New CPI series 2024 base",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {
+      "en": "Consider the following statements about the new Consumer Price Index (CPI) series launched in February 2026:",
+      "hi": "फरवरी 2026 में आरंभ की गई उपभोक्ता मूल्य सूचकांक (CPI) की नई श्रृंखला के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Its base year is 2024 (2024 = 100).",
+        "hi": "इसका आधार वर्ष 2024 (2024 = 100) है।"
+      },
+      {
+        "en": "It replaced the series with base year 2012.",
+        "hi": "इसने आधार वर्ष 2012 वाली श्रृंखला का स्थान लिया।"
+      },
+      {
+        "en": "The weight of food items in it is higher than in the old series.",
+        "hi": "इसमें खाद्य पदार्थों का भार पुरानी श्रृंखला की तुलना में अधिक है।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "Only 2",
+        "hi": "केवल 2"
+      },
+      {
+        "en": "Only 2 and 3",
+        "hi": "केवल 2 और 3"
+      },
+      {
+        "en": "Only 1 and 2",
+        "hi": "केवल 1 और 2"
+      }
+    ],
+    "answer": 3,
+    "shuffle": false,
+    "exp": {
+      "en": "The new CPI series (launched 12 February 2026) has 2024 = 100 as base and replaced the 2012 series. The weight of food and beverages was reduced from 45.86% to 36.75%, so statement 3 is wrong. The first reading under the new series, for January 2026, showed inflation of 2.75%.",
+      "hi": "नई CPI श्रृंखला (12 फरवरी 2026 को आरंभ) का आधार 2024 = 100 है और इसने 2012 श्रृंखला का स्थान लिया। खाद्य एवं पेय पदार्थों का भार 45.86% से घटाकर 36.75% किया गया, अतः कथन 3 गलत है। नई श्रृंखला के पहले आँकड़े (जनवरी 2026) में मुद्रास्फीति 2.75% रही।"
+    },
+    "asOf": "February 2026",
+    "src": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212787501.pdf"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "India-EU FTA 2026",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "On 27 January 2026, India announced the conclusion of negotiations for a Free Trade Agreement with which of the following?",
+      "hi": "27 जनवरी 2026 को भारत ने निम्नलिखित में से किसके साथ मुक्त व्यापार समझौते की वार्ता पूर्ण होने की घोषणा की?"
+    },
+    "options": [
+      {
+        "en": "European Free Trade Association (EFTA)",
+        "hi": "यूरोपीय मुक्त व्यापार संघ (EFTA)"
+      },
+      {
+        "en": "Gulf Cooperation Council (GCC)",
+        "hi": "खाड़ी सहयोग परिषद (GCC)"
+      },
+      {
+        "en": "ASEAN",
+        "hi": "आसियान"
+      },
+      {
+        "en": "European Union (EU)",
+        "hi": "यूरोपीय संघ (EU)"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "India and the European Union announced the conclusion of their FTA negotiations on 27 January 2026 at the India-EU Summit in New Delhi. India's TEPA with EFTA (Switzerland, Norway, Iceland, Liechtenstein) was signed earlier, in March 2024, so EFTA is not the answer.",
+      "hi": "भारत और यूरोपीय संघ ने 27 जनवरी 2026 को नई दिल्ली में भारत-यूरोपीय संघ शिखर सम्मेलन में मुक्त व्यापार समझौते की वार्ता पूर्ण होने की घोषणा की। EFTA (स्विट्जरलैंड, नॉर्वे, आइसलैंड, लिकटेंस्टीन) के साथ भारत का TEPA इससे पहले मार्च 2024 में हस्ताक्षरित हो चुका था, अतः EFTA उत्तर नहीं है।"
+    },
+    "asOf": "January 2026",
+    "src": "https://www.businesstoday.in/latest/economy/story/key-takeaways-from-india-eu-summit-fta-sealed-2030-roadmap-adopted-defence-pact-signed-513012-2026-01-27"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Online Gaming Act 2025",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "The Promotion and Regulation of Online Gaming Act, 2025 prohibits which of the following?",
+      "hi": "ऑनलाइन गेमिंग संवर्धन और विनियमन अधिनियम, 2025 निम्नलिखित में से किसे प्रतिबंधित करता है?"
+    },
+    "options": [
+      {
+        "en": "E-sports",
+        "hi": "ई-स्पोर्ट्स"
+      },
+      {
+        "en": "Online social games",
+        "hi": "ऑनलाइन सामाजिक खेल"
+      },
+      {
+        "en": "Online money games",
+        "hi": "ऑनलाइन मनी गेम्स (धन आधारित खेल)"
+      },
+      {
+        "en": "Online educational games",
+        "hi": "ऑनलाइन शैक्षिक खेल"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "The Act (Presidential assent 22 August 2025) bans online money games, including their advertising, while promoting e-sports and online social games.",
+      "hi": "इस अधिनियम (राष्ट्रपति की स्वीकृति 22 अगस्त 2025) ने ऑनलाइन मनी गेम्स और उनके विज्ञापन पर प्रतिबंध लगाया, जबकि ई-स्पोर्ट्स और ऑनलाइन सामाजिक खेलों को प्रोत्साहित किया।"
+    },
+    "asOf": "August 2025",
+    "src": "https://www.newsonair.gov.in/president-murmu-gives-assent-to-promotion-and-regulation-of-online-gaming-bill"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "NISAR on GSLV-F16",
+    "format": "assertion_reason",
+    "difficulty": 3,
+    "q": {
+      "en": "Read the following Assertion (A) and Reason (R) and choose the correct answer:",
+      "hi": "निम्नलिखित अभिकथन (A) और कारण (R) को पढ़िए तथा सही उत्तर चुनिए:"
+    },
+    "statements": [
+      {
+        "en": "Assertion (A): The GSLV-F16 mission of 30 July 2025 was a first of its kind for the GSLV rocket.",
+        "hi": "अभिकथन (A): 30 जुलाई 2025 का GSLV-F16 मिशन GSLV रॉकेट के लिए अपनी तरह का पहला मिशन था।"
+      },
+      {
+        "en": "Reason (R): GSLV-F16 placed the NISAR satellite in a sun-synchronous orbit, something no earlier GSLV mission had done.",
+        "hi": "कारण (R): GSLV-F16 ने NISAR उपग्रह को सूर्य-तुल्यकाली (सन-सिंक्रोनस) कक्षा में स्थापित किया, जो इससे पहले किसी GSLV मिशन ने नहीं किया था।"
+      }
+    ],
+    "options": [
+      {
+        "en": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+        "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।"
+      },
+      {
+        "en": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+        "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है।"
+      },
+      {
+        "en": "(A) is true but (R) is false.",
+        "hi": "(A) सही है, परंतु (R) गलत है।"
+      },
+      {
+        "en": "(A) is false but (R) is true.",
+        "hi": "(A) गलत है, परंतु (R) सही है।"
+      }
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "exp": {
+      "en": "GSLV-F16 launched NISAR, the joint NASA-ISRO Earth-observation satellite, on 30 July 2025; it was the first time a GSLV placed a satellite in sun-synchronous orbit, which explains why the mission was a first. NISAR carries an L-band radar (NASA) and an S-band radar (ISRO).",
+      "hi": "GSLV-F16 ने 30 जुलाई 2025 को नासा-इसरो के संयुक्त पृथ्वी अवलोकन उपग्रह NISAR को प्रक्षेपित किया; पहली बार किसी GSLV ने उपग्रह को सूर्य-तुल्यकाली कक्षा में स्थापित किया, यही इस मिशन के 'पहले' होने का कारण है। NISAR में L-बैंड रडार (नासा) और S-बैंड रडार (इसरो) हैं।"
+    },
+    "asOf": "July 2025",
+    "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2150367"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Gaganyaan G1 and Vyommitra",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "What is the name of the humanoid robot to be flown on ISRO's uncrewed Gaganyaan G1 mission?",
+      "hi": "इसरो के मानवरहित गगनयान G1 मिशन में भेजे जाने वाले ह्यूमनॉइड रोबोट का नाम क्या है?"
+    },
+    "options": [
+      {
+        "en": "Pragyan",
+        "hi": "प्रज्ञान"
+      },
+      {
+        "en": "Vyommitra",
+        "hi": "व्योममित्र"
+      },
+      {
+        "en": "Vikram",
+        "hi": "विक्रम"
+      },
+      {
+        "en": "Pushpak",
+        "hi": "पुष्पक"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "Vyommitra, a half-humanoid robot, will fly on G1, the first uncrewed Gaganyaan test flight. G1 was targeted for December 2026, but a November 2026 report said it was now expected no earlier than February 2027. Pragyan and Vikram were Chandrayaan rover and lander; Pushpak is ISRO's reusable launch vehicle.",
+      "hi": "अर्ध-ह्यूमनॉइड रोबोट व्योममित्र गगनयान की पहली मानवरहित परीक्षण उड़ान G1 में जाएगा। G1 का लक्ष्य दिसंबर 2026 था, पर नवंबर 2026 की एक रिपोर्ट के अनुसार यह अब फरवरी 2027 से पहले संभव नहीं। प्रज्ञान और विक्रम चंद्रयान के रोवर व लैंडर थे; पुष्पक इसरो का पुन: प्रयोज्य प्रक्षेपण यान है।"
+    },
+    "asOf": "November 2026",
+    "src": "https://www.businesstoday.in/science/story/when-will-indians-fly-to-space-isros-gaganyaan-mission-may-face-another-launch-delay-568958-2026-11-23"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "COP30 Belem Global Mutirao",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "The 'Global Mutirão' decision adopted at COP30 in Belém, Brazil called for at least tripling which of the following by 2035?",
+      "hi": "ब्राज़ील के बेलेम में COP30 में अपनाए गए 'ग्लोबल मुतिराओ' निर्णय में 2035 तक निम्नलिखित में से किसे कम से कम तीन गुना करने का आह्वान किया गया?"
+    },
+    "options": [
+      {
+        "en": "Global renewable energy capacity",
+        "hi": "वैश्विक नवीकरणीय ऊर्जा क्षमता"
+      },
+      {
+        "en": "Global forest cover",
+        "hi": "वैश्विक वन आवरण"
+      },
+      {
+        "en": "Nuclear power capacity",
+        "hi": "परमाणु ऊर्जा क्षमता"
+      },
+      {
+        "en": "Adaptation finance",
+        "hi": "अनुकूलन वित्त (एडैप्टेशन फाइनेंस)"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "COP30 at Belém closed with the Global Mutirão decision, which calls for at least tripling adaptation finance by 2035; India, for the BASIC group, backed the package. Tripling renewable capacity (by 2030) was a COP28 Dubai pledge.",
+      "hi": "बेलेम में COP30 का समापन 'ग्लोबल मुतिराओ' निर्णय के साथ हुआ, जिसमें 2035 तक अनुकूलन वित्त को कम से कम तीन गुना करने का आह्वान है; भारत ने BASIC समूह की ओर से इस पैकेज का समर्थन किया। नवीकरणीय क्षमता तीन गुना (2030 तक) करने का संकल्प COP28 दुबई का था।"
+    },
+    "asOf": "November 2025",
+    "src": "https://www.carbonbrief.org/COP30-key-outcomes-agreed-at-the-un-climate-talks-in-belem"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Ramsar sites 2026",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Sukhna Lake, declared a Ramsar site in October 2026, is located in which State/Union Territory?",
+      "hi": "अक्टूबर 2026 में रामसर स्थल घोषित की गई सुखना झील किस राज्य/केंद्रशासित प्रदेश में स्थित है?"
+    },
+    "options": [
+      {
+        "en": "Chandigarh",
+        "hi": "चंडीगढ़"
+      },
+      {
+        "en": "Uttarakhand",
+        "hi": "उत्तराखंड"
+      },
+      {
+        "en": "Himachal Pradesh",
+        "hi": "हिमाचल प्रदेश"
+      },
+      {
+        "en": "Jammu and Kashmir",
+        "hi": "जम्मू और कश्मीर"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "Sukhna Lake (Chandigarh) and Sauj Jheel (Uttar Pradesh) were added in October 2026, taking India's Ramsar tally to 103. In February 2026 the count had reached 98 with Patna Bird Sanctuary (UP) and Chhari-Dhand (Gujarat).",
+      "hi": "अक्टूबर 2026 में सुखना झील (चंडीगढ़) और सौज झील (उत्तर प्रदेश) जुड़ने से भारत के रामसर स्थलों की संख्या 103 हो गई। फरवरी 2026 में पटना पक्षी विहार (उ.प्र.) और छारी-ढंड (गुजरात) के साथ यह संख्या 98 हुई थी।"
+    },
+    "asOf": "October 2026",
+    "src": "https://newsonair.gov.in/with-inclusion-of-sukhna-lake-and-sauj-jheel-indias-ramsar-tally-reaches-103/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "G20 Johannesburg Summit 2025",
+    "format": "negative",
+    "difficulty": 2,
+    "q": {
+      "en": "Which of the following statements about the G20 Summit held in Johannesburg in November 2025 is NOT correct?",
+      "hi": "नवंबर 2025 में जोहान्सबर्ग में आयोजित G20 शिखर सम्मेलन के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"
+    },
+    "options": [
+      {
+        "en": "It was the first G20 summit held in Africa.",
+        "hi": "यह अफ्रीका में आयोजित पहला G20 शिखर सम्मेलन था।"
+      },
+      {
+        "en": "A leaders' declaration was adopted despite a boycott by the USA.",
+        "hi": "संयुक्त राज्य अमेरिका के बहिष्कार के बावजूद नेताओं की घोषणा अपनाई गई।"
+      },
+      {
+        "en": "The G20 presidency for 2026 passed to Brazil.",
+        "hi": "वर्ष 2026 के लिए G20 की अध्यक्षता ब्राज़ील को मिली।"
+      },
+      {
+        "en": "It was held under South Africa's G20 presidency.",
+        "hi": "यह दक्षिण अफ्रीका की G20 अध्यक्षता के अंतर्गत आयोजित हुआ।"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "The USA holds the G20 presidency in 2026 (summit planned at Doral, Florida). Brazil held it in 2024, before South Africa. The Johannesburg summit (22-23 November 2025), the first in Africa, adopted a 122-point declaration despite the US boycott.",
+      "hi": "वर्ष 2026 में G20 की अध्यक्षता संयुक्त राज्य अमेरिका के पास है (शिखर सम्मेलन डोरल, फ्लोरिडा में प्रस्तावित)। ब्राज़ील ने 2024 में, दक्षिण अफ्रीका से पहले, अध्यक्षता की थी। जोहान्सबर्ग शिखर सम्मेलन (22-23 नवंबर 2025) अफ्रीका में आयोजित पहला G20 शिखर सम्मेलन था, जिसमें अमेरिकी बहिष्कार के बावजूद 122-बिंदु घोषणा अपनाई गई।"
+    },
+    "asOf": "December 2026",
+    "src": "https://en.people.cn/n3/2025/1124/c90000-20393853.html"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "BRICS summits and India's 2026 chairship",
+    "format": "match",
+    "difficulty": 3,
+    "q": {
+      "en": "Match the BRICS Summits in Column – I with their host cities in Column – II.",
+      "hi": "कॉलम – I के ब्रिक्स शिखर सम्मेलनों को कॉलम – II के मेजबान शहरों से सुमेलित कीजिए।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "15th Summit (2023)",
+          "hi": "15वाँ शिखर सम्मेलन (2023)"
+        },
+        {
+          "en": "16th Summit (2024)",
+          "hi": "16वाँ शिखर सम्मेलन (2024)"
+        },
+        {
+          "en": "17th Summit (2025)",
+          "hi": "17वाँ शिखर सम्मेलन (2025)"
+        },
+        {
+          "en": "18th Summit (2026)",
+          "hi": "18वाँ शिखर सम्मेलन (2026)"
+        }
+      ],
+      "right": [
+        {
+          "en": "Rio de Janeiro",
+          "hi": "रियो डी जनेरियो"
+        },
+        {
+          "en": "New Delhi",
+          "hi": "नई दिल्ली"
+        },
+        {
+          "en": "Johannesburg",
+          "hi": "जोहान्सबर्ग"
+        },
+        {
+          "en": "Kazan",
+          "hi": "कज़ान"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-d, 2-c, 3-a, 4-b",
+        "hi": "1-d, 2-c, 3-a, 4-b"
+      },
+      {
+        "en": "1-c, 2-d, 3-a, 4-b",
+        "hi": "1-c, 2-d, 3-a, 4-b"
+      },
+      {
+        "en": "1-c, 2-a, 3-d, 4-b",
+        "hi": "1-c, 2-a, 3-d, 4-b"
+      },
+      {
+        "en": "1-a, 2-d, 3-c, 4-b",
+        "hi": "1-a, 2-d, 3-c, 4-b"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "15th: Johannesburg (South Africa), 16th: Kazan (Russia), 17th: Rio de Janeiro (Brazil), 18th: New Delhi (12-13 September 2026). India took the BRICS chair on 1 January 2026 for the fourth time, with the theme 'Building for Resilience, Innovation, Cooperation and Sustainability'.",
+      "hi": "15वाँ: जोहान्सबर्ग (दक्षिण अफ्रीका), 16वाँ: कज़ान (रूस), 17वाँ: रियो डी जनेरियो (ब्राज़ील), 18वाँ: नई दिल्ली (12-13 सितंबर 2026)। भारत ने 1 जनवरी 2026 को चौथी बार ब्रिक्स की अध्यक्षता संभाली, जिसकी थीम 'Building for Resilience, Innovation, Cooperation and Sustainability' (लचीलापन, नवाचार, सहयोग और सतत विकास का निर्माण) है।"
+    },
+    "asOf": "September 2026",
+    "src": "https://www.aljazeera.com/news/2026/9/13/brics-summit-2026-what-are-the-key-takeaways"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Human Development Report 2026",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "In UNDP's Human Development Report 2026, what was India's rank, with which it entered the 'High human development' category for the first time?",
+      "hi": "यूएनडीपी की मानव विकास रिपोर्ट 2026 में भारत का स्थान क्या था, जिसके साथ वह पहली बार 'उच्च मानव विकास' श्रेणी में पहुँचा?"
+    },
+    "options": [
+      {
+        "en": "130th",
+        "hi": "130वाँ"
+      },
+      {
+        "en": "134th",
+        "hi": "134वाँ"
+      },
+      {
+        "en": "127th",
+        "hi": "127वाँ"
+      },
+      {
+        "en": "119th",
+        "hi": "119वाँ"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "India ranked 127th with an HDI value of 0.700, the threshold of the 'High' category. In the 2025 report India was 130th of 193 with an HDI of 0.685.",
+      "hi": "भारत 0.700 के HDI मान के साथ 127वें स्थान पर रहा, जो 'उच्च' श्रेणी की सीमा है। 2025 की रिपोर्ट में भारत 193 देशों में 130वें स्थान पर था और उसका HDI 0.685 था।"
+    },
+    "asOf": "December 2026",
+    "src": "https://www.businesstoday.in/india/story/india-enters-high-human-development-category-for-first-time-ranks-127-globally-undp-report-570671-2026-12-02"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Swachh Survekshan 2025-26",
+    "format": "chronology",
+    "difficulty": 2,
+    "q": {
+      "en": "Arrange the following cities in order of their overall ranking (first to third) in Swachh Survekshan 2025-26:",
+      "hi": "स्वच्छ सर्वेक्षण 2025-26 की समग्र रैंकिंग में निम्नलिखित शहरों को उनके स्थान (प्रथम से तृतीय) के क्रम में व्यवस्थित कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Surat",
+        "hi": "सूरत"
+      },
+      {
+        "en": "Vijayawada",
+        "hi": "विजयवाड़ा"
+      },
+      {
+        "en": "Navi Mumbai",
+        "hi": "नवी मुंबई"
+      }
+    ],
+    "options": [
+      {
+        "en": "1, 3, 2",
+        "hi": "1, 3, 2"
+      },
+      {
+        "en": "3, 1, 2",
+        "hi": "3, 1, 2"
+      },
+      {
+        "en": "3, 2, 1",
+        "hi": "3, 2, 1"
+      },
+      {
+        "en": "1, 2, 3",
+        "hi": "1, 2, 3"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "In Swachh Survekshan 2025-26 (results announced on 11 November 2026) Navi Mumbai was first, Surat second and Vijayawada third. Indore, ranked the cleanest city for eight years in a row earlier, was placed in a separate mentor-city category this time.",
+      "hi": "स्वच्छ सर्वेक्षण 2025-26 (परिणाम 11 नवंबर 2026 को घोषित) में नवी मुंबई प्रथम, सूरत द्वितीय और विजयवाड़ा तृतीय रहा। इससे पहले लगातार आठ वर्ष सबसे स्वच्छ शहर रहा इंदौर इस बार अलग 'मेंटर सिटी' श्रेणी में रखा गया।"
+    },
+    "asOf": "November 2026",
+    "src": "https://dailypioneer.com/india/navi-mumbai-named-indias-cleanest-city-surat-vijayawada-follow-in-survey-rankings"
+  }
+]

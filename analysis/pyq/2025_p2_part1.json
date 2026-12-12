@@ -1,0 +1,752 @@
+[
+{
+"year": 2025,
+"paper": 2,
+"n": 1,
+"q": "From the given options below which one word is according to its alphabetical vowels order?",
+"options": [
+"DILATE",
+"FACILE",
+"REPAIR",
+"MEDICO"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Vowels in alphabetical order"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 2,
+"q": "The total of two numbers is 36 and their HCF and LCM are respectively 3 and 105. Then what will be the sum of their inverses?",
+"options": [
+"4/35",
+"3/25",
+"2/25",
+"3/35"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "HCF-LCM sum of reciprocals"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 3,
+"q": "Below the given statement four logic options are given. Choose the most suitable logic option. Statement: White clothes are most likely worn in summer season because:",
+"options": [
+"they are thin and cold",
+"they are easily available in summer season",
+"they are non-absorbent of heat",
+"they are easily washed"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Statement and reason"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 4,
+"q": "Which one of the following is not a decision making technique?",
+"options": [
+"Brain storming",
+"Expert systems",
+"Emotional intelligence",
+"SWOT (Strengths, Weaknesses, Opportunities and Threats) Analysis"
+],
+"format": "negative",
+"topic": "APT_IPS",
+"subtopic": "Decision making techniques"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 5,
+"q": "If x^4 + x^2y^2 + y^4 = 8 and x^2 + xy + y^2 = 4, then what is the value of xy?",
+"options": [
+"-1",
+"0 (zero)",
+"1",
+"2"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Algebraic identities"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 6,
+"q": "If 'Water' is called 'Food', 'Food' is called 'Tree', 'Tree' is called 'Sky', 'Sky' is called 'Well', 'Well' is called 'Pond', then what will bear 'Fruit'?",
+"options": [
+"Sky",
+"Tree",
+"Food",
+"Well"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Word substitution coding"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 7,
+"q": "In a certain code SERIAL is written as OBPODL. How is ENTICE written in that code?",
+"options": [
+"SMDFDJ",
+"QBKHLF",
+"QKBHFL",
+"RKBHFL"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Letter coding-decoding"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 8,
+"q": "Two statements are given below followed by four inferences. Choose the most suitable option. Statements: 1. All men are women. 2. All women are eccentric. Inferences: I. All men are eccentric. II. All eccentric are men. III. Some eccentric are men. IV. Some eccentric are women.",
+"options": [
+"No inference follows",
+"All inferences follow",
+"Only inferences I, III and IV follow",
+"Only inferences II and III follow"
+],
+"format": "statements",
+"topic": "APT_REASON",
+"subtopic": "Syllogism"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 9,
+"q": "Which one of the options given is the meaningful descending order of the following words? 1. Major 2. Captain 3. Colonel 4. Brigadier 5. Lieutenant General",
+"options": [
+"3, 4, 2, 5, 1",
+"5, 4, 3, 1, 2",
+"5, 1, 4, 2, 3",
+"4, 5, 1, 3, 2"
+],
+"format": "chronology",
+"topic": "APT_REASON",
+"subtopic": "Meaningful order of army ranks"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 10,
+"q": "There are three baskets of fruits. The number of fruits in the first basket is twice that of second basket. Third basket contains 3/4 number of fruits than that of first. The average number of fruits of all baskets is 30. Then, how many fruits are in the first basket?",
+"options": [
+"25",
+"30",
+"35",
+"40"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Averages"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 11,
+"q": "How many complete square numbers are between 120 and 300?",
+"options": [
+"5",
+"6",
+"7",
+"8"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Perfect squares in range"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 12,
+"q": "The rule which has been followed in the set (15, 30, 90), select that set from the options which follows this same rule.",
+"options": [
+"(12, 24, 26)",
+"(20, 30, 40)",
+"(12, 24, 72)",
+"(6, 18, 54)"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Number set analogy"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 13,
+"q": "A routine, repetitive decision which can be handled by a simple rule or procedure, is called",
+"options": [
+"Non-programmed decision",
+"Programmed decision",
+"Strategic decision",
+"Policy decision"
+],
+"format": "direct",
+"topic": "APT_IPS",
+"subtopic": "Types of decisions"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 14,
+"q": "Choose the related word from the options. Writer : Pen :: Artist : ?",
+"options": [
+"Painting Brush",
+"Canvas",
+"Tailor",
+"Class"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Word analogy"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 15,
+"q": "Which is the smallest fraction in the following? 8/15, 14/33, 7/13, 11/13",
+"options": [
+"8/15",
+"7/13",
+"11/13",
+"14/33"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Comparing fractions"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 16,
+"q": "The population of a place was 81 lakh at the beginning of a decade and it became 121 lakh at the end of this decade. What would have been the population of this place at midpoint of this decade if geometric model is applied?",
+"options": [
+"101 lakh",
+"99 lakh",
+"99.5 lakh",
+"None of the above"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Geometric mean population growth"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 17,
+"q": "As 'Earth' is related to 'Sun' in the same way 'Moon' is related to which one of the following?",
+"options": [
+"Circumambulation path",
+"Globe",
+"Star",
+"Earth"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Word analogy"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 18,
+"q": "Which one of the following is the first step in decision making?",
+"options": [
+"Identifying the problem",
+"Evaluating alternatives",
+"Implementing a solution",
+"Choosing a solution"
+],
+"format": "direct",
+"topic": "APT_IPS",
+"subtopic": "Decision making process steps"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 19,
+"q": "Find out wrong number in the series. 6, 9, 15, 22, 51, 99",
+"options": [
+"9",
+"22",
+"51",
+"99"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Wrong number in series"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 20,
+"q": "7 men can complete a work in 12 days. To complete double of this work in 8 days, how many more men will be needed?",
+"options": [
+"7",
+"14",
+"21",
+"28"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Time and work"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 21,
+"q": "In a family, age of mother is twice as that of her daughter. Father is 10 years older than mother. Brother is younger than mother by 20 years and is elder than sister by 5 years. What is the age of father?",
+"options": [
+"62 years",
+"60 years",
+"56 years",
+"52 years"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Ages"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 22,
+"q": "Reena climbs up 5 stairs every second and then climbs 2 stairs over the next second. How many seconds will she take to climb 60 stairs?",
+"options": [
+"30 seconds",
+"40 seconds",
+"50 seconds",
+"12 seconds"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Rate pattern problem"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 23,
+"q": "Find out the missing value from given options. [Circle divided in four quadrants: ?, 9 (top); 33, 17 (bottom)]",
+"options": [
+"55",
+"61",
+"65",
+"69"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Missing number in figure"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 24,
+"q": "A situation, in which a decision maker knows all possible outcomes with their probabilities of occurrences, is called",
+"options": [
+"Certainty",
+"Risk",
+"Uncertainty",
+"Ambiguity"
+],
+"format": "direct",
+"topic": "APT_IPS",
+"subtopic": "Decision environments"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 25,
+"q": "The equations given in options, replacing '÷ and +' and '12 and 18' with each other, which one will become correct?",
+"options": [
+"(18 ÷ 6) ÷ 12 = 2",
+"(72 [? ] 18) [?] 18 = 72 [operators obscured by handwriting]",
+"(90 × 18) ÷ 18 = 60",
+"(12 + 6) × 18 = 36"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Symbol and number interchange"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 26,
+"q": "If x/y = 3/2, then what is the value of (x^2 + y^2)/(x^2 - y^2)?",
+"options": [
+"3/5",
+"2 3/5",
+"1 3/5",
+"7/5"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Ratio algebra"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 27,
+"q": "Which one of the diagrams given in options represents the relationship among Sun, Moon and Star? [(A) two circles inside a large circle; (B) three separate circles; (C) two overlapping circles with a separate circle; (D) circle within circle plus separate circle]",
+"options": [
+"Diagram A",
+"Diagram B",
+"Diagram C",
+"Diagram D"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Venn diagram relationship"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 28,
+"q": "Pie chart of valid votes (total 720) for university leadership candidates: S 80°, P 60°, R 100°, Q 120°. The winning candidate defeated his nearest opponent by how many votes?",
+"options": [
+"40",
+"45",
+"48",
+"50"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Pie chart DI"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 29,
+"q": "Pie chart of valid votes (total 720): S 80°, P 60°, R 100°, Q 120°. What was the minimum number of valid votes polled to a candidate?",
+"options": [
+"100",
+"110",
+"120",
+"150"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Pie chart DI"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 30,
+"q": "Pie chart of valid votes (total 720): S 80°, P 60°, R 100°, Q 120°. What is the difference of valid votes polled to P and R?",
+"options": [
+"20",
+"40",
+"60",
+"80"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Pie chart DI"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 31,
+"q": "Pie chart of valid votes (total 720): S 80°, P 60°, R 100°, Q 120°. Who was the winner?",
+"options": [
+"P",
+"Q",
+"R",
+"S"
+],
+"format": "direct",
+"topic": "APT_NUM",
+"subtopic": "Pie chart DI"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 32,
+"q": "A pipe fills up a tank of water three times quickly in comparison to another pipe. If both these pipes collectively take 36 minutes to fill up the empty tank, then slower pipe will take how much time to fill up the tank alone?",
+"options": [
+"2 hours",
+"1 hour 48 minutes",
+"1 hour 21 minutes",
+"2 hours 24 minutes"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Pipes and cisterns"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 33,
+"q": "In a utensil which is fully filled with water, 3 litres of water is taken out and it is replaced by 3 litres of milk. This procedure is repeated two times more. At end the ratio of milk and water is found to be 1728 : 27. What is the total amount of mixture in this utensil now?",
+"options": [
+"4 litres",
+"8 litres",
+"3 litres",
+"2 litres"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Mixture replacement"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 34,
+"q": "Which option is different from others?",
+"options": [
+"Window",
+"Land",
+"Roof",
+"Wall"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Odd one out"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 35,
+"q": "If y + 1/z = 1 and x + 1/y = 1, then what is the value of (xyz)?",
+"options": [
+"-1",
+"0 (Zero)",
+"1/2",
+"1"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Algebra"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 36,
+"q": "Arrange the words given below according to the sequence of words written in a dictionary. 1. Noble 2. Nobilitary 3. Noblesse 4. Nobility 5. Nobble",
+"options": [
+"3, 4, 1, 2, 5",
+"5, 2, 4, 1, 3",
+"2, 4, 3, 5, 1",
+"1, 4, 3, 2, 5"
+],
+"format": "chronology",
+"topic": "APT_REASON",
+"subtopic": "Dictionary order"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 37,
+"q": "Rs 2186 are distributed among P, Q and R such that if their shares are respectively reduced by Rs 26, Rs 28 and Rs 32, then the remainder amount is distributed among them in the ratio 9 : 13 : 8. What is the total amount of money received by P?",
+"options": [
+"Rs 672",
+"Rs 656",
+"Rs 640",
+"Rs 575"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Ratio and proportion"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 38,
+"q": "What is the smallest number which when added to 757896 will give a multiple of 9?",
+"options": [
+"5",
+"3",
+"2",
+"4"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Divisibility"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 39,
+"q": "A person on a moped goes towards south from a place and goes 4 km, then turns left and goes 2 km, then turns right and goes 4 km. In which direction is he now?",
+"options": [
+"East",
+"West",
+"North",
+"South"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Direction sense"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 40,
+"q": "Arrange the following communication barriers from individual level to societal level in ascending order: 1. Cultural barriers 2. Organisational barriers 3. Psychological barriers 4. Semantic barriers",
+"options": [
+"3, 4, 2, 1",
+"2, 3, 4, 1",
+"4, 3, 2, 1",
+"3, 2, 4, 1"
+],
+"format": "chronology",
+"topic": "APT_IPS",
+"subtopic": "Communication barriers"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 41,
+"q": "In survey of a city, it was found 65% surveyed people watch news on T.V., 40% read newspaper and 25% watch news on TV as well as they read newspaper. What percentage of people who were surveyed neither watch news on TV nor they read newspaper?",
+"options": [
+"20%",
+"15%",
+"10%",
+"5%"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Set theory percentages"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 42,
+"q": "A train crosses a platform of length 162 m in 18 seconds and another platform of length 120 m in 15 seconds. What is the length of the train?",
+"options": [
+"70 m",
+"80 m",
+"85 m",
+"90 m"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Trains"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 43,
+"q": "Five boys P, Q, R, S and T are sitting in a park in circular way. P is facing South-West direction, S is facing South-East direction. Q and T are in order exactly in front of P and S and R, S and Q are equidistant from each other. In which direction is R facing?",
+"options": [
+"East",
+"West",
+"North",
+"South"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Direction and seating"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 44,
+"q": "The average of three numbers x, y and z is 45. The number x is 9 more than the average of y and z. Moreover, the average of y and z is 2 more than y. Accordingly, what is the difference between x and z?",
+"options": [
+"11",
+"7",
+"5",
+"3"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Averages"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 45,
+"q": "With simple interest of 6 1/4% annual rate, an amount of money will become its double in how many years?",
+"options": [
+"24 years",
+"20 years",
+"16 years",
+"12 years"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Simple interest"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 46,
+"q": "\"Communication is a continuous process of action and interaction towards a desired goal\" this concept represents which fundamental characteristic?",
+"options": [
+"Communication as context-independent activity",
+"Communication as a static phenomenon",
+"Communication as a dynamic process",
+"Communication as uni-directional flow"
+],
+"format": "direct",
+"topic": "APT_IPS",
+"subtopic": "Nature of communication"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 47,
+"q": "Choose the odd one out.",
+"options": [
+"201",
+"156",
+"273",
+"345"
+],
+"format": "direct",
+"topic": "APT_REASON",
+"subtopic": "Odd number out"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 48,
+"q": "A certain freezing process requires room temperature be lowered from 40°C at the rate of 5°C every hour. What will be the room temperature 10 hours after the process begins?",
+"options": [
+"10°C",
+"20°C",
+"-5°C",
+"-10°C"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Linear rate"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 49,
+"q": "In an examination a student obtained 30% marks and failed by 6 marks. Another student obtained 40% marks and secured 6 more marks than minimum passing marks. Then what are the maximum marks of the examination?",
+"options": [
+"180",
+"150",
+"120",
+"100"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Percentage pass marks"
+},
+{
+"year": 2025,
+"paper": 2,
+"n": 50,
+"q": "In a 100 meter race Vimal lost to Kamal by 5 seconds. If speed of Kamal is 18 km per hour, then what is the speed of Vimal?",
+"options": [
+"14 km per hour",
+"14.4 km per hour",
+"14.5 km per hour",
+"15 km per hour"
+],
+"format": "numeric",
+"topic": "APT_NUM",
+"subtopic": "Races"
+}
+]

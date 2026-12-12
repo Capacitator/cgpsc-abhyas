@@ -1,0 +1,146 @@
+[
+{
+  "topic": "ENV", "subtopic": "Ten percent law of energy transfer", "format": "direct", "difficulty": 1,
+  "q": {"en": "According to Lindeman's ten percent law, if the producers of a food chain fix 10,000 joules of energy, how much energy will be available to the tertiary consumers?", "hi": "लिंडमैन के दस प्रतिशत नियम के अनुसार, यदि किसी खाद्य श्रृंखला के उत्पादक 10,000 जूल ऊर्जा का स्थिरीकरण करते हैं, तो तृतीयक उपभोक्ताओं को कितनी ऊर्जा उपलब्ध होगी?"},
+  "options": [{"en": "1,000 joules", "hi": "1,000 जूल"}, {"en": "100 joules", "hi": "100 जूल"}, {"en": "10 joules", "hi": "10 जूल"}, {"en": "1 joule", "hi": "1 जूल"}],
+  "answer": 2,
+  "exp": {"en": "Only about 10% of energy passes to the next trophic level: producers 10,000 J, primary consumers 1,000 J, secondary 100 J, tertiary 10 J. R. L. Lindeman proposed this in 1942.", "hi": "प्रत्येक अगले पोषी स्तर तक लगभग 10% ऊर्जा ही पहुँचती है: उत्पादक 10,000 जूल, प्राथमिक उपभोक्ता 1,000 जूल, द्वितीयक 100 जूल और तृतीयक 10 जूल। आर. एल. लिंडमैन ने यह नियम 1942 में दिया था।"}
+},
+{
+  "topic": "ENV", "subtopic": "Ecological pyramids", "format": "assertion_reason", "difficulty": 3,
+  "q": {"en": "Consider the following Assertion (A) and Reason (R):", "hi": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:"},
+  "statements": [
+    {"en": "Assertion (A): The pyramid of energy of an ecosystem is always upright.", "hi": "अभिकथन (A): किसी पारितंत्र का ऊर्जा का पिरामिड सदैव सीधा होता है।"},
+    {"en": "Reason (R): In many aquatic ecosystems the pyramid of biomass is inverted.", "hi": "कारण (R): अनेक जलीय पारितंत्रों में जैवभार (बायोमास) का पिरामिड उल्टा होता है।"}
+  ],
+  "options": [
+    {"en": "Both A and R are true and R is the correct explanation of A", "hi": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है"},
+    {"en": "Both A and R are true but R is not the correct explanation of A", "hi": "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है"},
+    {"en": "A is true but R is false", "hi": "A सही है परंतु R गलत है"},
+    {"en": "A is false but R is true", "hi": "A गलत है परंतु R सही है"}
+  ],
+  "answer": 1, "shuffle": false,
+  "exp": {"en": "Energy is lost as heat at every transfer, so the energy pyramid can never be inverted. The biomass pyramid in the sea is inverted because the small standing crop of fast-multiplying phytoplankton supports a larger biomass of consumers; this is true but does not explain A.", "hi": "प्रत्येक स्थानांतरण पर ऊर्जा ऊष्मा के रूप में नष्ट होती है, इसलिए ऊर्जा का पिरामिड कभी उल्टा नहीं होता। समुद्र में तीव्रता से बढ़ने वाले पादपप्लवकों का कम जैवभार उपभोक्ताओं के अधिक जैवभार को पोषित करता है, अतः जैवभार पिरामिड उल्टा होता है; यह सही है पर A की व्याख्या नहीं करता।"}
+},
+{
+  "topic": "ENV", "subtopic": "Latitudinal diversity gradient and hotspots of India", "format": "statements", "difficulty": 2,
+  "q": {"en": "Consider the following statements about biodiversity:", "hi": "जैव विविधता के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+  "statements": [
+    {"en": "Species diversity generally decreases as we move from the equator towards the poles.", "hi": "भूमध्य रेखा से ध्रुवों की ओर जाने पर सामान्यतः प्रजाति विविधता घटती है।"},
+    {"en": "Parts of four global biodiversity hotspots lie in India.", "hi": "चार वैश्विक जैव विविधता हॉटस्पॉट के भाग भारत में स्थित हैं।"},
+    {"en": "The Eastern Ghats are one of the biodiversity hotspots of India.", "hi": "पूर्वी घाट भारत के जैव विविधता हॉटस्पॉट में से एक है।"}
+  ],
+  "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+  "options": [{"en": "Only 1", "hi": "केवल 1"}, {"en": "Only 2", "hi": "केवल 2"}, {"en": "1 and 2", "hi": "1 और 2"}, {"en": "1, 2 and 3", "hi": "1, 2 और 3"}],
+  "answer": 2, "shuffle": false,
+  "exp": {"en": "Tropical regions are the richest in species and diversity falls towards the poles. India shares four hotspots: the Himalaya, Indo-Burma, Western Ghats-Sri Lanka and Sundaland (Nicobar Islands); the Eastern Ghats are not a hotspot.", "hi": "उष्णकटिबंधीय क्षेत्र प्रजातियों में सबसे समृद्ध हैं और ध्रुवों की ओर विविधता घटती है। भारत में चार हॉटस्पॉट हैं: हिमालय, इंडो-बर्मा, पश्चिमी घाट-श्रीलंका और सुंडालैंड (निकोबार द्वीप); पूर्वी घाट हॉटस्पॉट नहीं है।"}
+},
+{
+  "topic": "ENV", "subtopic": "Ecological succession", "format": "direct", "difficulty": 2,
+  "q": {"en": "In a hydrarch succession that begins in a pond, the pioneer community usually consists of", "hi": "किसी तालाब से आरंभ होने वाले जलारंभी (हाइड्रार्क) अनुक्रमण में अग्रणी (पायनियर) समुदाय सामान्यतः किससे बनता है?"},
+  "options": [{"en": "Crustose lichens", "hi": "पर्पटीमय लाइकेन"}, {"en": "Mosses", "hi": "मॉस"}, {"en": "Reeds and sedges", "hi": "नरकुल और सेज"}, {"en": "Phytoplankton", "hi": "पादपप्लवक (फाइटोप्लैंकटन)"}],
+  "answer": 3,
+  "exp": {"en": "In hydrarch (hydrosere) succession phytoplankton are the pioneers, followed by submerged and floating plants, reed swamp and finally forest. Crustose lichens are the pioneers of xerarch succession on bare rock.", "hi": "जलारंभी अनुक्रमण में पादपप्लवक अग्रणी होते हैं, इसके बाद जलमग्न व प्लावी पौधे, नरकुल दलदल और अंत में वन (चरम समुदाय) आता है। पर्पटीमय लाइकेन नग्न चट्टान पर शुष्कारंभी (ज़ीरार्क) अनुक्रमण के अग्रणी हैं।"}
+},
+{
+  "topic": "ENV", "subtopic": "Global warming potential of greenhouse gases", "format": "direct", "difficulty": 2,
+  "q": {"en": "Which of the following greenhouse gases has the highest global warming potential over a 100-year period?", "hi": "निम्नलिखित ग्रीनहाउस गैसों में से किसकी 100 वर्ष की अवधि में वैश्विक तापन क्षमता (GWP) सर्वाधिक है?"},
+  "options": [{"en": "Sulphur hexafluoride (SF6)", "hi": "सल्फर हेक्साफ्लोराइड (SF6)"}, {"en": "Nitrous oxide (N2O)", "hi": "नाइट्रस ऑक्साइड (N2O)"}, {"en": "Methane (CH4)", "hi": "मीथेन (CH4)"}, {"en": "Carbon dioxide (CO2)", "hi": "कार्बन डाइऑक्साइड (CO2)"}],
+  "answer": 0,
+  "exp": {"en": "GWP is measured against CO2 (= 1). SF6 has a GWP of over 20,000, far above N2O (about 265-300) and CH4 (about 28). CO2 still causes the most warming because of the huge quantity emitted.", "hi": "GWP की तुलना CO2 (= 1) से की जाती है। SF6 की GWP 20,000 से अधिक है, जो N2O (लगभग 265-300) और CH4 (लगभग 28) से बहुत अधिक है। फिर भी अत्यधिक उत्सर्जन मात्रा के कारण सर्वाधिक तापन CO2 से होता है।"}
+},
+{
+  "topic": "ENV", "subtopic": "Ozone layer protection", "format": "match", "difficulty": 3,
+  "q": {"en": "Match Column – I with Column – II.", "hi": "कॉलम – I को कॉलम – II से सुमेलित कीजिए।"},
+  "match": {
+    "left": [{"en": "Vienna Convention", "hi": "वियना अभिसमय"}, {"en": "Montreal Protocol", "hi": "मॉन्ट्रियल प्रोटोकॉल"}, {"en": "Kigali Amendment", "hi": "किगाली संशोधन"}, {"en": "Dobson unit", "hi": "डॉबसन इकाई"}],
+    "right": [{"en": "Phase-down of hydrofluorocarbons (2016)", "hi": "हाइड्रोफ्लोरोकार्बन का चरणबद्ध न्यूनीकरण (2016)"}, {"en": "Framework for protection of the ozone layer (1985)", "hi": "ओज़ोन परत संरक्षण का ढाँचा (1985)"}, {"en": "Measure of total ozone in an air column", "hi": "वायु स्तंभ में कुल ओज़ोन का माप"}, {"en": "Phasing out of ozone-depleting substances (1987)", "hi": "ओज़ोन क्षयकारी पदार्थों का चरणबद्ध उन्मूलन (1987)"}]
+  },
+  "options": [{"en": "1-d, 2-b, 3-a, 4-c", "hi": "1-d, 2-b, 3-a, 4-c"}, {"en": "1-b, 2-d, 3-a, 4-c", "hi": "1-b, 2-d, 3-a, 4-c"}, {"en": "1-b, 2-a, 3-d, 4-c", "hi": "1-b, 2-a, 3-d, 4-c"}, {"en": "1-c, 2-d, 3-a, 4-b", "hi": "1-c, 2-d, 3-a, 4-b"}],
+  "answer": 1, "shuffle": false,
+  "exp": {"en": "The Vienna Convention (1985) set the framework; the Montreal Protocol (1987) phases out CFCs and other ozone-depleting substances; the Kigali Amendment (2016) adds a phase-down of HFCs. One Dobson unit equals a 0.01 mm thick layer of pure ozone at standard temperature and pressure.", "hi": "वियना अभिसमय (1985) ने ढाँचा दिया; मॉन्ट्रियल प्रोटोकॉल (1987) CFC सहित ओज़ोन क्षयकारी पदार्थों को समाप्त करता है; किगाली संशोधन (2016) HFC के न्यूनीकरण को जोड़ता है। एक डॉबसन इकाई मानक ताप व दाब पर शुद्ध ओज़ोन की 0.01 मिमी मोटी परत के बराबर है।"}
+},
+{
+  "topic": "ENV", "subtopic": "Eutrophication and BOD", "format": "statements", "difficulty": 2,
+  "q": {"en": "Consider the following statements regarding water pollution:", "hi": "जल प्रदूषण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+  "statements": [
+    {"en": "A high Biochemical Oxygen Demand (BOD) indicates a high level of organic pollution in water.", "hi": "उच्च जैव रासायनिक ऑक्सीजन माँग (BOD) जल में कार्बनिक प्रदूषण के उच्च स्तर को दर्शाती है।"},
+    {"en": "Eutrophication raises the dissolved oxygen in the deeper water of a lake over time.", "hi": "सुपोषण (यूट्रोफिकेशन) समय के साथ झील के गहरे जल में घुलित ऑक्सीजन को बढ़ाता है।"},
+    {"en": "Nitrates and phosphates from fertilisers and detergents are the main causes of eutrophication.", "hi": "उर्वरकों और डिटर्जेंट से आने वाले नाइट्रेट और फॉस्फेट सुपोषण के मुख्य कारण हैं।"}
+  ],
+  "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+  "options": [{"en": "Only 1", "hi": "केवल 1"}, {"en": "1 and 2", "hi": "1 और 2"}, {"en": "2 and 3", "hi": "2 और 3"}, {"en": "1 and 3", "hi": "1 और 3"}],
+  "answer": 3, "shuffle": false,
+  "exp": {"en": "BOD is the oxygen microbes need to break down organic matter, so more organic waste means higher BOD. Nutrient enrichment causes algal blooms whose decay uses up oxygen, so dissolved oxygen falls and fish die; statement 2 is wrong.", "hi": "BOD वह ऑक्सीजन है जो सूक्ष्मजीवों को कार्बनिक पदार्थ के अपघटन हेतु चाहिए, अतः अधिक कार्बनिक अपशिष्ट का अर्थ अधिक BOD है। पोषक तत्वों की अधिकता से शैवाल प्रस्फुटन होता है जिसके सड़ने से घुलित ऑक्सीजन घटती है और मछलियाँ मरती हैं; कथन 2 गलत है।"}
+},
+{
+  "topic": "ENV", "subtopic": "Biomagnification and Minamata disease", "format": "direct", "difficulty": 1,
+  "q": {"en": "Minamata disease, first identified in Japan in 1956, was caused by eating fish contaminated with which heavy metal?", "hi": "जापान में 1956 में पहली बार पहचाना गया मिनामाता रोग किस भारी धातु से संदूषित मछली खाने के कारण हुआ था?"},
+  "options": [{"en": "Mercury", "hi": "पारा (मर्करी)"}, {"en": "Cadmium", "hi": "कैडमियम"}, {"en": "Lead", "hi": "सीसा (लेड)"}, {"en": "Arsenic", "hi": "आर्सेनिक"}],
+  "answer": 0,
+  "exp": {"en": "Methylmercury released into Minamata Bay biomagnified up the food chain to fish and then humans. Cadmium caused the itai-itai disease, also in Japan.", "hi": "मिनामाता खाड़ी में छोड़ा गया मिथाइल मर्करी खाद्य श्रृंखला में ऊपर की ओर जैव आवर्धित होकर मछलियों और फिर मनुष्यों तक पहुँचा। कैडमियम से जापान में ही इटाई-इटाई रोग हुआ था।"}
+},
+{
+  "topic": "ENV", "subtopic": "National Air Quality Index pollutants", "format": "negative", "difficulty": 1,
+  "q": {"en": "Which of the following is NOT one of the eight pollutants used to calculate India's National Air Quality Index (AQI)?", "hi": "निम्नलिखित में से कौन सा भारत के राष्ट्रीय वायु गुणवत्ता सूचकांक (AQI) की गणना में प्रयुक्त आठ प्रदूषकों में से एक नहीं है?"},
+  "options": [{"en": "Ammonia (NH3)", "hi": "अमोनिया (NH3)"}, {"en": "Lead (Pb)", "hi": "सीसा (Pb)"}, {"en": "Carbon dioxide (CO2)", "hi": "कार्बन डाइऑक्साइड (CO2)"}, {"en": "Ozone (O3)", "hi": "ओज़ोन (O3)"}],
+  "answer": 2,
+  "exp": {"en": "The eight AQI pollutants are PM10, PM2.5, NO2, SO2, CO, O3, NH3 and Pb. CO2 is a greenhouse gas but not part of the AQI; PM2.5 means particles 2.5 micrometres or smaller.", "hi": "AQI के आठ प्रदूषक हैं: PM10, PM2.5, NO2, SO2, CO, O3, NH3 और Pb। CO2 ग्रीनहाउस गैस है पर AQI में शामिल नहीं; PM2.5 का अर्थ 2.5 माइक्रोमीटर या उससे छोटे कण है।"}
+},
+{
+  "topic": "ENV", "subtopic": "Ex-situ and in-situ conservation", "format": "direct", "difficulty": 1,
+  "q": {"en": "Which of the following is an example of ex-situ conservation?", "hi": "निम्नलिखित में से कौन सा बाह्य-स्थाने (एक्स-सीटू) संरक्षण का उदाहरण है?"},
+  "options": [{"en": "National park", "hi": "राष्ट्रीय उद्यान"}, {"en": "Biosphere reserve", "hi": "जैवमंडल आरक्षित क्षेत्र"}, {"en": "Sacred grove", "hi": "पवित्र उपवन (देवगुड़ी)"}, {"en": "Seed bank", "hi": "बीज बैंक"}],
+  "answer": 3,
+  "exp": {"en": "Ex-situ conservation protects species outside their natural habitat, as in seed and gene banks, botanical gardens and zoos. National parks, biosphere reserves and sacred groves conserve species in their natural habitat (in-situ).", "hi": "बाह्य-स्थाने संरक्षण में प्रजातियों को उनके प्राकृतिक आवास से बाहर सुरक्षित रखा जाता है, जैसे बीज व जीन बैंक, वनस्पति उद्यान और चिड़ियाघर। राष्ट्रीय उद्यान, जैवमंडल आरक्षित क्षेत्र और पवित्र उपवन प्राकृतिक आवास में (स्व-स्थाने) संरक्षण करते हैं।"}
+},
+{
+  "topic": "ENV", "subtopic": "IUCN Red List categories", "format": "pair", "difficulty": 2,
+  "q": {"en": "Which of the following pairs of species and IUCN Red List category is NOT correctly matched?", "hi": "निम्नलिखित में से प्रजाति और IUCN रेड लिस्ट श्रेणी का कौन सा युग्म सही सुमेलित नहीं है?"},
+  "options": [{"en": "Gharial – Vulnerable", "hi": "घड़ियाल – सुभेद्य (Vulnerable)"}, {"en": "Great Indian Bustard – Critically Endangered", "hi": "गोडावण (ग्रेट इंडियन बस्टर्ड) – गंभीर रूप से संकटग्रस्त"}, {"en": "Snow leopard – Vulnerable", "hi": "हिम तेंदुआ – सुभेद्य (Vulnerable)"}, {"en": "Tiger – Endangered", "hi": "बाघ – संकटग्रस्त (Endangered)"}],
+  "answer": 0, "asOf": "December 2026",
+  "exp": {"en": "The gharial is Critically Endangered, the same category as the Great Indian Bustard. The snow leopard was moved from Endangered to Vulnerable in 2017, and the tiger is Endangered.", "hi": "घड़ियाल गंभीर रूप से संकटग्रस्त है, गोडावण की ही श्रेणी में। हिम तेंदुए को 2017 में संकटग्रस्त से सुभेद्य श्रेणी में रखा गया, और बाघ संकटग्रस्त है।"}
+},
+{
+  "topic": "ENV", "subtopic": "Ramsar sites - Kopra Reservoir", "format": "direct", "difficulty": 2,
+  "q": {"en": "Which wetland was declared Chhattisgarh's first Ramsar site in December 2025?", "hi": "दिसंबर 2025 में किस आर्द्रभूमि को छत्तीसगढ़ का पहला रामसर स्थल घोषित किया गया?"},
+  "options": [{"en": "Gangrel Reservoir, Dhamtari", "hi": "गंगरेल जलाशय, धमतरी"}, {"en": "Kopra Reservoir, Bilaspur", "hi": "कोपरा जलाशय, बिलासपुर"}, {"en": "Hasdeo Bango Reservoir, Korba", "hi": "हसदेव बांगो जलाशय, कोरबा"}, {"en": "Kodar Reservoir, Mahasamund", "hi": "कोडार जलाशय, महासमुंद"}],
+  "answer": 1, "asOf": "December 2025",
+  "src": "https://www.deccanchronicle.com/nation/kopra-reservoir-becomes-chhattisgarhs-first-ramsar-site-sai-hails-global-recognition-of-water-body-1923756",
+  "exp": {"en": "Kopra Reservoir in Bilaspur district was listed as a Ramsar site in December 2025, alongside Siliserh in Rajasthan. The Ramsar Convention on wetlands was signed in 1971 at Ramsar, Iran.", "hi": "बिलासपुर जिले के कोपरा जलाशय को दिसंबर 2025 में राजस्थान के सिलीसेढ़ के साथ रामसर स्थल घोषित किया गया। आर्द्रभूमियों पर रामसर अभिसमय 1971 में ईरान के रामसर शहर में हस्ताक्षरित हुआ था।"}
+},
+{
+  "topic": "ENV", "subtopic": "Tiger reserves and biosphere reserve of Chhattisgarh", "format": "statements", "difficulty": 3,
+  "q": {"en": "Consider the following statements about protected areas of Chhattisgarh:", "hi": "छत्तीसगढ़ के संरक्षित क्षेत्रों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+  "statements": [
+    {"en": "Guru Ghasidas-Tamor Pingla was notified in November 2024 as India's 56th tiger reserve.", "hi": "गुरु घासीदास-तमोर पिंगला को नवंबर 2024 में भारत के 56वें टाइगर रिज़र्व के रूप में अधिसूचित किया गया।"},
+    {"en": "Achanakmar-Amarkantak is the only biosphere reserve in Chhattisgarh.", "hi": "अचानकमार-अमरकंटक छत्तीसगढ़ का एकमात्र जैवमंडल आरक्षित क्षेत्र (बायोस्फीयर रिज़र्व) है।"},
+    {"en": "Guru Ghasidas-Tamor Pingla Tiger Reserve lies in the Bastar division.", "hi": "गुरु घासीदास-तमोर पिंगला टाइगर रिज़र्व बस्तर संभाग में स्थित है।"}
+  ],
+  "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+  "options": [{"en": "Only 1", "hi": "केवल 1"}, {"en": "1 and 2", "hi": "1 और 2"}, {"en": "2 and 3", "hi": "2 और 3"}, {"en": "1, 2 and 3", "hi": "1, 2 और 3"}],
+  "answer": 1, "shuffle": false, "asOf": "December 2026",
+  "src": "https://www.newsonair.gov.in/guru-ghasidas-tamor-pingla-in-chhattisgarh-declared-as-indias-56th-tiger-reserve",
+  "exp": {"en": "Guru Ghasidas-Tamor Pingla (about 2,829 sq km, India's 3rd largest tiger reserve) spans Koriya, Surajpur, Balrampur and Manendragarh-Chirmiri-Bharatpur in northern Chhattisgarh, not Bastar. Achanakmar-Amarkantak, shared with Madhya Pradesh, is the state's only biosphere reserve.", "hi": "गुरु घासीदास-तमोर पिंगला (लगभग 2,829 वर्ग किमी, भारत का तीसरा सबसे बड़ा टाइगर रिज़र्व) उत्तरी छत्तीसगढ़ के कोरिया, सूरजपुर, बलरामपुर और मनेंद्रगढ़-चिरमिरी-भरतपुर जिलों में फैला है, बस्तर में नहीं। मध्य प्रदेश के साथ साझा अचानकमार-अमरकंटक राज्य का एकमात्र जैवमंडल आरक्षित क्षेत्र है।"}
+},
+{
+  "topic": "ENV", "subtopic": "Environmental laws of India - chronology", "format": "chronology", "difficulty": 2,
+  "q": {"en": "Arrange the following Acts in chronological order of their enactment:", "hi": "निम्नलिखित अधिनियमों को उनके अधिनियमन के कालानुक्रम में व्यवस्थित कीजिए:"},
+  "statements": [
+    {"en": "Environment (Protection) Act", "hi": "पर्यावरण (संरक्षण) अधिनियम"},
+    {"en": "Wildlife (Protection) Act", "hi": "वन्यजीव (संरक्षण) अधिनियम"},
+    {"en": "Forest (Conservation) Act", "hi": "वन (संरक्षण) अधिनियम"},
+    {"en": "Water (Prevention and Control of Pollution) Act", "hi": "जल (प्रदूषण निवारण एवं नियंत्रण) अधिनियम"}
+  ],
+  "options": [{"en": "2, 4, 3, 1", "hi": "2, 4, 3, 1"}, {"en": "4, 2, 3, 1", "hi": "4, 2, 3, 1"}, {"en": "2, 3, 4, 1", "hi": "2, 3, 4, 1"}, {"en": "2, 4, 1, 3", "hi": "2, 4, 1, 3"}],
+  "answer": 0, "shuffle": false,
+  "exp": {"en": "Wildlife (Protection) Act 1972, Water Act 1974, Forest (Conservation) Act 1980 and Environment (Protection) Act 1986. The 1986 umbrella Act was passed in the wake of the Bhopal gas tragedy of December 1984.", "hi": "वन्यजीव (संरक्षण) अधिनियम 1972, जल अधिनियम 1974, वन (संरक्षण) अधिनियम 1980 और पर्यावरण (संरक्षण) अधिनियम 1986। 1986 का यह व्यापक (अम्ब्रेला) अधिनियम दिसंबर 1984 की भोपाल गैस त्रासदी के बाद पारित हुआ।"}
+},
+{
+  "topic": "ENV", "subtopic": "UNFCCC and India's Panchamrit", "format": "direct", "difficulty": 1,
+  "q": {"en": "At COP26 in Glasgow (2021), India announced the 'Panchamrit' commitments. By which year did India pledge to achieve net-zero emissions?", "hi": "ग्लासगो में COP26 (2021) में भारत ने 'पंचामृत' प्रतिबद्धताओं की घोषणा की। भारत ने किस वर्ष तक शुद्ध-शून्य (नेट ज़ीरो) उत्सर्जन प्राप्त करने का संकल्प लिया?"},
+  "options": [{"en": "2050", "hi": "2050"}, {"en": "2060", "hi": "2060"}, {"en": "2070", "hi": "2070"}, {"en": "2047", "hi": "2047"}],
+  "answer": 2,
+  "exp": {"en": "India's net-zero target is 2070. COP26 was held under the UNFCCC, whose Kyoto Protocol (1997) set binding cuts for developed countries, while the Paris Agreement (2015) aims to keep warming well below 2°C and pursue 1.5°C.", "hi": "भारत का नेट ज़ीरो लक्ष्य 2070 है। COP26 UNFCCC के अंतर्गत हुआ, जिसके क्योटो प्रोटोकॉल (1997) ने विकसित देशों के लिए बाध्यकारी कटौती तय की, जबकि पेरिस समझौते (2015) का लक्ष्य तापवृद्धि को 2°C से काफी नीचे रखना और 1.5°C तक सीमित करने का प्रयास है।"}
+}
+]

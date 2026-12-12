@@ -1,0 +1,752 @@
+[
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 51,
+  "q": "Bar chart: cotton demand/production (tonnes) of companies P,Q,R,S,T (Demand: P 3000, Q 600, R 2400, S 1200, T 3300; Production: P 1500, Q 1800, R 900, S 2700, T 1500). How many times is the production of company S with respect to company P?",
+  "options": [
+   "1.8",
+   "1.5",
+   "0.5",
+   "0.4"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "DI bar chart ratio"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 52,
+  "q": "Bar chart: cotton demand/production (tonnes) of companies P,Q,R,S,T (Demand: P 3000, Q 600, R 2400, S 1200, T 3300; Production: P 1500, Q 1800, R 900, S 2700, T 1500). What is the difference between the average demand and average production of five companies? (in tonnes)",
+  "options": [
+   "320",
+   "420",
+   "2100",
+   "1050"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "DI bar chart averages"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 53,
+  "q": "Bar chart: cotton demand/production (tonnes) of companies P,Q,R,S,T (Demand: P 3000, Q 600, R 2400, S 1200, T 3300; Production: P 1500, Q 1800, R 900, S 2700, T 1500). What is the mutual proportion of companies having more demand than production and more production than demand?",
+  "options": [
+   "2 : 3",
+   "4 : 1",
+   "3 : 2",
+   "1 : 4"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "DI bar chart ratio"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 54,
+  "q": "Bar chart: cotton demand/production (tonnes) of companies P,Q,R,S,T (Demand: P 3000, Q 600, R 2400, S 1200, T 3300; Production: P 1500, Q 1800, R 900, S 2700, T 1500). The demand of company Q is in what percentage of demand with respect to company R?",
+  "options": [
+   "1.5 %",
+   "2.5 %",
+   "25 %",
+   "30 %"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "DI bar chart percentage"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 55,
+  "q": "Sunil was born on October 4, 1999. Shammi was born 6 days before Sunil. That year Independence Day in India was celebrated on Sunday. On which day Shammi was born?",
+  "options": [
+   "Sunday",
+   "Monday",
+   "Tuesday",
+   "Wednesday"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "calendar day"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 56,
+  "q": "The harmonic mean of three numbers is 18. The two numbers of them are 12 and 36. What should be the third number?",
+  "options": [
+   "12",
+   "15",
+   "18",
+   "24"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "harmonic mean"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 57,
+  "q": "I walked 5 km towards North from my house. Then I turned right and walked 3 km. Again, I turned right and walked 1 km. Now how far am I from my house?",
+  "options": [
+   "5 km",
+   "4 km",
+   "3 km",
+   "2 km"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "direction and distance"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 58,
+  "q": "A sphere has been made by melting a copper wire whose length is 36 m. and diameter is 2 mm. What is the radius of this sphere?",
+  "options": [
+   "4 cm",
+   "3.5 cm",
+   "3 cm",
+   "2.5 cm"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "mensuration volume"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 59,
+  "q": "A teacher decides to form six groups of students and assigns a sub-theme to each group for discussion and reporting. Which type of communication model will best describe his strategy in this regard?",
+  "options": [
+   "Transactional Model",
+   "Linear Model",
+   "Horizontal Model",
+   "Interactional Model"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "communication models"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 60,
+  "q": "In a coded language CALCUTTA is written as 82589668 and DELHI as 73541. How can CALICUT be written in that coded language?",
+  "options": [
+   "8543691",
+   "5978013",
+   "8251896",
+   "5279431"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "coding-decoding"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 61,
+  "q": "What value of t would make the expression 4t + 5 and -t + 15 equal?",
+  "options": [
+   "-2",
+   "2",
+   "1",
+   "-1"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "linear equation"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 62,
+  "q": "Choose the correct missing number from the given options in the following: Row 1: 2 cm, 7 cm, 9 cm, 18 cm, 36 cm, 72 cm; Row 2: 157, 150, 141, 123, 87, ?",
+  "options": [
+   "69",
+   "51",
+   "36",
+   "15"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "missing number table"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 63,
+  "q": "In a coded language '526' means 'Sky is blue', '24' means 'Blue colour' and '436' means 'Colour is fun'. Then which number has been used for 'Fun'?",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "6"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "coding-decoding"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 64,
+  "q": "The income and expenditure of a person are in the ratio 11:10. If he saves Rs 9,000 per year, then what is his monthly income?",
+  "options": [
+   "Rs 8,800",
+   "Rs 8,500",
+   "Rs 8,250",
+   "Rs 8,000"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "ratio income savings"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 65,
+  "q": "The decision making style that involves a lengthy analysis of options with a focus on the best possible outcome, is said to be",
+  "options": [
+   "Behavioral",
+   "Directive",
+   "Conceptual",
+   "Analytical"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "decision making styles"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 66,
+  "q": "At what time between 6 and 7, hour and minute hands of a clock will be together?",
+  "options": [
+   "32 8/11 minutes past 6",
+   "30 8/11 minutes past 6",
+   "32 5/7 minutes past 6",
+   "34 8/11 minutes past 6"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "clock hands"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 67,
+  "q": "In a business P and Q invest an amount of money in the ratio of 5 : 7 and the ratio of time invested between them is 14:15. If total profit is Rs 4,895, then what is the difference between the profit received by them?",
+  "options": [
+   "Rs 989",
+   "Rs 979",
+   "Rs 969",
+   "Rs 959"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "partnership"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 68,
+  "q": "If 1.5a = 0.04b, then (b - a)/(b + a) is equal to",
+  "options": [
+   "73/77",
+   "75/2",
+   "77/33",
+   "2/75"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "ratio algebra"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 69,
+  "q": "A tank is 3/5 full of water, to fill it up completely 50 litres more water is required, how many litres can the tank hold?",
+  "options": [
+   "175 litres",
+   "150 litres",
+   "125 litres",
+   "200 litres"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "fractions"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 70,
+  "q": "Choose that word from the options which cannot be formed from the letters of the word \"REFORMATION\".",
+  "options": [
+   "MOTION",
+   "FORMAT",
+   "REFRAIN",
+   "REFRACT"
+  ],
+  "format": "negative",
+  "topic": "APT_REASON",
+  "subtopic": "word formation"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 71,
+  "q": "Choose the odd one out.",
+  "options": [
+   "Cow - Calf",
+   "Lioness - Cub",
+   "Daughter - Sister",
+   "Bitch - Puppy"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "odd one out pairs"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 72,
+  "q": "Four inferences are given on the basis of two statements below. Choose the most suitable option. Statement: 1. India is becoming an industrialist nation. 2. Pollution is connected problem with industrialization. Inference: I. All industrialist centres are polluted. II. India is polluted. III. Polluted nation is industrialized. IV. India may be polluted.",
+  "options": [
+   "Only II",
+   "Only IV",
+   "Only I and III",
+   "None"
+  ],
+  "format": "statements",
+  "topic": "APT_REASON",
+  "subtopic": "statement and inference"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 73,
+  "q": "A shopkeeper gives a discount of 15% on an item at its marked price. To earn a profit of 19% on it, how much more will the price of cost than its marked price? (Hindi: by how much should the marked price exceed the cost price?)",
+  "options": [
+   "34%",
+   "36%",
+   "36.85%",
+   "40%"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "profit loss discount"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 74,
+  "q": "Among her children Ram and Rekha are very dear to Ganga. Rekha is mother of Sharat who is very dear to his maternal uncle Mithun. The head of the family is Ram Lal whose successors are his sons Gopal and Mohan. Gopal and Ganga are married for the last 35 years and have three children. What is the relationship of Mohan with Mithun?",
+  "options": [
+   "Uncle",
+   "Son",
+   "Brother",
+   "No relationship"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "blood relations"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 75,
+  "q": "In a line of girls, Nirmala is 9th from left and Kiran is 16th from right. If their places are exchanged, then Nirmala becomes 25th from left. How many total girls are in the line?",
+  "options": [
+   "43",
+   "41",
+   "40",
+   "38"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "ranking order"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 76,
+  "q": "\"The belief that one's own culture is superior to others\" creating communication barrier, is said to be",
+  "options": [
+   "Cultural relativism",
+   "Prejudice",
+   "Stereotyping",
+   "Ethnocentrism"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "communication barriers"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 77,
+  "q": "Some equations have been solved on the basis of a special method. On the basis of that answer the unanswered equation. If 8*6 = 28, 11*8 = 57, 12*9 = 63, then 19*12 = ?",
+  "options": [
+   "151",
+   "189",
+   "217",
+   "242"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "symbol operations"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 78,
+  "q": "Sequencing again the letters of a given unarranged word \"MUSPOPAPOTIH\" a meaningful word can be formed. Find out that word from options.",
+  "options": [
+   "PHILANTHROPIST",
+   "METAMORPHIC",
+   "HIPPOPOTAMUS",
+   "HIPPOCAMPUS"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "jumbled word"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 79,
+  "q": "Republic day was celebrated in India on Friday in the year 1996. On which day Independence day was celebrated in India in the year 2000?",
+  "options": [
+   "Saturday",
+   "Friday",
+   "Wednesday",
+   "Tuesday"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "calendar day"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 80,
+  "q": "If the total of first three natural numbers out of six consecutive natural numbers is 27, then what will be the total of other three consecutive numbers?",
+  "options": [
+   "24",
+   "25",
+   "35",
+   "36"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "consecutive numbers"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 81,
+  "q": "छन्दशास्त्र के आदि प्रणेता ऋषि का नाम क्या है ?",
+  "options": [
+   "भरतमुनि",
+   "भट्टलोलक",
+   "महर्षि पिंगल",
+   "भट्टनायक"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "छन्दशास्त्र प्रणेता"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 82,
+  "q": "इनमें से 'तत्सम' उपसर्ग कौन-सा है ?",
+  "options": [
+   "हेडमास्टर",
+   "बिलकुल",
+   "अत्युत्तम",
+   "अलमस्त"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "उपसर्ग"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 83,
+  "q": "'महोत्सव' स्वर सन्धि का भेद है",
+  "options": [
+   "दीर्घ स्वर संधि",
+   "वृद्धि स्वर संधि",
+   "अयादि स्वर संधि",
+   "गुण स्वर संधि"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "स्वर संधि"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 84,
+  "q": "जिस कथन शैली में वक्ता तटस्थ होता है वह शैली कहलाती है",
+  "options": [
+   "व्याख्यात्मक शैली",
+   "विवरणात्मक शैली",
+   "मूल्यांकन शैली",
+   "विचारात्मक शैली"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "कथन शैली"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 85,
+  "q": "'ग्रन्थि' का तद्भव रूप है",
+  "options": [
+   "गाँठ",
+   "ग्रंथ",
+   "ग्रहण",
+   "इनमें से कोई नहीं"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "तत्सम-तद्भव"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 86,
+  "q": "संक्षिप्ति की विशेषताएँ नहीं है",
+  "options": [
+   "संक्षिप्ति एक स्वतंत्र शब्द है ।",
+   "अपने आप में पूर्ण है ।",
+   "संक्षिप्ति मूल शब्द के अर्थ को वहन करता है ।",
+   "संक्षिप्ति में भाषा व्यवधान होती है ।"
+  ],
+  "format": "negative",
+  "topic": "APT_HINDI",
+  "subtopic": "संक्षिप्ति"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 87,
+  "q": "द्विकर्मक क्रिया का उदाहरण है ।",
+  "options": [
+   "नदी बहती है ।",
+   "भीम ने दुर्योधन को गदा से मारा ।",
+   "पैदल चलना स्वास्थ्य के लिए लाभदायक है।",
+   "वह डाक्टर बनेगा ।"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "क्रिया भेद"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 88,
+  "q": "'कौआ' का पर्यायवाची है -",
+  "options": [
+   "कोड़ा",
+   "पक्षी",
+   "वायस",
+   "कर्क"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "पर्यायवाची"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 89,
+  "q": "अंतःस्थ व्यंजन है ।",
+  "options": [
+   "ख्, ग्, घ्, ङ्",
+   "छ्, ज्, झ्, ञ्",
+   "य्, र्, ल्, व्",
+   "त्, थ्, द्, ध्"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "व्यंजन वर्गीकरण"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 90,
+  "q": "'सिर से तिनका उतारना' मुहावरे का अर्थ है -",
+  "options": [
+   "मुसीबत दूर होना",
+   "पराजित करना",
+   "उपकार के बदले उपकार करना",
+   "सरल कार्य"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "मुहावरे"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 91,
+  "q": "'जाँवर' का क्या अर्थ है ?",
+  "options": [
+   "सखी या साथी",
+   "समवयस्क स्त्री या पुरुष",
+   "लड़का या लड़की",
+   "उपपति या उपपत्नी"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "शब्द अर्थ"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 92,
+  "q": "इनमें से कौन-सा स्त्रीलिंग शब्द नहीं है ?",
+  "options": [
+   "बिटिया",
+   "लुटिया",
+   "गोसिया",
+   "टुरिया"
+  ],
+  "format": "negative",
+  "topic": "APT_CGL",
+  "subtopic": "लिंग"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 93,
+  "q": "इनमें से कौन-सा एक प्रकार का गंध है ?",
+  "options": [
+   "धुँगियाइन",
+   "बिसरइन",
+   "भकरइन",
+   "उपर्युक्त सभी"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "गंध सूचक शब्द"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 94,
+  "q": "दक्षिण दिशा को छत्तीसगढ़ी में क्या कहते हैं ?",
+  "options": [
+   "भंडार",
+   "रक्सहूं",
+   "उत्ती",
+   "बुड़ती"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "दिशा शब्द"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 95,
+  "q": "'हमन' का संधि विग्रह है",
+  "options": [
+   "हम + मन",
+   "ह + मन",
+   "ह + अमन",
+   "हम + अन"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "संधि विग्रह"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 96,
+  "q": "अमली, आम लीम अउ, बर पीपर के छाँव । लागत हावय छोटकुन, मोर जनम के गाँव । उक्त पंक्ति में कौन-सा छंद है ?",
+  "options": [
+   "दोहा छंद",
+   "सोरठा छंद",
+   "उल्लाला छंद",
+   "कज्जल छंद"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "छंद पहचान"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 97,
+  "q": "सुमेलित कीजिए । कवयित्री - रचना: a. शकुन्तला वर्मा, b. डॉ. शैल चंद्रा, c. वसन्ती वर्मा, d. शकुन्तला शर्मा; i. मउरे मोर आमा के डारा (काव्य संग्रह), ii. रघुवंश (महाकाव्य), iii. गुड़ी ह अब सुन्ना होगे (लघुकथा संग्रह), iv. छत्तीसगढ़ी लोक जीवन और साहित्य (शोध ग्रंथ)",
+  "options": [
+   "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+   "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+   "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+   "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)"
+  ],
+  "format": "match",
+  "topic": "APT_CGL",
+  "subtopic": "कवयित्री-रचना"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 98,
+  "q": "इनमें से मानक छत्तीसगढ़ी शब्द कौन-सा है ?",
+  "options": [
+   "परसासन",
+   "संसकिरिति",
+   "परकीरिति",
+   "झुठर्रा"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "मानक शब्द"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 99,
+  "q": "'गोंदली फटाका' में कौन-सा समास है ?",
+  "options": [
+   "अव्ययीभाव समास",
+   "तत्पुरुष समास",
+   "कर्मधारय समास",
+   "द्वंद्व समास"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "समास"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 100,
+  "q": "इनमें से कौन-सा शब्द जानवरों के समूह को प्रदर्शित करता है ?",
+  "options": [
+   "बरदी",
+   "खइरखा",
+   "गोहड़ी",
+   "उपर्युक्त सभी"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "समूहवाचक शब्द"
+ }
+]

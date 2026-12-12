@@ -1,0 +1,191 @@
+[
+  {
+    "topic": "CG_HIS", "subtopic": "Chhattisgarh Mitra 1900 Pendra", "format": "statements", "difficulty": 2,
+    "q": {"en": "Consider the following statements about the journal 'Chhattisgarh Mitra':", "hi": "'छत्तीसगढ़ मित्र' पत्रिका के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+    "statements": [
+      {"en": "It was started in 1900 as a monthly from Pendra by Madhavrao Sapre with Ramrao Chincholkar.", "hi": "इसे 1900 में माधवराव सप्रे ने रामराव चिंचोलकर के साथ पेंड्रा से मासिक पत्रिका के रूप में आरंभ किया था।"},
+      {"en": "Madhavrao Sapre's story 'Ek Tokri Bhar Mitti', often called the first Hindi short story, appeared in it.", "hi": "माधवराव सप्रे की कहानी 'एक टोकरी भर मिट्टी', जिसे प्रायः हिंदी की पहली कहानी कहा जाता है, इसी में प्रकाशित हुई थी।"},
+      {"en": "It was a weekly newspaper published from Raipur without a break for more than ten years.", "hi": "यह रायपुर से दस वर्ष से अधिक समय तक बिना रुके प्रकाशित होने वाला साप्ताहिक समाचार पत्र था।"}
+    ],
+    "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+    "options": [{"en": "Only 1", "hi": "केवल 1"}, {"en": "1 and 2", "hi": "1 और 2"}, {"en": "2 and 3", "hi": "2 और 3"}, {"en": "1, 2 and 3", "hi": "1, 2 और 3"}],
+    "answer": 1, "shuffle": false,
+    "exp": {"en": "Chhattisgarh Mitra was a monthly begun at Pendra (then Bilaspur district) in 1900 and it closed after about three years because of losses, so statement 3 is wrong. 'Ek Tokri Bhar Mitti' was published in it.", "hi": "छत्तीसगढ़ मित्र 1900 में पेंड्रा (तत्कालीन बिलासपुर जिला) से आरंभ मासिक पत्रिका थी, जो घाटे के कारण लगभग तीन वर्ष बाद बंद हो गई; अतः कथन 3 गलत है। 'एक टोकरी भर मिट्टी' इसी में प्रकाशित हुई थी।"}
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Vaman Balirao Lakhe and contemporaries: institutions", "format": "match", "difficulty": 3,
+    "q": {"en": "Match the leaders in Column – I with the institution or publication associated with them in Column – II.", "hi": "कॉलम – I के नेताओं को कॉलम – II में उनसे संबंधित संस्था या प्रकाशन से सुमेलित कीजिए।"},
+    "match": {
+      "left": [{"en": "Vaman Balirao Lakhe", "hi": "वामनराव बलिराम लाखे"}, {"en": "Thakur Pyarelal Singh", "hi": "ठाकुर प्यारेलाल सिंह"}, {"en": "Madhavrao Sapre", "hi": "माधवराव सप्रे"}],
+      "right": [{"en": "'Hindi Kesari'", "hi": "'हिंदी केसरी'"}, {"en": "Cooperative Central Bank, Raipur (1913)", "hi": "सहकारी केंद्रीय बैंक, रायपुर (1913)"}, {"en": "Saraswati Pustakalaya, Rajnandgaon (1909)", "hi": "सरस्वती पुस्तकालय, राजनांदगाँव (1909)"}]
+    },
+    "options": [
+      {"en": "1-c, 2-b, 3-a", "hi": "1-c, 2-b, 3-a"},
+      {"en": "1-a, 2-c, 3-b", "hi": "1-a, 2-c, 3-b"},
+      {"en": "1-b, 2-c, 3-a", "hi": "1-b, 2-c, 3-a"},
+      {"en": "1-b, 2-a, 3-c", "hi": "1-b, 2-a, 3-c"}
+    ],
+    "answer": 2,
+    "exp": {"en": "Lakhe founded the Cooperative Central Bank at Raipur in 1913 and is called the father of the cooperative movement in Chhattisgarh; he returned his British title in the Non-Cooperation Movement and Raipur's people hailed him as 'Lokpriya'. Pyarelal Singh opened the Saraswati Pustakalaya at Rajnandgaon in 1909, and Sapre brought out Tilak's Kesari in Hindi as 'Hindi Kesari'.", "hi": "लाखे ने 1913 में रायपुर में सहकारी केंद्रीय बैंक की स्थापना की और उन्हें छत्तीसगढ़ में सहकारिता का जनक कहा जाता है; असहयोग आंदोलन में ब्रिटिश उपाधि लौटाने पर रायपुर की जनता ने उन्हें 'लोकप्रिय' की उपाधि दी। प्यारेलाल सिंह ने 1909 में राजनांदगाँव में सरस्वती पुस्तकालय खोला और सप्रे ने तिलक के केसरी को हिंदी में 'हिंदी केसरी' नाम से निकाला।"},
+    "src": "https://www.chhattisgarhgyan.in/2019/12/wamanrao-baliram-lakhe.html"
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Mahakoshal Provincial Congress Committee", "format": "direct", "difficulty": 2,
+    "q": {"en": "When the Congress reorganised its provincial committees on a linguistic basis at the Nagpur session of 1920, the districts of Chhattisgarh were placed under which Provincial Congress Committee?", "hi": "1920 के नागपुर अधिवेशन में जब कांग्रेस ने अपनी प्रांतीय समितियों का भाषाई आधार पर पुनर्गठन किया, तब छत्तीसगढ़ के जिलों को किस प्रांतीय कांग्रेस कमेटी के अंतर्गत रखा गया?"},
+    "options": [{"en": "Vidarbha", "hi": "विदर्भ"}, {"en": "Utkal", "hi": "उत्कल"}, {"en": "Nagpur", "hi": "नागपुर"}, {"en": "Mahakoshal", "hi": "महाकोशल"}],
+    "answer": 3,
+    "exp": {"en": "The Hindi-speaking districts of the Central Provinces, including Raipur, Bilaspur and Durg, formed the Mahakoshal Provincial Congress Committee; the Marathi-speaking areas got separate committees. Pt. Ravishankar Shukla later rose to lead Mahakoshal Congress.", "hi": "मध्य प्रांत के हिंदी भाषी जिलों, जिनमें रायपुर, बिलासपुर और दुर्ग शामिल थे, को मिलाकर महाकोशल प्रांतीय कांग्रेस कमेटी बनी; मराठी भाषी क्षेत्रों की अलग समितियाँ बनीं। आगे चलकर पं. रविशंकर शुक्ल महाकोशल कांग्रेस के प्रमुख नेता बने।"}
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Kandel canal satyagraha 1920", "format": "direct", "difficulty": 1,
+    "q": {"en": "Along with Pt. Sundarlal Sharma, which two leaders guided the Kandel canal (water-tax) satyagraha of 1920?", "hi": "पं. सुंदरलाल शर्मा के साथ किन दो नेताओं ने 1920 के कंडेल नहर (जल-कर) सत्याग्रह का नेतृत्व किया?"},
+    "options": [
+      {"en": "Narayan Rao Meghawale and Chhotelal Shrivastava", "hi": "नारायण राव मेघावाले और छोटेलाल श्रीवास्तव"},
+      {"en": "Shyamlal Som and Yatiyatan Lal", "hi": "श्यामलाल सोम और यतियतन लाल"},
+      {"en": "Thakur Pyarelal Singh and Vaman Rao Lakhe", "hi": "ठाकुर प्यारेलाल सिंह और वामनराव लाखे"},
+      {"en": "Pt. Ravishankar Shukla and Dr. Khubchand Baghel", "hi": "पं. रविशंकर शुक्ल और डॉ. खूबचंद बघेल"}
+    ],
+    "answer": 0,
+    "exp": {"en": "Kandel village in present Dhamtari district, birthplace of Chhotelal Shrivastava, protested against a water tax imposed by the irrigation department. The agitation brought Gandhiji to Chhattisgarh for the first time in December 1920.", "hi": "वर्तमान धमतरी जिले का कंडेल गाँव, जो छोटेलाल श्रीवास्तव का जन्मस्थान है, सिंचाई विभाग द्वारा लगाए गए जल-कर के विरोध में खड़ा हुआ। इसी आंदोलन के कारण दिसंबर 1920 में गांधीजी पहली बार छत्तीसगढ़ आए।"}
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Pt. Sundarlal Sharma", "format": "negative", "difficulty": 1,
+    "q": {"en": "Which of the following is NOT correctly associated with Pt. Sundarlal Sharma?", "hi": "निम्नलिखित में से कौन सा पं. सुंदरलाल शर्मा से सही रूप में संबद्ध नहीं है?"},
+    "options": [
+      {"en": "Leadership of the Kandel canal satyagraha", "hi": "कंडेल नहर सत्याग्रह का नेतृत्व"},
+      {"en": "Entry of Dalits into the Rajiv Lochan temple, Rajim, in 1925", "hi": "1925 में राजिम के राजीव लोचन मंदिर में दलितों का प्रवेश"},
+      {"en": "Starting 'Chhattisgarh Mitra' from Pendra in 1900", "hi": "1900 में पेंड्रा से 'छत्तीसगढ़ मित्र' का प्रारंभ"},
+      {"en": "Popular title 'Chhattisgarh ka Gandhi'", "hi": "लोकप्रिय उपाधि 'छत्तीसगढ़ का गांधी'"}
+    ],
+    "answer": 2,
+    "exp": {"en": "Chhattisgarh Mitra was started by Madhavrao Sapre. Sundarlal Sharma led the Kandel satyagraha and, in 1925, led Dalits into the Rajiv Lochan temple at Rajim; for this anti-untouchability work he is remembered as 'Chhattisgarh ka Gandhi'.", "hi": "छत्तीसगढ़ मित्र माधवराव सप्रे ने आरंभ किया था। सुंदरलाल शर्मा ने कंडेल सत्याग्रह का नेतृत्व किया और 1925 में दलितों को राजिम के राजीव लोचन मंदिर में प्रवेश कराया; अछूतोद्धार के इसी कार्य के कारण उन्हें 'छत्तीसगढ़ का गांधी' कहा जाता है।"}
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Thakur Pyarelal Singh", "format": "direct", "difficulty": 2,
+    "q": {"en": "Thakur Pyarelal Singh, who led the mill workers' movements of Rajnandgaon, was elected president of which municipality in 1937, 1940 and 1944?", "hi": "राजनांदगाँव के मिल मजदूर आंदोलनों का नेतृत्व करने वाले ठाकुर प्यारेलाल सिंह 1937, 1940 और 1944 में किस नगरपालिका के अध्यक्ष चुने गए?"},
+    "options": [{"en": "Rajnandgaon", "hi": "राजनांदगाँव"}, {"en": "Raipur", "hi": "रायपुर"}, {"en": "Durg", "hi": "दुर्ग"}, {"en": "Bilaspur", "hi": "बिलासपुर"}],
+    "answer": 1,
+    "exp": {"en": "After being expelled from Rajnandgaon State he made Raipur his base and headed the Raipur municipality three times. Earlier, in 1909, he had opened the Saraswati Pustakalaya at Rajnandgaon.", "hi": "राजनांदगाँव रियासत से निष्कासित होने के बाद उन्होंने रायपुर को कार्यक्षेत्र बनाया और तीन बार रायपुर नगरपालिका के अध्यक्ष रहे। इससे पहले 1909 में उन्होंने राजनांदगाँव में सरस्वती पुस्तकालय खोला था।"},
+    "src": "https://en.wikipedia.org/wiki/Thakur_Pyarelal_Singh"
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Sihawa-Nagri jungle satyagraha 1922", "format": "direct", "difficulty": 2,
+    "q": {"en": "Who organised the tribal jungle satyagraha at Sihawa-Nagri in January 1922, during the Non-Cooperation Movement?", "hi": "असहयोग आंदोलन के दौरान जनवरी 1922 में सिहावा-नगरी में आदिवासियों के जंगल सत्याग्रह का आयोजन किसने किया?"},
+    "options": [{"en": "Baliram Dubey Azad", "hi": "बलीराम दुबे आज़ाद"}, {"en": "Shankarrao Ganodwale", "hi": "शंकरराव गनोदवाले"}, {"en": "Parasram Soni", "hi": "परसराम सोनी"}, {"en": "Shyamlal Som", "hi": "श्यामलाल सोम"}],
+    "answer": 3,
+    "exp": {"en": "Shyamlal Som led tribals of Sihawa-Nagri (present Dhamtari district) to cut wood in defiance of forest laws; 33 satyagrahis were arrested. Pt. Sundarlal Sharma and Narayan Rao Meghawale later reached Nagri in support.", "hi": "श्यामलाल सोम के नेतृत्व में सिहावा-नगरी (वर्तमान धमतरी जिला) के आदिवासियों ने वन कानून तोड़कर लकड़ी काटी; 33 सत्याग्रही गिरफ्तार हुए। बाद में पं. सुंदरलाल शर्मा और नारायण राव मेघावाले समर्थन में नगरी पहुँचे।"}
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Tamora jungle satyagraha 1930", "format": "statements", "difficulty": 3,
+    "q": {"en": "Consider the following statements about the Tamora jungle satyagraha:", "hi": "तमोरा जंगल सत्याग्रह के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+    "statements": [
+      {"en": "Tamora village lay in the Mahasamund tehsil of the then Raipur district.", "hi": "तमोरा गाँव तत्कालीन रायपुर जिले की महासमुंद तहसील में स्थित था।"},
+      {"en": "Dayawati led a group (jatha) of satyagrahis in this agitation.", "hi": "इस आंदोलन में दयावती ने सत्याग्रहियों के एक जत्थे का नेतृत्व किया।"},
+      {"en": "It was launched in 1922 as part of the Non-Cooperation Movement.", "hi": "इसे 1922 में असहयोग आंदोलन के अंतर्गत आरंभ किया गया था।"}
+    ],
+    "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+    "options": [{"en": "Only 1", "hi": "केवल 1"}, {"en": "1 and 2", "hi": "1 और 2"}, {"en": "2 and 3", "hi": "2 और 3"}, {"en": "1, 2 and 3", "hi": "1, 2 और 3"}],
+    "answer": 1, "shuffle": false,
+    "exp": {"en": "The Tamora satyagraha began on 1 September 1930 during the Civil Disobedience Movement, so statement 3 is wrong. Raipur District Congress sent Shankarrao Ganodwale and Yatiyatan Lal to lead it, and Dayawati led a jatha on 13 September 1930.", "hi": "तमोरा सत्याग्रह सविनय अवज्ञा आंदोलन के दौरान 1 सितंबर 1930 को आरंभ हुआ, अतः कथन 3 गलत है। रायपुर जिला कांग्रेस ने इसके संचालन के लिए शंकरराव गनोदवाले और यतियतन लाल को भेजा तथा 13 सितंबर 1930 को दयावती ने एक जत्थे का नेतृत्व किया।"},
+    "src": "https://www.sahapedia.org/छत्तीसगढ़-में-जंगल-सत्याग्रह"
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Raipur Vanar Sena", "format": "pair", "difficulty": 2,
+    "q": {"en": "Which of the following pairs (movement/organisation – leader) is correctly matched?", "hi": "निम्नलिखित में से कौन सा युग्म (आंदोलन/संगठन – नेता) सही सुमेलित है?"},
+    "options": [
+      {"en": "Vanar Sena of Raipur – Baliram Dubey Azad", "hi": "रायपुर की वानर सेना – बलीराम दुबे आज़ाद"},
+      {"en": "Tamora jungle satyagraha – Shyamlal Som", "hi": "तमोरा जंगल सत्याग्रह – श्यामलाल सोम"},
+      {"en": "Sihawa-Nagri jungle satyagraha – Yatiyatan Lal", "hi": "सिहावा-नगरी जंगल सत्याग्रह – यतियतन लाल"},
+      {"en": "Chhattisgarh Mitra – Thakur Pyarelal Singh", "hi": "छत्तीसगढ़ मित्र – ठाकुर प्यारेलाल सिंह"}
+    ],
+    "answer": 0,
+    "exp": {"en": "The Vanar Sena was a brigade of boys in Raipur during the Civil Disobedience Movement, headed by the teenage Baliram Dubey 'Azad'; it pasted posters, carried messages and raised slogans. Shyamlal Som led Sihawa-Nagri, Yatiyatan Lal was linked with Tamora and Chhattisgarh Mitra was Madhavrao Sapre's journal.", "hi": "वानर सेना सविनय अवज्ञा आंदोलन के दौरान रायपुर के बालकों का दल था, जिसका नेतृत्व किशोर बलीराम दुबे 'आज़ाद' ने किया; यह पोस्टर चिपकाने, संदेश पहुँचाने और नारे लगाने का काम करता था। सिहावा-नगरी का नेतृत्व श्यामलाल सोम ने किया, यतियतन लाल तमोरा से जुड़े थे और छत्तीसगढ़ मित्र माधवराव सप्रे की पत्रिका थी।"},
+    "src": "https://etvbharat.com/english/bharat/baliram-dubey-azad-chief-of-raipur-child-warriors-gave-sleepless-nights-to-britishers/na20220812092413973973539"
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Rohini Bai Parganiha", "format": "direct", "difficulty": 2,
+    "q": {"en": "During the Civil Disobedience Movement of 1932 in Raipur, Rohini Bai Parganiha worked in the women satyagrahis' group led by:", "hi": "1932 के सविनय अवज्ञा आंदोलन के दौरान रायपुर में रोहिणी बाई परगनिहा ने किसके नेतृत्व वाले महिला सत्याग्रही दल में कार्य किया?"},
+    "options": [{"en": "Mini Mata", "hi": "मिनी माता"}, {"en": "Dayawati", "hi": "दयावती"}, {"en": "Dr. Radhabai", "hi": "डॉ. राधाबाई"}, {"en": "Kasturba Gandhi", "hi": "कस्तूरबा गांधी"}],
+    "answer": 2,
+    "exp": {"en": "Rohini Bai Parganiha was part of Dr. Radhabai's group and ran the picketing centre at Radhabai's house in Tatyapara, Raipur. Dr. Radhabai is described as the first woman freedom fighter of Raipur city.", "hi": "रोहिणी बाई परगनिहा डॉ. राधाबाई के दल में थीं और रायपुर के तात्यापारा में राधाबाई के घर पर बने पिकेटिंग केंद्र का संचालन करती थीं। डॉ. राधाबाई को रायपुर नगर की प्रथम महिला स्वतंत्रता सेनानी कहा जाता है।"},
+    "src": "https://www.sahapedia.org/छत्तीसगढ़-में-गांधीवादी-आन्दोलन-और-महिलाएँ-gandhism-and-women-chhattisgarh"
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Barrister Thakur Chhedilal", "format": "direct", "difficulty": 1,
+    "q": {"en": "Barrister Thakur Chhedilal, educated at Oxford and later a member of the Constituent Assembly, belonged to which place in Chhattisgarh?", "hi": "ऑक्सफोर्ड में शिक्षित और बाद में संविधान सभा के सदस्य रहे बैरिस्टर ठाकुर छेदीलाल छत्तीसगढ़ के किस स्थान से संबंधित थे?"},
+    "options": [{"en": "Mungeli", "hi": "मुंगेली"}, {"en": "Pendra", "hi": "पेंड्रा"}, {"en": "Kharod", "hi": "खरौद"}, {"en": "Akaltara", "hi": "अकलतरा"}],
+    "answer": 3,
+    "exp": {"en": "Chhedilal was born at Akaltara (now Janjgir-Champa district) and is called the first barrister of Chhattisgarh. A Congress leader of the Bilaspur region, he was elected to the legislature in 1937 and sat in the Constituent Assembly from 1946.", "hi": "छेदीलाल का जन्म अकलतरा (अब जांजगीर-चांपा जिला) में हुआ था और उन्हें छत्तीसगढ़ का प्रथम बैरिस्टर कहा जाता है। बिलासपुर अंचल के इस कांग्रेसी नेता को 1937 में विधायक चुना गया और 1946 से वे संविधान सभा के सदस्य रहे।"},
+    "src": "https://www.chhattisgarhgyan.in/2016/05/barrister-thakur-chhedilal.html"
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Individual Satyagraha 1940", "format": "direct", "difficulty": 1,
+    "q": {"en": "Who was the first individual satyagrahi from Chhattisgarh in the Individual Satyagraha of 1940?", "hi": "1940 के व्यक्तिगत सत्याग्रह में छत्तीसगढ़ से प्रथम व्यक्तिगत सत्याग्रही कौन थे?"},
+    "options": [{"en": "Pt. Ravishankar Shukla", "hi": "पं. रविशंकर शुक्ल"}, {"en": "Thakur Pyarelal Singh", "hi": "ठाकुर प्यारेलाल सिंह"}, {"en": "Dr. Khubchand Baghel", "hi": "डॉ. खूबचंद बघेल"}, {"en": "Vaman Rao Lakhe", "hi": "वामनराव लाखे"}],
+    "answer": 0,
+    "exp": {"en": "Gandhiji chose Vinoba Bhave as the first individual satyagrahi of the country (October 1940); from Chhattisgarh the first to offer satyagraha was Pt. Ravishankar Shukla of Raipur.", "hi": "गांधीजी ने विनोबा भावे को देश का प्रथम व्यक्तिगत सत्याग्रही चुना (अक्टूबर 1940); छत्तीसगढ़ से सबसे पहले सत्याग्रह करने वाले रायपुर के पं. रविशंकर शुक्ल थे।"}
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Raipur Conspiracy Case 1942", "format": "statements", "difficulty": 3,
+    "q": {"en": "Consider the following statements about the Raipur Conspiracy Case of 1942:", "hi": "1942 के रायपुर षड्यंत्र केस के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+    "statements": [
+      {"en": "Parasram Soni was a principal accused of the group that tried to make bombs and arms in Raipur.", "hi": "परसराम सोनी रायपुर में बम और हथियार बनाने का प्रयास करने वाले दल के प्रमुख अभियुक्त थे।"},
+      {"en": "The group was arrested after an informer named Shivnandan passed information to the police.", "hi": "शिवनंदन नामक मुखबिर द्वारा पुलिस को सूचना देने के बाद दल को गिरफ्तार किया गया।"},
+      {"en": "The arrests were made only after the Quit India resolution of 8 August 1942.", "hi": "गिरफ्तारियाँ 8 अगस्त 1942 के भारत छोड़ो प्रस्ताव के बाद ही की गईं।"}
+    ],
+    "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+    "options": [{"en": "Only 1", "hi": "केवल 1"}, {"en": "2 and 3", "hi": "2 और 3"}, {"en": "1 and 2", "hi": "1 और 2"}, {"en": "1, 2 and 3", "hi": "1, 2 और 3"}],
+    "answer": 2, "shuffle": false,
+    "exp": {"en": "Parasram Soni and companions such as Sudhir Mukherjee and Ranvir Singh Shastri were arrested on 15 July 1942, before the Quit India resolution, after the informer Shivnandan tipped off the police. Soni later recorded the story in a booklet titled 'Raipur Shadyantra Case' (1967).", "hi": "परसराम सोनी और सुधीर मुखर्जी, रणवीर सिंह शास्त्री जैसे साथी मुखबिर शिवनंदन की सूचना पर 15 जुलाई 1942 को, यानी भारत छोड़ो प्रस्ताव से पहले ही, गिरफ्तार हुए। सोनी ने बाद में यह गाथा 'रायपुर षड्यंत्र केस' (1967) नामक पुस्तिका में लिखी।"},
+    "src": "https://thewirehindi.com/290938/when-raipur-manufactured-guns-and-bombs/"
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Pt. Ravishankar Shukla career", "format": "chronology", "difficulty": 2,
+    "q": {"en": "Arrange the following events in the career of Pt. Ravishankar Shukla in chronological order:", "hi": "पं. रविशंकर शुक्ल के जीवन की निम्नलिखित घटनाओं को कालक्रमानुसार व्यवस्थित कीजिए:"},
+    "statements": [
+      {"en": "Became Premier (Prime Minister) of the Central Provinces and Berar", "hi": "मध्य प्रांत एवं बरार के प्रधानमंत्री (प्रीमियर) बने"},
+      {"en": "Became the first Chief Minister of the reorganised Madhya Pradesh", "hi": "पुनर्गठित मध्य प्रदेश के प्रथम मुख्यमंत्री बने"},
+      {"en": "Became Education Minister in the first Congress ministry of the Central Provinces and Berar", "hi": "मध्य प्रांत एवं बरार के प्रथम कांग्रेस मंत्रिमंडल में शिक्षा मंत्री बने"},
+      {"en": "Offered Individual Satyagraha as the first satyagrahi from Chhattisgarh", "hi": "छत्तीसगढ़ के प्रथम सत्याग्रही के रूप में व्यक्तिगत सत्याग्रह किया"}
+    ],
+    "options": [{"en": "3, 1, 4, 2", "hi": "3, 1, 4, 2"}, {"en": "4, 3, 1, 2", "hi": "4, 3, 1, 2"}, {"en": "3, 4, 2, 1", "hi": "3, 4, 2, 1"}, {"en": "3, 4, 1, 2", "hi": "3, 4, 1, 2"}],
+    "answer": 3, "shuffle": false,
+    "exp": {"en": "Education Minister in 1937, individual satyagraha in 1940, Premier of CP & Berar in 1946, and first Chief Minister of new Madhya Pradesh on 1 November 1956; he died in office on 31 December 1956.", "hi": "1937 में शिक्षा मंत्री, 1940 में व्यक्तिगत सत्याग्रह, 1946 में मध्य प्रांत एवं बरार के प्रधानमंत्री और 1 नवंबर 1956 को नए मध्य प्रदेश के प्रथम मुख्यमंत्री; 31 दिसंबर 1956 को पद पर रहते हुए उनका निधन हुआ।"}
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Dr. Khubchand Baghel Pankti Todo", "format": "assertion_reason", "difficulty": 2,
+    "q": {"en": "Read the following statements about Dr. Khubchand Baghel and choose the correct answer:", "hi": "डॉ. खूबचंद बघेल के संबंध में निम्नलिखित कथनों को पढ़िए और सही उत्तर चुनिए:"},
+    "statements": [
+      {"en": "Assertion (A): Dr. Khubchand Baghel's 'Pankti Todo' movement was a campaign against untouchability.", "hi": "अभिकथन (A): डॉ. खूबचंद बघेल का 'पंक्ति तोड़ो' आंदोलन छुआछूत के विरुद्ध अभियान था।"},
+      {"en": "Reason (R): In this movement people of different castes broke the separate caste-wise rows at community feasts and ate together.", "hi": "कारण (R): इस आंदोलन में विभिन्न जातियों के लोग सामूहिक भोज में जातिवार अलग पंक्तियाँ तोड़कर एक साथ भोजन करते थे।"}
+    ],
+    "options": [
+      {"en": "Both (A) and (R) are true and (R) is the correct explanation of (A).", "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।"},
+      {"en": "Both (A) and (R) are true but (R) is not the correct explanation of (A).", "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है।"},
+      {"en": "(A) is true but (R) is false.", "hi": "(A) सही है, परंतु (R) गलत है।"},
+      {"en": "(A) is false but (R) is true.", "hi": "(A) गलत है, परंतु (R) सही है।"}
+    ],
+    "answer": 0, "shuffle": false,
+    "exp": {"en": "'Pankti' means the row of diners; breaking caste-wise rows at feasts was Baghel's way of attacking untouchability. He later founded the Chhattisgarh Mahasabha (1956) and the Chhattisgarh Bhratri Sangh (1967) to press for a separate state.", "hi": "'पंक्ति' का अर्थ भोजन करने वालों की कतार है; भोज में जातिवार पंक्तियाँ तोड़ना छुआछूत पर बघेल का प्रहार था। उन्होंने आगे पृथक राज्य की माँग के लिए छत्तीसगढ़ महासभा (1956) और छत्तीसगढ़ भ्रातृ संघ (1967) की स्थापना की।"}
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Merger of princely states 1948", "format": "direct", "difficulty": 1,
+    "q": {"en": "On which date were the princely states of the Chhattisgarh region, brought into the Indian Union under Sardar Vallabhbhai Patel's States Ministry, merged with the Central Provinces and Berar?", "hi": "सरदार वल्लभभाई पटेल के रियासती मंत्रालय के प्रयासों से भारतीय संघ में शामिल छत्तीसगढ़ अंचल की रियासतों का मध्य प्रांत एवं बरार में विलय किस तिथि को हुआ?"},
+    "options": [{"en": "15 August 1947", "hi": "15 अगस्त 1947"}, {"en": "1 January 1948", "hi": "1 जनवरी 1948"}, {"en": "26 January 1950", "hi": "26 जनवरी 1950"}, {"en": "1 November 1956", "hi": "1 नवंबर 1956"}],
+    "answer": 1,
+    "exp": {"en": "The 14 princely states of the region (including Bastar, Kanker, Surguja, Raigarh, Rajnandgaon and Khairagarh) merged on 1 January 1948. 1 November 1956 is when the new Madhya Pradesh was formed.", "hi": "अंचल की 14 रियासतों (बस्तर, कांकेर, सरगुजा, रायगढ़, राजनांदगाँव, खैरागढ़ आदि) का विलय 1 जनवरी 1948 को हुआ। 1 नवंबर 1956 को नए मध्य प्रदेश का गठन हुआ था।"}
+  },
+  {
+    "topic": "CG_HIS", "subtopic": "Separate Chhattisgarh state demand milestones", "format": "chronology", "difficulty": 2,
+    "q": {"en": "Arrange the following milestones of the demand for a separate Chhattisgarh state in chronological order:", "hi": "पृथक छत्तीसगढ़ राज्य की माँग से जुड़ी निम्नलिखित घटनाओं को कालक्रमानुसार व्यवस्थित कीजिए:"},
+    "statements": [
+      {"en": "Resolution for a separate Chhattisgarh passed in the Madhya Pradesh Legislative Assembly", "hi": "मध्य प्रदेश विधानसभा में पृथक छत्तीसगढ़ का संकल्प पारित"},
+      {"en": "Formation of the Chhattisgarh Mahasabha", "hi": "छत्तीसगढ़ महासभा का गठन"},
+      {"en": "Presidential assent to the Madhya Pradesh Reorganisation Act", "hi": "मध्य प्रदेश पुनर्गठन अधिनियम को राष्ट्रपति की स्वीकृति"},
+      {"en": "Formation of the Chhattisgarh Bhratri Sangh", "hi": "छत्तीसगढ़ भ्रातृ संघ का गठन"}
+    ],
+    "options": [{"en": "2, 1, 4, 3", "hi": "2, 1, 4, 3"}, {"en": "4, 2, 1, 3", "hi": "4, 2, 1, 3"}, {"en": "2, 4, 1, 3", "hi": "2, 4, 1, 3"}, {"en": "2, 4, 3, 1", "hi": "2, 4, 3, 1"}],
+    "answer": 2, "shuffle": false,
+    "exp": {"en": "Chhattisgarh Mahasabha 1956 and Chhattisgarh Bhratri Sangh 1967 (both founded by Dr. Khubchand Baghel), the MP Assembly resolution in 1994 and the President's assent to the MP Reorganisation Act on 25 August 2000; the state came into being on 1 November 2000.", "hi": "छत्तीसगढ़ महासभा 1956 और छत्तीसगढ़ भ्रातृ संघ 1967 (दोनों डॉ. खूबचंद बघेल द्वारा), मध्य प्रदेश विधानसभा का संकल्प 1994 और मध्य प्रदेश पुनर्गठन अधिनियम को राष्ट्रपति की स्वीकृति 25 अगस्त 2000; राज्य 1 नवंबर 2000 को अस्तित्व में आया।"}
+  }
+]

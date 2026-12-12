@@ -1,0 +1,205 @@
+[
+{
+  "topic": "POL", "subtopic": "Seventh Schedule lists", "format": "match", "difficulty": 2,
+  "q": {"en": "Match the subjects in Column – I with the list of the Seventh Schedule in which they are now placed in Column – II.", "hi": "कॉलम – I के विषयों को कॉलम – II में सातवीं अनुसूची की उस सूची से सुमेलित कीजिए जिसमें वे वर्तमान में शामिल हैं।"},
+  "match": {
+    "left": [{"en": "Police", "hi": "पुलिस"}, {"en": "Banking", "hi": "बैंककारी"}, {"en": "Education", "hi": "शिक्षा"}],
+    "right": [{"en": "Union List", "hi": "संघ सूची"}, {"en": "State List", "hi": "राज्य सूची"}, {"en": "Concurrent List", "hi": "समवर्ती सूची"}]
+  },
+  "options": [
+    {"en": "1-a, 2-b, 3-c", "hi": "1-a, 2-b, 3-c"},
+    {"en": "1-b, 2-a, 3-c", "hi": "1-b, 2-a, 3-c"},
+    {"en": "1-c, 2-a, 3-b", "hi": "1-c, 2-a, 3-b"},
+    {"en": "1-b, 2-c, 3-a", "hi": "1-b, 2-c, 3-a"}
+  ],
+  "answer": 1,
+  "exp": {"en": "Police is in the State List, banking in the Union List, and education is in the Concurrent List. Education was moved there from the State List by the 42nd Amendment (1976), together with forests and the protection of wild animals and birds.", "hi": "पुलिस राज्य सूची में, बैंककारी संघ सूची में और शिक्षा समवर्ती सूची में है। 42वें संशोधन (1976) ने शिक्षा को वन तथा वन्य जीवों व पक्षियों के संरक्षण के साथ राज्य सूची से समवर्ती सूची में स्थानांतरित किया।"}
+},
+{
+  "topic": "POL", "subtopic": "Inter-State water disputes Art 262", "format": "direct", "difficulty": 1,
+  "q": {"en": "Under Article 262 of the Constitution, what may Parliament provide by law regarding inter-State river water disputes?", "hi": "संविधान के अनुच्छेद 262 के अंतर्गत संसद अंतर्राज्यीय नदी जल विवादों के संबंध में विधि द्वारा क्या उपबंध कर सकती है?"},
+  "options": [
+    {"en": "That such disputes shall be decided only by the Inter-State Council", "hi": "कि ऐसे विवादों का निर्णय केवल अंतर्राज्यीय परिषद करेगी"},
+    {"en": "That the Governors of the States concerned shall settle such disputes jointly", "hi": "कि संबंधित राज्यों के राज्यपाल ऐसे विवादों का संयुक्त रूप से निपटारा करेंगे"},
+    {"en": "That neither the Supreme Court nor any other court shall exercise jurisdiction over such disputes", "hi": "कि न तो उच्चतम न्यायालय और न ही कोई अन्य न्यायालय ऐसे विवादों पर अधिकारिता का प्रयोग करेगा"},
+    {"en": "That the President must obtain the advisory opinion of the Supreme Court on every such dispute", "hi": "कि राष्ट्रपति प्रत्येक ऐसे विवाद पर उच्चतम न्यायालय की सलाहकारी राय अनिवार्य रूप से लेगा"}
+  ],
+  "answer": 2,
+  "exp": {"en": "Article 262(2) lets Parliament bar the jurisdiction of the Supreme Court and other courts over water disputes. Using Article 262, Parliament passed the Inter-State River Water Disputes Act, 1956, under which tribunals decide such disputes.", "hi": "अनुच्छेद 262(2) संसद को जल विवादों पर उच्चतम न्यायालय व अन्य न्यायालयों की अधिकारिता वर्जित करने की शक्ति देता है। इसी के तहत संसद ने अंतर्राज्यीय नदी जल विवाद अधिनियम, 1956 बनाया, जिसके अंतर्गत न्यायाधिकरण ऐसे विवादों का निर्णय करते हैं।"}
+},
+{
+  "topic": "POL", "subtopic": "Finance Commission Art 280", "format": "statements", "difficulty": 3,
+  "q": {"en": "Consider the following statements about the Finance Commission:", "hi": "वित्त आयोग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+  "statements": [
+    {"en": "It is constituted by the President at the expiration of every fifth year or earlier, as the President considers necessary.", "hi": "इसका गठन राष्ट्रपति द्वारा प्रत्येक पाँचवें वर्ष की समाप्ति पर या आवश्यक समझे जाने पर उससे पहले किया जाता है।"},
+    {"en": "Parliament may by law determine the qualifications of its members.", "hi": "संसद विधि द्वारा इसके सदस्यों की अर्हताएँ निर्धारित कर सकती है।"},
+    {"en": "The Sixteenth Finance Commission, chaired by Arvind Panagariya, submitted its report for 2026-27 to 2030-31 to the President in November 2025.", "hi": "अरविंद पनगढ़िया की अध्यक्षता वाले सोलहवें वित्त आयोग ने 2026-27 से 2030-31 की अवधि के लिए अपनी रिपोर्ट नवंबर 2025 में राष्ट्रपति को सौंपी।"},
+    {"en": "It consists of a Chairman and two other members.", "hi": "इसमें एक अध्यक्ष और दो अन्य सदस्य होते हैं।"}
+  ],
+  "tail": {"en": "Which of the statements given above are correct?", "hi": "उपर्युक्त कथनों में से कौन से सही हैं?"},
+  "options": [
+    {"en": "Only 1 and 2", "hi": "केवल 1 और 2"},
+    {"en": "Only 2 and 3", "hi": "केवल 2 और 3"},
+    {"en": "Only 1, 3 and 4", "hi": "केवल 1, 3 और 4"},
+    {"en": "Only 1, 2 and 3", "hi": "केवल 1, 2 और 3"}
+  ],
+  "answer": 3, "shuffle": false,
+  "exp": {"en": "Article 280 provides for a Chairman and four other members; their qualifications are laid down by the Finance Commission (Miscellaneous Provisions) Act, 1951. The 16th Finance Commission (constituted 31 December 2023) handed its report to the President on 17 November 2025.", "hi": "अनुच्छेद 280 के अनुसार आयोग में एक अध्यक्ष और चार अन्य सदस्य होते हैं; उनकी अर्हताएँ वित्त आयोग (प्रकीर्ण उपबंध) अधिनियम, 1951 में निर्धारित हैं। 16वें वित्त आयोग (गठन 31 दिसंबर 2023) ने 17 नवंबर 2025 को अपनी रिपोर्ट राष्ट्रपति को सौंपी।"},
+  "asOf": "November 2025", "src": "https://www.newsonair.gov.in/16th-finance-commission-submits-2026-31-report-to-president-murmu"
+},
+{
+  "topic": "POL", "subtopic": "National Emergency Art 352 and 44th Amendment", "format": "statements", "difficulty": 2,
+  "q": {"en": "With reference to the changes made in Article 352 by the 44th Constitutional Amendment Act, 1978, consider the following statements:", "hi": "44वें संविधान संशोधन अधिनियम, 1978 द्वारा अनुच्छेद 352 में किए गए परिवर्तनों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:"},
+  "statements": [
+    {"en": "The words 'internal disturbance' were replaced by 'armed rebellion'.", "hi": "'आंतरिक अशांति' शब्दों के स्थान पर 'सशस्त्र विद्रोह' शब्द रखे गए।"},
+    {"en": "The President can proclaim an emergency only when the decision of the Union Cabinet is communicated to him in writing.", "hi": "राष्ट्रपति आपातकाल की उद्घोषणा केवल तभी कर सकता है जब संघ मंत्रिमंडल का निर्णय उसे लिखित रूप में संसूचित किया जाए।"},
+    {"en": "Once approved by both Houses, the proclamation remains in force for one year unless revoked earlier.", "hi": "दोनों सदनों द्वारा अनुमोदित होने के बाद उद्घोषणा, पहले वापस न ली जाए तो, एक वर्ष तक प्रवृत्त रहती है।"}
+  ],
+  "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+  "options": [
+    {"en": "Only 1 and 2", "hi": "केवल 1 और 2"},
+    {"en": "Only 2 and 3", "hi": "केवल 2 और 3"},
+    {"en": "Only 1 and 3", "hi": "केवल 1 और 3"},
+    {"en": "1, 2 and 3", "hi": "1, 2 और 3"}
+  ],
+  "answer": 0, "shuffle": false,
+  "exp": {"en": "After the 44th Amendment, an approved proclamation lasts six months at a time and needs fresh approval to continue. The amendment also cut the time for approval by both Houses from two months to one month and required a special majority.", "hi": "44वें संशोधन के बाद अनुमोदित उद्घोषणा एक बार में छह माह तक प्रवृत्त रहती है और आगे जारी रखने हेतु पुनः अनुमोदन आवश्यक है। इसी संशोधन ने दोनों सदनों के अनुमोदन की अवधि दो माह से घटाकर एक माह की और विशेष बहुमत अनिवार्य किया।"}
+},
+{
+  "topic": "POL", "subtopic": "President's Rule Art 356 and Bommai case", "format": "direct", "difficulty": 2,
+  "q": {"en": "In S.R. Bommai v. Union of India (1994), what did the Supreme Court hold regarding the use of Article 356?", "hi": "एस.आर. बोम्मई बनाम भारत संघ (1994) मामले में उच्चतम न्यायालय ने अनुच्छेद 356 के प्रयोग के संबंध में क्या निर्णय दिया?"},
+  "options": [
+    {"en": "A proclamation under Article 356 is wholly immune from judicial review.", "hi": "अनुच्छेद 356 के अंतर्गत की गई उद्घोषणा न्यायिक पुनर्विलोकन से पूर्णतः मुक्त है।"},
+    {"en": "Whether a ministry has lost its majority should be tested on the floor of the House.", "hi": "किसी मंत्रिपरिषद ने बहुमत खो दिया है या नहीं, इसका परीक्षण सदन के पटल पर होना चाहिए।"},
+    {"en": "President's Rule may continue indefinitely if Parliament keeps approving it.", "hi": "संसद अनुमोदन देती रहे तो राष्ट्रपति शासन अनिश्चित काल तक जारी रह सकता है।"},
+    {"en": "The State Legislative Assembly must be dissolved the moment the proclamation is issued.", "hi": "उद्घोषणा जारी होते ही राज्य विधानसभा को अनिवार्यतः भंग किया जाना चाहिए।"}
+  ],
+  "answer": 1,
+  "exp": {"en": "Bommai made Article 356 proclamations open to judicial review, required a floor test, and held that the Assembly should only be kept in suspended animation until Parliament approves. With approval every six months, President's Rule can ordinarily run for at most three years.", "hi": "बोम्मई निर्णय ने अनुच्छेद 356 की उद्घोषणा को न्यायिक पुनर्विलोकन के अधीन माना, शक्ति परीक्षण सदन में अनिवार्य किया और कहा कि संसद के अनुमोदन तक विधानसभा को केवल निलंबित रखा जाए। प्रत्येक छह माह के अनुमोदन से राष्ट्रपति शासन सामान्यतः अधिकतम तीन वर्ष चल सकता है।"}
+},
+{
+  "topic": "POL", "subtopic": "Financial Emergency Art 360", "format": "negative", "difficulty": 2,
+  "q": {"en": "Which of the following statements about Financial Emergency under Article 360 is NOT correct?", "hi": "अनुच्छेद 360 के अंतर्गत वित्तीय आपातकाल के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"},
+  "options": [
+    {"en": "The proclamation must be approved by both Houses of Parliament within two months.", "hi": "उद्घोषणा का संसद के दोनों सदनों द्वारा दो माह के भीतर अनुमोदन आवश्यक है।"},
+    {"en": "Once approved, it continues until revoked, with no maximum period fixed.", "hi": "अनुमोदन के बाद यह वापस लिए जाने तक जारी रहता है, इसकी कोई अधिकतम अवधि निर्धारित नहीं है।"},
+    {"en": "The President may direct a reduction in the salaries of judges of the Supreme Court and High Courts.", "hi": "राष्ट्रपति उच्चतम न्यायालय और उच्च न्यायालयों के न्यायाधीशों के वेतन में कटौती का निर्देश दे सकता है।"},
+    {"en": "It was proclaimed once, during the balance of payments crisis of 1991.", "hi": "इसकी उद्घोषणा एक बार, 1991 के भुगतान संतुलन संकट के समय की गई थी।"}
+  ],
+  "answer": 3,
+  "exp": {"en": "Financial Emergency has never been proclaimed in India, not even in the 1991 crisis. During such an emergency the President may also require Money Bills of the States to be reserved for his consideration.", "hi": "भारत में वित्तीय आपातकाल की उद्घोषणा आज तक कभी नहीं हुई, 1991 के संकट में भी नहीं। ऐसे आपातकाल में राष्ट्रपति राज्यों के धन विधेयकों को अपने विचार हेतु आरक्षित रखने की अपेक्षा भी कर सकता है।"}
+},
+{
+  "topic": "POL", "subtopic": "73rd Amendment State Election Commission", "format": "direct", "difficulty": 1,
+  "q": {"en": "Which Article, inserted by the 73rd Amendment, vests the conduct of all Panchayat elections in a State Election Commission?", "hi": "73वें संशोधन द्वारा जोड़ा गया कौन सा अनुच्छेद पंचायतों के सभी निर्वाचनों के संचालन का दायित्व राज्य निर्वाचन आयोग को सौंपता है?"},
+  "options": [
+    {"en": "Article 243E", "hi": "अनुच्छेद 243E"},
+    {"en": "Article 243G", "hi": "अनुच्छेद 243G"},
+    {"en": "Article 243K", "hi": "अनुच्छेद 243K"},
+    {"en": "Article 243D", "hi": "अनुच्छेद 243D"}
+  ],
+  "answer": 2,
+  "exp": {"en": "Article 243K provides for the State Election Commission. Article 243E fixes a five-year term for Panchayats, and Article 243D reserves not less than one-third of seats for women.", "hi": "अनुच्छेद 243K राज्य निर्वाचन आयोग का उपबंध करता है। अनुच्छेद 243E पंचायतों का कार्यकाल पाँच वर्ष तय करता है और अनुच्छेद 243D महिलाओं के लिए कम से कम एक-तिहाई स्थान आरक्षित करता है।"}
+},
+{
+  "topic": "POL", "subtopic": "Eleventh and Twelfth Schedules", "format": "pair", "difficulty": 2,
+  "q": {"en": "Which of the following pairs is correctly matched?", "hi": "निम्नलिखित में से कौन सा युग्म सही सुमेलित है?"},
+  "options": [
+    {"en": "Twelfth Schedule – 18 subjects for Municipalities", "hi": "बारहवीं अनुसूची – नगरपालिकाओं के 18 विषय"},
+    {"en": "Eleventh Schedule – 18 subjects for Panchayats", "hi": "ग्यारहवीं अनुसूची – पंचायतों के 18 विषय"},
+    {"en": "Eleventh Schedule – added by the 74th Amendment", "hi": "ग्यारहवीं अनुसूची – 74वें संशोधन द्वारा जोड़ी गई"},
+    {"en": "Twelfth Schedule – 29 subjects for Municipalities", "hi": "बारहवीं अनुसूची – नगरपालिकाओं के 29 विषय"}
+  ],
+  "answer": 0,
+  "exp": {"en": "The Eleventh Schedule (73rd Amendment) lists 29 subjects for Panchayats. The Twelfth Schedule (74th Amendment) lists 18 subjects for Municipalities, among them urban planning and fire services.", "hi": "ग्यारहवीं अनुसूची (73वाँ संशोधन) में पंचायतों के 29 विषय हैं। बारहवीं अनुसूची (74वाँ संशोधन) में नगरपालिकाओं के 18 विषय हैं, जैसे नगरीय योजना और अग्निशमन सेवाएँ।"}
+},
+{
+  "topic": "POL", "subtopic": "PESA Act 1996 Gram Sabha", "format": "direct", "difficulty": 2,
+  "q": {"en": "Under the Panchayats (Extension to the Scheduled Areas) Act, 1996, who must be consulted before land in a Scheduled Area is acquired for development projects?", "hi": "पंचायत उपबंध (अनुसूचित क्षेत्रों पर विस्तार) अधिनियम, 1996 के अंतर्गत अनुसूचित क्षेत्र में विकास परियोजनाओं के लिए भूमि अर्जन से पहले किससे परामर्श करना आवश्यक है?"},
+  "options": [
+    {"en": "The Tribes Advisory Council of the State", "hi": "राज्य की जनजाति सलाहकार परिषद"},
+    {"en": "The Gram Sabha or the Panchayats at the appropriate level", "hi": "ग्राम सभा या समुचित स्तर की पंचायतें"},
+    {"en": "The National Commission for Scheduled Tribes", "hi": "राष्ट्रीय अनुसूचित जनजाति आयोग"},
+    {"en": "The District Collector alone", "hi": "केवल जिला कलेक्टर"}
+  ],
+  "answer": 1,
+  "exp": {"en": "PESA requires consultation with the Gram Sabha or the Panchayats at the appropriate level before land acquisition. It also gives them ownership of minor forest produce and the power to prevent land alienation in Scheduled Areas.", "hi": "पेसा अधिनियम भूमि अर्जन से पहले ग्राम सभा या समुचित स्तर की पंचायतों से परामर्श अनिवार्य करता है। यह उन्हें लघु वनोपज का स्वामित्व और अनुसूचित क्षेत्रों में भूमि हस्तांतरण रोकने की शक्ति भी देता है।"}
+},
+{
+  "topic": "POL", "subtopic": "Fifth and Sixth Schedules", "format": "direct", "difficulty": 1,
+  "q": {"en": "Tribal areas of which of the following States are administered under the Sixth Schedule of the Constitution?", "hi": "निम्नलिखित में से किस राज्य के जनजातीय क्षेत्रों का प्रशासन संविधान की छठी अनुसूची के अंतर्गत होता है?"},
+  "options": [
+    {"en": "Chhattisgarh", "hi": "छत्तीसगढ़"},
+    {"en": "Jharkhand", "hi": "झारखंड"},
+    {"en": "Odisha", "hi": "ओडिशा"},
+    {"en": "Tripura", "hi": "त्रिपुरा"}
+  ],
+  "answer": 3,
+  "exp": {"en": "The Sixth Schedule covers tribal areas of Assam, Meghalaya, Tripura and Mizoram through autonomous district councils. Chhattisgarh, Jharkhand and Odisha have Scheduled Areas under the Fifth Schedule, which provides for a Tribes Advisory Council of up to 20 members.", "hi": "छठी अनुसूची स्वायत्त जिला परिषदों के माध्यम से असम, मेघालय, त्रिपुरा और मिजोरम के जनजातीय क्षेत्रों पर लागू होती है। छत्तीसगढ़, झारखंड और ओडिशा के अनुसूचित क्षेत्र पाँचवीं अनुसूची के अंतर्गत हैं, जिसमें अधिकतम 20 सदस्यों वाली जनजाति सलाहकार परिषद का उपबंध है।"}
+},
+{
+  "topic": "POL", "subtopic": "Election Commission Art 324 and CEC", "format": "direct", "difficulty": 1,
+  "q": {"en": "Who took charge as the Chief Election Commissioner of India in February 2025?", "hi": "फरवरी 2025 में भारत के मुख्य निर्वाचन आयुक्त का पदभार किसने ग्रहण किया?"},
+  "options": [
+    {"en": "Gyanesh Kumar", "hi": "ज्ञानेश कुमार"},
+    {"en": "Rajiv Kumar", "hi": "राजीव कुमार"},
+    {"en": "Sushil Chandra", "hi": "सुशील चंद्रा"},
+    {"en": "Vivek Joshi", "hi": "विवेक जोशी"}
+  ],
+  "answer": 0,
+  "exp": {"en": "Gyanesh Kumar became the 26th CEC on 19 February 2025, succeeding Rajiv Kumar; Vivek Joshi joined as an Election Commissioner. Under the CEC Act 2023, the selection committee is the Prime Minister, the Leader of Opposition in the Lok Sabha and a Union Cabinet Minister nominated by the PM.", "hi": "ज्ञानेश कुमार 19 फरवरी 2025 को राजीव कुमार के बाद 26वें मुख्य निर्वाचन आयुक्त बने; विवेक जोशी निर्वाचन आयुक्त बने। CEC अधिनियम 2023 के अनुसार चयन समिति में प्रधानमंत्री, लोकसभा में विपक्ष के नेता और प्रधानमंत्री द्वारा नामित एक केंद्रीय कैबिनेट मंत्री होते हैं।"},
+  "asOf": "February 2025", "src": "https://theprint.in/india/gyanesh-kumar-assumes-charge-as-cec-vivek-joshi-as-ec/2501398"
+},
+{
+  "topic": "POL", "subtopic": "CAG Art 148 and 151", "format": "assertion_reason", "difficulty": 3,
+  "q": {"en": "Consider the following Assertion (A) and Reason (R):", "hi": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:"},
+  "statements": [
+    {"en": "Assertion (A): The reports of the Comptroller and Auditor General relating to the accounts of a State are submitted to the Governor, who causes them to be laid before the State Legislature.", "hi": "अभिकथन (A): किसी राज्य के लेखाओं से संबंधित नियंत्रक-महालेखापरीक्षक के प्रतिवेदन राज्यपाल को प्रस्तुत किए जाते हैं, जो उन्हें राज्य विधानमंडल के समक्ष रखवाता है।"},
+    {"en": "Reason (R): The Comptroller and Auditor General can be removed from office only in like manner and on like grounds as a judge of the Supreme Court.", "hi": "कारण (R): नियंत्रक-महालेखापरीक्षक को उसके पद से केवल उसी रीति से और उन्हीं आधारों पर हटाया जा सकता है जिस प्रकार उच्चतम न्यायालय के न्यायाधीश को।"}
+  ],
+  "options": [
+    {"en": "Both A and R are true and R is the correct explanation of A", "hi": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है"},
+    {"en": "Both A and R are true but R is not the correct explanation of A", "hi": "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है"},
+    {"en": "A is true but R is false", "hi": "A सही है परंतु R गलत है"},
+    {"en": "A is false but R is true", "hi": "A गलत है परंतु R सही है"}
+  ],
+  "answer": 1, "shuffle": false,
+  "exp": {"en": "Article 151(2) sends State audit reports to the Governor (Union reports go to the President). Article 148 gives removal protection like a Supreme Court judge and a term of six years or until age 65. Both are true, but the removal rule does not explain the reporting channel.", "hi": "अनुच्छेद 151(2) के अनुसार राज्य के लेखा प्रतिवेदन राज्यपाल को जाते हैं (संघ के प्रतिवेदन राष्ट्रपति को)। अनुच्छेद 148 उच्चतम न्यायालय के न्यायाधीश जैसी पदच्युति-सुरक्षा देता है और कार्यकाल छह वर्ष या 65 वर्ष की आयु तक है। दोनों कथन सही हैं, पर हटाने की प्रक्रिया प्रतिवेदन प्रस्तुत करने की व्यवस्था की व्याख्या नहीं करती।"}
+},
+{
+  "topic": "POL", "subtopic": "State Public Service Commission", "format": "direct", "difficulty": 2,
+  "q": {"en": "A member of a State Public Service Commission is appointed by the Governor. By whom can such a member be removed from office?", "hi": "राज्य लोक सेवा आयोग के सदस्य की नियुक्ति राज्यपाल करता है। ऐसे सदस्य को पद से कौन हटा सकता है?"},
+  "options": [
+    {"en": "The Governor", "hi": "राज्यपाल"},
+    {"en": "The Chief Minister, on a resolution of the Legislative Assembly", "hi": "विधानसभा के संकल्प पर मुख्यमंत्री"},
+    {"en": "The President", "hi": "राष्ट्रपति"},
+    {"en": "The Chief Justice of the High Court", "hi": "उच्च न्यायालय का मुख्य न्यायाधीश"}
+  ],
+  "answer": 2,
+  "exp": {"en": "Under Article 317, only the President can remove an SPSC member; for misbehaviour, this follows an inquiry by the Supreme Court. The Governor may only suspend the member while the reference is pending. Articles 315-323 deal with the UPSC and the State PSCs.", "hi": "अनुच्छेद 317 के अनुसार राज्य लोक सेवा आयोग के सदस्य को केवल राष्ट्रपति हटा सकता है; कदाचार के मामले में यह उच्चतम न्यायालय की जाँच के बाद होता है। निर्देश लंबित रहने तक राज्यपाल केवल निलंबित कर सकता है। अनुच्छेद 315-323 संघ एवं राज्य लोक सेवा आयोगों से संबंधित हैं।"}
+},
+{
+  "topic": "POL", "subtopic": "NCSC, NCST and NCBC", "format": "match", "difficulty": 3,
+  "q": {"en": "Match the national commissions in Column – I with their constitutional provisions in Column – II.", "hi": "कॉलम – I के राष्ट्रीय आयोगों को कॉलम – II के उनके संवैधानिक उपबंधों से सुमेलित कीजिए।"},
+  "match": {
+    "left": [
+      {"en": "National Commission for Scheduled Castes", "hi": "राष्ट्रीय अनुसूचित जाति आयोग"},
+      {"en": "National Commission for Scheduled Tribes", "hi": "राष्ट्रीय अनुसूचित जनजाति आयोग"},
+      {"en": "National Commission for Backward Classes", "hi": "राष्ट्रीय पिछड़ा वर्ग आयोग"}
+    ],
+    "right": [
+      {"en": "Article 338B, inserted by the 102nd Amendment (2018)", "hi": "अनुच्छेद 338B, 102वें संशोधन (2018) द्वारा जोड़ा गया"},
+      {"en": "Article 338", "hi": "अनुच्छेद 338"},
+      {"en": "Article 338A, inserted by the 89th Amendment (2003)", "hi": "अनुच्छेद 338A, 89वें संशोधन (2003) द्वारा जोड़ा गया"}
+    ]
+  },
+  "options": [
+    {"en": "1-b, 2-c, 3-a", "hi": "1-b, 2-c, 3-a"},
+    {"en": "1-c, 2-b, 3-a", "hi": "1-c, 2-b, 3-a"},
+    {"en": "1-b, 2-a, 3-c", "hi": "1-b, 2-a, 3-c"},
+    {"en": "1-a, 2-c, 3-b", "hi": "1-a, 2-c, 3-b"}
+  ],
+  "answer": 0,
+  "exp": {"en": "The 89th Amendment split the old combined commission under Article 338 into the NCSC (Article 338) and the NCST (new Article 338A). The 102nd Amendment gave the NCBC constitutional status under Article 338B.", "hi": "89वें संशोधन ने अनुच्छेद 338 के पुराने संयुक्त आयोग को राष्ट्रीय अनुसूचित जाति आयोग (अनुच्छेद 338) और राष्ट्रीय अनुसूचित जनजाति आयोग (नया अनुच्छेद 338A) में विभाजित किया। 102वें संशोधन ने राष्ट्रीय पिछड़ा वर्ग आयोग को अनुच्छेद 338B के अंतर्गत संवैधानिक दर्जा दिया।"}
+}
+]

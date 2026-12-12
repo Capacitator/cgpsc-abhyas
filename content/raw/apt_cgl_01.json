@@ -1,0 +1,513 @@
+[
+ {
+  "topic": "APT_CGL",
+  "subtopic": "Kinship terms",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "hi": "छत्तीसगढ़ी नातेदारी शब्द 'भाँटो' का हिन्दी अर्थ क्या है?"
+  },
+  "options": [
+   {
+    "hi": "जीजा (बहन का पति)"
+   },
+   {
+    "hi": "साला (पत्नी का भाई)"
+   },
+   {
+    "hi": "देवर (पति का छोटा भाई)"
+   },
+   {
+    "hi": "मामा (माँ का भाई)"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Bhanto means a sister's husband (jija). Other kinship words: mamadai = maternal grandmother (nani), baba = paternal grandfather (dada), phuphu = father's sister (bua).",
+   "hi": "'भाँटो' का अर्थ बहन का पति अर्थात् जीजा है। अन्य नातेदारी शब्द: ममादाई = नानी, बबा = दादा, फूफू = बुआ।"
+  }
+ },
+ {
+  "topic": "APT_CGL",
+  "subtopic": "Time words",
+  "format": "match",
+  "difficulty": 1,
+  "q": {
+   "hi": "सूची – I के छत्तीसगढ़ी समय सूचक शब्दों को सूची – II के हिन्दी अर्थों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "hi": "बिहनिया"
+    },
+    {
+     "hi": "मँझनिया"
+    },
+    {
+     "hi": "संझा"
+    },
+    {
+     "hi": "रतिहा"
+    }
+   ],
+   "right": [
+    {
+     "hi": "शाम"
+    },
+    {
+     "hi": "रात"
+    },
+    {
+     "hi": "सुबह"
+    },
+    {
+     "hi": "दोपहर"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-a, 3-d, 4-b",
+    "hi": "1-c, 2-a, 3-d, 4-b"
+   },
+   {
+    "en": "1-d, 2-c, 3-a, 4-b",
+    "hi": "1-d, 2-c, 3-a, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Bihaniya = morning, manjhaniya = noon/afternoon, sanjha = evening, ratiha = night.",
+   "hi": "बिहनिया = सुबह, मँझनिया = दोपहर, संझा = शाम और रतिहा = रात। 'मँझनिया' शब्द 'मँझ' (बीच) से बना है, अर्थात् दिन का मध्य भाग।"
+  }
+ },
+ {
+  "topic": "APT_CGL",
+  "subtopic": "Farming vocabulary",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "hi": "छत्तीसगढ़ी खेती-किसानी में 'कोठार' किसे कहते हैं?"
+  },
+  "options": [
+   {
+    "hi": "खेत की मेड़"
+   },
+   {
+    "hi": "धान आदि फसल की मिंजाई करने का खलिहान"
+   },
+   {
+    "hi": "खड़ी धान फसल में की जाने वाली जुताई"
+   },
+   {
+    "hi": "हल"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Kothar (also byara) is the threshing floor where the harvested crop is stacked and threshed. Nangar = plough; biyasi = the ploughing done in a standing young paddy crop.",
+   "hi": "'कोठार' (या 'ब्यारा') वह खलिहान है जहाँ कटी फसल रखकर मिंजाई की जाती है। 'नाँगर' का अर्थ हल है और खड़ी धान फसल में की जाने वाली जुताई 'बियासी' कहलाती है।"
+  }
+ },
+ {
+  "topic": "APT_CGL",
+  "subtopic": "Hindi to Chhattisgarhi words",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "hi": "हिन्दी शब्द 'घुटना' के लिए छत्तीसगढ़ी शब्द है:"
+  },
+  "options": [
+   {
+    "hi": "कनिहा"
+   },
+   {
+    "hi": "माड़ी"
+   },
+   {
+    "hi": "खाँध"
+   },
+   {
+    "hi": "घेंच"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Knee is maadi in Chhattisgarhi. Kaniha = waist, khandh = shoulder, ghench = neck.",
+   "hi": "'घुटना' को छत्तीसगढ़ी में 'माड़ी' कहते हैं। कनिहा = कमर, खाँध = कंधा, घेंच = गर्दन।"
+  }
+ },
+ {
+  "topic": "APT_CGL",
+  "subtopic": "Translation",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "hi": "हिन्दी वाक्य 'मैं घर जा रहा हूँ' का सही छत्तीसगढ़ी अनुवाद है:"
+  },
+  "options": [
+   {
+    "hi": "मैं घर गे रहेंव।"
+   },
+   {
+    "hi": "मैं घर जाहूँ।"
+   },
+   {
+    "hi": "मैं घर जावत हँव।"
+   },
+   {
+    "hi": "मैं घर जाथँव।"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "'Jawat hanv' is the present continuous (I am going). 'Ge rahenv' = I had gone, 'jahun' = I will go, 'jathanv' = I go (habitual present).",
+   "hi": "'जावत हँव' अपूर्ण (तात्कालिक) वर्तमान काल का रूप है। 'गे रहेंव' = गया था, 'जाहूँ' = जाऊँगा, 'जाथँव' = जाता हूँ (सामान्य वर्तमान)।"
+  }
+ },
+ {
+  "topic": "APT_CGL",
+  "subtopic": "Idiom meaning",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "hi": "छत्तीसगढ़ी मुहावरा 'कान म तेल डार के बइठना' का अर्थ है:"
+  },
+  "options": [
+   {
+    "hi": "कान का उपचार कराना"
+   },
+   {
+    "hi": "बात को ध्यान से सुनना"
+   },
+   {
+    "hi": "किसी की चुगली करना"
+   },
+   {
+    "hi": "जान-बूझकर अनसुना करना / बेपरवाह रहना"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The idiom means to deliberately ignore what is being said, to stay unconcerned; it parallels the Hindi 'kaan mein tel daalkar baithna'.",
+   "hi": "'कान म तेल डार के बइठना' का अर्थ है किसी बात को जान-बूझकर अनसुना करना या बेपरवाह बने रहना। हिन्दी में भी 'कान में तेल डालकर बैठना' इसी अर्थ में प्रचलित है।"
+  }
+ },
+ {
+  "topic": "APT_CGL",
+  "subtopic": "Proverb (hana) meaning",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "hi": "छत्तीसगढ़ी हाना 'अपन मरे बिन सरग नइ दिखय' का भाव है:"
+  },
+  "options": [
+   {
+    "hi": "अपना काम स्वयं करने पर ही ठीक से पूरा होता है"
+   },
+   {
+    "hi": "मृत्यु के बाद ही स्वर्ग मिलता है"
+   },
+   {
+    "hi": "दूसरों के भरोसे सब काम हो जाते हैं"
+   },
+   {
+    "hi": "स्वर्ग की कामना करना व्यर्थ है"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Literally 'one cannot see heaven without dying oneself': a task gets done properly only when one does it oneself, not by relying on others.",
+   "hi": "शाब्दिक अर्थ है 'स्वयं मरे बिना स्वर्ग नहीं दिखता'; भाव यह है कि कोई काम स्वयं परिश्रम करने पर ही ठीक से पूरा होता है, दूसरों के भरोसे नहीं। छत्तीसगढ़ी में लोकोक्ति को 'हाना' कहते हैं।"
+  }
+ },
+ {
+  "topic": "APT_CGL",
+  "subtopic": "Antonyms",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सा युग्म छत्तीसगढ़ी विलोम शब्दों का नहीं है?"
+  },
+  "options": [
+   {
+    "hi": "उत्ती – बुड़ती"
+   },
+   {
+    "hi": "जुड़ – तात"
+   },
+   {
+    "hi": "नवा – जुन्ना"
+   },
+   {
+    "hi": "गोठ – बात"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Goth and baat both mean talk/conversation, so they are synonyms. Utti (east) – budti (west), jud (cold) – taat (hot), nawa (new) – junna (old) are antonyms.",
+   "hi": "'गोठ' और 'बात' दोनों का अर्थ बातचीत है, अतः ये पर्यायवाची हैं। उत्ती (पूर्व) – बुड़ती (पश्चिम), जुड़ (ठंडा) – तात (गरम) तथा नवा (नया) – जुन्ना (पुराना) विलोम युग्म हैं।"
+  }
+ },
+ {
+  "topic": "APT_CGL",
+  "subtopic": "Pronouns and plural suffix man",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "hi": "हिन्दी सर्वनाम और उसके छत्तीसगढ़ी रूप का कौन-सा युग्म सही सुमेलित नहीं है?"
+  },
+  "options": [
+   {
+    "hi": "तू – तैं"
+   },
+   {
+    "hi": "वह – ओ"
+   },
+   {
+    "hi": "वे – हमन"
+   },
+   {
+    "hi": "तुम लोग – तुमन"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Chhattisgarhi forms plurals of pronouns with the suffix 'man': ham + man = haman (we), tum + man = tuman (you all), o + man = oman (they). 'They' is therefore oman, not haman.",
+   "hi": "छत्तीसगढ़ी में सर्वनामों का बहुवचन 'मन' प्रत्यय से बनता है: हम + मन = हमन (हम लोग), तुम + मन = तुमन (तुम लोग), ओ + मन = ओमन (वे)। अतः 'वे' का छत्तीसगढ़ी रूप 'ओमन' है, 'हमन' नहीं।"
+  }
+ },
+ {
+  "topic": "APT_CGL",
+  "subtopic": "Tense identification",
+  "format": "match",
+  "difficulty": 3,
+  "q": {
+   "hi": "सूची – I के छत्तीसगढ़ी क्रिया रूपों (कर्ता 'मैं') को सूची – II के कालों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "hi": "करत हँव"
+    },
+    {
+     "hi": "करेंव"
+    },
+    {
+     "hi": "करे रहेंव"
+    },
+    {
+     "hi": "करिहौं"
+    }
+   ],
+   "right": [
+    {
+     "hi": "पूर्ण भूतकाल"
+    },
+    {
+     "hi": "अपूर्ण वर्तमान काल"
+    },
+    {
+     "hi": "सामान्य भविष्यत् काल"
+    },
+    {
+     "hi": "सामान्य भूतकाल"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-b, 2-a, 3-d, 4-c",
+    "hi": "1-b, 2-a, 3-d, 4-c"
+   },
+   {
+    "en": "1-b, 2-d, 3-a, 4-c",
+    "hi": "1-b, 2-d, 3-a, 4-c"
+   },
+   {
+    "en": "1-d, 2-b, 3-a, 4-c",
+    "hi": "1-d, 2-b, 3-a, 4-c"
+   },
+   {
+    "en": "1-b, 2-d, 3-c, 4-a",
+    "hi": "1-b, 2-d, 3-c, 4-a"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Karat hanv = I am doing (present continuous); karenv = I did (simple past); kare rahenv = I had done (past perfect); karihaun = I will do (simple future).",
+   "hi": "करत हँव = कर रहा हूँ (अपूर्ण वर्तमान), करेंव = किया (सामान्य भूत), करे रहेंव = किया था (पूर्ण भूत), करिहौं = करूँगा (सामान्य भविष्यत्)। 'रहेंव' सहायक क्रिया भूतकाल का बोध कराती है।"
+  }
+ },
+ {
+  "topic": "APT_CGL",
+  "subtopic": "Dvigu samas",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सा शब्द द्विगु समास का उदाहरण है?"
+  },
+  "options": [
+   {
+    "hi": "चौमास"
+   },
+   {
+    "hi": "रसोईघर"
+   },
+   {
+    "hi": "दार-भात"
+   },
+   {
+    "hi": "महादेव"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "In dvigu the first member is a number: chaumas = chaar maas ka samahar (the four rainy months). Rasoighar is tatpurush, daar-bhaat is dvandva, mahadev is karmadharaya.",
+   "hi": "द्विगु समास में पहला पद संख्यावाचक होता है: चौमास = चार मास का समाहार (तिरलोक = तीन लोकों का समूह भी इसी प्रकार)। रसोईघर तत्पुरुष, दार-भात द्वंद्व और महादेव कर्मधारय समास है।"
+  }
+ },
+ {
+  "topic": "APT_CGL",
+  "subtopic": "Prefix an-",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "hi": "छत्तीसगढ़ी शब्द 'अनचिन्हार' में प्रयुक्त उपसर्ग और शब्द का अर्थ है:"
+  },
+  "options": [
+   {
+    "hi": "अ – पहचाना हुआ"
+   },
+   {
+    "hi": "अन – जान-पहचान वाला"
+   },
+   {
+    "hi": "अनचि – चिह्न रहित"
+   },
+   {
+    "hi": "अन – अपरिचित"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "An- is a negative prefix: an + chinhar (one who is known/recognised) = anchinhar, a stranger. Likewise an + bharosa = anbharosa, distrust.",
+   "hi": "'अन' निषेधवाचक उपसर्ग है: अन + चिन्हार (पहचाना हुआ) = अनचिन्हार, अर्थात् अपरिचित। इसी प्रकार अन + भरोसा = अनभरोसा (अविश्वास)।"
+  }
+ },
+ {
+  "topic": "APT_CGL",
+  "subtopic": "Writers and works",
+  "format": "match",
+  "difficulty": 3,
+  "q": {
+   "hi": "सूची – I के साहित्यकारों को सूची – II की उनकी कृतियों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "hi": "हीरालाल काव्योपाध्याय"
+    },
+    {
+     "hi": "पं. सुंदरलाल शर्मा"
+    },
+    {
+     "hi": "कोदूराम 'दलित'"
+    },
+    {
+     "hi": "लक्ष्मण मस्तुरिया"
+    }
+   ],
+   "right": [
+    {
+     "hi": "छत्तीसगढ़ी दानलीला"
+    },
+    {
+     "hi": "छत्तीसगढ़ी व्याकरण"
+    },
+    {
+     "hi": "मोर संग चलव"
+    },
+    {
+     "hi": "सियानी गोठ"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-b, 2-a, 3-d, 4-c",
+    "hi": "1-b, 2-a, 3-d, 4-c"
+   },
+   {
+    "en": "1-a, 2-b, 3-d, 4-c",
+    "hi": "1-a, 2-b, 3-d, 4-c"
+   },
+   {
+    "en": "1-b, 2-a, 3-c, 4-d",
+    "hi": "1-b, 2-a, 3-c, 4-d"
+   },
+   {
+    "en": "1-b, 2-d, 3-a, 4-c",
+    "hi": "1-b, 2-d, 3-a, 4-c"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Hiralal Kavyopadhyay wrote the Chhattisgarhi grammar (1885), translated into English by George Grierson; Pt. Sundarlal Sharma wrote Chhattisgarhi Danlila; Koduram 'Dalit' wrote Siyani Goth; Laxman Masturia is known for Mor Sang Chalav.",
+   "hi": "हीरालाल काव्योपाध्याय ने 1885 में छत्तीसगढ़ी व्याकरण लिखा, जिसका अंग्रेज़ी अनुवाद जॉर्ज ग्रियर्सन ने किया; पं. सुंदरलाल शर्मा ने 'छत्तीसगढ़ी दानलीला', कोदूराम 'दलित' ने 'सियानी गोठ' और लक्ष्मण मस्तुरिया ने 'मोर संग चलव' की रचना की।"
+  }
+ },
+ {
+  "topic": "APT_CGL",
+  "subtopic": "Chhattisgarhi as official language",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "hi": "छत्तीसगढ़ी को राजभाषा का दर्जा दिए जाने के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "hi": "प्रतिवर्ष 28 नवम्बर को छत्तीसगढ़ी राजभाषा दिवस मनाया जाता है।"
+   },
+   {
+    "hi": "छत्तीसगढ़ राजभाषा (संशोधन) अधिनियम, 2007 द्वारा राजभाषा अधिनियम, 1957 की धारा 3(1) में हिन्दी के साथ छत्तीसगढ़ी को जोड़ा गया।"
+   },
+   {
+    "hi": "छत्तीसगढ़ी भाषा भारतीय संविधान की आठवीं अनुसूची में सम्मिलित है।"
+   }
+  ],
+  "tail": {
+   "hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "hi": "केवल 1"
+   },
+   {
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "The amendment bill was passed by the Assembly in November 2007 and 28 November is observed as Chhattisgarhi Rajbhasha Diwas; the Act inserted 'and Chhattisgarhi' after 'Hindi' in Section 3(1). Chhattisgarhi is not yet in the Eighth Schedule, which has 22 languages.",
+   "hi": "राजभाषा संशोधन विधेयक नवम्बर 2007 में विधानसभा से पारित हुआ और 28 नवम्बर को छत्तीसगढ़ी राजभाषा दिवस मनाया जाता है; अधिनियम ने धारा 3(1) में 'हिन्दी' के बाद 'और छत्तीसगढ़ी' जोड़ा। छत्तीसगढ़ी अभी आठवीं अनुसूची (22 भाषाएँ) में शामिल नहीं है।"
+  },
+  "asOf": "December 2026",
+  "src": "https://prsindia.org/files/bills_acts/acts_states/chhattisgarh/2007/2007CG13.pdf"
+ }
+]

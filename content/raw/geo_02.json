@@ -1,0 +1,200 @@
+[
+  {
+    "topic": "GEO", "subtopic": "Cropping seasons", "format": "direct", "difficulty": 1,
+    "q": {"en": "Which of the following groups consists only of zaid crops?", "hi": "निम्नलिखित में से कौन सा समूह केवल जायद फसलों का है?"},
+    "options": [
+      {"en": "Wheat, barley, gram", "hi": "गेहूँ, जौ, चना"},
+      {"en": "Rice, maize, cotton", "hi": "धान, मक्का, कपास"},
+      {"en": "Watermelon, muskmelon, cucumber", "hi": "तरबूज, खरबूजा, खीरा"},
+      {"en": "Mustard, peas, linseed", "hi": "सरसों, मटर, अलसी"}
+    ],
+    "answer": 2,
+    "exp": {"en": "Zaid crops are grown in the short summer season between the rabi harvest and the kharif sowing; watermelon, muskmelon, cucumber and fodder crops are typical. Wheat, barley, gram, mustard, peas and linseed are rabi crops, while rice, maize and cotton are kharif crops.", "hi": "जायद फसलें रबी की कटाई और खरीफ की बुवाई के बीच के छोटे ग्रीष्मकाल में उगाई जाती हैं; तरबूज, खरबूजा, खीरा और चारा फसलें इसके प्रमुख उदाहरण हैं। गेहूँ, जौ, चना, सरसों, मटर और अलसी रबी फसलें हैं, जबकि धान, मक्का और कपास खरीफ फसलें हैं।"}
+  },
+  {
+    "topic": "GEO", "subtopic": "Tea cultivation", "format": "statements", "difficulty": 2,
+    "q": {"en": "Consider the following statements about tea cultivation in India:", "hi": "भारत में चाय की खेती के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+    "statements": [
+      {"en": "Tea is grown on well-drained hill slopes because stagnant water damages its roots.", "hi": "चाय अच्छे जल-निकास वाले पहाड़ी ढालों पर उगाई जाती है क्योंकि रुका हुआ पानी इसकी जड़ों को हानि पहुँचाता है।"},
+      {"en": "Tea plants need frost and a long dry season for good growth.", "hi": "अच्छी वृद्धि के लिए चाय के पौधों को पाला और लंबी शुष्क ऋतु की आवश्यकता होती है।"},
+      {"en": "Assam is the largest tea-producing State of India.", "hi": "असम भारत का सबसे बड़ा चाय उत्पादक राज्य है।"}
+    ],
+    "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+    "options": [
+      {"en": "Only 1", "hi": "केवल 1"},
+      {"en": "1 and 3", "hi": "1 और 3"},
+      {"en": "2 and 3", "hi": "2 और 3"},
+      {"en": "1, 2 and 3", "hi": "1, 2 और 3"}
+    ],
+    "answer": 1, "shuffle": false,
+    "exp": {"en": "Tea needs a warm, humid climate with well-distributed heavy rainfall and well-drained, acidic soils, so it is planted on slopes; frost and long dry spells harm the bush, so statement 2 is wrong. Assam, with the Brahmaputra and Barak valleys, produces the largest share of India's tea.", "hi": "चाय को गर्म-आर्द्र जलवायु, वर्ष भर वितरित भारी वर्षा तथा अच्छे जल-निकास वाली अम्लीय मिट्टी चाहिए, इसलिए इसे ढालों पर लगाया जाता है; पाला और लंबी शुष्क अवधि पौधे को हानि पहुँचाते हैं, अतः कथन 2 गलत है। ब्रह्मपुत्र और बराक घाटियों वाला असम भारत की सबसे अधिक चाय पैदा करता है।"}
+  },
+  {
+    "topic": "GEO", "subtopic": "Coffee cultivation", "format": "direct", "difficulty": 1,
+    "q": {"en": "The Baba Budan hills, where coffee was first grown in India, and the State that leads India in coffee production are both in", "hi": "बाबा बुदन पहाड़ियाँ, जहाँ भारत में सर्वप्रथम कॉफी उगाई गई, तथा कॉफी उत्पादन में भारत का अग्रणी राज्य, दोनों हैं"},
+    "options": [
+      {"en": "Kerala", "hi": "केरल"},
+      {"en": "Tamil Nadu", "hi": "तमिलनाडु"},
+      {"en": "Andhra Pradesh", "hi": "आंध्र प्रदेश"},
+      {"en": "Karnataka", "hi": "कर्नाटक"}
+    ],
+    "answer": 3,
+    "exp": {"en": "Coffee was introduced in the Baba Budan hills of Chikkamagaluru district, Karnataka, and Karnataka today produces the bulk of India's coffee. India grows both Arabica and Robusta varieties; Kerala and Tamil Nadu are the next important producers.", "hi": "कॉफी की शुरुआत कर्नाटक के चिकमगलूर जिले की बाबा बुदन पहाड़ियों में हुई और आज भी भारत की अधिकांश कॉफी कर्नाटक में पैदा होती है। भारत में अरेबिका और रोबस्टा दोनों किस्में उगाई जाती हैं; केरल और तमिलनाडु इसके बाद के प्रमुख उत्पादक हैं।"}
+  },
+  {
+    "topic": "GEO", "subtopic": "Sources of irrigation", "format": "direct", "difficulty": 1,
+    "q": {"en": "Which source irrigates the largest share of the net irrigated area of India?", "hi": "भारत के शुद्ध सिंचित क्षेत्र के सबसे बड़े भाग की सिंचाई किस स्रोत से होती है?"},
+    "options": [
+      {"en": "Wells and tube-wells", "hi": "कुएँ और नलकूप"},
+      {"en": "Canals", "hi": "नहरें"},
+      {"en": "Tanks", "hi": "तालाब"},
+      {"en": "Lift irrigation from rivers", "hi": "नदियों से उद्वहन सिंचाई"}
+    ],
+    "answer": 0,
+    "exp": {"en": "Groundwater drawn through wells and tube-wells irrigates well over half of India's net irrigated area, far ahead of canals. Tanks are important mainly in peninsular States such as Tamil Nadu, Telangana and Karnataka, where hard rock limits groundwater.", "hi": "कुओं और नलकूपों से निकाला गया भूजल भारत के शुद्ध सिंचित क्षेत्र के आधे से अधिक भाग को सींचता है, जो नहरों से बहुत आगे है। तालाब मुख्यतः तमिलनाडु, तेलंगाना और कर्नाटक जैसे प्रायद्वीपीय राज्यों में महत्त्वपूर्ण हैं, जहाँ कठोर चट्टानें भूजल को सीमित करती हैं।"}
+  },
+  {
+    "topic": "GEO", "subtopic": "Tertiary and Gondwana coal", "format": "direct", "difficulty": 3,
+    "q": {"en": "The lignite deposits of Neyveli in Tamil Nadu belong to which geological formation?", "hi": "तमिलनाडु के नेवेली के लिग्नाइट निक्षेप किस भूगर्भिक संरचना से संबंधित हैं?"},
+    "options": [
+      {"en": "Dharwar", "hi": "धारवाड़"},
+      {"en": "Tertiary", "hi": "टर्शियरी (तृतीयक)"},
+      {"en": "Gondwana", "hi": "गोंडवाना"},
+      {"en": "Cuddapah", "hi": "कुडप्पा"}
+    ],
+    "answer": 1,
+    "exp": {"en": "Neyveli lignite, like the coal of Assam, Meghalaya, Arunachal Pradesh and Nagaland, is of Tertiary age, younger and of lower carbon content than Gondwana coal. Gondwana coal of the Damodar, Mahanadi, Son and Godavari valleys accounts for nearly all of India's coal reserves.", "hi": "नेवेली का लिग्नाइट, असम, मेघालय, अरुणाचल प्रदेश और नागालैंड के कोयले की तरह, टर्शियरी युग का है, जो गोंडवाना कोयले से नया और कम कार्बन वाला है। दामोदर, महानदी, सोन और गोदावरी घाटियों का गोंडवाना कोयला भारत के लगभग समस्त कोयला भंडार का भाग है।"}
+  },
+  {
+    "topic": "GEO", "subtopic": "Oil fields of India", "format": "chronology", "difficulty": 3,
+    "q": {"en": "Arrange the following oil fields of India in the order in which oil was discovered there, earliest first:", "hi": "भारत के निम्नलिखित तेल क्षेत्रों को उनमें तेल की खोज के क्रम में, सबसे पहले से आरंभ करते हुए, व्यवस्थित कीजिए:"},
+    "statements": [
+      {"en": "Mumbai High", "hi": "मुंबई हाई"},
+      {"en": "Digboi", "hi": "डिगबोई"},
+      {"en": "Ankleshwar", "hi": "अंकलेश्वर"},
+      {"en": "Naharkatiya", "hi": "नहरकटिया"}
+    ],
+    "options": [
+      {"en": "2, 3, 4, 1", "hi": "2, 3, 4, 1"},
+      {"en": "4, 2, 3, 1", "hi": "4, 2, 3, 1"},
+      {"en": "2, 4, 3, 1", "hi": "2, 4, 3, 1"},
+      {"en": "2, 4, 1, 3", "hi": "2, 4, 1, 3"}
+    ],
+    "answer": 2, "shuffle": false,
+    "exp": {"en": "Digboi in Assam (1889) is India's oldest oil field, followed by Naharkatiya in Assam (1953), Ankleshwar in Gujarat (around 1960) and the offshore Mumbai High field (1974). Digboi also has India's oldest working refinery.", "hi": "असम का डिगबोई (1889) भारत का सबसे पुराना तेल क्षेत्र है, इसके बाद असम का नहरकटिया (1953), गुजरात का अंकलेश्वर (लगभग 1960) और अपतटीय मुंबई हाई (1974) आते हैं। डिगबोई में भारत की सबसे पुरानी चालू रिफाइनरी भी है।"}
+  },
+  {
+    "topic": "GEO", "subtopic": "Manganese ore", "format": "negative", "difficulty": 2,
+    "q": {"en": "Which of the following is NOT an important manganese ore area of India?", "hi": "निम्नलिखित में से कौन सा भारत का महत्त्वपूर्ण मैंगनीज अयस्क क्षेत्र नहीं है?"},
+    "options": [
+      {"en": "Balaghat (Madhya Pradesh)", "hi": "बालाघाट (मध्य प्रदेश)"},
+      {"en": "Keonjhar (Odisha)", "hi": "क्योंझर (ओडिशा)"},
+      {"en": "Nagpur–Bhandara (Maharashtra)", "hi": "नागपुर–भंडारा (महाराष्ट्र)"},
+      {"en": "Kolar (Karnataka)", "hi": "कोलार (कर्नाटक)"}
+    ],
+    "answer": 3,
+    "exp": {"en": "Kolar is famous for its gold fields, not manganese. Odisha holds the largest manganese reserves (Keonjhar, Sundargarh), while the Balaghat–Chhindwara belt of Madhya Pradesh and the Nagpur–Bhandara belt of Maharashtra are major producing areas.", "hi": "कोलार अपनी स्वर्ण खदानों के लिए प्रसिद्ध है, मैंगनीज के लिए नहीं। मैंगनीज के सबसे बड़े भंडार ओडिशा (क्योंझर, सुंदरगढ़) में हैं, जबकि मध्य प्रदेश की बालाघाट–छिंदवाड़ा पट्टी और महाराष्ट्र की नागपुर–भंडारा पट्टी प्रमुख उत्पादक क्षेत्र हैं।"}
+  },
+  {
+    "topic": "GEO", "subtopic": "Mica", "format": "statements", "difficulty": 2,
+    "q": {"en": "Consider the following statements about mica in India:", "hi": "भारत में अभ्रक के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+    "statements": [
+      {"en": "Mica is widely used in the electrical and electronics industry because it is a good insulator.", "hi": "अभ्रक का विद्युत एवं इलेक्ट्रॉनिक उद्योग में व्यापक उपयोग होता है क्योंकि यह एक अच्छा कुचालक (विद्युतरोधी) है।"},
+      {"en": "Nellore district of Andhra Pradesh is an important mica-bearing area.", "hi": "आंध्र प्रदेश का नेल्लोर जिला एक महत्त्वपूर्ण अभ्रक क्षेत्र है।"},
+      {"en": "The Koderma mica belt lies in Odisha.", "hi": "कोडरमा अभ्रक पट्टी ओडिशा में स्थित है।"}
+    ],
+    "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+    "options": [
+      {"en": "1 and 2", "hi": "1 और 2"},
+      {"en": "2 and 3", "hi": "2 और 3"},
+      {"en": "1 and 3", "hi": "1 और 3"},
+      {"en": "1, 2 and 3", "hi": "1, 2 और 3"}
+    ],
+    "answer": 0, "shuffle": false,
+    "exp": {"en": "Mica's insulating and heat-resistant properties make it valuable in electrical goods. The Koderma–Gaya–Hazaribagh belt is in Jharkhand and Bihar, not Odisha; Nellore in Andhra Pradesh and Bhilwara in Rajasthan are the other well-known mica areas.", "hi": "विद्युतरोधी और ताप-प्रतिरोधी गुणों के कारण अभ्रक विद्युत उपकरणों में उपयोगी है। कोडरमा–गया–हजारीबाग पट्टी झारखंड और बिहार में है, ओडिशा में नहीं; आंध्र प्रदेश का नेल्लोर और राजस्थान का भीलवाड़ा अन्य प्रसिद्ध अभ्रक क्षेत्र हैं।"}
+  },
+  {
+    "topic": "GEO", "subtopic": "Public sector steel plants", "format": "match", "difficulty": 2,
+    "q": {"en": "Match the public sector steel plants in Column – I with the countries that helped set them up in Column – II.", "hi": "कॉलम – I के सार्वजनिक क्षेत्र के इस्पात संयंत्रों को कॉलम – II के उन देशों से सुमेलित कीजिए जिनके सहयोग से वे स्थापित हुए।"},
+    "match": {
+      "left": [{"en": "Bhilai", "hi": "भिलाई"}, {"en": "Rourkela", "hi": "राउरकेला"}, {"en": "Durgapur", "hi": "दुर्गापुर"}],
+      "right": [{"en": "United Kingdom", "hi": "ब्रिटेन"}, {"en": "Soviet Union", "hi": "सोवियत संघ"}, {"en": "West Germany", "hi": "पश्चिम जर्मनी"}]
+    },
+    "options": [
+      {"en": "1-c, 2-b, 3-a", "hi": "1-c, 2-b, 3-a"},
+      {"en": "1-b, 2-a, 3-c", "hi": "1-b, 2-a, 3-c"},
+      {"en": "1-a, 2-c, 3-b", "hi": "1-a, 2-c, 3-b"},
+      {"en": "1-b, 2-c, 3-a", "hi": "1-b, 2-c, 3-a"}
+    ],
+    "answer": 3,
+    "exp": {"en": "Bhilai (Chhattisgarh) was built with Soviet help, Rourkela (Odisha) with West German help and Durgapur (West Bengal) with British help, all under the Second Five Year Plan. Bokaro (Jharkhand) was also set up with Soviet collaboration.", "hi": "द्वितीय पंचवर्षीय योजना में भिलाई (छत्तीसगढ़) सोवियत संघ, राउरकेला (ओडिशा) पश्चिम जर्मनी और दुर्गापुर (पश्चिम बंगाल) ब्रिटेन के सहयोग से बना। बोकारो (झारखंड) भी सोवियत सहयोग से स्थापित हुआ।"}
+  },
+  {
+    "topic": "GEO", "subtopic": "Cotton textile industry location", "format": "assertion_reason", "difficulty": 2,
+    "q": {"en": "Read the following Assertion (A) and Reason (R) and choose the correct answer:", "hi": "निम्नलिखित अभिकथन (A) और कारण (R) को पढ़िए तथा सही उत्तर चुनिए:"},
+    "statements": [
+      {"en": "Assertion (A): Mumbai emerged as the first major centre of the modern cotton textile industry in India.", "hi": "अभिकथन (A): मुंबई भारत में आधुनिक सूती वस्त्र उद्योग के पहले प्रमुख केंद्र के रूप में उभरा।"},
+      {"en": "Reason (R): Mumbai had a humid climate, a port for importing machinery, nearness to the cotton-growing black soil region and ready capital.", "hi": "कारण (R): मुंबई में आर्द्र जलवायु, मशीनें आयात करने के लिए बंदरगाह, कपास उत्पादक काली मिट्टी क्षेत्र की निकटता और सुलभ पूँजी उपलब्ध थी।"}
+    ],
+    "options": [
+      {"en": "Both A and R are true, and R is the correct explanation of A", "hi": "A और R दोनों सही हैं, तथा R, A की सही व्याख्या है"},
+      {"en": "Both A and R are true, but R is not the correct explanation of A", "hi": "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है"},
+      {"en": "A is true, but R is false", "hi": "A सही है, परंतु R गलत है"},
+      {"en": "A is false, but R is true", "hi": "A गलत है, परंतु R सही है"}
+    ],
+    "answer": 0, "shuffle": false,
+    "exp": {"en": "The first successful cotton mill was set up in Mumbai in 1854; humid air that keeps yarn from snapping, port access, raw cotton from the Deccan and Parsi and Gujarati capital explain its growth. Ahmedabad is called the 'Manchester of India' and Coimbatore the 'Manchester of South India'.", "hi": "1854 में मुंबई में पहली सफल सूती मिल स्थापित हुई; धागे को टूटने से बचाने वाली आर्द्र हवा, बंदरगाह, दक्कन की कच्ची कपास तथा पारसी और गुजराती पूँजी इसके विकास के कारण हैं। अहमदाबाद को 'भारत का मैनचेस्टर' और कोयंबटूर को 'दक्षिण भारत का मैनचेस्टर' कहा जाता है।"}
+  },
+  {
+    "topic": "GEO", "subtopic": "Nuclear power stations", "format": "match", "difficulty": 1,
+    "q": {"en": "Match the nuclear power stations in Column – I with their States in Column – II.", "hi": "कॉलम – I के परमाणु बिजलीघरों को कॉलम – II के उनके राज्यों से सुमेलित कीजिए।"},
+    "match": {
+      "left": [{"en": "Tarapur", "hi": "तारापुर"}, {"en": "Rawatbhata", "hi": "रावतभाटा"}, {"en": "Kakrapar", "hi": "काकरापार"}, {"en": "Kudankulam", "hi": "कुडनकुलम"}],
+      "right": [{"en": "Gujarat", "hi": "गुजरात"}, {"en": "Tamil Nadu", "hi": "तमिलनाडु"}, {"en": "Maharashtra", "hi": "महाराष्ट्र"}, {"en": "Rajasthan", "hi": "राजस्थान"}]
+    },
+    "options": [
+      {"en": "1-d, 2-c, 3-a, 4-b", "hi": "1-d, 2-c, 3-a, 4-b"},
+      {"en": "1-c, 2-d, 3-a, 4-b", "hi": "1-c, 2-d, 3-a, 4-b"},
+      {"en": "1-c, 2-a, 3-d, 4-b", "hi": "1-c, 2-a, 3-d, 4-b"},
+      {"en": "1-a, 2-d, 3-c, 4-b", "hi": "1-a, 2-d, 3-c, 4-b"}
+    ],
+    "answer": 1,
+    "exp": {"en": "Tarapur (Maharashtra, 1969) is India's first nuclear power station; Rawatbhata is in Rajasthan, Kakrapar in Gujarat and Kudankulam, built with Russian collaboration, in Tamil Nadu. Narora is in Uttar Pradesh.", "hi": "तारापुर (महाराष्ट्र, 1969) भारत का पहला परमाणु बिजलीघर है; रावतभाटा राजस्थान में, काकरापार गुजरात में और रूसी सहयोग से बना कुडनकुलम तमिलनाडु में है। नरोरा उत्तर प्रदेश में है।"}
+  },
+  {
+    "topic": "GEO", "subtopic": "Major ports", "format": "pair", "difficulty": 2,
+    "q": {"en": "Which of the following pairs is NOT correctly matched?", "hi": "निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"},
+    "options": [
+      {"en": "Deendayal (Kandla) – Tidal port", "hi": "दीनदयाल (कांडला) – ज्वारीय बंदरगाह"},
+      {"en": "Mormugao – Iron ore export from Goa", "hi": "मार्मागाओ – गोवा से लौह अयस्क निर्यात"},
+      {"en": "Visakhapatnam – Gulf of Kachchh", "hi": "विशाखापत्तनम – कच्छ की खाड़ी"},
+      {"en": "Paradip – Odisha", "hi": "पारादीप – ओडिशा"}
+    ],
+    "answer": 2,
+    "exp": {"en": "Visakhapatnam is on the Andhra Pradesh coast of the Bay of Bengal and is a deep, land-locked natural harbour; it is Deendayal (Kandla), a tidal port, that lies on the Gulf of Kachchh in Gujarat. Mormugao in Goa is known for iron ore exports and Paradip serves Odisha's mineral belt.", "hi": "विशाखापत्तनम बंगाल की खाड़ी में आंध्र प्रदेश तट पर स्थित गहरा, स्थल-रुद्ध प्राकृतिक पोताश्रय है; कच्छ की खाड़ी (गुजरात) में तो ज्वारीय बंदरगाह दीनदयाल (कांडला) स्थित है। गोवा का मार्मागाओ लौह अयस्क निर्यात के लिए प्रसिद्ध है और पारादीप ओडिशा के खनिज क्षेत्र की सेवा करता है।"}
+  },
+  {
+    "topic": "GEO", "subtopic": "Dedicated Freight Corridors", "format": "direct", "difficulty": 3,
+    "q": {"en": "The Western Dedicated Freight Corridor of Indian Railways runs from Dadri in Uttar Pradesh to", "hi": "भारतीय रेलवे का पश्चिमी समर्पित माल गलियारा (Western Dedicated Freight Corridor) उत्तर प्रदेश के दादरी से जाता है"},
+    "options": [
+      {"en": "Sonnagar", "hi": "सोननगर"},
+      {"en": "Ludhiana", "hi": "लुधियाना"},
+      {"en": "Dankuni", "hi": "डानकुनी"},
+      {"en": "Jawaharlal Nehru Port (JNPT)", "hi": "जवाहरलाल नेहरू पत्तन (JNPT)"}
+    ],
+    "answer": 3,
+    "exp": {"en": "The Western DFC (about 1,506 km) links Dadri near Delhi with Jawaharlal Nehru Port near Mumbai, passing through Haryana, Rajasthan and Gujarat. The Eastern DFC (about 1,337 km) runs from Sahnewal near Ludhiana in Punjab to Sonnagar in Bihar.", "hi": "पश्चिमी समर्पित माल गलियारा (लगभग 1,506 किमी) दिल्ली के निकट दादरी को मुंबई के निकट जवाहरलाल नेहरू पत्तन से जोड़ता है और हरियाणा, राजस्थान व गुजरात से होकर गुजरता है। पूर्वी समर्पित माल गलियारा (लगभग 1,337 किमी) पंजाब में लुधियाना के निकट साहनेवाल से बिहार के सोननगर तक है।"}
+  },
+  {
+    "topic": "GEO", "subtopic": "Hydroelectric projects and rivers", "format": "direct", "difficulty": 2,
+    "q": {"en": "The Nathpa Jhakri hydroelectric project in Himachal Pradesh is built on which river?", "hi": "हिमाचल प्रदेश की नाथपा झाकड़ी जलविद्युत परियोजना किस नदी पर बनी है?"},
+    "options": [
+      {"en": "Beas", "hi": "ब्यास"},
+      {"en": "Ravi", "hi": "रावी"},
+      {"en": "Sutlej", "hi": "सतलुज"},
+      {"en": "Chenab", "hi": "चिनाब"}
+    ],
+    "answer": 2,
+    "exp": {"en": "Nathpa Jhakri is a run-of-the-river project on the Sutlej, the same river on which the Bhakra dam stands further downstream. Tehri is on the Bhagirathi in Uttarakhand and Hirakud on the Mahanadi in Odisha.", "hi": "नाथपा झाकड़ी सतलुज नदी पर एक रन-ऑफ-द-रिवर परियोजना है; इसी नदी पर आगे निचले भाग में भाखड़ा बाँध स्थित है। टिहरी उत्तराखंड में भागीरथी पर और हीराकुड ओडिशा में महानदी पर है।"}
+  }
+]

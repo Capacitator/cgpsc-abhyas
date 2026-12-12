@@ -1,0 +1,626 @@
+[
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Dalpat Deo shifts Bastar capital to Jagdalpur",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Which Kakatiya ruler of Bastar shifted his capital from Bastar village to Jagdalpur?",
+   "hi": "बस्तर के किस काकतीय शासक ने अपनी राजधानी बस्तर ग्राम से जगदलपुर स्थानांतरित की?"
+  },
+  "options": [
+   {
+    "en": "Purushottam Deo",
+    "hi": "पुरुषोत्तम देव"
+   },
+   {
+    "en": "Dalpat Deo",
+    "hi": "दलपत देव"
+   },
+   {
+    "en": "Bhairam Deo",
+    "hi": "भैरम देव"
+   },
+   {
+    "en": "Rajpal Deo",
+    "hi": "राजपाल देव"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Dalpat Deo (reigned 1731–1774) moved the Kakatiya capital from Bastar to Jagdalpur in the 1770s. The Halba rebellion broke out after his death over the succession between his sons Ajmer Singh and Daryav Deo.",
+   "hi": "दलपत देव (शासनकाल 1731–1774) ने 1770 के दशक में काकतीय राजधानी बस्तर से जगदलपुर स्थानांतरित की। उनकी मृत्यु के बाद उनके पुत्रों अजमेर सिंह और दरियावदेव के बीच उत्तराधिकार को लेकर हल्बा विद्रोह हुआ।"
+  }
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Mohan Singh installed at Ratanpur by Marathas",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "After the death of the Haihaya ruler Raghunath Singh, whom did Raghuji Bhonsle I install as the ruler of Ratanpur?",
+   "hi": "हैहयवंशी शासक रघुनाथ सिंह की मृत्यु के पश्चात् रघुजी भोंसले प्रथम ने किसे रतनपुर का शासक नियुक्त किया?"
+  },
+  "options": [
+   {
+    "en": "Mohan Singh",
+    "hi": "मोहन सिंह"
+   },
+   {
+    "en": "Amar Singh",
+    "hi": "अमर सिंह"
+   },
+   {
+    "en": "Bimbaji Bhonsle",
+    "hi": "बिम्बाजी भोंसले"
+   },
+   {
+    "en": "Bhaskar Pant",
+    "hi": "भास्कर पंत"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Raghuji's general Bhaskar Pant took Ratanpur in 1741, ending real Haihaya power; after Raghunath Singh's death Raghuji installed Mohan Singh, who ruled until 1758. He died at Raipur while preparing to oppose Bimbaji, who then took over Chhattisgarh.",
+   "hi": "रघुजी के सेनापति भास्कर पंत ने 1741 में रतनपुर पर अधिकार कर हैहयवंशी सत्ता का वास्तविक अंत किया; रघुनाथ सिंह की मृत्यु के बाद रघुजी ने मोहन सिंह को शासक बनाया, जिसने 1758 तक शासन किया। बिम्बाजी का विरोध करने की तैयारी करते हुए रायपुर में उसकी मृत्यु हो गई और छत्तीसगढ़ बिम्बाजी को मिला।"
+  },
+  "src": "https://archive.org/details/dli.ministry.07870"
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Bimbaji Bhonsle - Ramtekri temple",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "The Ramtekri temple at Ratanpur was built during the rule of which of the following?",
+   "hi": "रतनपुर स्थित रामटेकरी मंदिर का निर्माण निम्नलिखित में से किसके शासनकाल में हुआ?"
+  },
+  "options": [
+   {
+    "en": "Kalyan Sai",
+    "hi": "कल्याण साय"
+   },
+   {
+    "en": "Raghuji Bhonsle I",
+    "hi": "रघुजी भोंसले प्रथम"
+   },
+   {
+    "en": "Bimbaji Bhonsle",
+    "hi": "बिम्बाजी भोंसले"
+   },
+   {
+    "en": "Vyankoji Bhonsle",
+    "hi": "व्यंकोजी भोंसले"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Bimbaji Bhonsle (1758–1787) ruled directly from Ratanpur and built the Ram temple on Ramtekri hill. He also brought Marathi and the Modi script into the administrative records of Chhattisgarh.",
+   "hi": "बिम्बाजी भोंसले (1758–1787) ने रतनपुर से प्रत्यक्ष शासन किया और रामटेकरी पहाड़ी पर राम मंदिर बनवाया। उन्होंने छत्तीसगढ़ के प्रशासनिक अभिलेखों में मराठी भाषा और मोड़ी लिपि का प्रचलन भी किया।"
+  }
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Subedari system - first Subedar",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Who was the first Subedar of Chhattisgarh when Vyankoji Bhonsle introduced the Subedari system in 1787?",
+   "hi": "1787 में व्यंकोजी भोंसले द्वारा सूबेदारी पद्धति लागू किए जाने पर छत्तीसगढ़ का प्रथम सूबेदार कौन था?"
+  },
+  "options": [
+   {
+    "en": "Vitthal Dinkar",
+    "hi": "विट्ठल दिनकर"
+   },
+   {
+    "en": "Keshav Govind",
+    "hi": "केशव गोविंद"
+   },
+   {
+    "en": "Bhika Gopal",
+    "hi": "भीका गोपाल"
+   },
+   {
+    "en": "Mahipat Rao Dinkar",
+    "hi": "महिपतराव दिनकर"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "After Bimbaji's death Vyankoji ruled Chhattisgarh from Nagpur through Subedars, the first being Mahipat Rao Dinkar (1787). His successor Vitthal Dinkar is remembered for introducing the pargana system.",
+   "hi": "बिम्बाजी की मृत्यु के बाद व्यंकोजी ने नागपुर से सूबेदारों के माध्यम से छत्तीसगढ़ का शासन चलाया; प्रथम सूबेदार महिपतराव दिनकर (1787) था। उसके उत्तराधिकारी विट्ठल दिनकर को परगना पद्धति लागू करने के लिए जाना जाता है।"
+  }
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Pargana system, Kamavisdars and Agnew's reforms",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about the revenue administration of Chhattisgarh in the Maratha and British superintendence period:",
+   "hi": "मराठा तथा ब्रिटिश अधीक्षण काल में छत्तीसगढ़ के राजस्व प्रशासन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "The officer in charge of a pargana was called the Kamavisdar.",
+    "hi": "परगने का प्रभारी अधिकारी कमाविसदार कहलाता था।"
+   },
+   {
+    "en": "Colonel Agnew abolished annual village settlements and introduced long-term settlements.",
+    "hi": "कर्नल एग्न्यू ने गाँवों के वार्षिक बंदोबस्त को समाप्त कर दीर्घकालीन बंदोबस्त लागू किया।"
+   },
+   {
+    "en": "Colonel Agnew reduced the number of Kamavisdars in Chhattisgarh.",
+    "hi": "कर्नल एग्न्यू ने छत्तीसगढ़ में कमाविसदारों की संख्या घटा दी।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "1 and 3",
+    "hi": "1 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Parganas were run by Kamavisdars. The Raipur District Gazetteer (1909) records that Agnew kept the annual settlements but made them fairer, and cut the number of Kamavisdars from 27 to 9, so statement 2 is wrong.",
+   "hi": "परगनों का प्रशासन कमाविसदार चलाते थे। रायपुर जिला गजेटियर (1909) के अनुसार एग्न्यू ने वार्षिक बंदोबस्त को बनाए रखा पर उसे अधिक न्यायसंगत बनाया तथा कमाविसदारों की संख्या 27 से घटाकर 9 कर दी, अतः कथन 2 गलत है।"
+  },
+  "src": "https://archive.org/details/dli.ministry.07870"
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "First British Superintendent 1818",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Who was the first British Superintendent of Chhattisgarh when the region came under British superintendence in 1818?",
+   "hi": "1818 में छत्तीसगढ़ के ब्रिटिश अधीक्षण में आने पर यहाँ का प्रथम ब्रिटिश अधीक्षक कौन था?"
+  },
+  "options": [
+   {
+    "en": "Colonel Agnew",
+    "hi": "कर्नल एग्न्यू"
+   },
+   {
+    "en": "Captain Edmund",
+    "hi": "कैप्टन एडमण्ड"
+   },
+   {
+    "en": "Captain Sandys",
+    "hi": "कैप्टन सैंडिस"
+   },
+   {
+    "en": "Mr. Crawford",
+    "hi": "मि. क्रॉफर्ड"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Captain Edmund was the first Superintendent but held office only briefly in 1818. His successor Colonel Agnew (1818–1825) moved the headquarters of Chhattisgarh from Ratanpur to Raipur.",
+   "hi": "कैप्टन एडमण्ड प्रथम अधीक्षक थे, किंतु 1818 में अल्प समय के लिए ही पद पर रहे। उनके उत्तराधिकारी कर्नल एग्न्यू (1818–1825) ने छत्तीसगढ़ का मुख्यालय रतनपुर से रायपुर स्थानांतरित किया।"
+  }
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Annexation of Nagpur 1854 - chronology",
+  "format": "chronology",
+  "difficulty": 2,
+  "q": {
+   "en": "Arrange the following events relating to Chhattisgarh in chronological order:",
+   "hi": "छत्तीसगढ़ से संबंधित निम्नलिखित घटनाओं को कालक्रमानुसार व्यवस्थित कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Formation of the Central Provinces",
+    "hi": "मध्य प्रांत का गठन"
+   },
+   {
+    "en": "Annexation of the Nagpur state by the British under the Doctrine of Lapse",
+    "hi": "व्यपगत सिद्धांत के तहत अंग्रेजों द्वारा नागपुर राज्य का विलय"
+   },
+   {
+    "en": "Beginning of British superintendence in Chhattisgarh",
+    "hi": "छत्तीसगढ़ में ब्रिटिश अधीक्षण का प्रारंभ"
+   },
+   {
+    "en": "Execution of Veer Narayan Singh at Raipur",
+    "hi": "रायपुर में वीर नारायण सिंह को फाँसी"
+   }
+  ],
+  "options": [
+   {
+    "en": "2, 3, 1, 4",
+    "hi": "2, 3, 1, 4"
+   },
+   {
+    "en": "3, 4, 2, 1",
+    "hi": "3, 4, 2, 1"
+   },
+   {
+    "en": "2, 3, 4, 1",
+    "hi": "2, 3, 4, 1"
+   },
+   {
+    "en": "3, 2, 4, 1",
+    "hi": "3, 2, 4, 1"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "British superintendence began in 1818; Nagpur lapsed after Raghuji III died without an heir and was annexed in 1854; Veer Narayan Singh was hanged in December 1857; the Central Provinces were formed in 1861. The first officer placed in charge of Chhattisgarh after 1854 was Captain Charles Elliott.",
+   "hi": "ब्रिटिश अधीक्षण 1818 में आरंभ हुआ; रघुजी तृतीय की निःसंतान मृत्यु के बाद नागपुर राज्य 1854 में अंग्रेजी राज्य में मिला लिया गया; वीर नारायण सिंह को दिसंबर 1857 में फाँसी दी गई; मध्य प्रांत 1861 में बना। 1854 के बाद छत्तीसगढ़ का प्रथम प्रभारी अधिकारी कैप्टन चार्ल्स इलियट था।"
+  },
+  "src": "https://archive.org/details/dli.ministry.07870"
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Central Provinces 1861 and Chhattisgarh division 1862",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements:",
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "The Central Provinces were formed in 1861 with Nagpur as the capital.",
+    "hi": "मध्य प्रांत का गठन 1861 में हुआ और इसकी राजधानी नागपुर थी।"
+   },
+   {
+    "en": "Sambalpur was one of the districts of the Chhattisgarh division formed in 1862.",
+    "hi": "1862 में गठित छत्तीसगढ़ संभाग के जिलों में संबलपुर भी शामिल था।"
+   },
+   {
+    "en": "Durg was one of the original districts of the Chhattisgarh division in 1862.",
+    "hi": "1862 में छत्तीसगढ़ संभाग के मूल जिलों में दुर्ग शामिल था।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "2 and 3",
+    "hi": "2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "The Chhattisgarh division, headquartered at Raipur, began with three districts: Raipur, Bilaspur and Sambalpur. Durg district was carved out only in 1906, and Sambalpur went to Bengal (Orissa division) in 1905.",
+   "hi": "रायपुर मुख्यालय वाला छत्तीसगढ़ संभाग प्रारंभ में तीन जिलों रायपुर, बिलासपुर और संबलपुर से बना था। दुर्ग जिला 1906 में बना और संबलपुर 1905 में बंगाल (उड़ीसा संभाग) को दे दिया गया।"
+  }
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Princely states of Chhattisgarh",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following was NOT one of the 14 princely states that were merged to form present-day Chhattisgarh?",
+   "hi": "निम्नलिखित में से कौन सी रियासत उन 14 रियासतों में शामिल नहीं थी, जिनके विलय से वर्तमान छत्तीसगढ़ बना?"
+  },
+  "options": [
+   {
+    "en": "Sakti",
+    "hi": "सक्ती"
+   },
+   {
+    "en": "Changbhakar",
+    "hi": "चांगभखार"
+   },
+   {
+    "en": "Kawardha",
+    "hi": "कवर्धा"
+   },
+   {
+    "en": "Makrai",
+    "hi": "मकड़ाई"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Makrai was a small feudatory state of the Central Provinces in the Hoshangabad region of present Madhya Pradesh. Sakti, Kawardha and the other Chhattisgarh plains states received British sanads in 1865, while Changbhakar came with the Chota Nagpur states transferred in 1905.",
+   "hi": "मकड़ाई मध्य प्रांत की एक छोटी रियासत थी जो वर्तमान मध्य प्रदेश के होशंगाबाद क्षेत्र में थी। सक्ती, कवर्धा आदि मैदानी रियासतों को 1865 में ब्रिटिश सनदें मिलीं, जबकि चांगभखार 1905 में स्थानांतरित छोटा नागपुर की रियासतों के साथ आई।"
+  }
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Halba rebellion 1774-79",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Who led the Halba rebellion (1774–1779) of Bastar, whose main centre was Dongar?",
+   "hi": "डोंगर को मुख्य केंद्र बनाकर हुए बस्तर के हल्बा विद्रोह (1774–1779) का नेतृत्व किसने किया?"
+  },
+  "options": [
+   {
+    "en": "Daryav Deo",
+    "hi": "दरियावदेव"
+   },
+   {
+    "en": "Gend Singh",
+    "hi": "गेंद सिंह"
+   },
+   {
+    "en": "Ajmer Singh",
+    "hi": "अजमेर सिंह"
+   },
+   {
+    "en": "Gunda Dhur",
+    "hi": "गुंडाधुर"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Ajmer Singh, ruling from Dongar, was backed by the Halba soldiers against his brother Daryav Deo, who won with the help of the Marathas and the British (East India Company). The revolt ended with brutal suppression of the Halbas, and Bastar came under Maratha overlordship.",
+   "hi": "डोंगर से शासन करने वाले अजमेर सिंह को हल्बा सैनिकों का समर्थन प्राप्त था; उनके भाई दरियावदेव ने मराठों और अंग्रेजों (ईस्ट इंडिया कंपनी) की सहायता से विजय पाई। हल्बाओं के निर्मम दमन के साथ विद्रोह समाप्त हुआ और बस्तर मराठों के अधीन आ गया।"
+  }
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Paralkot rebellion 1825 - Gend Singh",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following pairs (rebellion – leader) is correctly matched?",
+   "hi": "निम्नलिखित में से कौन सा युग्म (विद्रोह – नेता) सही सुमेलित है?"
+  },
+  "options": [
+   {
+    "en": "Paralkot rebellion – Gend Singh",
+    "hi": "परलकोट विद्रोह – गेंद सिंह"
+   },
+   {
+    "en": "Halba rebellion – Nagul Dorla",
+    "hi": "हल्बा विद्रोह – नागुल दोरला"
+   },
+   {
+    "en": "Koi rebellion – Ajmer Singh",
+    "hi": "कोई विद्रोह – अजमेर सिंह"
+   },
+   {
+    "en": "Bhumkal – Veer Narayan Singh",
+    "hi": "भूमकाल – वीर नारायण सिंह"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Gend Singh, zamindar of Paralkot, led the Abujhmarias against Maratha and British exploitation in 1825 and was hanged on 20 January 1825 in front of his palace. Nagul Dorla led the Koi revolt (1859) and Ajmer Singh the Halba revolt.",
+   "hi": "परलकोट के जमींदार गेंद सिंह ने 1825 में मराठा व अंग्रेजी शोषण के विरुद्ध अबूझमाड़ियों का नेतृत्व किया और 20 जनवरी 1825 को उन्हें उनके महल के सामने फाँसी दी गई। नागुल दोरला ने कोई विद्रोह (1859) तथा अजमेर सिंह ने हल्बा विद्रोह का नेतृत्व किया।"
+  }
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Veer Narayan Singh of Sonakhan",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about Veer Narayan Singh:",
+   "hi": "वीर नारायण सिंह के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "During the famine of 1856 he had a trader's stored grain distributed among the starving peasants.",
+    "hi": "1856 के अकाल के समय उन्होंने एक व्यापारी के गोदाम का अनाज भूखे किसानों में बँटवा दिया।"
+   },
+   {
+    "en": "He was hanged at Raipur on 10 December 1857.",
+    "hi": "उन्हें 10 दिसंबर 1857 को रायपुर में फाँसी दी गई।"
+   },
+   {
+    "en": "He was the zamindar of Sonakhan, which lies in present-day Bastar district.",
+    "hi": "वे सोनाखान के जमींदार थे, जो वर्तमान बस्तर जिले में स्थित है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "Only 2",
+    "hi": "केवल 2"
+   },
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Narayan Singh was arrested for the grain distribution, escaped from Raipur jail in 1857, surrendered to Lieutenant Smith and was hanged at Raipur on 10 December 1857; he is regarded as Chhattisgarh's first martyr of 1857. Sonakhan lies in present Baloda Bazar–Bhatapara district, not Bastar.",
+   "hi": "अनाज बँटवाने पर नारायण सिंह को बंदी बनाया गया; 1857 में वे रायपुर जेल से निकल भागे, फिर लेफ्टिनेंट स्मिथ के सामने आत्मसमर्पण किया और 10 दिसंबर 1857 को रायपुर में उन्हें फाँसी दी गई; उन्हें 1857 का छत्तीसगढ़ का प्रथम शहीद माना जाता है। सोनाखान वर्तमान बलौदाबाजार–भाटापारा जिले में है, बस्तर में नहीं।"
+  }
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Hanuman Singh - Raipur military uprising 1858",
+  "format": "direct",
+  "difficulty": 3,
+  "q": {
+   "en": "On 18 January 1858, Hanuman Singh of the Third Regiment at Raipur attacked and killed which British officer?",
+   "hi": "18 जनवरी 1858 को रायपुर में तृतीय रेजीमेंट के हनुमान सिंह ने किस अंग्रेज अधिकारी पर हमला कर उसकी हत्या कर दी?"
+  },
+  "options": [
+   {
+    "en": "Captain Charles Elliott",
+    "hi": "कैप्टन चार्ल्स इलियट"
+   },
+   {
+    "en": "Lieutenant Smith",
+    "hi": "लेफ्टिनेंट स्मिथ"
+   },
+   {
+    "en": "Captain Edmund",
+    "hi": "कैप्टन एडमण्ड"
+   },
+   {
+    "en": "Sergeant-Major Sidwell",
+    "hi": "सार्जेंट-मेजर सिडवेल"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Hanuman Singh, a magazine lascar, killed Sergeant-Major Sidwell; the rising failed and 17 of his fellow soldiers were hanged on 22 January 1858, while Hanuman Singh himself was never captured. He is often called the 'Mangal Pandey of Chhattisgarh'.",
+   "hi": "मैगजीन लश्कर हनुमान सिंह ने सार्जेंट-मेजर सिडवेल की हत्या की; विद्रोह विफल रहा और उनके 17 साथी सैनिकों को 22 जनवरी 1858 को फाँसी दी गई, जबकि हनुमान सिंह कभी पकड़े नहीं गए। उन्हें 'छत्तीसगढ़ का मंगल पांडे' कहा जाता है।"
+  }
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Koi rebellion 1859",
+  "format": "assertion_reason",
+  "difficulty": 1,
+  "q": {
+   "en": "Read the following Assertion (A) and Reason (R) and choose the correct answer using the codes given below:",
+   "hi": "निम्नलिखित अभिकथन (A) और कारण (R) को पढ़िए तथा नीचे दिए गए कूटों की सहायता से सही उत्तर चुनिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): In 1859 the Koi tribals of southern Bastar rose in revolt with the cry 'ek sal vriksh ke peechhe ek vyakti ka sir' (one man's head for one sal tree).",
+    "hi": "अभिकथन (A): 1859 में दक्षिण बस्तर के कोई आदिवासियों ने 'एक साल वृक्ष के पीछे एक व्यक्ति का सिर' के नारे के साथ विद्रोह किया।"
+   },
+   {
+    "en": "Reason (R): The British had given contracts for felling the sal forests of the region to outside timber merchants.",
+    "hi": "कारण (R): अंग्रेजों ने इस क्षेत्र के साल वनों की कटाई का ठेका बाहरी लकड़ी व्यापारियों को दे दिया था।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both A and R are true and R is the correct explanation of A",
+    "hi": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है"
+   },
+   {
+    "en": "Both A and R are true but R is not the correct explanation of A",
+    "hi": "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है"
+   },
+   {
+    "en": "A is true but R is false",
+    "hi": "A सही है, परंतु R गलत है"
+   },
+   {
+    "en": "A is false but R is true",
+    "hi": "A गलत है, परंतु R सही है"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "The Koi revolt of 1859 in the Bhopalpatnam area was a protest against the felling of sal trees by outside (Hyderabad) contractors; it was led by Nagul Dorla, zamindar of Fotkel. The British finally had to withdraw the contractors.",
+   "hi": "1859 का कोई विद्रोह भोपालपटनम क्षेत्र में बाहरी (हैदराबादी) ठेकेदारों द्वारा साल वृक्षों की कटाई के विरोध में हुआ; इसका नेतृत्व फोतकेल के जमींदार नागुल दोरला ने किया। अंततः अंग्रेजों को ठेकेदारों को हटाना पड़ा।"
+  }
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Bhumkal 1910 - Gunda Dhur and Lal Kalendra Singh",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the persons in Column – I with their roles at the time of the Bhumkal rebellion (1910) of Bastar in Column – II.",
+   "hi": "कॉलम – I के व्यक्तियों को बस्तर के भूमकाल विद्रोह (1910) के समय उनकी भूमिका (कॉलम – II) से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Gunda Dhur",
+     "hi": "गुंडाधुर"
+    },
+    {
+     "en": "Lal Kalendra Singh",
+     "hi": "लाल कालेन्द्र सिंह"
+    },
+    {
+     "en": "Rudra Pratap Deo",
+     "hi": "रुद्रप्रताप देव"
+    },
+    {
+     "en": "Captain Gair",
+     "hi": "कैप्टन गेयर"
+    }
+   ],
+   "right": [
+    {
+     "en": "Ruler of Bastar state",
+     "hi": "बस्तर रियासत का शासक"
+    },
+    {
+     "en": "British officer who suppressed the revolt",
+     "hi": "विद्रोह का दमन करने वाला अंग्रेज अधिकारी"
+    },
+    {
+     "en": "Tribal leader from Nethanar who led the rising",
+     "hi": "नेतानार का आदिवासी नेता, जिसने विद्रोह का नेतृत्व किया"
+    },
+    {
+     "en": "Uncle of the ruler, regarded as the guide of the rebels",
+     "hi": "शासक के चाचा, जिन्हें विद्रोहियों का मार्गदर्शक माना जाता है"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-a, 3-d, 4-b",
+    "hi": "1-c, 2-a, 3-d, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   },
+   {
+    "en": "1-d, 2-c, 3-a, 4-b",
+    "hi": "1-d, 2-c, 3-a, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Gunda Dhur of Nethanar led the 1910 Bhumkal, and Lal Kalendra Singh, uncle of Raja Rudra Pratap Deo, is regarded as its guiding figure. The rising was put down by British forces under Captain Gair.",
+   "hi": "नेतानार के गुंडाधुर ने 1910 के भूमकाल का नेतृत्व किया तथा राजा रुद्रप्रताप देव के चाचा लाल कालेन्द्र सिंह इसके मार्गदर्शक माने जाते हैं। कैप्टन गेयर के नेतृत्व में अंग्रेजी सेना ने विद्रोह का दमन किया।"
+  }
+ }
+]

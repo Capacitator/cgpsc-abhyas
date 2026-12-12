@@ -1,0 +1,752 @@
+[
+{
+"year": 2025,
+"paper": 1,
+"n": 1,
+"q": "Khajuraho was the main centre of art of which time period?",
+"options": [
+"Chandel period",
+"Mughal period",
+"Gupta period",
+"Mauryan period"
+],
+"format": "direct",
+"topic": "CUL",
+"subtopic": "Khajuraho temple art"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 2,
+"q": "The SHANTI Bill, 2025 is related to which of the following sectors?",
+"options": [
+"Nuclear Energy Sector",
+"Health Sector",
+"Irrigation Sector",
+"National Highway Sector"
+],
+"format": "direct",
+"topic": "CA",
+"subtopic": "SHANTI Bill 2025"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 3,
+"q": "Which language was first accorded the status of classical language of India by the Government of India?",
+"options": [
+"Pali",
+"Prakrit",
+"Sanskrit",
+"Tamil"
+],
+"format": "direct",
+"topic": "CUL",
+"subtopic": "First classical language"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 4,
+"q": "Which type of force is used to reduce air pollution by extracting dust, soot and fly-ash particles from factory chimney emissions?",
+"options": [
+"Frictional force",
+"Electrostatic force",
+"Gravitational force",
+"Magnetic force"
+],
+"format": "direct",
+"topic": "SCI",
+"subtopic": "Electrostatic precipitator"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 5,
+"q": "From which Fiscal year, the planned and non-planned classification of expenditure of budget was discontinued?",
+"options": [
+"2012-13",
+"2015-16",
+"2017-18",
+"2020-21"
+],
+"format": "direct",
+"topic": "ECO",
+"subtopic": "Plan/non-plan expenditure merger"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 6,
+"q": "Which of the following statements about the Vernacular Press Act, 1878 are correct? i. It was passed during the time of Viceroy Lord Ripon. ii. It was repealed by Viceroy Lord Lytton. iii. It was known as the Gagging Act. iv. The law was enacted to take Government action against Vernacular newspaper, especially 'Amrit Bazar Patrika'. Select the correct option.",
+"options": [
+"Only (i) and (ii)",
+"Only (iii) and (iv)",
+"Only (i), (ii) and (iii)",
+"(i), (ii), (iii) and (iv)"
+],
+"format": "statements",
+"topic": "HIS",
+"subtopic": "Vernacular Press Act 1878"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 7,
+"q": "What was the theme of World Environment Day 2025?",
+"options": [
+"Only One Earth",
+"Solutions to Plastic Pollution",
+"Beat Plastic Pollution",
+"Ecosystem Restoration"
+],
+"format": "direct",
+"topic": "ENV",
+"subtopic": "World Environment Day 2025 theme"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 8,
+"q": "Golden Quadrilateral National Highway Development Project connects which four big metro cities of India?",
+"options": [
+"Mumbai - Cochin - Jaipur - Kolkata",
+"Delhi - Mumbai - Chennai - Kolkata",
+"Delhi - Rajkot - Indore - Kolkata",
+"Chandigarh - Surat - Bengaluru - Mumbai"
+],
+"format": "direct",
+"topic": "GEO",
+"subtopic": "Golden Quadrilateral"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 9,
+"q": "By an amendment to the Constitution of India, the right to property was removed from the list of fundamental rights and converted into a simple legal right under which Article of the Constitution?",
+"options": [
+"Article 300 A",
+"Article 290 A",
+"Article 310 A",
+"Article 280 A"
+],
+"format": "direct",
+"topic": "POL",
+"subtopic": "Right to property Art 300A"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 10,
+"q": "What is the revised investment limit for small enterprises as per the Union Budget 2025-26?",
+"options": [
+"Rs 15 Crore",
+"Rs 25 Crore",
+"Rs 35 Crore",
+"Rs 50 Crore"
+],
+"format": "direct",
+"topic": "ECO",
+"subtopic": "MSME investment limit Budget 2025-26"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 11,
+"q": "Match the following. List-I: 1. Divya Deshmukh, 2. Smriti Mandhana, 3. Sudhanshu Mittal, 4. Ayush Shetty, 5. Vandana Katariya. List-II: a. Hockey, b. Badminton, c. Kho-Kho, d. Cricket, e. Chess. Code (1)(2)(3)(4)(5):",
+"options": [
+"(e) (a) (b) (c) (d)",
+"(e) (d) (c) (b) (a)",
+"(e) (d) (c) (a) (b)",
+"(b) (a) (c) (d) (e)"
+],
+"format": "match",
+"topic": "CA",
+"subtopic": "Sportspersons and sports"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 12,
+"q": "Which is the correct order of top three positions achieved by the following States in 'Fiscal Health Index 2025' published by NITI Aayog? i. Chhattisgarh ii. Goa iii. Odisha",
+"options": [
+"(i), (ii), (iii)",
+"(ii), (i), (iii)",
+"(iii), (ii), (i)",
+"(iii), (i), (ii)"
+],
+"format": "chronology",
+"topic": "CA",
+"subtopic": "NITI Fiscal Health Index 2025 ranking"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 13,
+"q": "Where among the following, the evidence of a 'ploughed field' is found?",
+"options": [
+"Mohenjodaro",
+"Kalibangan",
+"Lothal",
+"Dholavira"
+],
+"format": "direct",
+"topic": "HIS",
+"subtopic": "Harappan ploughed field"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 14,
+"q": "Who is the author of the book \"Tilakmanjari\"?",
+"options": [
+"Dhananjay",
+"Dhanpal",
+"Dhanik",
+"Padmagupta"
+],
+"format": "direct",
+"topic": "CUL",
+"subtopic": "Tilakmanjari author"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 15,
+"q": "Which of the following sources of knowledge is accepted by Kumarilabhatta but not accepted by Prabhakara?",
+"options": [
+"Testimony",
+"Comparison",
+"Postulation",
+"Non-perception"
+],
+"format": "direct",
+"topic": "CUL",
+"subtopic": "Mimamsa pramanas"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 16,
+"q": "Who among the following great personalities of Kanishka's Court has been called the 'Indian Einstein'?",
+"options": [
+"Charaka",
+"Ashwaghosh",
+"Nagarjuna",
+"Vasumitra"
+],
+"format": "direct",
+"topic": "HIS",
+"subtopic": "Kanishka court Nagarjuna"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 17,
+"q": "Which ruler of Vijayanagar empire built a dam and canals on the Tungabhadra River?",
+"options": [
+"Devaraya I",
+"Devaraya II",
+"Bukka I",
+"Krishna Devaraya"
+],
+"format": "direct",
+"topic": "HIS",
+"subtopic": "Vijayanagara irrigation"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 18,
+"q": "In which mountain range of Himalaya, the world's longest Atal Highway Tunnel has been built?",
+"options": [
+"Shivalik mountain range",
+"Karakoram mountain range",
+"Pir Panjal mountain range",
+"Zanskar mountain range"
+],
+"format": "direct",
+"topic": "GEO",
+"subtopic": "Atal Tunnel range"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 19,
+"q": "How do wide and broad bag straps improve comfort and ease while carrying a load?",
+"options": [
+"The pressure exerted by the bag increases",
+"The force exerted by the bag increases",
+"The pressure exerted by the bag decreases",
+"The force exerted by the bag decreases"
+],
+"format": "direct",
+"topic": "SCI",
+"subtopic": "Pressure and area"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 20,
+"q": "The Rigvedic Era Gods are divided into three categories. Who among the following Gods did not completely belong to the earth category?",
+"options": [
+"Prajapati",
+"Agni",
+"Som",
+"Brihaspati"
+],
+"format": "negative",
+"topic": "HIS",
+"subtopic": "Rigvedic deity classification"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 21,
+"q": "In which of the following years, Indian Rupee was not devalued?",
+"options": [
+"1949",
+"1966",
+"1991",
+"1998"
+],
+"format": "negative",
+"topic": "ECO",
+"subtopic": "Rupee devaluation years"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 22,
+"q": "Who was the Chairman of Committee on 'doubling of farmers' income'?",
+"options": [
+"M. S. Swaminathan",
+"C. Rangarajan",
+"Ashok Dalwai",
+"Ramesh Chand"
+],
+"format": "direct",
+"topic": "ECO",
+"subtopic": "Doubling farmers income committee"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 23,
+"q": "Which two ancient Indian texts have been inscribed in the UNESCO's Memory of the World Register in 2025?",
+"options": [
+"Bhagvad Gita and Charak Samhita",
+"Bhagvad Gita and Natya Shastra",
+"Bhagvad Gita and Ramayan",
+"Bhagvad Gita and Rigveda"
+],
+"format": "direct",
+"topic": "CA",
+"subtopic": "UNESCO Memory of the World 2025"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 24,
+"q": "Under the 'Chief Election Commissioner and other Election Commissioners (appointment, conditions of service and terms of office) Act, 2023', who among the following is not included in the three-member Selection Committee constituted to recommend the name of India's Chief Election Commissioner?",
+"options": [
+"The Prime Minister of India",
+"The Chief Justice of India",
+"The Leader of Opposition in Lok Sabha",
+"A Union Cabinet Minister nominated by the Prime Minister"
+],
+"format": "negative",
+"topic": "POL",
+"subtopic": "CEC appointment Act 2023"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 25,
+"q": "The wave of expansion of an artery when blood is forced into it is called",
+"options": [
+"Heartbeat",
+"Pulse",
+"Flow",
+"Ticking"
+],
+"format": "direct",
+"topic": "SCI",
+"subtopic": "Pulse"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 26,
+"q": "Which travelogue was written by Ibn Batuta in Arabic language?",
+"options": [
+"Safarnama",
+"Kitab-ul-Hind",
+"Rihla",
+"Chachnama"
+],
+"format": "direct",
+"topic": "HIS",
+"subtopic": "Ibn Battuta Rihla"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 27,
+"q": "Which of the following elements is a metalloid?",
+"options": [
+"Silver",
+"Silicon",
+"Sulphur",
+"Sodium"
+],
+"format": "direct",
+"topic": "SCI",
+"subtopic": "Metalloids"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 28,
+"q": "Arrange the following deficits given in the Union Budget 2025-26 in descending order of percentage of Gross Domestic Product (GDP). i. Effective Revenue Deficit ii. Fiscal Deficit iii. Primary Deficit iv. Revenue Deficit",
+"options": [
+"(i), (ii), (iii), (iv)",
+"(iv), (iii), (ii), (i)",
+"(ii), (iii), (iv), (i)",
+"(ii), (iv), (iii), (i)"
+],
+"format": "chronology",
+"topic": "ECO",
+"subtopic": "Budget 2025-26 deficits"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 29,
+"q": "In context of rock formation, who first used the term \"Pleistocene\"?",
+"options": [
+"Sir Charles Lyell",
+"Kober",
+"Fox and Weddell",
+"Edward Suess"
+],
+"format": "direct",
+"topic": "GEO",
+"subtopic": "Pleistocene term origin"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 30,
+"q": "Which of the following statements is/are correct about clean energy in India in the year 2025? 1. The installed capacity of bioenergy has reached 11.61 Gigawatt. 2. The small hydro power capacity has increased to 5.16 Gigawatt. 3. The large hydro power capacity has reached 50.91 Gigawatt. 4. The installed capacity of solar energy has reached 135.81 Gigawatt.",
+"options": [
+"Only 1",
+"Only 2",
+"Only 3",
+"All of the above"
+],
+"format": "statements",
+"topic": "CA",
+"subtopic": "Renewable capacity 2025"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 31,
+"q": "A model of the Earth, which is represented by the reduced scale on a flat sheet of paper, is called",
+"options": [
+"Flat Earth Model",
+"Reduced Earth Model",
+"Distance Earth Model",
+"Scale Earth Model"
+],
+"format": "direct",
+"topic": "GEO",
+"subtopic": "Map definition"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 32,
+"q": "In the Constitution of India under Provision of which of the following Articles, the presiding officer may allow any member to address the House in his mother tongue?",
+"options": [
+"Article - 119",
+"Article - 120",
+"Article - 111",
+"Article - 112"
+],
+"format": "direct",
+"topic": "POL",
+"subtopic": "Language in Parliament Art 120"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 33,
+"q": "Among the texts given below, which is written in Sanskrit language and describes the rules of Buddhism?",
+"options": [
+"Vaipulya Sutra",
+"Vinay Pitaka",
+"Dipavamsa-Mahavamsa",
+"Jataka Tales"
+],
+"format": "direct",
+"topic": "CUL",
+"subtopic": "Buddhist Sanskrit texts"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 34,
+"q": "Which of the following States is not a beneficiary of water resources under the Sardar Sarovar Dam?",
+"options": [
+"Gujarat",
+"Madhya Pradesh",
+"Punjab",
+"Rajasthan"
+],
+"format": "negative",
+"topic": "GEO",
+"subtopic": "Sardar Sarovar beneficiaries"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 35,
+"q": "Which philosophy is not called a heterodox system?",
+"options": [
+"Carvaka",
+"Nyaya",
+"Bauddha",
+"Digambara Jain"
+],
+"format": "negative",
+"topic": "CUL",
+"subtopic": "Orthodox vs heterodox darshanas"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 36,
+"q": "Under which Article of the Constitution of India, a Judge is transferred from one High Court to another High Court?",
+"options": [
+"Article - 219",
+"Article - 220",
+"Article - 221",
+"Article - 222"
+],
+"format": "direct",
+"topic": "POL",
+"subtopic": "HC judge transfer Art 222"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 37,
+"q": "Which of the following products was the first to get a Geographical Indication (GI) tag in India?",
+"options": [
+"Darjeeling Tea",
+"Banarasi Saree",
+"Tirupati Laddu",
+"Blue Pottery of Jaipur"
+],
+"format": "direct",
+"topic": "ECO",
+"subtopic": "First GI tag"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 38,
+"q": "Arrange the following projects in chronological order of their launch in India. 1. Project Cheetah 2. Project Lion 3. Project Elephant 4. Project Tiger",
+"options": [
+"1, 2, 3, 4",
+"2, 1, 4, 3",
+"3, 2, 1, 4",
+"4, 3, 2, 1"
+],
+"format": "chronology",
+"topic": "ENV",
+"subtopic": "Wildlife conservation projects"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 39,
+"q": "What is the correct number of different crops covered under the Minimum Support Price in India? i. 5 Pulses ii. 7 Cereals iii. 7 Oilseeds. Choose the correct answer.",
+"options": [
+"Only (i) and (ii)",
+"Only (i) and (iii)",
+"Only (ii) and (iii)",
+"(i), (ii) and (iii)"
+],
+"format": "statements",
+"topic": "ECO",
+"subtopic": "MSP crop coverage"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 40,
+"q": "Consider the following four types of rural-urban streams of internal migration in India. i. From rural areas to rural areas ii. From rural areas to urban areas iii. From urban areas to urban areas iv. From urban areas to rural areas. Arrange the above in descending order of percentage as given in the Periodic Labour Force Survey 2020-21 conducted by the Ministry of Statistics and Programme Implementation.",
+"options": [
+"(ii) (iii) (i) (iv)",
+"(iii) (ii) (iv) (i)",
+"(i) (ii) (iii) (iv)",
+"(ii) (iv) (i) (iii)"
+],
+"format": "chronology",
+"topic": "GEO",
+"subtopic": "Migration streams PLFS 2020-21"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 41,
+"q": "In context of New Labour Code, consider the following statements and select the correct answer: i. 29 labour laws have been codified into 4 labour codes. ii. Employers must provide all workers above the age of 40 years with a free annual health check up. iii. Review of minimum wage in every 5 years. iv. Paid maternity leave of 24 weeks for women workers is mandatory.",
+"options": [
+"(i), (iii) and (iv)",
+"(i), (ii) and (iii)",
+"(ii), (iii) and (iv)",
+"(i), (ii) and (iv)"
+],
+"format": "statements",
+"topic": "ECO",
+"subtopic": "New Labour Codes"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 42,
+"q": "In which Mahajanapada of Ancient India in the seventh century B.C., Ayojjha town was located on the Banks of Sarayu river?",
+"options": [
+"Avanti",
+"Kosala",
+"Kamboj",
+"Panchala"
+],
+"format": "direct",
+"topic": "HIS",
+"subtopic": "Mahajanapadas"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 43,
+"q": "The study of energy transfer in various trophic levels of a food chain is",
+"options": [
+"Biotransformation",
+"Bioenergetics",
+"Biogeocoenosis",
+"Holocoenosis"
+],
+"format": "direct",
+"topic": "ENV",
+"subtopic": "Bioenergetics"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 44,
+"q": "In context of the rivers of India and its tributaries, match List-I with List-II. List-I (Rivers): a. Indus, b. Ganga, c. Brahmaputra, d. Meghna. List-II (Tributaries): i. Subansiri, ii. Kosi, iii. Jatinga, iv. Chenab. Code (a)(b)(c)(d):",
+"options": [
+"(iv) (ii) (iii) (i)",
+"(ii) (iv) (i) (iii)",
+"(iii) (i) (ii) (iv)",
+"(iv) (ii) (i) (iii)"
+],
+"format": "match",
+"topic": "GEO",
+"subtopic": "Rivers and tributaries"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 45,
+"q": "Which of the following Committee was formed for the amendment in Fiscal Responsibility and Budget Management (FRBM) Act, 2003?",
+"options": [
+"Vijay Kelkar Committee",
+"N. K. Singh Committee",
+"C. Rangarajan Committee",
+"Nachiket Mor Committee"
+],
+"format": "direct",
+"topic": "ECO",
+"subtopic": "FRBM review committee"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 46,
+"q": "Which two (02) of the following indicators included by NITI Aayog in its National Multidimensional Poverty Index have not been included by UNDP in its Multidimensional Poverty Index? i. Bank Account ii. Maternal Health iii. Electricity iv. Cooking Fuel",
+"options": [
+"(i) and (ii)",
+"(iii) and (iv)",
+"(i) and (iii)",
+"(ii) and (iv)"
+],
+"format": "negative",
+"topic": "ECO",
+"subtopic": "National MPI indicators"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 47,
+"q": "With reference to solar energy potential of States in India, consider the following statements. 1. Rajasthan has the highest solar energy potential. 2. Sikkim has the lowest solar energy potential. Choose the correct option.",
+"options": [
+"Both the statements (1) and (2) are correct",
+"Only the statement (1) is correct",
+"Only the statement (2) is correct",
+"Both the statements (1) and (2) are incorrect"
+],
+"format": "statements",
+"topic": "GEO",
+"subtopic": "State solar potential"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 48,
+"q": "Arrange the following socio-religious organisations in the correct chronological order based on their year of establishment. i. Brahmo Samaj ii. Brahmo Samaj of South India iii. Sadharan Brahmo Samaj iv. Atmiya Sabha",
+"options": [
+"(i) (ii) (iii) (iv)",
+"(iv) (iii) (ii) (i)",
+"(iv) (i) (ii) (iii)",
+"(i) (iv) (ii) (iii)"
+],
+"format": "chronology",
+"topic": "HIS",
+"subtopic": "Brahmo movement chronology"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 49,
+"q": "Sorter's disease is caused by",
+"options": [
+"Fungus",
+"Protozoa",
+"Bacteria",
+"Virus"
+],
+"format": "direct",
+"topic": "SCI",
+"subtopic": "Anthrax (sorter's disease)"
+},
+{
+"year": 2025,
+"paper": 1,
+"n": 50,
+"q": "Which of the following texts is considered to be the best text in Pali language?",
+"options": [
+"Dipavamsa",
+"Mahavamsa",
+"Vinay Pitaka",
+"Milinda Panha"
+],
+"format": "direct",
+"topic": "CUL",
+"subtopic": "Pali literature"
+}
+]

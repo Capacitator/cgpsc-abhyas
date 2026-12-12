@@ -1,0 +1,513 @@
+[
+ {
+  "topic": "APT_HINDI",
+  "subtopic": "Consonants: sibilants (ushma)",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "hi": "निम्नलिखित में से किस शब्द का पहला वर्ण ऊष्म व्यंजन है?"
+  },
+  "options": [
+   {
+    "hi": "यमुना"
+   },
+   {
+    "hi": "लगन"
+   },
+   {
+    "hi": "शरद"
+   },
+   {
+    "hi": "वरुण"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "'Sharad' begins with श, one of the ushma (sibilant/fricative) consonants श, ष, स, ह. य, र, ल, व are antahstha (semi-vowel) consonants.",
+   "hi": "'शरद' का पहला वर्ण 'श' ऊष्म व्यंजन है; ऊष्म व्यंजन श, ष, स, ह हैं। य, र, ल, व अंतःस्थ व्यंजन हैं, इसलिए शेष तीनों शब्द अंतःस्थ से आरम्भ होते हैं।"
+  }
+ },
+ {
+  "topic": "APT_HINDI",
+  "subtopic": "Yan swar sandhi",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "hi": "निम्नलिखित में से किस शब्द में यण स्वर संधि है?"
+  },
+  "options": [
+   {
+    "hi": "महोत्सव"
+   },
+   {
+    "hi": "अन्वेषण"
+   },
+   {
+    "hi": "सदैव"
+   },
+   {
+    "hi": "नयन"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Anveshan = anu + eshan: उ followed by a dissimilar vowel becomes व् (yan sandhi). Mahotsav is guna, sadaiv is vriddhi and nayan (ne + an) is ayadi sandhi.",
+   "hi": "अन्वेषण = अनु + एषण; 'उ' के बाद भिन्न स्वर आने पर 'उ' का 'व्' हो जाता है, यह यण संधि है। महोत्सव (महा + उत्सव) गुण, सदैव (सदा + एव) वृद्धि और नयन (ने + अन) अयादि संधि है।"
+  }
+ },
+ {
+  "topic": "APT_HINDI",
+  "subtopic": "Visarga sandhi splitting",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सा युग्म (शब्द – संधि-विच्छेद) सही सुमेलित है?"
+  },
+  "options": [
+   {
+    "hi": "मनोरथ – मन + रथ"
+   },
+   {
+    "hi": "दुर्गम – दु + गम"
+   },
+   {
+    "hi": "निश्चय – निः + चय"
+   },
+   {
+    "hi": "तपोवन – तप + वन"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Nishchay = nih + chay (visarga before च becomes श्). The others are manah + rath, duh + gam and tapah + van: the visarga must appear in the split.",
+   "hi": "निश्चय = निः + चय; 'च' से पहले विसर्ग 'श्' बन जाता है। अन्य शब्दों का सही विच्छेद मनः + रथ, दुः + गम और तपः + वन है; विसर्ग संधि के विच्छेद में विसर्ग दिखना आवश्यक है।"
+  }
+ },
+ {
+  "topic": "APT_HINDI",
+  "subtopic": "Bahuvrihi vs karmadharaya",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "hi": "समास के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "hi": "'पीला है जो अम्बर (वस्त्र)' — इस अर्थ में 'पीताम्बर' कर्मधारय समास है।"
+   },
+   {
+    "hi": "'दशानन' (दस हैं आनन जिसके, अर्थात् रावण) बहुव्रीहि समास है।"
+   },
+   {
+    "hi": "'शिव' के अर्थ में प्रयुक्त होने पर 'नीलकण्ठ' कर्मधारय समास है।"
+   }
+  ],
+  "tail": {
+   "hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "hi": "केवल 2"
+   },
+   {
+    "hi": "केवल 1 और 3"
+   },
+   {
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "When the compound only describes its own noun (yellow cloth) it is karmadharaya; when it points to a third person (Ravan, Shiv) it is bahuvrihi. So Neelkanth meaning Shiv is bahuvrihi, and statement 3 is wrong.",
+   "hi": "जब समस्त पद अपने ही पद की विशेषता बताए (पीला वस्त्र) तो कर्मधारय होता है; जब वह किसी अन्य (तीसरे) अर्थ — रावण, शिव — की ओर संकेत करे तो बहुव्रीहि होता है। अतः 'शिव' के अर्थ में 'नीलकण्ठ' बहुव्रीहि है, कथन 3 गलत है।"
+  }
+ },
+ {
+  "topic": "APT_HINDI",
+  "subtopic": "Krit vs taddhit suffix",
+  "format": "assertion_reason",
+  "difficulty": 2,
+  "q": {
+   "hi": "नीचे दो कथन दिए गए हैं, एक को अभिकथन (A) तथा दूसरे को कारण (R) कहा गया है:"
+  },
+  "statements": [
+   {
+    "hi": "अभिकथन (A): 'पढ़ाई' शब्द कृत् प्रत्यय से बना है।"
+   },
+   {
+    "hi": "कारण (R): कृत् प्रत्यय क्रिया की धातु के अंत में जुड़कर नए शब्द बनाते हैं।"
+   }
+  ],
+  "tail": {
+   "hi": "नीचे दिए गए कूट से सही उत्तर चुनिए:"
+  },
+  "options": [
+   {
+    "hi": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।"
+   },
+   {
+    "hi": "A और R दोनों सही हैं, परन्तु R, A की सही व्याख्या नहीं है।"
+   },
+   {
+    "hi": "A सही है, परन्तु R गलत है।"
+   },
+   {
+    "hi": "A गलत है, परन्तु R सही है।"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "Padhai = padh (verb root) + aai, so it is a krit formation, and R states exactly why. Taddhit suffixes attach to nouns, adjectives or pronouns, e.g. budha + apa = budhapa, samaj + ik = samajik.",
+   "hi": "पढ़ाई = पढ़ (धातु) + आई, इसलिए यह कृदंत है और R इसी का कारण बताता है। तद्धित प्रत्यय संज्ञा, सर्वनाम या विशेषण के अंत में लगते हैं, जैसे बूढ़ा + आपा = बुढ़ापा, समाज + इक = सामाजिक।"
+  }
+ },
+ {
+  "topic": "APT_HINDI",
+  "subtopic": "Antonyms (tatsam)",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "hi": "'उत्कर्ष' शब्द का विलोम है"
+  },
+  "options": [
+   {
+    "hi": "उन्नति"
+   },
+   {
+    "hi": "प्रकर्ष"
+   },
+   {
+    "hi": "विकर्ष"
+   },
+   {
+    "hi": "अपकर्ष"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Utkarsh (rise, advancement) is opposed by apakarsh (decline). Unnati and prakarsh are in fact near-synonyms of utkarsh. Similar tatsam antonym pairs are aastik–naastik and srishti–sanhaar.",
+   "hi": "'उत्कर्ष' (उन्नति, उत्थान) का विलोम 'अपकर्ष' (पतन) है। 'उन्नति' और 'प्रकर्ष' तो इसके समानार्थी हैं। इसी प्रकार आस्तिक–नास्तिक, सृष्टि–संहार तत्सम विलोम युग्म हैं।"
+  }
+ },
+ {
+  "topic": "APT_HINDI",
+  "subtopic": "Words with many meanings",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "hi": "निम्नलिखित में से किस शब्द के अर्थ 'हाथ', 'किरण' और 'राजस्व (टैक्स)' — तीनों होते हैं?"
+  },
+  "options": [
+   {
+    "hi": "कर"
+   },
+   {
+    "hi": "अर्थ"
+   },
+   {
+    "hi": "पद"
+   },
+   {
+    "hi": "वर्ण"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Kar means hand, ray (of light) and tax (also an elephant's trunk). Arth = wealth/meaning/purpose, pad = foot/post/word, varna = letter/colour/caste.",
+   "hi": "'कर' के अर्थ हैं — हाथ, किरण, टैक्स और हाथी की सूँड़। 'अर्थ' = धन, मतलब, प्रयोजन; 'पद' = पैर, ओहदा, शब्द; 'वर्ण' = अक्षर, रंग, जाति।"
+  }
+ },
+ {
+  "topic": "APT_HINDI",
+  "subtopic": "One word substitution",
+  "format": "match",
+  "difficulty": 1,
+  "q": {
+   "hi": "सूची-I के वाक्यांशों को सूची-II के एक शब्द से सुमेलित कीजिए तथा नीचे दिए गए कूट से सही उत्तर चुनिए:"
+  },
+  "match": {
+   "left": [
+    {
+     "hi": "जिसका कोई शत्रु न जन्मा हो"
+    },
+    {
+     "hi": "जिसे जीता न जा सके"
+    },
+    {
+     "hi": "जो दूसरों के दोष ढूँढता हो"
+    },
+    {
+     "hi": "जो बहुत कम बोलता हो"
+    }
+   ],
+   "right": [
+    {
+     "hi": "मितभाषी"
+    },
+    {
+     "hi": "अजेय"
+    },
+    {
+     "hi": "छिद्रान्वेषी"
+    },
+    {
+     "hi": "अजातशत्रु"
+    }
+   ]
+  },
+  "options": [
+   {
+    "hi": "1-b, 2-d, 3-a, 4-c"
+   },
+   {
+    "hi": "1-d, 2-b, 3-c, 4-a"
+   },
+   {
+    "hi": "1-d, 2-c, 3-b, 4-a"
+   },
+   {
+    "hi": "1-c, 2-b, 3-d, 4-a"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Ajatashatru = one whose enemy was never born; ajeya = unconquerable; chhidranveshi = fault-finder; mitbhashi = one who speaks little.",
+   "hi": "अजातशत्रु — जिसका शत्रु पैदा ही न हुआ हो; अजेय — जिसे जीता न जा सके; छिद्रान्वेषी — दूसरों के दोष (छिद्र) खोजने वाला; मितभाषी — कम (मित) बोलने वाला।"
+  }
+ },
+ {
+  "topic": "APT_HINDI",
+  "subtopic": "Spelling correction",
+  "format": "direct",
+  "difficulty": 3,
+  "q": {
+   "hi": "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द कौन-सा है?"
+  },
+  "options": [
+   {
+    "hi": "कवयित्री"
+   },
+   {
+    "hi": "उज्वल"
+   },
+   {
+    "hi": "अनुग्रहीत"
+   },
+   {
+    "hi": "सन्यासी"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Kavayitri (कवयित्री) is correct. The correct forms of the others are उज्ज्वल (ut + jval, with a double ज), अनुगृहीत (anu + grihit, with गृ not ग्र) and संन्यासी (sam + nyasi, with the anusvara).",
+   "hi": "'कवयित्री' शुद्ध है। अन्य के शुद्ध रूप हैं — उज्ज्वल (उत् + ज्वल), अनुगृहीत (अनु + गृहीत) और संन्यासी (सम् + न्यासी)।"
+  }
+ },
+ {
+  "topic": "APT_HINDI",
+  "subtopic": "Abstract noun formation",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "hi": "मूल शब्द और उससे बनी भाववाचक संज्ञा के निम्नलिखित युग्मों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "hi": "बूढ़ा – बुढ़ापा"
+   },
+   {
+    "hi": "मनुष्य – मनुष्यता"
+   },
+   {
+    "hi": "पढ़ना – पढ़ाकू"
+   }
+  ],
+  "tail": {
+   "hi": "उपर्युक्त में से कौन-सा/से युग्म सही है/हैं?"
+  },
+  "options": [
+   {
+    "hi": "केवल 1"
+   },
+   {
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Budhapa (from the adjective budha) and manushyata (from the common noun manushya) are abstract nouns. Padhaku ('studious') is an adjective, not an abstract noun; the abstract noun from padhna is padhai.",
+   "hi": "बुढ़ापा (विशेषण 'बूढ़ा' से) और मनुष्यता (जातिवाचक 'मनुष्य' से) भाववाचक संज्ञाएँ हैं। 'पढ़ाकू' विशेषण है, भाववाचक संज्ञा नहीं; 'पढ़ना' क्रिया से भाववाचक संज्ञा 'पढ़ाई' बनती है।"
+  }
+ },
+ {
+  "topic": "APT_HINDI",
+  "subtopic": "Relative and indefinite pronouns",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "hi": "निम्नलिखित में से किस वाक्य में संबंधवाचक सर्वनाम का प्रयोग हुआ है?"
+  },
+  "options": [
+   {
+    "hi": "कोई दरवाज़े पर खड़ा है।"
+   },
+   {
+    "hi": "तुम क्या पढ़ रहे हो?"
+   },
+   {
+    "hi": "मैं यह काम स्वयं करूँगा।"
+   },
+   {
+    "hi": "जिसकी लाठी उसकी भैंस।"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Jiski ... uski links two clauses, so it is a relative pronoun. Koi is an indefinite pronoun, kya interrogative and swayam reflexive.",
+   "hi": "'जिसकी ... उसकी' दो उपवाक्यों का संबंध जोड़ते हैं, अतः संबंधवाचक सर्वनाम हैं। 'कोई' अनिश्चयवाचक, 'क्या' प्रश्नवाचक और 'स्वयं' निजवाचक सर्वनाम है।"
+  }
+ },
+ {
+  "topic": "APT_HINDI",
+  "subtopic": "Causative verbs",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "hi": "निम्नलिखित में से कौन-सा क्रम (मूल क्रिया – प्रथम प्रेरणार्थक – द्वितीय प्रेरणार्थक) सही नहीं है?"
+  },
+  "options": [
+   {
+    "hi": "पढ़ना – पढ़ाना – पढ़वाना"
+   },
+   {
+    "hi": "देखना – दिखाना – दिखवाना"
+   },
+   {
+    "hi": "खाना – खिलाना – खिलवाना"
+   },
+   {
+    "hi": "सोना – सुलवाना – सुलाना"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The correct order is sona – sulana – sulwana. In the first causative the subject makes someone do the act directly; in the second (-vaana) it gets it done through another person.",
+   "hi": "सही क्रम सोना – सुलाना – सुलवाना है। प्रथम प्रेरणार्थक (सुलाना) में कर्ता स्वयं प्रेरणा देता है, द्वितीय प्रेरणार्थक (सुलवाना) में किसी दूसरे के माध्यम से काम करवाता है।"
+  }
+ },
+ {
+  "topic": "APT_HINDI",
+  "subtopic": "Idioms on body parts",
+  "format": "match",
+  "difficulty": 1,
+  "q": {
+   "hi": "सूची-I के मुहावरों को सूची-II के अर्थों से सुमेलित कीजिए तथा नीचे दिए गए कूट से सही उत्तर चुनिए:"
+  },
+  "match": {
+   "left": [
+    {
+     "hi": "नाक में दम करना"
+    },
+    {
+     "hi": "कान भरना"
+    },
+    {
+     "hi": "दाँत खट्टे करना"
+    },
+    {
+     "hi": "हाथ पीले करना"
+    }
+   ],
+   "right": [
+    {
+     "hi": "विवाह करना"
+    },
+    {
+     "hi": "बहुत परेशान करना"
+    },
+    {
+     "hi": "चुगली करना"
+    },
+    {
+     "hi": "पराजित करना"
+    }
+   ]
+  },
+  "options": [
+   {
+    "hi": "1-c, 2-b, 3-d, 4-a"
+   },
+   {
+    "hi": "1-b, 2-c, 3-a, 4-d"
+   },
+   {
+    "hi": "1-b, 2-c, 3-d, 4-a"
+   },
+   {
+    "hi": "1-d, 2-c, 3-b, 4-a"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Naak mein dam karna = to harass; kaan bharna = to poison someone's ears; daant khatte karna = to defeat; haath peele karna = to marry off (a daughter).",
+   "hi": "नाक में दम करना — बहुत परेशान करना; कान भरना — चुगली करना; दाँत खट्टे करना — पराजित करना; हाथ पीले करना — विवाह करना (विशेषकर कन्या का)।"
+  }
+ },
+ {
+  "topic": "APT_HINDI",
+  "subtopic": "Western Hindi dialects and Devanagari",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "hi": "हिन्दी भाषा और लिपि के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "hi": "ब्रजभाषा और बुंदेली पश्चिमी हिन्दी की बोलियाँ हैं।"
+   },
+   {
+    "hi": "छत्तीसगढ़ी पश्चिमी हिन्दी वर्ग की बोली है।"
+   },
+   {
+    "hi": "देवनागरी लिपि का विकास ब्राह्मी लिपि से हुआ है।"
+   }
+  ],
+  "tail": {
+   "hi": "उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "hi": "केवल 1 और 3"
+   },
+   {
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "Western Hindi covers Khadi Boli, Braj, Haryanvi, Bundeli and Kannauji; Chhattisgarhi belongs to Eastern Hindi with Awadhi and Bagheli. Devanagari developed from Brahmi through the Gupta and Nagari scripts.",
+   "hi": "पश्चिमी हिन्दी में खड़ी बोली, ब्रज, हरियाणवी, बुंदेली और कन्नौजी आती हैं; छत्तीसगढ़ी अवधी और बघेली के साथ पूर्वी हिन्दी की बोली है। देवनागरी लिपि ब्राह्मी से गुप्त और नागरी लिपि के क्रम में विकसित हुई।"
+  }
+ }
+]

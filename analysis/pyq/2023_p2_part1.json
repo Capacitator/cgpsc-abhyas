@@ -1,0 +1,752 @@
+[
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 1,
+  "q": "A man proceeding to the North turns to the right. After some time, he takes a turn to the left and again to the left. Then he goes to his right and after some distance again turns towards his right. The direction in which he is now moving is",
+  "options": [
+   "East",
+   "West",
+   "South",
+   "North"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Direction sense - turns"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 2,
+  "q": "If in a certain code, CHILDREN is written as BGHKESFO, how is GEOMETRY written in that code?",
+  "options": [
+   "FDNMFUSX",
+   "FDNLFUSZ",
+   "HDMNFUTZ",
+   "HDNMFUTY"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Coding-decoding letters"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 3,
+  "q": "Sham tells his daughter, 7 years ago, I was seven times as old as you were then. Also 3 years from now, I shall be three times as old as you will be. What is Sham's present age?",
+  "options": [
+   "46",
+   "50",
+   "42",
+   "55"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Ages problem"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 4,
+  "q": "2^30 + 2^30 + 2^30 + 2^30 = ?",
+  "options": [
+   "8^120",
+   "8^30",
+   "2^26",
+   "2^32"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Exponents"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 5,
+  "q": "Towards which directions is Q from R if Q is exactly to the east of M and M is exactly to the South of R?",
+  "options": [
+   "North - East",
+   "North - West",
+   "South - East",
+   "South - West"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Direction sense - relative position"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 6,
+  "q": "Puzzle: 13 flats on floors II, III, IV; 5 unoccupied; 3 managers, 2 teachers, 2 lawyers, 1 doctor occupy the rest; 3-6 flats per floor; no two of same profession on a floor; on II floor (4 flats) one occupant is a lawyer with only one neighbour; one lawyer lives one floor below the other; doctor not neighbour of any lawyer; no flat unoccupied on III floor. How many flats are occupied on the IV floor?",
+  "options": [
+   "Two",
+   "Three",
+   "Four",
+   "Data inadequate"
+  ],
+  "format": "passage",
+  "topic": "APT_REASON",
+  "subtopic": "Floor/flat arrangement puzzle"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 7,
+  "q": "Puzzle: 13 flats on floors II, III, IV; 5 unoccupied; 3 managers, 2 teachers, 2 lawyers, 1 doctor occupy the rest; 3-6 flats per floor; no two of same profession on a floor; on II floor (4 flats) one occupant is a lawyer with only one neighbour; one lawyer lives one floor below the other; doctor not neighbour of any lawyer; no flat unoccupied on III floor. How many flats are there on the III floor?",
+  "options": [
+   "Three",
+   "Four",
+   "Five",
+   "None of the above"
+  ],
+  "format": "passage",
+  "topic": "APT_REASON",
+  "subtopic": "Floor/flat arrangement puzzle"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 8,
+  "q": "It is a form of body language and most important aspect in the communication process",
+  "options": [
+   "Speech",
+   "Eye contact",
+   "Selectivity",
+   "Both (A) and (B)"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Non-verbal communication - eye contact"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 9,
+  "q": "In a class of 78 students, 41 are taking French, 22 are taking German. Of the students taking French or German, 9 are taking both courses. How many students are not enrolled in either course?",
+  "options": [
+   "6",
+   "15",
+   "24",
+   "18"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Sets / Venn counting"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 10,
+  "q": "In a class of 45 students, Aditya's rank is twelve from top. What is his rank from bottom?",
+  "options": [
+   "33",
+   "34",
+   "35",
+   "Cannot be determined"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "Ranking"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 11,
+  "q": "Consider the following three digit numbers: 574 658 821 945 247. If 1 is subtracted from the first digit of each number, then how many numbers thus formed will be divisible by three?",
+  "options": [
+   "None",
+   "One",
+   "Two",
+   "Three"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Divisibility by 3"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 12,
+  "q": "Two tankers contain 850 L and 680 L of petrol respectively. What is the maximum capacity of a container which can measure the petrol of either tanker, in exact number of times?",
+  "options": [
+   "170 L",
+   "180 L",
+   "200 L",
+   "195 L"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "HCF application"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 13,
+  "q": "500 workers can finish a work in 8 days. How many workers will finish the same work in 5 days?",
+  "options": [
+   "800",
+   "575",
+   "925",
+   "None of these"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Time and work"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 14,
+  "q": "Complete the following analogy. President : Country :: ? : State",
+  "options": [
+   "Chief Minister",
+   "State Minister",
+   "Governor",
+   "Speaker"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Analogy"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 15,
+  "q": "Selection criteria for marketing manager: (I) graduate with at least 55%; (II) at least 40% in selection interview; (III) post-qualification work experience of at least 5 years in marketing division; (IV) at least 45% in selection examination; (V) PG degree/diploma in marketing management with at least 60%. Exceptions: (i) if II not met but at least 60% in selection examination, refer to VP-Marketing; (ii) if III not met but at least 3 years as Deputy Marketing Manager, refer to GM-Marketing. Rakesh has secured 56% marks in B.B.A. He has been working in the Marketing division of an organisation for the past seven years after completing his Post Graduate degree in marketing with 62% marks. He has secured 62% marks in the selection examination and 38% marks in the selection interview.",
+  "options": [
+   "Candidate is to be selected",
+   "Candidate is not to be selected",
+   "Case is to be referred to GM - Marketing",
+   "Case is to be referred to VP - Marketing"
+  ],
+  "format": "passage",
+  "topic": "APT_IPS",
+  "subtopic": "Decision making - selection criteria"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 16,
+  "q": "Selection criteria for marketing manager: (I) graduate with at least 55%; (II) at least 40% in selection interview; (III) post-qualification work experience of at least 5 years in marketing division; (IV) at least 45% in selection examination; (V) PG degree/diploma in marketing management with at least 60%. Exceptions: (i) if II not met but at least 60% in selection examination, refer to VP-Marketing; (ii) if III not met but at least 3 years as Deputy Marketing Manager, refer to GM-Marketing. Varsha has secured 59% marks in B.A. She has secured 42% marks in the selection interview and 48% marks in the selection examination. She has been working in the Marketing division of an organization for the past 7 years after completing her PG in Marketing Management with 75% marks.",
+  "options": [
+   "Candidate is to be selected",
+   "Candidate is not to be selected",
+   "Case is to be referred to GM - Marketing",
+   "Case is to be referred to VP - Marketing"
+  ],
+  "format": "passage",
+  "topic": "APT_IPS",
+  "subtopic": "Decision making - selection criteria"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 17,
+  "q": "Selection criteria for marketing manager: (I) graduate with at least 55%; (II) at least 40% in selection interview; (III) post-qualification work experience of at least 5 years in marketing division; (IV) at least 45% in selection examination; (V) PG degree/diploma in marketing management with at least 60%. Exceptions: (i) if II not met but at least 60% in selection examination, refer to VP-Marketing; (ii) if III not met but at least 3 years as Deputy Marketing Manager, refer to GM-Marketing. Nidhi secured 60% marks in the selection interview and 40% marks in the selection examination. She has been working in the Marketing Division of an organisation for the past eight year after completing her Post Graduate degree in Marketing Management with 65% marks. She has secured 59% marks in B.Sc.",
+  "options": [
+   "Candidate is to be selected",
+   "Candidate is not to be selected",
+   "Case is to be referred to GM - Marketing",
+   "Case is to be referred to VP - Marketing"
+  ],
+  "format": "passage",
+  "topic": "APT_IPS",
+  "subtopic": "Decision making - selection criteria"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 18,
+  "q": "A sum of Rs 2,000 is invested at 7% simple interest per year. Calculate the interest at the end of each year. What will be the interest at the end of 20th year?",
+  "options": [
+   "Rs 2,800",
+   "Rs 3,000",
+   "Rs 2,950",
+   "Rs 2,750"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Simple interest"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 19,
+  "q": "Which of the following statement is not true about listening?",
+  "options": [
+   "We listen to learn.",
+   "We listen to build and maintain relationships.",
+   "We listen to resolve conflicts.",
+   "Listening happens only when you don't respond."
+  ],
+  "format": "negative",
+  "topic": "APT_IPS",
+  "subtopic": "Listening skills"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 20,
+  "q": "What is the average of all the multiples of ten from 10 to 190 (Both are inclusive)?",
+  "options": [
+   "90",
+   "95",
+   "110",
+   "100"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Average of series"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 21,
+  "q": "It is the study of body language used for non-verbal communication",
+  "options": [
+   "Haptics",
+   "Proxemics",
+   "Kinesics",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Non-verbal communication - kinesics"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 22,
+  "q": "Choose a similar word. Sitar : Guitar : Tanpura",
+  "options": [
+   "Trumpet",
+   "Violin",
+   "Harmonium",
+   "Mridanga"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Classification / similar word"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 23,
+  "q": "On which day of week did Mohan visit Bangalore? I. Mohan took leave on Wednesday. II. Mohan visited his brother on Friday, the previous day of his visit to Bangalore.",
+  "options": [
+   "Sunday",
+   "Thursday",
+   "Saturday",
+   "Tuesday"
+  ],
+  "format": "statements",
+  "topic": "APT_REASON",
+  "subtopic": "Day/calendar reasoning"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 24,
+  "q": "Read both the statements and choose the most appropriate option. In which month of the year did Rahul go abroad for a vacation? I. Rahul correctly remembers that he went for a vacation in the first half of the year. II. Rahul's son correctly remembers that he went after 31st March but before 1st May.",
+  "options": [
+   "The data either in I alone or II alone are sufficient",
+   "The data in both statements I and II are necessary",
+   "The data in Statement I alone is sufficient",
+   "The data in Statement II alone is sufficient"
+  ],
+  "format": "statements",
+  "topic": "APT_REASON",
+  "subtopic": "Data sufficiency"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 25,
+  "q": "If the first and third letters in the word NECESSARY were interchanged, also the fourth and the sixth letters and the seventh and the ninth letters, which of the following would be the seventh letter from the left?",
+  "options": [
+   "Y",
+   "A",
+   "R",
+   "E"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Letter rearrangement"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 26,
+  "q": "It makes a person happier, helps build and maintain relationships and increases one's chances of success",
+  "options": [
+   "Physical health",
+   "Positive attitude",
+   "Mental health",
+   "Both (A) and (C)"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Positive attitude / soft skills"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 27,
+  "q": "The ratio of incomes of two persons is 9 : 7 and the ratio of their expenditure is 4 : 3. If each of them manages to save Rs 2,000 per month, then find their monthly incomes.",
+  "options": [
+   "Rs 18,000 and Rs 14,000",
+   "Rs 20,000 and Rs 20,000",
+   "Rs 22,000 and Rs 20,000",
+   "Rs 16,000 and Rs 12,000"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Ratio - income and expenditure"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 28,
+  "q": "Choose the odd one out.",
+  "options": [
+   "Carrot",
+   "Potato",
+   "Beetroot",
+   "Cucumber"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Odd one out"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 29,
+  "q": "A is richer than B, C is richer than A, D is richer than C and E is richest of all. If they are made to sit in above degree of richness, who will be in the middle?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Ordering / ranking"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 30,
+  "q": "Family: Sweety, Ramesh and Shivender are children of Mr. and Mrs. Agnihothri; Rima, Raju and Sunil are children of Mr. and Mrs. Karkera; Sunil and Sweety are married with children Amar and Sonu; Geethika and Rahul are children of Mr. and Mrs. Amin; Geethika is married to Shivender with children Prathul, Pratheeksha and Prathik. How is Ramesh related to Pratheek?",
+  "options": [
+   "Cousin",
+   "Uncle",
+   "Brother",
+   "Nephew"
+  ],
+  "format": "passage",
+  "topic": "APT_REASON",
+  "subtopic": "Blood relations"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 31,
+  "q": "Family: Sweety, Ramesh and Shivender are children of Mr. and Mrs. Agnihothri; Rima, Raju and Sunil are children of Mr. and Mrs. Karkera; Sunil and Sweety are married with children Amar and Sonu; Geethika and Rahul are children of Mr. and Mrs. Amin; Geethika is married to Shivender with children Prathul, Pratheeksha and Prathik. How is Rahul related to Shivender?",
+  "options": [
+   "Cousin",
+   "Uncle",
+   "Brother",
+   "Brother-in-law"
+  ],
+  "format": "passage",
+  "topic": "APT_REASON",
+  "subtopic": "Blood relations"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 32,
+  "q": "A man steadily goes 8 m due east and 6 m due north. What is the distance between initial and final point?",
+  "options": [
+   "9 m",
+   "48 m",
+   "2 m",
+   "10 m"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "Direction sense - distance"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 33,
+  "q": "It indicates traits such as outgoing, talkative, assertive and energetic behaviour",
+  "options": [
+   "Adaptability",
+   "Optimistic",
+   "Extraversion",
+   "Neuroticism"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Personality traits - extraversion"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 34,
+  "q": "An aeroplane leaves an airport and flies due north at a speed of 1000 km/hr. At the same time, another aeroplane leaves the same airport and flies due west at a speed of 1200 km/hr. How far apart will be the two aeroplanes after 1 1/2 hr?",
+  "options": [
+   "300√15 km",
+   "300√33 km",
+   "300√61 km",
+   "300√57 km"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Speed-distance with Pythagoras"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 35,
+  "q": "The ability to listen with an open mind and in turn send a convincing message",
+  "options": [
+   "Social skill",
+   "Communication",
+   "Adaptability",
+   "Counselling"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Communication skill definition"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 36,
+  "q": "If 25th of August in a year is Thursday, then number of Mondays in that month is",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "Calendar"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 37,
+  "q": "The angles of a triangle are in the ratio 2 : 3 : 4. Which is the biggest angle?",
+  "options": [
+   "80°",
+   "76°",
+   "84°",
+   "92°"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Ratio - triangle angles"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 38,
+  "q": "Choose the odd pair of words.",
+  "options": [
+   "China : Beijing",
+   "Russia : Moscow",
+   "Spain : Madrid",
+   "Australia : Sydney"
+  ],
+  "format": "pair",
+  "topic": "APT_REASON",
+  "subtopic": "Odd pair - country capital"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 39,
+  "q": "Seating: 8 friends P, Q, R, S, T, V, W, Y around a square table, four at corners facing centre, four at middle of sides facing outside; P (faces centre) sits third to the right of V; T (faces centre) is not an immediate neighbour of V; only one person sits between V and W; S sits second to the right of Q; Q faces the centre; R is not an immediate neighbour of P. Who is second to the left of Q?",
+  "options": [
+   "P",
+   "V",
+   "T",
+   "Y"
+  ],
+  "format": "passage",
+  "topic": "APT_REASON",
+  "subtopic": "Square table seating arrangement"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 40,
+  "q": "Seating: 8 friends P, Q, R, S, T, V, W, Y around a square table, four at corners facing centre, four at middle of sides facing outside; P (faces centre) sits third to the right of V; T (faces centre) is not an immediate neighbour of V; only one person sits between V and W; S sits second to the right of Q; Q faces the centre; R is not an immediate neighbour of P. Which of the following is true regarding R?",
+  "options": [
+   "R faces the centre",
+   "R is an immediate neighbor of V",
+   "R sits exactly between T and S",
+   "Q sits third to left of R"
+  ],
+  "format": "passage",
+  "topic": "APT_REASON",
+  "subtopic": "Square table seating arrangement"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 41,
+  "q": "Seating: 8 friends P, Q, R, S, T, V, W, Y around a square table, four at corners facing centre, four at middle of sides facing outside; P (faces centre) sits third to the right of V; T (faces centre) is not an immediate neighbour of V; only one person sits between V and W; S sits second to the right of Q; Q faces the centre; R is not an immediate neighbour of P. What is the position of T with respect to V?",
+  "options": [
+   "2nd to the left",
+   "4th to the left",
+   "3rd to the left",
+   "3rd to the right"
+  ],
+  "format": "passage",
+  "topic": "APT_REASON",
+  "subtopic": "Square table seating arrangement"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 42,
+  "q": "What is the sum of first 22 terms of A.P. 8, 3, -2, ...?",
+  "options": [
+   "979",
+   "-979",
+   "799",
+   "-997"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Arithmetic progression sum"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 43,
+  "q": "An article is sold at 20% gain on the cost price. What is the ratio of selling price and cost price?",
+  "options": [
+   "6 : 5",
+   "5 : 4",
+   "7 : 3",
+   "2 : 5"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Profit and loss ratio"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 44,
+  "q": "This involves the ability to negotiate and resolve disagreements",
+  "options": [
+   "Leadership",
+   "Creative thinking",
+   "Conflict management",
+   "Critical thinking"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Conflict management"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 45,
+  "q": "Choose the odd one out.",
+  "options": [
+   "7324",
+   "9611",
+   "2690",
+   "1754"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Odd number out"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 46,
+  "q": "Effective communication skills include which of the following?",
+  "options": [
+   "Written communication",
+   "Active listening",
+   "Conflict resolution",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Communication skills components"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 47,
+  "q": "Statement: The best evidence of India's glorious past is the growing popularity of Ayurvedic medicines in the west. Conclusions: I. Ayurvedic medicines are not popular in India. II. Allopathic medicines are more popular in India.",
+  "options": [
+   "Only conclusion II follows",
+   "Only conclusion I follows",
+   "Either I or II follows",
+   "Neither I nor II follows"
+  ],
+  "format": "statements",
+  "topic": "APT_REASON",
+  "subtopic": "Statement and conclusions"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 48,
+  "q": "Which of the following is not a social skill?",
+  "options": [
+   "Building bond",
+   "Collaboration",
+   "Communication",
+   "Creative thinking"
+  ],
+  "format": "negative",
+  "topic": "APT_IPS",
+  "subtopic": "Social skills"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 49,
+  "q": "Rajeev planned his journey to Mumbai as follows: He will travel 5/9th of the total distance by an aeroplane, 3/4th of the remaining by train and the remaining distance of 200 km by a car. What is the total distance of Mumbai?",
+  "options": [
+   "1800 km",
+   "2400 km",
+   "1600 km",
+   "2250 km"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Fractions - distance"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 50,
+  "q": "The best kind of listening which happens when you hear, understand, respond and remember what is being said is",
+  "options": [
+   "Passive listening",
+   "Active listening",
+   "Selective listening",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "Active listening"
+ }
+]

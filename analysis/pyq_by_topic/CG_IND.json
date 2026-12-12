@@ -1,0 +1,579 @@
+[
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 55,
+  "q": "In Chhattisgarh, garnet mineral is found in which of the following districts?",
+  "options": [
+   "Gariyaband, Jashpur, Bijapur",
+   "Balrampur, Surguja, Mahasamund",
+   "Raigarh, Koriya, Korba",
+   "Mungeli, Sukma, Kondagaon"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Garnet districts"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 78,
+  "q": "Match the minerals found in Chhattisgarh (Column-I) with their locations (Column-II). Column-I: 1. Quartzite, 2. Mica, 3. Lead, 4. Fireclay. Column-II: a. Pendri, b. Chiraipani, c. Gudhipurwa, d. Bhalai (Lundra).",
+  "options": [
+   "1-a, 2-c, 3-b, 4-d",
+   "1-d, 2-c, 3-a, 4-b",
+   "1-d, 2-b, 3-c, 4-a",
+   "1-b, 2-a, 3-d, 4-c"
+  ],
+  "format": "match",
+  "topic": "CG_IND",
+  "subtopic": "Mineral locations"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 85,
+  "q": "Which facts are correct regarding the current irrigation potential of Chhattisgarh State? i. At present the irrigation potential of the State is 21.76 lakh hectares. ii. At present 2514 minor irrigation schemes have been in the State. iii. 49.50% of the groundwater is being used in the State. iv. After the formation of the State additional irrigation capacity has been developed in an area of 10.48 lakh hectares.",
+  "options": [
+   "(i), (ii) and (iii)",
+   "(i) and (ii)",
+   "(iv) and (i)",
+   "(ii) and (iii)"
+  ],
+  "format": "statements",
+  "topic": "CG_IND",
+  "subtopic": "Irrigation potential"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 88,
+  "q": "Which of the following statements regarding the Chhattisgarh Industrial Development Policy 2024-30 is/are correct? 1. The Chhattisgarh Industrial Development Policy 2024-30 will be effective from the date 1st November 2024 until 31st March 2030. 2. Under the Chhattisgarh Industrial Development Policy 2024-30, on the basis of the size of investment industries have been classified into 6 categories. 3. Under the Chhattisgarh Industrial Development Policy 2024-30, for industrial investment promotion entrepreneurs/investors have been classified into 7 categories. 4. Nutraceutical product enterprises are included in the list of Thrust Sector Enterprises.",
+  "options": [
+   "Only 1",
+   "Only 2",
+   "Only 1, 3 and 4",
+   "All of the above"
+  ],
+  "format": "statements",
+  "topic": "CG_IND",
+  "subtopic": "Industrial Development Policy 2024-30"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 95,
+  "q": "What was the installed capacity (in megawatts) for electricity utilization in Chhattisgarh State as of 2024?",
+  "options": [
+   "2840 megawatts",
+   "138.70 megawatts",
+   "2850 megawatts",
+   "2978.70 megawatts"
+  ],
+  "format": "numeric",
+  "topic": "CG_IND",
+  "subtopic": "Installed power capacity"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 56,
+  "q": "In which district of Chhattisgarh Solar Special Economic Zone (SEZ) is being developed?",
+  "options": [
+   "Raipur",
+   "Durg",
+   "Bilaspur",
+   "Rajnandgaon"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Solar SEZ location"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 63,
+  "q": "The Fertilizer Corporation of India has established coal-based chemical fertilizer plant in which of the following districts of Chhattisgarh?",
+  "options": [
+   "Raigarh",
+   "Korba",
+   "Raipur",
+   "Durg"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "FCI coal-based fertilizer plant"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 67,
+  "q": "With whose cooperation NTPC (National Super Thermal Power Centre) was established in Korba in the year 1982-83?",
+  "options": [
+   "World Bank",
+   "Asia Development Bank",
+   "State Bank of India",
+   "Grant by Central Government"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "NTPC Korba funding"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 72,
+  "q": "The Central Government has announced the opening of first lithium mine of India in which of the following districts of Chhattisgarh?",
+  "options": [
+   "Bastar",
+   "Raigarh",
+   "Korba",
+   "Janjgir-Champa"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "First lithium mine"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 93,
+  "q": "Chhattisgarh District Mineral Institute (Foundation) Trust Rule 2015 has been notified by the State Government in",
+  "options": [
+   "January 2015",
+   "December 2015",
+   "April 2015",
+   "November 2015"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "DMF Trust Rules 2015 date"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 98,
+  "q": "In which of the following districts Beryl mineral is found?",
+  "options": [
+   "Korba",
+   "Raigarh",
+   "Jashpur",
+   "Raipur"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Beryl mineral district"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 51,
+  "q": "Match the location of following industries in Chhattisgarh. (a) Bharat Aluminium Company Limited (b) Jute industry (c) Lafarge Cement Limited (d) Kosa cloth industry -- (i) Sonadih (ii) Janjgir Champa (iii) Korba (iv) Raigarh. Code (a)(b)(c)(d):",
+  "options": [
+   "(iii) (iv) (i) (ii)",
+   "(i) (ii) (iii) (iv)",
+   "(iv) (iii) (ii) (i)",
+   "(iii) (ii) (iv) (i)"
+  ],
+  "format": "match",
+  "topic": "CG_IND",
+  "subtopic": "Industry locations in CG"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 68,
+  "q": "STPI - Software Technology Parks of India's Centre is situated at",
+  "options": [
+   "Nawa Raipur",
+   "Bhilai",
+   "Rajnand Gaon",
+   "Bilaspur"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "STPI centre location"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 74,
+  "q": "Match the following sites of precious minerals in Chhattisgarh. (a) Alexandrite (b) Corundum (c) Gold (d) Diamond -- (i) Bijapur (ii) Devbhog (iii) Mainpur (iv) Balodabazar. Code (a)(b)(c)(d):",
+  "options": [
+   "(ii) (i) (iv) (iii)",
+   "(i) (ii) (iii) (iv)",
+   "(iv) (iii) (ii) (i)",
+   "(iii) (ii) (i) (iv)"
+  ],
+  "format": "match",
+  "topic": "CG_IND",
+  "subtopic": "Precious mineral sites"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 89,
+  "q": "In which of the following districts of Chhattisgarh Geo-thermal Power Plant is proposed for establishment?",
+  "options": [
+   "Korba",
+   "Balrampur",
+   "Durg",
+   "Kanker"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Geothermal power plant"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 73,
+  "q": "In Chhattisgarh, maximum Tin deposit occurs in the area:",
+  "options": [
+   "Mainpat",
+   "Maikal Range",
+   "Dandkaranya",
+   "Mahanadi Basin"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Tin deposits"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 75,
+  "q": "In which of the following districts 'Marwa Taap Vidyut Sanyantra' was established?",
+  "options": [
+   "Kawardha",
+   "Janjgir-Champa",
+   "Korba",
+   "Sarguja"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Marwa thermal power plant location"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 38,
+  "q": "The following cement factories are situated in which Tahsil of State? Correctly match:\n(a) Shree Cement - (i) Ahiwara\n(b) Ultratech - (ii) Tilda\n(c) J. K. Laxmi - (iii) Simga\n(d) Century Cement - (iv) Balodabazar",
+  "options": [
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+   "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+   "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+  ],
+  "format": "match",
+  "topic": "CG_IND",
+  "subtopic": "Cement factories by tahsil"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 39,
+  "q": "Match the mineral deposits and areas found in Chhattisgarh:\nMineral Deposit - Area\n(a) Diamond - (i) Latapara\n(b) Limestone - (ii) Jangda\n(c) Manganese - (iii) Jhipan\n(d) Garnet - (iv) Parsoli",
+  "options": [
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+   "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+   "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+  ],
+  "format": "match",
+  "topic": "CG_IND",
+  "subtopic": "Mineral deposits and locations"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 67,
+  "q": "In which district Iklama iron ore arealies?",
+  "options": [
+   "Rajnandgaon",
+   "Kanker",
+   "Durg",
+   "Kabirdham"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Iklama iron ore district"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 71,
+  "q": "How much amount (in crores of rupees) the State of Chhattisgarh received as revenue from mineral in the year 2018-19?",
+  "options": [
+   "6110.23",
+   "4911.41",
+   "5967.21",
+   "5822.23"
+  ],
+  "format": "numeric",
+  "topic": "CG_IND",
+  "subtopic": "Mineral revenue 2018-19"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 93,
+  "q": "Consider the following statements related to 'Bodhghat Project' and choose the correct answer:\nStatement I: It is located at the river Indravati\nStatement II: The beneficiary districts of this project will be Dantewada, Sukma and Bijapur\nStatement III: The proposed irrigation capacity of this project is 3,66,580 hectares\nStatement IV: The proposed electricity-generation capacity of this project is 300 Megawatts",
+  "options": [
+   "Only Statement I and III are correct",
+   "Only Statement II and IV are correct",
+   "Only Statement I, II and IV are correct",
+   "All the four statements are correct"
+  ],
+  "format": "statements",
+  "topic": "CG_IND",
+  "subtopic": "Bodhghat project"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 61,
+  "q": "Which period is associated with the New Industrial Policy of the Chhattisgarh Government?",
+  "options": [
+   "2017-2022",
+   "2018-2023",
+   "2019-2024",
+   "2020-2025"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "CG Industrial Policy period"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 65,
+  "q": "In which district of Chhattisgarh is bauxite ore available?",
+  "options": [
+   "Raipur",
+   "Durg",
+   "Kondagaon",
+   "Dhamtari"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Bauxite deposits in CG"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 66,
+  "q": "Which mineral of Chhattisgarh has the largest deposit in the country?",
+  "options": [
+   "Coal",
+   "Iron ore",
+   "Tin ore",
+   "Limestone"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Tin ore deposit in CG"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 67,
+  "q": "Which irrigation project of Chhattisgarh is included under the Pradhan Mantri Krishi Sinchai Yojana?",
+  "options": [
+   "Mahanadi Irrigation project",
+   "Kelo Irrigation project",
+   "Kodar Irrigation project",
+   "Tandula Irrigation project"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "PMKSY irrigation projects of CG"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 69,
+  "q": "Who is the biggest employer in the State of Chhattisgarh after the State Government?",
+  "options": [
+   "Electricity Board",
+   "Steel Plant",
+   "Cement Plant",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Largest employer after state government"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 70,
+  "q": "Which of the following departments is operating 'Ease of Doing Business' in Chhattisgarh State?",
+  "options": [
+   "Commerce and Industry Department",
+   "Trade and Commerce Department",
+   "Industry and Agriculture Department",
+   "Industry and Energy Department"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Ease of Doing Business department"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 85,
+  "q": "Which is the major source of power in Chhattisgarh?",
+  "options": [
+   "Thermal power",
+   "Hydro power",
+   "Solar power",
+   "Wind power"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Chhattisgarh power sources"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 87,
+  "q": "Which mineral has major role to maximize the revenue-income through minerals in this state in the year 2016-17?",
+  "options": [
+   "Coal",
+   "Limestone",
+   "Iron-ore",
+   "Bauxite"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Mineral revenue contribution"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 88,
+  "q": "What is the power generation capacity of Madwa Tendubhata Thermal power house Jangeer-Champa of Chhattisgarh state?",
+  "options": [
+   "500 MW",
+   "840 MW",
+   "1000 MW",
+   "440 MW"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Marwa thermal power capacity",
+  "note": "Hindi stem writes Madwa; the real plant is Marwa"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 89,
+  "q": "In which district is \"Danteshwari Maiyya Cooperative Sugar Producer Factory Limited\" established in C.G.?",
+  "options": [
+   "Kawardha",
+   "Dantewada",
+   "Balod",
+   "Ambikapur"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Danteshwari sugar factory location"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 60,
+  "q": "How many water harvesting systems were targeted for the year 2015-16 under the Community Water Resources Development in C.G.?",
+  "options": [
+   "125",
+   "100",
+   "75",
+   "50",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Community water harvesting targets"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 62,
+  "q": "In which year the production of coal has declined as compared to previous year in Chhattisgarh during the period 2012-13 to 2015-16?",
+  "options": [
+   "2012-13",
+   "2013-14",
+   "2014-15",
+   "2015-16",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Coal production trend in Chhattisgarh"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 63,
+  "q": "In which year the value of mineral production of Chhattisgarh state is the maximum percentage of the value of mineral production of All India during 2012-13 to 2016-17 October period?",
+  "options": [
+   "2012-13",
+   "2013-14",
+   "2015-16",
+   "2016-17 Oct.",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Mineral production share of CG"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 64,
+  "q": "In which place the Apparel Training and Designing Centres are not established in Chhattisgarh?",
+  "options": [
+   "Raipur",
+   "Bilaspur",
+   "Bhilai",
+   "Rajnandgaon",
+   "None of these"
+  ],
+  "format": "negative",
+  "topic": "CG_IND",
+  "subtopic": "Apparel Training and Designing Centres"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 82,
+  "q": "Which is not included in 'Assured Irrigation Area Extension Scheme'?",
+  "options": [
+   "Shakambhari",
+   "Kisan-Samriddhi Tubewell",
+   "Micro Irrigation Pond",
+   "Aniket",
+   "None of these"
+  ],
+  "format": "negative",
+  "topic": "CG_IND",
+  "subtopic": "Assured irrigation area extension scheme"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 85,
+  "q": "Which industrial park cannot be established under PPP model in C.G.?",
+  "options": [
+   "Engineering Park",
+   "Food Processing Park",
+   "I.T. Park",
+   "Minor forest produce based Industrial Park",
+   "None of these"
+  ],
+  "format": "negative",
+  "topic": "CG_IND",
+  "subtopic": "Industrial parks under PPP model"
+ }
+]

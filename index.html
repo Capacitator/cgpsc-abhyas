@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CGPSC Abhyas · सीजीपीएससी अभ्यास</title>
+<meta name="description" content="Free CGPSC State Service Prelims practice: 500+ bilingual questions on the real paper pattern, mock tests, quick quizzes and a mistakes notebook.">
+<meta name="color-scheme" content="light dark">
+<!-- Base styles: Pico CSS v2 (MIT), https://picocss.com -->
+<link rel="stylesheet" href="css/pico.min.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="container site-head">
+  <nav>
+    <ul>
+      <li><a href="#/" class="brand"><strong>CGPSC Abhyas</strong> <span class="brand-hi">अभ्यास</span></a></li>
+    </ul>
+    <ul class="main-nav">
+      <li><a href="#/practice" data-nav="practice">Practice</a></li>
+      <li><a href="#/quick" data-nav="quick">Quick</a></li>
+      <li><a href="#/mock" data-nav="mock">Mock</a></li>
+      <li><a href="#/review" data-nav="review">Mistakes <span id="wrong-badge" class="badge" hidden></span></a></li>
+      <li>
+        <select id="lang-select" aria-label="Language / भाषा">
+          <option value="both">हिंदी + English</option>
+          <option value="hi">हिंदी</option>
+          <option value="en">English</option>
+        </select>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<main class="container" id="app" tabindex="-1">
+  <p aria-busy="true">Loading question bank…</p>
+</main>
+
+<footer class="container site-foot">
+  <small>
+    Unofficial practice material. Questions are original and modelled on the pattern of CGPSC State Service Preliminary papers (2017–2025); they are not the Commission's questions.
+    Progress is saved only in this browser. <a href="#/about">About, pattern &amp; sources</a>
+  </small>
+</footer>
+
+<dialog id="confirm-dialog">
+  <article>
+    <h3 id="confirm-title">Confirm</h3>
+    <p id="confirm-body"></p>
+    <footer>
+      <button class="secondary" id="confirm-no">Cancel</button>
+      <button id="confirm-yes">OK</button>
+    </footer>
+  </article>
+</dialog>
+
+<script src="data/questions.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

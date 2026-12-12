@@ -1,0 +1,752 @@
+[
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 51,
+  "q": "Match the following in the reference of the organization of Chhattisgarhiya Olympics, 2022: (a) Rajiv Yuva Mitan Club Level (b) Zone Level (c) Block Level (d) Zila Level -- (i) 6 October to 11 October, 2022 (ii) 27 October to 10 November, 2022 (iii) 15 October to 20 October, 2022 (iv) 17 November to 26 November, 2022",
+  "options": [
+   "(a)(i) (b)(iii) (c)(ii) (d)(iv)",
+   "(a)(i) (b)(ii) (c)(iii) (d)(iv)",
+   "(a)(i) (b)(iv) (c)(iii) (d)(ii)",
+   "(a)(iii) (b)(ii) (c)(iv) (d)(i)"
+  ],
+  "format": "match",
+  "topic": "CG_CA",
+  "subtopic": "Chhattisgarhiya Olympics 2022 schedule"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 52,
+  "q": "In the reference of Chhattisgarhiya Olympics, 2022, which statements are true? (i) There are total 14 sports events. (ii) In Gilli-Danda event, length of Gilli is used to 10.5 cm. (iii) In the event of Gilli-Danda, two referees are there named Susiriya. (iv) Billas event was also a part of the Olympics",
+  "options": [
+   "(i), (ii), (iii), (iv)",
+   "Only (i), (ii), (iii)",
+   "Only (i), (ii), (iv)",
+   "Only (ii), (iii)"
+  ],
+  "format": "statements",
+  "topic": "CG_CA",
+  "subtopic": "Chhattisgarhiya Olympics 2022 rules"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 53,
+  "q": "Which statements are true about participated countries in National Tribal Dance Festival, 2022 of Chhattisgarh? (i) Artists of ten countries have participated (ii) Togo, Mozambique, Mongolia, Rwanda, Serbia (iii) Indonesia, Maldives, New Zealand, Russia, Egypt (iv) Burundi, Uganda, Senegal, Ethiopia",
+  "options": [
+   "(i), (ii), (iii), (iv)",
+   "Only (i), (ii), (iv)",
+   "Only (i), (iii), (iv)",
+   "Only (i), (ii), (iii)"
+  ],
+  "format": "statements",
+  "topic": "CG_CA",
+  "subtopic": "National Tribal Dance Festival 2022 countries"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 54,
+  "q": "Match the following Dances and States related to National Tribal Dance Festival, 2022 of Chhattisgarh: (a) Chirag (b) Harun (c) Dholu Kunia (d) Lawa -- (i) Uttarakhand (ii) Lakshadweep (iii) Mizoram (iv) Karnataka",
+  "options": [
+   "(a)(ii) (b)(iv) (c)(i) (d)(iii)",
+   "(a)(i) (b)(ii) (c)(iv) (d)(iii)",
+   "(a)(iii) (b)(i) (c)(iv) (d)(ii)",
+   "(a)(iv) (b)(ii) (c)(i) (d)(iii)"
+  ],
+  "format": "match",
+  "topic": "CG_CA",
+  "subtopic": "National Tribal Dance Festival 2022 dances-states"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 55,
+  "q": "Under Mukhyamantri Bhent Mulaqat of Honorable Chief Minister Shri Bhupesh Baghel following caste/castes was/were announced to be included in Scheduled Tribes during his stay in Dongargarh: (i) Marar (ii) Pardhi (iii) Gond (iv) Santhal",
+  "options": [
+   "Only (i), (ii) and (iii)",
+   "Only (iii) and (iv)",
+   "Only (ii)",
+   "Only (ii), (iii) and (iv)"
+  ],
+  "format": "statements",
+  "topic": "CG_CA",
+  "subtopic": "Bhent Mulaqat Dongargarh ST inclusion"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 56,
+  "q": "How many Vyaktigat Van Adhikar Patras were uploaded to the Bhuiyan Portal up to 4 July, 2022?",
+  "options": [
+   "183604",
+   "283710",
+   "173604",
+   "283502"
+  ],
+  "format": "numeric",
+  "topic": "CG_CA",
+  "subtopic": "Forest rights pattas on Bhuiyan portal"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 57,
+  "q": "During Bhent Mulaqat Programme of Honorable Chief Minister when was the Bhent Mulakat Programme organized in Rajnandgaon Assembly Constituency?",
+  "options": [
+   "20 November, 2022",
+   "21 November, 2022",
+   "22 November, 2022",
+   "24 November, 2022"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Bhent Mulaqat Rajnandgaon date"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 58,
+  "q": "Which Gauthan was visited by Ex RBI Governor Shri Raghuram Rajan during Godhan Nyay Yojana, 2022?",
+  "options": [
+   "Loharsi",
+   "Thanaud",
+   "Nawagaon (L)",
+   "Chirmi"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "Raghuram Rajan gauthan visit"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 59,
+  "q": "Match the honours and dignitaries given in Chhattisgarh Rajyotsava, 2022: (a) Pt. Lakhan Lal Mishra Samman (b) Gundadhur Samman (c) Guru Ghasidas Samman (d) Thakur Pyarelal Samman -- (i) Amitesh Mishra (ii) Khemchand Bharti (iii) Ashok Agrawal (iv) Laxmi Prasad Jaiswal",
+  "options": [
+   "(a)(i) (b)(ii) (c)(iii) (d)(iv)",
+   "(a)(iv) (b)(i) (c)(ii) (d)(iii)",
+   "(a)(iii) (b)(iv) (c)(ii) (d)(i)",
+   "(a)(ii) (b)(i) (c)(iii) (d)(iv)"
+  ],
+  "format": "match",
+  "topic": "CG_CA",
+  "subtopic": "Rajyotsava 2022 state honours"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 60,
+  "q": "As per budget of Chhattisgarh 2022, Sectorwise Components of GSDP (Current Price) for 2021-22 are the following (match them): (a) Agriculture (b) Difference between excise tax (Utpadan Kar) and subsidy (c) Service (d) Industry -- (i) 40% (ii) 7% (iii) 20% (iv) 33%",
+  "options": [
+   "(a)(i) (b)(ii) (c)(iii) (d)(iv)",
+   "(a)(iii) (b)(ii) (c)(iv) (d)(i)",
+   "(a)(iv) (b)(ii) (c)(i) (d)(iii)",
+   "(a)(iv) (b)(ii) (c)(iii) (d)(i)"
+  ],
+  "format": "match",
+  "topic": "CG_ECO",
+  "subtopic": "CG GSDP sectoral shares 2021-22"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 61,
+  "q": "Match the following provisions of the Information Technology Act, 2000 regarding e-governance: (a) Legal recognition of records (b) Legal recognition of electronic signatures (c) Use of electronic records and electronic signatures in government and its agencies (d) Publication of rules, regulations, etc. in the electronic gazette -- (i) Section 5 (ii) Section 4 (iii) Section 8 (iv) Section 6",
+  "options": [
+   "(a)(i) (b)(ii) (c)(iii) (d)(iv)",
+   "(a)(ii) (b)(i) (c)(iv) (d)(iii)",
+   "(a)(iii) (b)(iv) (c)(ii) (d)(i)",
+   "(a)(iv) (b)(iii) (c)(i) (d)(ii)"
+  ],
+  "format": "match",
+  "topic": "SCI",
+  "subtopic": "IT Act 2000 e-governance sections"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 62,
+  "q": "G2C in e-governance means:",
+  "options": [
+   "Government to consumer",
+   "Government to citizen",
+   "Government to customer",
+   "Government to corporate"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "e-governance models G2C"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 63,
+  "q": "Projects under NeGP (National e-Governance Plan) in Chhattisgarh are: (i) State Wide Area Network (ii) Citizen Contact Centre (iii) Capacity Building (iv) Agrisnet & PDS",
+  "options": [
+   "Only (i), (iii)",
+   "Only (i), (iii), (iv)",
+   "Only (i), (ii), (iv)",
+   "(i), (ii), (iii), (iv)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "NeGP projects in CG"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 64,
+  "q": "Which of the following are right about declared scheduled area in Chhattisgarh? (i) Sarguja - Entire district (ii) Korba - Entire district (iii) Raigarh - Entire district (iv) Jashpur - Entire district",
+  "options": [
+   "(i), (ii), (iii), (iv)",
+   "Only (i), (ii)",
+   "Only (i), (ii), (iii)",
+   "Only (i), (ii), (iv)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Fifth Schedule areas in CG"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 65,
+  "q": "Match the following regarding institutions/commission of Chhattisgarh: (a) Inauguration of Thakur Pyarelal Gramin Vikas Sansthan (b) Establishment of State Minority Commission (c) Establishment of Adim Jati Anusandhan Evam Prashikshan Sansthan (d) Notification for the Establishment of State Urdu Academy -- (i) 2003 (ii) 2005 (iii) 2001 (iv) 2004",
+  "options": [
+   "(a)(i) (b)(ii) (c)(iii) (d)(iv)",
+   "(a)(ii) (b)(iii) (c)(iv) (d)(i)",
+   "(a)(iii) (b)(iv) (c)(i) (d)(ii)",
+   "(a)(iv) (b)(i) (c)(ii) (d)(iii)"
+  ],
+  "format": "match",
+  "topic": "CG_ADM",
+  "subtopic": "CG institutions establishment years"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 66,
+  "q": "According to the British Records, which of the following Tahutdaris was formed by Captain Sandis?",
+  "options": [
+   "Sanjari",
+   "Sirpur",
+   "Simga",
+   "Sihawa"
+  ],
+  "format": "direct",
+  "topic": "CG_HIS",
+  "subtopic": "Maratha-British era tahutdari (Captain Sandys)"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 67,
+  "q": "Which are right about the organisation of Zila Panchayat in Chhattisgarh? (i) Elected members of the constituency. (ii) Every member of Parliament (Lok Sabha) who represents the constituency fully or partially, is a part of district. (iii) Every elected member of Rajya Sabha from Chhattisgarh State who have enrolled as voter in the voter list of respected Gram Panchayat of respective district. (iv) Such members of Lok Sabha and State Vidhan Sabha whom election constituency comes under fully urban area.",
+  "options": [
+   "(i), (ii), (iii), (iv)",
+   "Only (i), (ii), (iii)",
+   "Only (i), (ii)",
+   "Only (i), (iii), (iv)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Zila Panchayat composition"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 68,
+  "q": "In Tribal Development Administration, MADA areas are: (i) Baloda Bazar (ii) Nachaniya (iii) Kawardha (iv) Gaurela",
+  "options": [
+   "(i), (ii), (iii), (iv)",
+   "Only (i), (ii), (iv)",
+   "Only (i), (ii), (iii)",
+   "Only (ii), (iii), (iv)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "MADA pockets in CG"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 69,
+  "q": "What approximate area comes under Tribal Sub-plan of Chhattisgarh, according to Census 2011?",
+  "options": [
+   "78000 sq. km",
+   "88000 sq. km",
+   "98000 sq. km",
+   "108000 sq. km"
+  ],
+  "format": "numeric",
+  "topic": "CG_ADM",
+  "subtopic": "Tribal Sub-Plan area"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 70,
+  "q": "Newly formed district Manendragarh-Chirmiri-Bharatpur lies in which direction of the State?",
+  "options": [
+   "South-East",
+   "West",
+   "North-West",
+   "North"
+  ],
+  "format": "direct",
+  "topic": "CG_GEO",
+  "subtopic": "New district location MCB"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 71,
+  "q": "Rihand and Mand rivers of Chhattisgarh originate from:",
+  "options": [
+   "Chilphi Ghati",
+   "Maikal Hill",
+   "Mainpat",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "CG_GEO",
+  "subtopic": "River origins Rihand Mand"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 72,
+  "q": "In which district 'Madheshwar Pahad' is located in Chhattisgarh?",
+  "options": [
+   "Surajpur",
+   "Jashpur",
+   "Sarguja",
+   "Kanker"
+  ],
+  "format": "direct",
+  "topic": "CG_GEO",
+  "subtopic": "Madheshwar Pahad location"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 73,
+  "q": "In Chhattisgarh, maximum Tin deposit occurs in the area:",
+  "options": [
+   "Mainpat",
+   "Maikal Range",
+   "Dandkaranya",
+   "Mahanadi Basin"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Tin deposits"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 74,
+  "q": "Which of the following are very low irrigated districts in Chhattisgarh?",
+  "options": [
+   "Durg, Balaud, Baloda Bazar",
+   "Sarguja, Korba, Sukma",
+   "Bijapur, Mungeli, Mahasamund",
+   "Narayanpur, Bilaspur, Gariyaband"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Irrigation by district"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 75,
+  "q": "In which of the following districts 'Marwa Taap Vidyut Sanyantra' was established?",
+  "options": [
+   "Kawardha",
+   "Janjgir-Champa",
+   "Korba",
+   "Sarguja"
+  ],
+  "format": "direct",
+  "topic": "CG_IND",
+  "subtopic": "Marwa thermal power plant location"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 76,
+  "q": "Reasons of maximum sex-ratio in Dantewada and Kondagaon of Dandkaranya are: (i) Higher male death rate (ii) Absence of female feticide (iii) Inaccessible area (iv) Backward area",
+  "options": [
+   "(i) and (iii)",
+   "(i) and (ii)",
+   "(ii) and (iii)",
+   "(ii) and (iv)"
+  ],
+  "format": "statements",
+  "topic": "CG_GEO",
+  "subtopic": "Sex ratio Bastar region reasons"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 77,
+  "q": "Which tree is found in plurality in Sita Nadi area?",
+  "options": [
+   "Bamboo",
+   "Teak",
+   "Mahua",
+   "Sal"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Sitanadi forest dominant tree"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 78,
+  "q": "According to the Economic Survey 2021-22 of Chhattisgarh, which sector of the Chhattisgarh economy registered highest growth rate in 2021-22 at constant prices?",
+  "options": [
+   "Mining and quarrying",
+   "Construction",
+   "Manufacturing",
+   "Services"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Economic Survey 2021-22 highest sector growth"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 79,
+  "q": "According to the Economic Survey 2021-22 of Chhattisgarh, which sector of the Chhattisgarh economy registered lowest growth rate in 2021-22 at constant prices?",
+  "options": [
+   "Animal husbandry",
+   "Forestry and logging",
+   "Storage",
+   "Fishing industry"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Economic Survey 2021-22 lowest sector growth"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 80,
+  "q": "According to the Chhattisgarh Economic Survey 2021-22, agriculture sector of Chhattisgarh registered average growth rate at constant prices between 2012-13 to 2021-22 is:",
+  "options": [
+   "5.19 percent",
+   "5.09 percent",
+   "5.21 percent",
+   "5.17 percent"
+  ],
+  "format": "numeric",
+  "topic": "CG_ECO",
+  "subtopic": "Agriculture average growth 2012-22"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 81,
+  "q": "Who is the present Chairman of Chhattisgarh State Scheduled Caste Commission?",
+  "options": [
+   "Dr. Vinod Khandekar",
+   "Shri Ram Ji Bharti",
+   "Smt. Padma Manhar",
+   "Shri K. P. Khande"
+  ],
+  "format": "direct",
+  "topic": "CG_CA",
+  "subtopic": "SC Commission chairman"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 82,
+  "q": "What is the number of students beneficiaries as on December 2020 under mid-day meal as per Economic Survey of 2021-22 of Chhattisgarh?",
+  "options": [
+   "28.66 lakh students",
+   "28.26 lakh students",
+   "27.97 lakh students",
+   "27.74 lakh students"
+  ],
+  "format": "numeric",
+  "topic": "CG_ECO",
+  "subtopic": "Mid-day meal beneficiaries"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 83,
+  "q": "According to the Chhattisgarh Budget Estimates 2021-22, the contribution of tax revenue in total revenue receipts in financial year 2021-22 is:",
+  "options": [
+   "61.05 percent",
+   "62.05 percent",
+   "62.15 percent",
+   "62.37 percent"
+  ],
+  "format": "numeric",
+  "topic": "CG_ECO",
+  "subtopic": "Budget 2021-22 tax revenue share"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 84,
+  "q": "In the year 2020-21, which oilseed has recorded maximum production in Chhattisgarh, according to Chhattisgarh Economic Survey 2021-22?",
+  "options": [
+   "Groundnut",
+   "Til",
+   "Soyabean",
+   "Rai-Sarson (Mustard)"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Oilseed production 2020-21"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 85,
+  "q": "According to the Chhattisgarh Economic Survey 2021-22, the respective share of agriculture, industry and services in Gross State Domestic Product of Chhattisgarh in 2021-22 at constant prices is:",
+  "options": [
+   "16.73%, 50.69%, 32.58%",
+   "16.73%, 50.61%, 32.66%",
+   "16.71%, 50.63%, 32.66%",
+   "16.76%, 50.61%, 32.63%"
+  ],
+  "format": "numeric",
+  "topic": "CG_ECO",
+  "subtopic": "GSDP sectoral shares constant prices"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 86,
+  "q": "Match the following inscriptions or copper inscriptions of the Kalchuri rulers of Ratanpur from the places from where these are found: (a) Prithvi Dev Pratham (b) Gopal Dev (c) Pratap Mall (d) Bahar Sai -- (i) Amoda (ii) Pujari Pali (iii) Balaigarh (iv) Kosgai",
+  "options": [
+   "(a)(i) (b)(ii) (c)(iii) (d)(iv)",
+   "(a)(ii) (b)(i) (c)(iii) (d)(iv)",
+   "(a)(iv) (b)(i) (c)(ii) (d)(iii)",
+   "(a)(iv) (b)(iii) (c)(ii) (d)(i)"
+  ],
+  "format": "match",
+  "topic": "CG_HIS",
+  "subtopic": "Kalchuri inscriptions find-spots"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 87,
+  "q": "Which of the following characteristics is not found in the coins of Kalchuri ruler Ratndev of Ratanpur?",
+  "options": [
+   "Gaj Shardul",
+   "Singh (Lion)",
+   "Gaj Laxmi",
+   "Manavakriti (Human Figure)"
+  ],
+  "format": "negative",
+  "topic": "CG_HIS",
+  "subtopic": "Kalchuri coins Ratnadev"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 88,
+  "q": "When did Raghuji dethrone the Kalchuri ruler Raghunath Singh in Ratanpur Rajya and appoint new administrator?",
+  "options": [
+   "1940",
+   "1941",
+   "1942",
+   "1945"
+  ],
+  "format": "direct",
+  "topic": "CG_HIS",
+  "subtopic": "Maratha takeover of Ratanpur (options as printed)"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 89,
+  "q": "Match the following events of Bhoomkaal Revolt of Bastar with the Dates: (a) Declaration of Revolt (b) Attack on Kukanar (c) Declaration of Muriya Raj (d) Arrest of Rani Subaran Kunwar -- (i) 4 February, 1910 (ii) 5 March, 1910 (iii) October, 1909 (iv) 7 February, 1910",
+  "options": [
+   "(a)(i) (b)(ii) (c)(iii) (d)(iv)",
+   "(a)(iii) (b)(i) (c)(iv) (d)(ii)",
+   "(a)(iv) (b)(iii) (c)(i) (d)(ii)",
+   "(a)(iii) (b)(iv) (c)(ii) (d)(i)"
+  ],
+  "format": "match",
+  "topic": "CG_HIS",
+  "subtopic": "Bhumkal revolt 1910 chronology"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 90,
+  "q": "When was E. Raghvendra Rao become the Chief Minister of Central Provinces and Berar for the first time?",
+  "options": [
+   "1923",
+   "1927",
+   "1929",
+   "1936"
+  ],
+  "format": "direct",
+  "topic": "CG_HIS",
+  "subtopic": "E. Raghavendra Rao CM of CP & Berar"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 91,
+  "q": "Match the following Forest Satyagrahas under the Civil Disobedience Movement with the date of their beginning: (a) Rudri Jungle Satyagraha (b) Podi Jungle Satyagraha (c) Tamora Jungle Satyagraha (d) Pakariya Jungle Satyagraha -- (i) 3 August, 1930 (ii) 9 September, 1930 (iii) 7 October, 1930 (iv) 22 August, 1930",
+  "options": [
+   "(a)(iv) (b)(i) (c)(iii) (d)(ii)",
+   "(a)(i) (b)(ii) (c)(iii) (d)(iv)",
+   "(a)(iv) (b)(i) (c)(ii) (d)(iii)",
+   "(a)(ii) (b)(i) (c)(iii) (d)(iv)"
+  ],
+  "format": "match",
+  "topic": "CG_HIS",
+  "subtopic": "Jungle satyagrahas 1930 dates"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 92,
+  "q": "When did British Government give Sanad to Mahant Ghasidas of Rajnandgaon State to be the ruler?",
+  "options": [
+   "1861",
+   "1865",
+   "1869",
+   "1872"
+  ],
+  "format": "direct",
+  "topic": "CG_HIS",
+  "subtopic": "Rajnandgaon princely state sanad"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 93,
+  "q": "Vallabhacharya who is one of the famous Saints from the Bhakti Movement, was born in which place in Chhattisgarh?",
+  "options": [
+   "Champaranya",
+   "Giraudpuri",
+   "Ratanpur",
+   "Sirpur"
+  ],
+  "format": "direct",
+  "topic": "CG_HIS",
+  "subtopic": "Vallabhacharya birthplace"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 94,
+  "q": "As per the Vayu Puran, what is the mythological name of Mahanadi river?",
+  "options": [
+   "Chitrotpala",
+   "Nilotpala",
+   "Kanak Nandini",
+   "Mahananda"
+  ],
+  "format": "direct",
+  "topic": "CG_GEO",
+  "subtopic": "Mahanadi ancient names"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 95,
+  "q": "Amongst the following, which of the waterfalls is not situated in Kanger Valley of Bastar?",
+  "options": [
+   "Kudang Khodra",
+   "Jhulan Darha",
+   "Khursel",
+   "Shiv Ganga"
+  ],
+  "format": "negative",
+  "topic": "CG_GEO",
+  "subtopic": "Kanger valley waterfalls"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 96,
+  "q": "'Bali Barab' a festival lasting for three months is celebrated in which tribe?",
+  "options": [
+   "Bhatra",
+   "Parja",
+   "Gadba",
+   "Halba"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Bali festival tribe"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 97,
+  "q": "Sohar Song is sung on which occasion?",
+  "options": [
+   "On the occasion of the birth of a child",
+   "On the occasion of Chhathee",
+   "On the occasion of the naming ceremony",
+   "On the occasion of marriage"
+  ],
+  "format": "direct",
+  "topic": "CG_CUL",
+  "subtopic": "Sohar geet occasion"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 98,
+  "q": "Which of the following is the main instrument used in Pandwani Folk Song?",
+  "options": [
+   "Algoja",
+   "Khadtal",
+   "Mandar",
+   "Mohri"
+  ],
+  "format": "direct",
+  "topic": "CG_CUL",
+  "subtopic": "Pandwani instrument"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 99,
+  "q": "Match Section 'A' with Section 'B': (a) Devar (b) Bharthari (c) Dadaria (d) Phadi -- (i) Pranay Geet (ii) Vyangya and Hasya Geet (iii) Bhiksha Mangte Huye Geet (iv) Vairagya Geet",
+  "options": [
+   "(a)(iv) (b)(iii) (c)(ii) (d)(i)",
+   "(a)(ii) (b)(i) (c)(iv) (d)(iii)",
+   "(a)(i) (b)(iii) (c)(ii) (d)(iv)",
+   "(a)(iii) (b)(iv) (c)(i) (d)(ii)"
+  ],
+  "format": "match",
+  "topic": "CG_CUL",
+  "subtopic": "CG folk song types"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 100,
+  "q": "What is the meaning of Chhattisgarhi word 'Fusar Fusar'?",
+  "options": [
+   "Karaaraa Jabaab Dena",
+   "Kaanaaphoosi Karna",
+   "Havai Baat Karna",
+   "Dikhaava Karna"
+  ],
+  "format": "direct",
+  "topic": "CG_CUL",
+  "subtopic": "Chhattisgarhi word meaning"
+ }
+]

@@ -1,0 +1,628 @@
+[
+ {
+  "topic": "CG_TRB",
+  "subtopic": "Gond and its Bastar sub-groups",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "en": "Gond is the largest Scheduled Tribe of Chhattisgarh. Which of the following is NOT listed as a sub-group of the Gond in the Scheduled Tribe list of Chhattisgarh?",
+   "hi": "गोंड छत्तीसगढ़ की सबसे बड़ी अनुसूचित जनजाति है। निम्नलिखित में से कौन सा छत्तीसगढ़ की अनुसूचित जनजाति सूची में गोंड के उपसमूह के रूप में सूचीबद्ध नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Dorla",
+    "hi": "दोरला"
+   },
+   {
+    "en": "Dhurwa",
+    "hi": "धुरवा"
+   },
+   {
+    "en": "Bhatra",
+    "hi": "भतरा"
+   },
+   {
+    "en": "Muria",
+    "hi": "मुरिया"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Muria, Maria/Madia, Dorla and Dhurwa appear under the Gond entry of the State's ST list. Bhatra is a separate Scheduled Tribe of Bastar with its own entry.",
+   "hi": "मुरिया, माड़िया/मारिया, दोरला और धुरवा राज्य की अनुसूचित जनजाति सूची में गोंड प्रविष्टि के अंतर्गत आते हैं। भतरा बस्तर की एक पृथक अनुसूचित जनजाति है जिसकी अलग प्रविष्टि है।"
+  }
+ },
+ {
+  "topic": "CG_TRB",
+  "subtopic": "Muria Ghotul office-bearers",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "In the Ghotul of the Muria tribe, the girl who leads the Motiyaris is given which title?",
+   "hi": "मुरिया जनजाति के घोटुल में मोटियारियों का नेतृत्व करने वाली युवती को कौन सी उपाधि दी जाती है?"
+  },
+  "options": [
+   {
+    "en": "Siredar",
+    "hi": "सिरेदार"
+   },
+   {
+    "en": "Belosa",
+    "hi": "बेलोसा"
+   },
+   {
+    "en": "Chelik",
+    "hi": "चेलिक"
+   },
+   {
+    "en": "Kotwar",
+    "hi": "कोटवार"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "In the Ghotul the boys are Chelik and the girls Motiyari; the head boy is the Siredar and the head girl the Belosa.",
+   "hi": "घोटुल में युवक चेलिक और युवतियाँ मोटियारी कहलाती हैं; युवकों का मुखिया सिरेदार और युवतियों की मुखिया बेलोसा कहलाती है।"
+  }
+ },
+ {
+  "topic": "CG_TRB",
+  "subtopic": "Oraon and Kudukh language",
+  "format": "assertion_reason",
+  "difficulty": 2,
+  "q": {
+   "en": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).",
+   "hi": "नीचे दो कथन दिए गए हैं, एक को अभिकथन (A) और दूसरे को कारण (R) कहा गया है।"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): Kudukh, the language of the Oraon tribe, belongs to the Dravidian language family.",
+    "hi": "अभिकथन (A): उरांव जनजाति की भाषा कुड़ुख द्रविड़ भाषा परिवार से संबंधित है।"
+   },
+   {
+    "en": "Reason (R): The Oraon of Chhattisgarh are concentrated mainly in the Bastar division.",
+    "hi": "कारण (R): छत्तीसगढ़ के उरांव मुख्यतः बस्तर संभाग में केंद्रित हैं।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"
+   },
+   {
+    "en": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+   },
+   {
+    "en": "(A) is true but (R) is false",
+    "hi": "(A) सही है परंतु (R) गलत है"
+   },
+   {
+    "en": "(A) is false but (R) is true",
+    "hi": "(A) गलत है परंतु (R) सही है"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Kudukh is a North Dravidian language. The Oraon of Chhattisgarh live mainly in the north, in Jashpur, Surguja and Raigarh, not in Bastar.",
+   "hi": "कुड़ुख उत्तरी द्रविड़ भाषा है। छत्तीसगढ़ के उरांव मुख्यतः उत्तर में जशपुर, सरगुजा और रायगढ़ में रहते हैं, बस्तर में नहीं।"
+  }
+ },
+ {
+  "topic": "CG_TRB",
+  "subtopic": "Halbi as lingua franca of Bastar",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Which language serves as the common link language (lingua franca) among the different tribes of the Bastar region?",
+   "hi": "बस्तर क्षेत्र की विभिन्न जनजातियों के बीच संपर्क भाषा (लिंगुआ फ्रैंका) के रूप में कौन सी भाषा प्रयुक्त होती है?"
+  },
+  "options": [
+   {
+    "en": "Halbi",
+    "hi": "हल्बी"
+   },
+   {
+    "en": "Kudukh",
+    "hi": "कुड़ुख"
+   },
+   {
+    "en": "Sadri",
+    "hi": "सादरी"
+   },
+   {
+    "en": "Surgujiya",
+    "hi": "सरगुजिया"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Halbi, an Indo-Aryan speech named after the Halba tribe, is the link language of Bastar. Sadri plays a similar role in the Jashpur–Chhotanagpur belt, and Surgujiya is spoken in north Chhattisgarh.",
+   "hi": "हल्बा जनजाति के नाम पर प्रचलित हिंद-आर्य भाषा हल्बी बस्तर की संपर्क भाषा है। सादरी जशपुर–छोटानागपुर क्षेत्र में ऐसी ही भूमिका निभाती है और सरगुजिया उत्तर छत्तीसगढ़ में बोली जाती है।"
+  }
+ },
+ {
+  "topic": "CG_TRB",
+  "subtopic": "Austro-Asiatic speaking tribes",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about the languages of the tribes of Chhattisgarh:",
+   "hi": "छत्तीसगढ़ की जनजातियों की भाषाओं के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "The traditional speech of the Korwa belongs to the Munda (Austro-Asiatic) family.",
+    "hi": "कोरवा जनजाति की पारंपरिक बोली मुंडा (ऑस्ट्रो-एशियाटिक) परिवार की है।"
+   },
+   {
+    "en": "The traditional languages of the Birhor and the Kharia also belong to the Austro-Asiatic family.",
+    "hi": "बिरहोर और खड़िया की पारंपरिक भाषाएँ भी ऑस्ट्रो-एशियाटिक परिवार की हैं।"
+   },
+   {
+    "en": "Gondi, spoken by the Gond, is an Austro-Asiatic language.",
+    "hi": "गोंडों द्वारा बोली जाने वाली गोंडी एक ऑस्ट्रो-एशियाटिक भाषा है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "2 and 3",
+    "hi": "2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "The traditional languages of the Korwa, Kharia, Munda and Birhor are Munda languages of the Austro-Asiatic family. Gondi, like Kudukh, is a Dravidian language.",
+   "hi": "कोरवा, खड़िया, मुंडा और बिरहोर की पारंपरिक भाषाएँ ऑस्ट्रो-एशियाटिक परिवार की मुंडा भाषाएँ हैं। गोंडी, कुड़ुख की तरह, द्रविड़ भाषा है।"
+  }
+ },
+ {
+  "topic": "CG_TRB",
+  "subtopic": "PVTGs of Chhattisgarh",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about the Particularly Vulnerable Tribal Groups (PVTGs) of Chhattisgarh:",
+   "hi": "छत्तीसगढ़ के विशेष रूप से कमजोर जनजातीय समूहों (PVTG) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Five tribes of Chhattisgarh are in the Centre's list of PVTGs: Abujhmaria, Baiga, Birhor, Pahadi Korwa and Kamar.",
+    "hi": "छत्तीसगढ़ की पाँच जनजातियाँ केंद्र की PVTG सूची में हैं: अबूझमाड़िया, बैगा, बिरहोर, पहाड़ी कोरवा और कमार।"
+   },
+   {
+    "en": "Bhunjia and Pando are treated as special backward tribes by the State Government though they are not in the central list.",
+    "hi": "भुंजिया और पंडो केंद्रीय सूची में न होते हुए भी राज्य सरकार द्वारा विशेष पिछड़ी जनजाति माने जाते हैं।"
+   },
+   {
+    "en": "Kamar is a State-declared group and is not in the central PVTG list.",
+    "hi": "कमार राज्य द्वारा घोषित समूह है और केंद्रीय PVTG सूची में नहीं है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "Only 2",
+    "hi": "केवल 2"
+   },
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "2 and 3",
+    "hi": "2 और 3"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "The five centrally notified PVTGs of Chhattisgarh are Abujhmaria, Baiga, Birhor, Pahadi Korwa and Kamar; the State additionally treats Bhunjia and Pando as special backward tribes. Statement 3 is wrong because Kamar is centrally notified.",
+   "hi": "छत्तीसगढ़ के पाँच केंद्रीय अधिसूचित PVTG अबूझमाड़िया, बैगा, बिरहोर, पहाड़ी कोरवा और कमार हैं; राज्य भुंजिया और पंडो को भी विशेष पिछड़ी जनजाति मानता है। कथन 3 गलत है क्योंकि कमार केंद्र द्वारा अधिसूचित है।"
+  },
+  "asOf": "December 2026",
+  "src": "https://www.undp.org/sites/g/files/zskgke326/files/2023-08/pvtg_d3_english_web.pdf"
+ },
+ {
+  "topic": "CG_TRB",
+  "subtopic": "Origin of PVTG category",
+  "format": "chronology",
+  "difficulty": 2,
+  "q": {
+   "en": "Arrange the following events in chronological order (earliest first):",
+   "hi": "निम्नलिखित घटनाओं को कालानुक्रम में (सबसे पहले से) व्यवस्थित कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Primitive Tribal Groups (PTGs) renamed Particularly Vulnerable Tribal Groups (PVTGs)",
+    "hi": "आदिम जनजातीय समूहों (PTG) का नाम बदलकर विशेष रूप से कमजोर जनजातीय समूह (PVTG) किया जाना"
+   },
+   {
+    "en": "Dhebar Commission (Scheduled Areas and Scheduled Tribes Commission) set up",
+    "hi": "ढेबर आयोग (अनुसूचित क्षेत्र एवं अनुसूचित जनजाति आयोग) का गठन"
+   },
+   {
+    "en": "Launch of PM-JANMAN for PVTG habitations",
+    "hi": "PVTG बसाहटों के लिए पीएम-जनमन का शुभारंभ"
+   },
+   {
+    "en": "Formation of the State of Chhattisgarh",
+    "hi": "छत्तीसगढ़ राज्य का गठन"
+   }
+  ],
+  "options": [
+   {
+    "en": "2, 1, 4, 3",
+    "hi": "2, 1, 4, 3"
+   },
+   {
+    "en": "4, 2, 1, 3",
+    "hi": "4, 2, 1, 3"
+   },
+   {
+    "en": "2, 4, 3, 1",
+    "hi": "2, 4, 3, 1"
+   },
+   {
+    "en": "2, 4, 1, 3",
+    "hi": "2, 4, 1, 3"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "Dhebar Commission (1960–61) first flagged the most backward tribes as a separate category; Chhattisgarh was formed on 1 November 2000; PTGs were renamed PVTGs in 2006; PM-JANMAN was launched in November 2023.",
+   "hi": "ढेबर आयोग (1960–61) ने सबसे पिछड़ी जनजातियों को पृथक श्रेणी के रूप में पहली बार चिह्नित किया; छत्तीसगढ़ 1 नवंबर 2000 को बना; 2006 में PTG का नाम PVTG हुआ; पीएम-जनमन नवंबर 2023 में आरंभ हुआ।"
+  }
+ },
+ {
+  "topic": "CG_TRB",
+  "subtopic": "Pahadi Korwa",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Which tribe of the Jashpur–Balrampur–Surguja hill tract is popularly called 'Rashtrapati ke dattak putra' (adopted sons of the President)?",
+   "hi": "जशपुर–बलरामपुर–सरगुजा पहाड़ी क्षेत्र की कौन सी जनजाति लोक में 'राष्ट्रपति के दत्तक पुत्र' कहलाती है?"
+  },
+  "options": [
+   {
+    "en": "Oraon",
+    "hi": "उरांव"
+   },
+   {
+    "en": "Kanwar",
+    "hi": "कंवर"
+   },
+   {
+    "en": "Gond",
+    "hi": "गोंड"
+   },
+   {
+    "en": "Pahadi Korwa",
+    "hi": "पहाड़ी कोरवा"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The Pahadi (Hill) Korwa, a PVTG of the northern hills, are popularly called the President's adopted sons; the epithet reflects the special protection given to such groups. Oraon, Kanwar and Gond are large tribes and are not PVTGs.",
+   "hi": "उत्तरी पहाड़ी क्षेत्र की PVTG पहाड़ी कोरवा जनजाति लोक में राष्ट्रपति के दत्तक पुत्र कहलाती है; यह संबोधन ऐसे समूहों को मिले विशेष संरक्षण को दर्शाता है। उरांव, कंवर और गोंड बड़ी जनजातियाँ हैं और PVTG नहीं हैं।"
+  }
+ },
+ {
+  "topic": "CG_TRB",
+  "subtopic": "Abujhmaria and Penda cultivation",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "The slash-and-burn shifting cultivation practised by the Abujhmaria in Abujhmad (Narayanpur district) is locally known as",
+   "hi": "अबूझमाड़ (नारायणपुर जिला) में अबूझमाड़िया द्वारा की जाने वाली काटो-जलाओ स्थानांतरित खेती स्थानीय रूप से क्या कहलाती है?"
+  },
+  "options": [
+   {
+    "en": "Penda",
+    "hi": "पेंदा"
+   },
+   {
+    "en": "Jhum",
+    "hi": "झूम"
+   },
+   {
+    "en": "Podu",
+    "hi": "पोडु"
+   },
+   {
+    "en": "Kumri",
+    "hi": "कुमरी"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The Abujhmaria call their hill-slope shifting cultivation Penda. Jhum is the north-eastern term, Podu is used in Andhra–Odisha and Kumri in the Western Ghats.",
+   "hi": "अबूझमाड़िया अपनी पहाड़ी ढलानों की स्थानांतरित खेती को पेंदा कहते हैं। झूम पूर्वोत्तर का, पोडु आंध्र–ओडिशा का और कुमरी पश्चिमी घाट का नाम है।"
+  }
+ },
+ {
+  "topic": "CG_TRB",
+  "subtopic": "Baiga Bewar and habitat",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following pairs (Tribe – Associated feature) is correctly matched?",
+   "hi": "निम्नलिखित में से कौन सा युग्म (जनजाति – संबंधित विशेषता) सही सुमेलित है?"
+  },
+  "options": [
+   {
+    "en": "Birhor – Abujhmad hills of Narayanpur",
+    "hi": "बिरहोर – नारायणपुर की अबूझमाड़ पहाड़ियाँ"
+   },
+   {
+    "en": "Bhunjia – Bewar cultivation in Jashpur",
+    "hi": "भुंजिया – जशपुर में बेवर खेती"
+   },
+   {
+    "en": "Abujhmaria – Maikal hills of Kabirdham",
+    "hi": "अबूझमाड़िया – कबीरधाम की मैकल पहाड़ियाँ"
+   },
+   {
+    "en": "Baiga – Bewar cultivation in Kabirdham–Mungeli",
+    "hi": "बैगा – कबीरधाम–मुंगेली में बेवर खेती"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The Baiga of the Maikal hills (Kabirdham, Mungeli and nearby districts) practise Bewar shifting cultivation. Birhor live in Korba–Raigarh–Jashpur, Bhunjia in Gariaband and Abujhmaria in Narayanpur.",
+   "hi": "मैकल पहाड़ियों (कबीरधाम, मुंगेली व निकटवर्ती जिले) के बैगा बेवर स्थानांतरित खेती करते हैं। बिरहोर कोरबा–रायगढ़–जशपुर में, भुंजिया गरियाबंद में और अबूझमाड़िया नारायणपुर में रहते हैं।"
+  }
+ },
+ {
+  "topic": "CG_TRB",
+  "subtopic": "Birhor rope-making",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The semi-nomadic Birhor of Korba, Raigarh and Jashpur traditionally make ropes from the bark fibre of which plant?",
+   "hi": "कोरबा, रायगढ़ और जशपुर के अर्ध-घुमंतू बिरहोर पारंपरिक रूप से किस पौधे की छाल के रेशे से रस्सी बनाते हैं?"
+  },
+  "options": [
+   {
+    "en": "Sal",
+    "hi": "साल"
+   },
+   {
+    "en": "Mahul",
+    "hi": "माहुल"
+   },
+   {
+    "en": "Mahua",
+    "hi": "महुआ"
+   },
+   {
+    "en": "Semal",
+    "hi": "सेमल"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Birhor twist ropes from the bark of the Mahul creeper (Bauhinia vahlii) and trade them; Mahul leaves also make leaf plates. Their name is often explained as 'man of the forest'.",
+   "hi": "बिरहोर माहुल लता (बौहिनिया वाहली) की छाल से रस्सी बनाकर बेचते हैं; माहुल के पत्तों से दोना-पत्तल भी बनते हैं। उनके नाम का अर्थ प्रायः 'जंगल का आदमी' बताया जाता है।"
+  }
+ },
+ {
+  "topic": "CG_TRB",
+  "subtopic": "Bhunjia sub-groups",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "'Chaukhutia' and 'Chinda' are the two sub-groups of which tribe of Gariaband district?",
+   "hi": "'चौखुटिया' और 'चिंडा' गरियाबंद जिले की किस जनजाति के दो उपसमूह हैं?"
+  },
+  "options": [
+   {
+    "en": "Bhunjia",
+    "hi": "भुंजिया"
+   },
+   {
+    "en": "Kamar",
+    "hi": "कमार"
+   },
+   {
+    "en": "Pando",
+    "hi": "पंडो"
+   },
+   {
+    "en": "Bhatra",
+    "hi": "भतरा"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The Bhunjia are divided into Chaukhutia and Chinda Bhunjia. The Chaukhutia keep a sacred kitchen hut called Lal Bangla that outsiders may not touch.",
+   "hi": "भुंजिया चौखुटिया और चिंडा भुंजिया में बँटे हैं। चौखुटिया भुंजिया 'लाल बंगला' नामक पवित्र रसोई रखते हैं जिसे बाहरी व्यक्ति छू नहीं सकता।"
+  }
+ },
+ {
+  "topic": "CG_TRB",
+  "subtopic": "Tribal marriage forms",
+  "format": "match",
+  "difficulty": 3,
+  "q": {
+   "en": "Match the forms of tribal marriage in Column – I with their descriptions in Column – II.",
+   "hi": "कॉलम – I के जनजातीय विवाह के प्रकारों को कॉलम – II में दिए विवरणों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Lamsena",
+     "hi": "लमसेना"
+    },
+    {
+     "en": "Paithu",
+     "hi": "पैठू"
+    },
+    {
+     "en": "Udhariya",
+     "hi": "उढ़रिया"
+    },
+    {
+     "en": "Gurawat",
+     "hi": "गुरावट"
+    }
+   ],
+   "right": [
+    {
+     "en": "Elopement of a boy and girl",
+     "hi": "युवक-युवती का भागकर विवाह"
+    },
+    {
+     "en": "Exchange of daughters between two families",
+     "hi": "दो परिवारों के बीच कन्याओं की अदला-बदली"
+    },
+    {
+     "en": "Groom lives and works in the bride's house before marriage",
+     "hi": "विवाह से पूर्व वर का कन्या के घर रहकर सेवा करना"
+    },
+    {
+     "en": "Girl enters the boy's house on her own and stays",
+     "hi": "कन्या का स्वयं वर के घर में प्रवेश कर रह जाना"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-a, 3-d, 4-b",
+    "hi": "1-c, 2-a, 3-d, 4-b"
+   },
+   {
+    "en": "1-b, 2-d, 3-a, 4-c",
+    "hi": "1-b, 2-d, 3-a, 4-c"
+   },
+   {
+    "en": "1-d, 2-c, 3-b, 4-a",
+    "hi": "1-d, 2-c, 3-b, 4-a"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "Lamsena is marriage by service, Paithu is marriage by intrusion, Udhariya is marriage by elopement and Gurawat is marriage by exchange. Lamsena is common where the groom cannot pay bride price.",
+   "hi": "लमसेना सेवा विवाह, पैठू हठ विवाह, उढ़रिया सहपलायन विवाह और गुरावट विनिमय विवाह है। जहाँ वर वधू-मूल्य नहीं चुका पाता वहाँ लमसेना प्रचलित है।"
+  }
+ },
+ {
+  "topic": "CG_TRB",
+  "subtopic": "Sanatan Sant Samaj founder",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "The 'Sanatan Sant Samaj', a social and religious reform movement among the tribes of the Raigarh–Jashpur–Surguja region, was founded by whom?",
+   "hi": "रायगढ़–जशपुर–सरगुजा क्षेत्र की जनजातियों के बीच सामाजिक-धार्मिक सुधार आंदोलन 'सनातन संत समाज' की स्थापना किसने की थी?"
+  },
+  "options": [
+   {
+    "en": "Rajmohini Devi",
+    "hi": "राजमोहिनी देवी"
+   },
+   {
+    "en": "Guru Ghasidas",
+    "hi": "गुरु घासीदास"
+   },
+   {
+    "en": "Gahira Guru",
+    "hi": "गहिरा गुरु"
+   },
+   {
+    "en": "Swami Atmanand",
+    "hi": "स्वामी आत्मानंद"
+   }
+  ],
+  "answer": 2,
+  "src": "https://division-surguja.cg.gov.in/places-centres/rameshwar-gahira-guruji/",
+  "exp": {
+   "en": "Rameshwar Kanwar (born 1905), a Kanwar called Gahira Guru after his village Gahira, founded the Sanatan Sant Samaj and urged tribal people to give up liquor and meat and live clean, devotional lives. Rajmohini Devi led a separate anti-liquor reform movement in Surguja, and Guru Ghasidas founded the Satnam Panth.",
+   "hi": "कंवर जनजाति के रामेश्वर कंवर (जन्म 1905), जो अपने गाँव गहिरा के नाम पर गहिरा गुरु कहलाए, ने सनातन संत समाज की स्थापना की और जनजातीय लोगों को मद्य-मांस त्यागकर स्वच्छ एवं भक्तिमय जीवन अपनाने का संदेश दिया। राजमोहिनी देवी ने सरगुजा में अलग मद्य-निषेध सुधार आंदोलन चलाया और गुरु घासीदास ने सतनाम पंथ की स्थापना की।"
+  }
+ },
+ {
+  "topic": "CG_TRB",
+  "subtopic": "ST population and Fifth Schedule",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about the Scheduled Tribes of Chhattisgarh:",
+   "hi": "छत्तीसगढ़ की अनुसूचित जनजातियों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "According to Census 2011, Scheduled Tribes form about 30.6 per cent of the State's population.",
+    "hi": "जनगणना 2011 के अनुसार राज्य की जनसंख्या में अनुसूचित जनजातियों का हिस्सा लगभग 30.6 प्रतिशत है।"
+   },
+   {
+    "en": "Parts of Chhattisgarh are declared Scheduled Areas under the Fifth Schedule of the Constitution.",
+    "hi": "छत्तीसगढ़ के कुछ भाग संविधान की पाँचवीं अनुसूची के अंतर्गत अनुसूचित क्षेत्र घोषित हैं।"
+   },
+   {
+    "en": "The tribal areas of Bastar are administered under the Sixth Schedule through Autonomous District Councils.",
+    "hi": "बस्तर के जनजातीय क्षेत्रों का प्रशासन छठी अनुसूची के अंतर्गत स्वायत्त जिला परिषदों द्वारा होता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "2 and 3",
+    "hi": "2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "asOf": "Census 2011",
+  "exp": {
+   "en": "Census 2011 counted about 78.2 lakh STs, 30.62 per cent of the State. Chhattisgarh's tribal areas fall under the Fifth Schedule (Scheduled Areas with a Tribes Advisory Council); the Sixth Schedule applies only to Assam, Meghalaya, Tripura and Mizoram.",
+   "hi": "जनगणना 2011 में लगभग 78.2 लाख अनुसूचित जनजाति जनसंख्या दर्ज हुई, जो राज्य का 30.62 प्रतिशत है। छत्तीसगढ़ के जनजातीय क्षेत्र पाँचवीं अनुसूची (अनुसूचित क्षेत्र तथा जनजाति सलाहकार परिषद) के अंतर्गत आते हैं; छठी अनुसूची केवल असम, मेघालय, त्रिपुरा और मिजोरम पर लागू है।"
+  },
+  "src": "https://en.wikipedia.org/wiki/Chhattisgarh"
+ }
+]

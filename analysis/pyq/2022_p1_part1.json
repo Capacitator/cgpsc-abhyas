@@ -1,0 +1,752 @@
+[
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 1,
+  "q": "Correctly match the following: (I) (a) Paleolithic Age (b) Mesolithic Age (c) Neolithic Age (d) Chalcolithic Age; (II) (i) Bhimbetka Caves (ii) Burzahom (iii) Banas Valley (iv) Sohan/Soan River Valley",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+   "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+   "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",
+   "(a)-(i), (b)-(iv), (c)-(iii), (d)-(ii)"
+  ],
+  "format": "match",
+  "topic": "HIS",
+  "subtopic": "Prehistoric ages and sites"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 2,
+  "q": "Based on findings of excavation of Harappan Civilization, what are not true? (i) For all kinds of constructions, same size of bricks were used. (ii) Mostly all the houses were single storey. (iii) Main roads were on average ten meters in width.",
+  "options": [
+   "(i) and (ii)",
+   "(ii) and (iii)",
+   "(i) and (iii)",
+   "(i), (ii) and (iii)"
+  ],
+  "format": "negative",
+  "topic": "HIS",
+  "subtopic": "Harappan civilization features"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 3,
+  "q": "Correctly match the following: Buddhist Councils (a) First Buddhist Council (b) Second Buddhist Council (c) Third Buddhist Council (d) Fourth Buddhist Council; Presidents (i) Vasumitra (ii) Mahakashyapa (iii) Sabakami (iv) Moggaliputta Tissa",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)",
+   "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)"
+  ],
+  "format": "match",
+  "topic": "HIS",
+  "subtopic": "Buddhist councils presidents"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 4,
+  "q": "What is not true in relation to Vardhamana Mahavir?",
+  "options": [
+   "He is considered to be 24th and last Tirthankara",
+   "His mother was sister of Licchavi's king Chetaka",
+   "He did not marry in his lifetime",
+   "He left his body in 527 BCE at Pavapuri near Patna"
+  ],
+  "format": "negative",
+  "topic": "HIS",
+  "subtopic": "Mahavira life"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 5,
+  "q": "Which of the following is not written by Varahamihira?",
+  "options": [
+   "Panchasiddhantika",
+   "Brihat Samhita",
+   "Brihat Jataka",
+   "Amarkosha"
+  ],
+  "format": "negative",
+  "topic": "CUL",
+  "subtopic": "Varahamihira works"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 6,
+  "q": "What is/are not true about King Mihir Bhoja? (i) He was the son of Nagabhatta-II. (ii) Kannauj was the capital of his kingdom. (iii) Arab traveller Al-Masudi gave him name of King Baura.",
+  "options": [
+   "(i) and (ii)",
+   "Only (i)",
+   "(ii) and (iii)",
+   "Only (iii)"
+  ],
+  "format": "negative",
+  "topic": "HIS",
+  "subtopic": "Pratihara Mihir Bhoja"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 7,
+  "q": "Which of the following is/are true about Vasco Da Gama? (i) Zamorin (Samuthiri) was the ruler of Calicut during Vasco Da Gama's trip to India in 1498. (ii) In his first trip Vasco Da Gama stayed for approximately one year in India. (iii) Vasco Da Gama revisited India in 1501.",
+  "options": [
+   "(i), (ii) and (iii)",
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "Only (i)"
+  ],
+  "format": "statements",
+  "topic": "HIS",
+  "subtopic": "Vasco da Gama voyages"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 8,
+  "q": "Correctly match the following: (a) Afonso de Albuquerque (b) Nuno da Cunha (c) Pedro Alvares Cabral (d) Francisco de Almeida; (i) Change of Portuguese headquarter from Cochin to Goa (ii) Arrival in India in September AD 1500 (iii) Blue Water Policy (iv) Acquiring Goa in 1510",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+   "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+   "(a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)",
+   "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)"
+  ],
+  "format": "match",
+  "topic": "HIS",
+  "subtopic": "Portuguese governors in India"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 9,
+  "q": "What among the following is/are true about the priests who were sent to Akbar's court to resolve his curiosities towards Christianity in 1595 by Goa Church Authorities? (i) This was third mission of Goa Church Authorities which was sent to Akbar's court. (ii) This mission met Akbar in Lahore. (iii) Antonio Monserrate was included in this mission.",
+  "options": [
+   "Only (i)",
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "(i), (ii) and (iii)"
+  ],
+  "format": "statements",
+  "topic": "HIS",
+  "subtopic": "Jesuit missions to Akbar"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 10,
+  "q": "Match the following Dutch factories with their years of establishment: (a) Bimlipatam (b) Karaikal (c) Cochin (d) Chinsura; (i) 1653 (ii) 1645 (iii) 1641 (iv) 1663",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+   "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)",
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+  ],
+  "format": "match",
+  "topic": "HIS",
+  "subtopic": "Dutch factories in India"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 11,
+  "q": "What is/are not true in relation to 'Battle of Ambur'? (i) This battle was fought in 1752. (ii) In this battle, armies of Muzaffarganj, Chanda Sahib and French fought together against Anwar-ud-din. (iii) In this battle, army of Anwar-ud-din had to face defeat.",
+  "options": [
+   "(ii) and (iii)",
+   "(i) and (iii)",
+   "(i) and (ii)",
+   "Only (i)"
+  ],
+  "format": "negative",
+  "topic": "HIS",
+  "subtopic": "Carnatic wars Battle of Ambur"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 12,
+  "q": "Which of the following is/are not true? (i) Kilich Khan was also known as Mubariz Khan. (ii) Nizam-ul-Mulk defeated Mubariz Khan in Battle of Shakar Kheda. (iii) Julfikar Khan gave Nizam-ul-Mulk with the title of Asaf-Jah.",
+  "options": [
+   "Only (i)",
+   "(i) and (iii)",
+   "(ii) and (iii)",
+   "(i), (ii) and (iii)"
+  ],
+  "format": "negative",
+  "topic": "HIS",
+  "subtopic": "Nizam-ul-Mulk Hyderabad state"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 13,
+  "q": "Which of the following is/are not true in relation to Congress Annual Session in 1927? (i) This session was presided by Dr. M.A. Ansari. (ii) This session passed a resolution against sending Indian Army to fight war in China and Japan. (iii) In this session, resolution on 'Purna Swaraj' was adopted.",
+  "options": [
+   "(i) and (ii)",
+   "(ii) and (iii)",
+   "Only (ii)",
+   "None of the above"
+  ],
+  "format": "negative",
+  "topic": "HIS",
+  "subtopic": "INC Madras session 1927"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 14,
+  "q": "What are true about plasma state? (i) Particles in this state are in ionic state. (ii) Light in the LED bulb is related to plasma state. (iii) Sunlight is also an example of plasma state.",
+  "options": [
+   "(i), (ii) and (iii)",
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "SCI",
+  "subtopic": "Plasma state of matter"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 15,
+  "q": "Correctly match the following: Elements (a) Silicon (b) Fluorine (c) Aluminium (d) Sulphur; Valency (i) 1 (ii) 2 (iii) 3 (iv) 4",
+  "options": [
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+   "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)",
+   "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)"
+  ],
+  "format": "match",
+  "topic": "SCI",
+  "subtopic": "Valency of elements"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 16,
+  "q": "Which of the following statements are true? (i) Small pores in epidermis of leaf is called stomata. (ii) Guard cells present in the stomata are helpful in exchange of gases with atmosphere. (iii) Transpiration takes place through stomata.",
+  "options": [
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "(ii) and (iii)",
+   "(i), (ii) and (iii)"
+  ],
+  "format": "statements",
+  "topic": "SCI",
+  "subtopic": "Stomata and transpiration"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 17,
+  "q": "Arrange the following carbon compounds in the decreasing order of their melting points:",
+  "options": [
+   "Ethanol > Chloroform > Acetic acid > Methane",
+   "Chloroform > Acetic acid > Ethanol > Methane",
+   "Acetic acid > Chloroform > Methane > Ethanol",
+   "Acetic acid > Chloroform > Ethanol > Methane"
+  ],
+  "format": "chronology",
+  "topic": "SCI",
+  "subtopic": "Melting points of carbon compounds"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 18,
+  "q": "What is/are not true among the following? (i) Audible range of sound for human beings is approximately 20 Hz to 10 kHz. (ii) Sound waves with frequencies higher than 10 kHz are called ultrasound. (iii) In earthquake, ultrasounds are produced before main shock waves.",
+  "options": [
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "(i), (ii) and (iii)",
+   "Only (iii)"
+  ],
+  "format": "negative",
+  "topic": "SCI",
+  "subtopic": "Sound audible range ultrasound"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 19,
+  "q": "In August 1932, British Prime Minister announced the scheme for representation of depressed classes. This was called Communal Award. Gandhiji started fast unto death in opposition to this scheme in which jail?",
+  "options": [
+   "Ahmednagar Jail",
+   "Bombay Central Jail",
+   "Yerawada Jail",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "HIS",
+  "subtopic": "Communal Award Gandhi fast"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 20,
+  "q": "Read the following statements and choose the correct option: (i) For passengers flying at very high altitudes, sky appears dark. (ii) Scattering is not prominent at such heights.",
+  "options": [
+   "(i) and (ii) both are true, and (ii) is correct reasoning of (i)",
+   "(i) and (ii) both are true, but (ii) is not correct reasoning of (i)",
+   "(i) is correct and (ii) is incorrect",
+   "(i) is incorrect and (ii) is correct"
+  ],
+  "format": "assertion_reason",
+  "topic": "SCI",
+  "subtopic": "Scattering of light sky colour"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 21,
+  "q": "What is not true in relation to the Charter Act, 1813?",
+  "options": [
+   "It allowed Christian Missionaries to come to India for the purpose of enlightenment",
+   "It asserted the sovereignty of the British Crown over the company's territories in India",
+   "This Act abolished the trade monopoly of the East India Company including its tea trade",
+   "None of the above"
+  ],
+  "format": "negative",
+  "topic": "HIS",
+  "subtopic": "Charter Act 1813"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 22,
+  "q": "What are true about Constituent Assembly? (i) Constituent Assembly's first meeting was held on 9th December, 1946. (ii) Its first permanent President was Dr. Sachchidanand Sinha. (iii) Muslim League boycotted first meeting of Constituent Assembly.",
+  "options": [
+   "(i), (ii) and (iii)",
+   "(i) and (iii)",
+   "(i) and (ii)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "POL",
+  "subtopic": "Constituent Assembly first meeting"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 23,
+  "q": "By which Constitutional Amendment, minimum age for voting rights was reduced from 21 years to 18 years in 1989?",
+  "options": [
+   "61st Constitutional Amendment Act",
+   "62nd Constitutional Amendment Act",
+   "63rd Constitutional Amendment Act",
+   "64th Constitutional Amendment Act"
+  ],
+  "format": "direct",
+  "topic": "POL",
+  "subtopic": "Voting age amendment"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 24,
+  "q": "Correctly match the following: (I) (a) Cultural and Educational Rights (b) Right to Constitutional Remedies (c) Right against Exploitation (d) Right to Equality; (II) (i) Articles 14-18 (ii) Articles 23-24 (iii) Article 32 (iv) Articles 29-30",
+  "options": [
+   "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+   "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)"
+  ],
+  "format": "match",
+  "topic": "POL",
+  "subtopic": "Fundamental rights articles"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 25,
+  "q": "What is/are true among the following? (i) By 73rd and 74th Constitutional Amendments, Three-tier Governance System was introduced in the Constitution. (ii) This system was copied from the Constitution of Australia. (iii) 74th Constitutional Amendment Act is related to giving constitutional recognition to Panchayats.",
+  "options": [
+   "(i), (ii) and (iii)",
+   "(i) and (iii)",
+   "Only (i)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "POL",
+  "subtopic": "73rd/74th amendments local government"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 26,
+  "q": "The 100th Constitutional Amendment Act, 2015 was brought for exchange of territories between India and Bangladesh. What is not true in reference to this?",
+  "options": [
+   "Under this, India transferred 51 enclaves to Bangladesh whereas Bangladesh transferred 111 enclaves to India.",
+   "Under this, 6.1 km undemarcated boundary land was demarcated.",
+   "Due to this, territories of four States got changed.",
+   "None of the above"
+  ],
+  "format": "negative",
+  "topic": "POL",
+  "subtopic": "100th amendment land boundary agreement"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 27,
+  "q": "Who among the following was not the member of Reorganization Commission which was formed in 1953 and whose recommendations were taken into account for the States Reorganization Act, 1956?",
+  "options": [
+   "Pattabhi Sitaramayya",
+   "Fazl Ali",
+   "K.M. Panikkar",
+   "H.N. Kunzru"
+  ],
+  "format": "negative",
+  "topic": "POL",
+  "subtopic": "States Reorganisation Commission members"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 28,
+  "q": "Provision for Discretionary Grant which may be given by Central Government to States is given under which Article of the Constitution?",
+  "options": [
+   "Article 275",
+   "Article 281",
+   "Article 282",
+   "Article 228"
+  ],
+  "format": "direct",
+  "topic": "POL",
+  "subtopic": "Discretionary grants article"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 29,
+  "q": "What is not true in relation to election of President?",
+  "options": [
+   "Provision for process of election of President is described in Article 55 of Indian Constitution",
+   "At nomination stage a candidate has to submit the signed list of 50 proposers and 50 seconders",
+   "Value of votes of members of State Legislature is based on the population of respective States and it's based on 1971 Census data",
+   "None of the above"
+  ],
+  "format": "negative",
+  "topic": "POL",
+  "subtopic": "Presidential election process"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 30,
+  "q": "If any member of Parliament is elected for any State Legislature, within how many days he has to resign from the State Legislature, otherwise his membership of Parliament will become void?",
+  "options": [
+   "10 days",
+   "14 days",
+   "30 days",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "POL",
+  "subtopic": "Dual membership resignation period"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 31,
+  "q": "Arrange the following States in decreasing order of the number of seats of Rajya Sabha:",
+  "options": [
+   "Gujarat > Karnataka > Kerala > Odisha",
+   "Karnataka > Gujarat > Kerala > Odisha",
+   "Karnataka > Gujarat > Odisha > Kerala",
+   "Gujarat > Karnataka > Odisha > Kerala"
+  ],
+  "format": "chronology",
+  "topic": "POL",
+  "subtopic": "Rajya Sabha seats by state"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 32,
+  "q": "Correctly match the following: (I) (a) North-Western Himalayas (b) Himachal and Uttarakhand Himalaya (c) Darjeeling and Sikkim Himalaya (d) Arunachal Himalaya; (II) (i) Zaskar (ii) Shivalik Range (iii) Namcha Barwa (iv) Lepcha tribe",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+   "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+   "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)"
+  ],
+  "format": "match",
+  "topic": "GEO",
+  "subtopic": "Himalayan regional divisions"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 33,
+  "q": "What are not true about the Peninsular Plateau? (i) Height of this plateau is approximately 1000-1500 meters. (ii) Height of this plateau generally decreases from West to East. (iii) On its East there are Gir Ranges and on West there are Rajmahal Hills.",
+  "options": [
+   "(i) and (ii)",
+   "(ii) and (iii)",
+   "(i) and (iii)",
+   "None of the above"
+  ],
+  "format": "negative",
+  "topic": "GEO",
+  "subtopic": "Peninsular plateau features"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 34,
+  "q": "What are true in relation to jet stream? (i) Jet stream blow across Asian Continent at latitudes North of Himalayas parallel to Tibetan highlands. (ii) Tibetan highland divides jet stream into North and South branches. (iii) The northern branch of jet stream plays important role in winter weather in India.",
+  "options": [
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "(i), (ii) and (iii)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "GEO",
+  "subtopic": "Jet stream and Indian climate"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 35,
+  "q": "Arrange the following biosphere reserves in decreasing order of their geographical area:",
+  "options": [
+   "Panchmarhi > Khangchendzonga > Panna > Nanda Devi > Agasthyamalai",
+   "Nanda Devi > Panchmarhi > Panna > Agasthyamalai > Khangchendzonga",
+   "Panchmarhi > Nanda Devi > Agasthyamalai > Panna > Khangchendzonga",
+   "Nanda Devi > Panchmarhi > Agasthyamalai > Panna > Khangchendzonga"
+  ],
+  "format": "chronology",
+  "topic": "ENV",
+  "subtopic": "Biosphere reserves by area"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 36,
+  "q": "Arrange the following soils of India as per soil classification of USDA by ICAR in decreasing order of their area coverage:",
+  "options": [
+   "Ultisols > Entisols > Alfisols > Aridisols",
+   "Entisols > Alfisols > Ultisols > Aridisols",
+   "Entisols > Alfisols > Aridisols > Ultisols",
+   "Alfisols > Aridisols > Ultisols > Entisols"
+  ],
+  "format": "chronology",
+  "topic": "GEO",
+  "subtopic": "USDA soil orders area in India"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 37,
+  "q": "Read the following statements and choose the correct option: (i) Moving away from the sea, force of tropical cyclone decreases. (ii) Tropical cyclone gets its energy from release of latent heat on account of condensation of moisture that wind gathers after moving over the ocean which decreases as it moves away from sea.",
+  "options": [
+   "(i) and (ii) both are true, and (ii) is correct reasoning of (i)",
+   "(i) and (ii) both are true, but (ii) is not correct reasoning of (i)",
+   "(i) is true, but (ii) is false",
+   "(i) and (ii) both are false"
+  ],
+  "format": "assertion_reason",
+  "topic": "GEO",
+  "subtopic": "Tropical cyclone energy source"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 38,
+  "q": "Match the Crops shown in Column-I to States given in Column-II, where they are grown maximum: Column-I (Crops) (a) Ragi (b) Bazra (c) Jowar (d) Urad; Column-II (States) (i) Karnataka (ii) Maharashtra (iii) Rajasthan (iv) Madhya Pradesh",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+   "(a)-(i), (b)-(iv), (c)-(iii), (d)-(ii)"
+  ],
+  "format": "match",
+  "topic": "GEO",
+  "subtopic": "Leading states for crops"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 39,
+  "q": "Which of the following statements is not true?",
+  "options": [
+   "On the basis of wind power installed capacity, India ranks fourth in the world",
+   "The total wind power installed capacity of India is about 400 GW",
+   "Among Indian States, maximum wind power potential (at 100 m above ground level) is in Gujarat",
+   "None of the above"
+  ],
+  "format": "negative",
+  "topic": "GEO",
+  "subtopic": "Wind energy capacity India"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 40,
+  "q": "What is/are true in reference to QUAD group? (i) First Summit of leaders of QUAD group was held in 2017. (ii) QUAD 2022 Summit was held on 24th April in Tokyo. (iii) Initiative on Indo-Pacific Partnership for Maritime Domain Awareness (IPMDA) was announced in QUAD 2022 Summit.",
+  "options": [
+   "(i) and (iii)",
+   "(i) and (ii)",
+   "Only (iii)",
+   "(i), (ii) and (iii)"
+  ],
+  "format": "statements",
+  "topic": "CA",
+  "subtopic": "QUAD Tokyo summit 2022"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 41,
+  "q": "What are true in relation to 44th Chess Olympiad, 2022 which was held in Chennai? (i) 188 teams in open category and 162 teams in women category participated. (ii) Total 6 teams from India participated in this event. (iii) India won Bronze Medal in open and women category.",
+  "options": [
+   "(i), (ii) and (iii)",
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "CA",
+  "subtopic": "44th Chess Olympiad Chennai"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 42,
+  "q": "Where was final match of FIFA U-17 Women's World Cup, 2022 held?",
+  "options": [
+   "Kalinga Stadium, Bhubaneswar",
+   "Pt. Jawaharlal Nehru Stadium, Margao",
+   "D. Y. Patil Stadium, Navi Mumbai",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "CA",
+  "subtopic": "FIFA U-17 Women's World Cup venue"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 43,
+  "q": "What is/are true in relation to Padma Vibhushan Award given in 2022? (i) Total four people were given the award. (ii) In total two people were given the award posthumously. (iii) Prabha Atre was also given this award.",
+  "options": [
+   "(i), (ii) and (iii)",
+   "(i) and (iii)",
+   "Only (i)",
+   "Only (iii)"
+  ],
+  "format": "statements",
+  "topic": "CA",
+  "subtopic": "Padma Vibhushan 2022"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 44,
+  "q": "Who was given President Police Medal for Distinguished Service in 2022?",
+  "options": [
+   "Gurminder Singh",
+   "Milap Chand",
+   "Mohsen Shahedi",
+   "Atul Karwal"
+  ],
+  "format": "direct",
+  "topic": "CA",
+  "subtopic": "President's Police Medal 2022"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 45,
+  "q": "What is the name of last PSLV mission of ISRO which was launched in 2022?",
+  "options": [
+   "PSLV-C54",
+   "PSLV-C53",
+   "PSLV-C52",
+   "PSLV-C51"
+  ],
+  "format": "direct",
+  "topic": "CA",
+  "subtopic": "ISRO PSLV missions 2022"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 46,
+  "q": "India is hosting which Annual Summit of G20?",
+  "options": [
+   "17th",
+   "18th",
+   "19th",
+   "16th"
+  ],
+  "format": "direct",
+  "topic": "CA",
+  "subtopic": "India G20 presidency summit number"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 47,
+  "q": "Who was awarded International Booker Prize, 2022?",
+  "options": [
+   "Farah Bashir",
+   "Namita Gokhale",
+   "Chitra Divakaruni",
+   "Geetanjali Shree"
+  ],
+  "format": "direct",
+  "topic": "CA",
+  "subtopic": "International Booker 2022"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 48,
+  "q": "What is not true about Late Queen Elizabeth II?",
+  "options": [
+   "She officially visited India twice",
+   "She was Chief Guest at India's Republic Day in 1961",
+   "She visited India to participate in 50th Anniversary of India's Independence",
+   "None of the above"
+  ],
+  "format": "negative",
+  "topic": "CA",
+  "subtopic": "Queen Elizabeth II India visits"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 49,
+  "q": "Choose the incorrect match:",
+  "options": [
+   "HRIDAY-Heritage City Development and Augmentation Yojana",
+   "SEHAT-Social Endeavour for Healthcare and Telemedicine",
+   "AMRUT-Atal Mission for Rejuvenation and Urban Transformation",
+   "None of the above"
+  ],
+  "format": "pair",
+  "topic": "ECO",
+  "subtopic": "Scheme acronyms"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 50,
+  "q": "What is/are not true in reference to G20? (i) G20 is official group of European Union and other 19 countries. (ii) G20 has its Headquarter in London. (iii) In reference to groups made for electing President, India is part of Group-2 which has other members as Russia, South Africa and Turkey.",
+  "options": [
+   "(i), (ii) and (iii)",
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "Only (ii)"
+  ],
+  "format": "negative",
+  "topic": "CA",
+  "subtopic": "G20 structure"
+ }
+]

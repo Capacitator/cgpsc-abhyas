@@ -1,0 +1,556 @@
+[
+  {
+    "topic": "CA",
+    "subtopic": "Vice-President Dhankhar resignation 2025",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Under which Article of the Constitution did Jagdeep Dhankhar resign as Vice-President of India in July 2025?",
+      "hi": "जुलाई 2025 में जगदीप धनखड़ ने संविधान के किस अनुच्छेद के अंतर्गत भारत के उपराष्ट्रपति पद से त्यागपत्र दिया?"
+    },
+    "options": [
+      {
+        "en": "Article 63",
+        "hi": "अनुच्छेद 63"
+      },
+      {
+        "en": "Article 67(a)",
+        "hi": "अनुच्छेद 67(क)"
+      },
+      {
+        "en": "Article 66(1)",
+        "hi": "अनुच्छेद 66(1)"
+      },
+      {
+        "en": "Article 71",
+        "hi": "अनुच्छेद 71"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "Article 67(a) lets the Vice-President resign by writing to the President. Dhankhar resigned on 21 July 2025, citing health reasons. Article 63 only says there shall be a Vice-President.",
+      "hi": "अनुच्छेद 67(क) के अनुसार उपराष्ट्रपति राष्ट्रपति को लिखित रूप में त्यागपत्र दे सकता है। धनखड़ ने 21 जुलाई 2025 को स्वास्थ्य कारणों का हवाला देकर त्यागपत्र दिया। अनुच्छेद 63 केवल यह कहता है कि भारत का एक उपराष्ट्रपति होगा।"
+    },
+    "asOf": "July 2025",
+    "src": "https://www.businesstoday.in/india/story/jagdeep-dhankhar-resigns-as-vice-president-of-india-cites-health-reasons-485617-2025-07-21"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Vice-Presidential election 2025",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {
+      "en": "Consider the following statements about the Vice-Presidential election held in September 2025:",
+      "hi": "सितंबर 2025 में हुए उपराष्ट्रपति चुनाव के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "C. P. Radhakrishnan was elected the 15th Vice-President of India.",
+        "hi": "सी. पी. राधाकृष्णन भारत के 15वें उपराष्ट्रपति निर्वाचित हुए।"
+      },
+      {
+        "en": "The opposition candidate was B. Sudershan Reddy, a former judge of the Supreme Court.",
+        "hi": "विपक्ष के उम्मीदवार सर्वोच्च न्यायालय के पूर्व न्यायाधीश बी. सुदर्शन रेड्डी थे।"
+      },
+      {
+        "en": "The winning candidate won by a margin of more than 200 votes.",
+        "hi": "विजयी उम्मीदवार 200 से अधिक मतों के अंतर से जीते।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "Only 1 and 3",
+        "hi": "केवल 1 और 3"
+      },
+      {
+        "en": "Only 1 and 2",
+        "hi": "केवल 1 और 2"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {
+      "en": "On 9 September 2025 NDA candidate C. P. Radhakrishnan got 452 votes against 300 for B. Sudershan Reddy, so the margin was 152 votes, not over 200. The electoral college of the Vice-President has only members of both Houses of Parliament.",
+      "hi": "9 सितंबर 2025 को राजग उम्मीदवार सी. पी. राधाकृष्णन को 452 और बी. सुदर्शन रेड्डी को 300 मत मिले, अर्थात अंतर 152 मतों का था, 200 से अधिक नहीं। उपराष्ट्रपति के निर्वाचक मंडल में केवल संसद के दोनों सदनों के सदस्य होते हैं।"
+    },
+    "asOf": "September 2025",
+    "src": "https://www.newsonair.gov.in/c-p-radhakrishnan-to-be-the-15th-vice-president-of-india"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "53rd Chief Justice of India",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Justice Surya Kant, who was sworn in as the 53rd Chief Justice of India in November 2025, is the first Chief Justice of India from which State?",
+      "hi": "नवंबर 2025 में भारत के 53वें मुख्य न्यायाधीश के रूप में शपथ लेने वाले न्यायमूर्ति सूर्यकांत किस राज्य से भारत के पहले मुख्य न्यायाधीश हैं?"
+    },
+    "options": [
+      {
+        "en": "Punjab",
+        "hi": "पंजाब"
+      },
+      {
+        "en": "Rajasthan",
+        "hi": "राजस्थान"
+      },
+      {
+        "en": "Himachal Pradesh",
+        "hi": "हिमाचल प्रदेश"
+      },
+      {
+        "en": "Haryana",
+        "hi": "हरियाणा"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Justice Surya Kant, born in Hisar district of Haryana, took oath on 24 November 2025, succeeding Justice B. R. Gavai; his tenure runs till 9 February 2027. He took the oath in Hindi.",
+      "hi": "हरियाणा के हिसार जिले में जन्मे न्यायमूर्ति सूर्यकांत ने 24 नवंबर 2025 को न्यायमूर्ति बी. आर. गवई के स्थान पर शपथ ली; उनका कार्यकाल 9 फरवरी 2027 तक है। उन्होंने हिंदी में शपथ ली।"
+    },
+    "asOf": "November 2025",
+    "src": "https://www.businesstoday.in/india/story/justice-surya-kant-sworn-in-as-the-53rd-chief-justice-of-india-503369-2025-11-24"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Defence chiefs appointed 2026",
+    "format": "match",
+    "difficulty": 2,
+    "q": {
+      "en": "Match the officers in Column – I with the posts to which they were appointed in 2026 in Column – II.",
+      "hi": "कॉलम – I के अधिकारियों को कॉलम – II में दिए गए उन पदों से सुमेलित कीजिए जिन पर वे 2026 में नियुक्त हुए।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "N. S. Raja Subramani",
+          "hi": "एन. एस. राजा सुब्रमणि"
+        },
+        {
+          "en": "Dhiraj Seth",
+          "hi": "धीरज सेठ"
+        },
+        {
+          "en": "Krishna Swaminathan",
+          "hi": "कृष्णा स्वामीनाथन"
+        }
+      ],
+      "right": [
+        {
+          "en": "Chief of the Naval Staff",
+          "hi": "नौसेना प्रमुख"
+        },
+        {
+          "en": "Chief of Defence Staff",
+          "hi": "चीफ ऑफ डिफेंस स्टाफ (CDS)"
+        },
+        {
+          "en": "Chief of the Army Staff",
+          "hi": "थल सेना प्रमुख"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-b, 2-c, 3-a",
+        "hi": "1-b, 2-c, 3-a"
+      },
+      {
+        "en": "1-c, 2-b, 3-a",
+        "hi": "1-c, 2-b, 3-a"
+      },
+      {
+        "en": "1-b, 2-a, 3-c",
+        "hi": "1-b, 2-a, 3-c"
+      },
+      {
+        "en": "1-a, 2-c, 3-b",
+        "hi": "1-a, 2-c, 3-b"
+      }
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "exp": {
+      "en": "Gen N. S. Raja Subramani took charge as the 3rd CDS on 31 May 2026 after Gen Anil Chauhan, Adm Krishna Swaminathan succeeded Adm Dinesh K. Tripathi as the 27th Navy chief the same day, and Gen Dhiraj Seth took over as the 31st Army chief on 30 June 2026 after Gen Upendra Dwivedi.",
+      "hi": "जनरल एन. एस. राजा सुब्रमणि ने 31 मई 2026 को जनरल अनिल चौहान के बाद तीसरे CDS का पदभार संभाला, उसी दिन एडमिरल कृष्णा स्वामीनाथन एडमिरल दिनेश के. त्रिपाठी के बाद 27वें नौसेना प्रमुख बने, और जनरल धीरज सेठ ने 30 जून 2026 को जनरल उपेंद्र द्विवेदी के बाद 31वें थल सेना प्रमुख का पदभार संभाला।"
+    },
+    "asOf": "June 2026",
+    "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2267339"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Bihar Assembly election 2025",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "In the Bihar Legislative Assembly election held in November 2025, how many of the 243 seats did the NDA win?",
+      "hi": "नवंबर 2025 में हुए बिहार विधानसभा चुनाव में राजग (NDA) ने 243 में से कितनी सीटें जीतीं?"
+    },
+    "options": [
+      {
+        "en": "185",
+        "hi": "185"
+      },
+      {
+        "en": "196",
+        "hi": "196"
+      },
+      {
+        "en": "202",
+        "hi": "202"
+      },
+      {
+        "en": "214",
+        "hi": "214"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "The NDA won 202 seats (BJP 89, JD(U) 85, LJP-RV 19) and the Mahagathbandhan 35. Nitish Kumar took oath as Chief Minister for a record 10th time on 20 November 2025 at Gandhi Maidan, Patna.",
+      "hi": "राजग ने 202 सीटें (भाजपा 89, जद(यू) 85, लोजपा-रा 19) और महागठबंधन ने 35 सीटें जीतीं। नीतीश कुमार ने 20 नवंबर 2025 को पटना के गांधी मैदान में रिकॉर्ड 10वीं बार मुख्यमंत्री पद की शपथ ली।"
+    },
+    "asOf": "November 2025",
+    "src": "https://www.newsonair.gov.in/ruling-nda-sweeps-bihar-assembly-elections-with-massive-mandate/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Assembly election results May 2026",
+    "format": "pair",
+    "difficulty": 2,
+    "q": {
+      "en": "With reference to the Assembly election results declared in May 2026, which of the following pairs (State/UT – winning party or alliance) is NOT correctly matched?",
+      "hi": "मई 2026 में घोषित विधानसभा चुनाव परिणामों के संदर्भ में निम्नलिखित में से कौन सा युग्म (राज्य/संघ राज्य क्षेत्र – विजयी दल या गठबंधन) सही सुमेलित नहीं है?"
+    },
+    "options": [
+      {
+        "en": "West Bengal – BJP",
+        "hi": "पश्चिम बंगाल – भाजपा"
+      },
+      {
+        "en": "Kerala – LDF",
+        "hi": "केरल – एलडीएफ (LDF)"
+      },
+      {
+        "en": "Tamil Nadu – TVK emerged as the largest party",
+        "hi": "तमिलनाडु – टीवीके (TVK) सबसे बड़े दल के रूप में उभरी"
+      },
+      {
+        "en": "Puducherry – NDA",
+        "hi": "पुदुचेरी – राजग (NDA)"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "The Congress-led UDF won Kerala and Pinarayi Vijayan of the LDF resigned. The BJP won West Bengal, the NDA kept Assam and Puducherry, and actor Vijay's Tamilaga Vettri Kazhagam (TVK) emerged as the largest party in Tamil Nadu. Kerala was officially renamed Keralam with effect from 25 August 2026.",
+      "hi": "केरल में कांग्रेस नेतृत्व वाले यूडीएफ ने जीत दर्ज की और एलडीएफ के पिनराई विजयन ने त्यागपत्र दिया। पश्चिम बंगाल में भाजपा जीती, राजग ने असम और पुदुचेरी में सत्ता बनाए रखी, और तमिलनाडु में अभिनेता विजय की तमिलगा वेत्रि कषगम (TVK) सबसे बड़े दल के रूप में उभरी। 25 अगस्त 2026 से केरल का आधिकारिक नाम बदलकर केरलम कर दिया गया।"
+    },
+    "asOf": "August 2026",
+    "src": "https://www.newsonair.gov.in/bjp-set-to-form-government-in-west-bengal-and-assam-nda-retains-puducherry/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Special Intensive Revision phase 2",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "In October 2025 the Election Commission of India announced the second phase of the Special Intensive Revision (SIR) of electoral rolls. How many States/Union Territories did this phase cover?",
+      "hi": "अक्टूबर 2025 में भारत निर्वाचन आयोग ने मतदाता सूचियों के विशेष गहन पुनरीक्षण (SIR) के दूसरे चरण की घोषणा की। इस चरण में कितने राज्य/संघ राज्य क्षेत्र शामिल थे?"
+    },
+    "options": [
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "10",
+        "hi": "10"
+      },
+      {
+        "en": "15",
+        "hi": "15"
+      },
+      {
+        "en": "12",
+        "hi": "12"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Phase 2 of SIR, announced on 27 October 2025, covered 12 States/UTs (9 States and 3 UTs, including Chhattisgarh); house-to-house enumeration began on 4 November 2025. The first phase had been held in Bihar.",
+      "hi": "27 अक्टूबर 2025 को घोषित SIR का दूसरा चरण 12 राज्यों/संघ राज्य क्षेत्रों (9 राज्य और 3 संघ राज्य क्षेत्र, छत्तीसगढ़ सहित) में हुआ; घर-घर गणना 4 नवंबर 2025 से शुरू हुई। पहला चरण बिहार में हुआ था।"
+    },
+    "asOf": "October 2025",
+    "src": "https://www.newsonair.gov.in/election-commission-to-conduct-special-intensive-revision-sir-in-12-states-uts"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Census 2027",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {
+      "en": "Consider the following statements about Census 2027:",
+      "hi": "जनगणना 2027 के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "It is India's first digital census.",
+        "hi": "यह भारत की पहली डिजिटल जनगणना है।"
+      },
+      {
+        "en": "It includes enumeration of castes.",
+        "hi": "इसमें जातियों की गणना शामिल है।"
+      },
+      {
+        "en": "Its houselisting phase was scheduled from October 2026 to March 2027.",
+        "hi": "इसका मकान सूचीकरण चरण अक्टूबर 2026 से मार्च 2027 तक निर्धारित था।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1 and 2",
+        "hi": "केवल 1 और 2"
+      },
+      {
+        "en": "Only 2 and 3",
+        "hi": "केवल 2 और 3"
+      },
+      {
+        "en": "Only 1 and 3",
+        "hi": "केवल 1 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "exp": {
+      "en": "The houselisting phase was scheduled between 1 April and 30 September 2026 (a 30-day window chosen by each State/UT), not from October 2026. Caste is counted in the population enumeration phase, whose reference date is 1 March 2027 (1 October 2026 for snow-bound areas).",
+      "hi": "मकान सूचीकरण चरण 1 अप्रैल से 30 सितंबर 2026 के बीच (प्रत्येक राज्य/संघ राज्य क्षेत्र द्वारा चुनी गई 30 दिन की अवधि में) निर्धारित था, अक्टूबर 2026 से नहीं। जाति की गणना जनसंख्या गणना चरण में होगी, जिसकी संदर्भ तिथि 1 मार्च 2027 है (हिमाच्छादित क्षेत्रों के लिए 1 अक्टूबर 2026)।"
+    },
+    "asOf": "April 2026",
+    "src": "https://newsonair.gov.in/centre-issues-notification-for-first-phase-of-census-of-india-2027/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "SHANTI Act 2025 repealed laws",
+    "format": "direct",
+    "difficulty": 3,
+    "q": {
+      "en": "The SHANTI Act, 2025, which opened India's civil nuclear sector to private operators, repealed which two laws?",
+      "hi": "भारत के असैन्य परमाणु क्षेत्र को निजी संचालकों के लिए खोलने वाले शांति (SHANTI) अधिनियम, 2025 ने किन दो कानूनों को निरस्त किया?"
+    },
+    "options": [
+      {
+        "en": "Atomic Energy Act, 1962 and Environment (Protection) Act, 1986",
+        "hi": "परमाणु ऊर्जा अधिनियम, 1962 और पर्यावरण (संरक्षण) अधिनियम, 1986"
+      },
+      {
+        "en": "Atomic Energy Act, 1962 and Civil Liability for Nuclear Damage Act, 2010",
+        "hi": "परमाणु ऊर्जा अधिनियम, 1962 और परमाणु क्षति के लिए सिविल दायित्व अधिनियम, 2010"
+      },
+      {
+        "en": "Electricity Act, 2003 and Civil Liability for Nuclear Damage Act, 2010",
+        "hi": "विद्युत अधिनियम, 2003 और परमाणु क्षति के लिए सिविल दायित्व अधिनियम, 2010"
+      },
+      {
+        "en": "Atomic Energy Act, 1948 and Electricity Act, 2003",
+        "hi": "परमाणु ऊर्जा अधिनियम, 1948 और विद्युत अधिनियम, 2003"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "SHANTI replaced the Atomic Energy Act, 1962 and the Civil Liability for Nuclear Damage Act, 2010 with one law. It passed the Lok Sabha on 17 December and the Rajya Sabha on 18 December 2025.",
+      "hi": "शांति अधिनियम ने परमाणु ऊर्जा अधिनियम, 1962 और परमाणु क्षति के लिए सिविल दायित्व अधिनियम, 2010 का स्थान लिया। यह 17 दिसंबर 2025 को लोकसभा और 18 दिसंबर 2025 को राज्यसभा में पारित हुआ।"
+    },
+    "asOf": "December 2025",
+    "src": "https://wnn.world-nuclear.org/articles/indias-shanti-bill-completes-legislative-process"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "VB-G RAM G Act 2025",
+    "format": "assertion_reason",
+    "difficulty": 2,
+    "q": {
+      "en": "Read the following Assertion (A) and Reason (R) and choose the correct answer:",
+      "hi": "निम्नलिखित अभिकथन (A) और कारण (R) को पढ़कर सही उत्तर चुनिए:"
+    },
+    "statements": [
+      {
+        "en": "Assertion (A): The VB-G RAM G Act, 2025, which replaces MGNREGA, increases the guaranteed wage employment available to a rural household.",
+        "hi": "अभिकथन (A): मनरेगा का स्थान लेने वाला वीबी-जी राम जी (VB-G RAM G) अधिनियम, 2025 एक ग्रामीण परिवार को उपलब्ध गारंटीशुदा मजदूरी रोजगार को बढ़ाता है।"
+      },
+      {
+        "en": "Reason (R): The Act guarantees 125 days of work to a rural household in place of the 100 days under MGNREGA.",
+        "hi": "कारण (R): यह अधिनियम एक ग्रामीण परिवार को मनरेगा के 100 दिनों के स्थान पर 125 दिनों के काम की गारंटी देता है।"
+      }
+    ],
+    "options": [
+      {
+        "en": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"
+      },
+      {
+        "en": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+      },
+      {
+        "en": "(A) is true but (R) is false",
+        "hi": "(A) सही है, परंतु (R) गलत है"
+      },
+      {
+        "en": "(A) is false but (R) is true",
+        "hi": "(A) गलत है, परंतु (R) सही है"
+      }
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "exp": {
+      "en": "The rise from 100 to 125 guaranteed days is exactly why the guarantee grows, so R explains A. The Act got assent in December 2025 and the Centre notified its implementation from 1 July 2026.",
+      "hi": "गारंटीशुदा दिनों का 100 से 125 होना ही गारंटी बढ़ने का कारण है, अतः R, A की सही व्याख्या है। अधिनियम को दिसंबर 2025 में स्वीकृति मिली और केंद्र ने इसे 1 जुलाई 2026 से लागू करने की अधिसूचना जारी की।"
+    },
+    "asOf": "July 2026",
+    "src": "https://www.newsonair.gov.in/centre-notifies-implementation-of-viksit-bharat-g-ram-g-act-from-1st-of-july/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Four Labour Codes 2025",
+    "format": "negative",
+    "difficulty": 2,
+    "q": {
+      "en": "Four Labour Codes, merging 29 central labour laws, came into force on 21 November 2025. Which of the following is NOT one of them?",
+      "hi": "29 केंद्रीय श्रम कानूनों को समाहित करने वाली चार श्रम संहिताएँ 21 नवंबर 2025 से लागू हुईं। निम्नलिखित में से कौन सी उनमें से एक नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Code on Wages, 2019",
+        "hi": "मजदूरी संहिता, 2019"
+      },
+      {
+        "en": "Industrial Relations Code, 2020",
+        "hi": "औद्योगिक संबंध संहिता, 2020"
+      },
+      {
+        "en": "Occupational Safety, Health and Working Conditions Code, 2020",
+        "hi": "व्यावसायिक सुरक्षा, स्वास्थ्य एवं कार्य शर्तें संहिता, 2020"
+      },
+      {
+        "en": "Code on Labour Welfare and Skill Development, 2020",
+        "hi": "श्रम कल्याण और कौशल विकास संहिता, 2020"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "The four codes are the Code on Wages, the Industrial Relations Code, the Code on Social Security and the Occupational Safety, Health and Working Conditions Code. There is no labour welfare and skill development code.",
+      "hi": "चार संहिताएँ हैं: मजदूरी संहिता, औद्योगिक संबंध संहिता, सामाजिक सुरक्षा संहिता तथा व्यावसायिक सुरक्षा, स्वास्थ्य एवं कार्य शर्तें संहिता। श्रम कल्याण और कौशल विकास संहिता नाम की कोई संहिता नहीं है।"
+    },
+    "asOf": "November 2025",
+    "src": "https://www.newsonair.gov.in/government-implements-four-new-labour-codes/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Insurance FDI cap 2025",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025 raised the cap on foreign direct investment in the insurance sector from 74% to:",
+      "hi": "सबका बीमा सबकी रक्षा (बीमा कानून संशोधन) अधिनियम, 2025 ने बीमा क्षेत्र में प्रत्यक्ष विदेशी निवेश की सीमा 74% से बढ़ाकर कितनी कर दी?"
+    },
+    "options": [
+      {
+        "en": "80%",
+        "hi": "80%"
+      },
+      {
+        "en": "90%",
+        "hi": "90%"
+      },
+      {
+        "en": "100%",
+        "hi": "100%"
+      },
+      {
+        "en": "85%",
+        "hi": "85%"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "The Act allows 100% FDI in insurance companies; it received the President's assent on 20 December 2025. The cap had been raised from 49% to 74% in 2021.",
+      "hi": "यह अधिनियम बीमा कंपनियों में 100% प्रत्यक्ष विदेशी निवेश की अनुमति देता है; इसे 20 दिसंबर 2025 को राष्ट्रपति की स्वीकृति मिली। 2021 में यह सीमा 49% से बढ़ाकर 74% की गई थी।"
+    },
+    "asOf": "December 2025",
+    "src": "https://www.taxmann.com/post/blog/sabka-bima-sabki-raksha-amendment-of-insurance-laws-act-receives-presidential-assent"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Constitution 132nd Amendment Bill 2026",
+    "format": "chronology",
+    "difficulty": 3,
+    "q": {
+      "en": "Arrange the following events related to women's reservation and its implementation in chronological order:",
+      "hi": "महिला आरक्षण और उसके क्रियान्वयन से संबंधित निम्नलिखित घटनाओं को कालानुक्रम में व्यवस्थित कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Rajya Sabha passes the Constitution (132nd Amendment) Bill, 2026",
+        "hi": "राज्यसभा द्वारा संविधान (132वाँ संशोधन) विधेयक, 2026 पारित"
+      },
+      {
+        "en": "Constitution (106th Amendment) Act (Nari Shakti Vandan Adhiniyam) enacted",
+        "hi": "संविधान (106वाँ संशोधन) अधिनियम (नारी शक्ति वंदन अधिनियम) अधिनियमित"
+      },
+      {
+        "en": "Lok Sabha passes the Constitution (132nd Amendment) Bill, 2026",
+        "hi": "लोकसभा द्वारा संविधान (132वाँ संशोधन) विधेयक, 2026 पारित"
+      },
+      {
+        "en": "Houselisting phase of Census 2027 begins",
+        "hi": "जनगणना 2027 का मकान सूचीकरण चरण आरंभ"
+      }
+    ],
+    "options": [
+      {
+        "en": "2, 4, 1, 3",
+        "hi": "2, 4, 1, 3"
+      },
+      {
+        "en": "4, 2, 3, 1",
+        "hi": "4, 2, 3, 1"
+      },
+      {
+        "en": "2, 3, 4, 1",
+        "hi": "2, 3, 4, 1"
+      },
+      {
+        "en": "2, 4, 3, 1",
+        "hi": "2, 4, 3, 1"
+      }
+    ],
+    "answer": 3,
+    "shuffle": false,
+    "exp": {
+      "en": "106th Amendment: September 2023; Census 2027 houselisting phase: began in April 2026 (window April–September 2026); Lok Sabha passed the 132nd Amendment Bill on 1 December 2026 (363–166) and Rajya Sabha on 3 December 2026 (177–65). The Bill paves the way for implementing 33% reservation for women in the Lok Sabha and State Assemblies; it also needs ratification by at least half of the State Legislatures.",
+      "hi": "106वाँ संशोधन: सितंबर 2023; जनगणना 2027 मकान सूचीकरण चरण: अप्रैल 2026 में आरंभ (अवधि अप्रैल–सितंबर 2026); लोकसभा ने 132वाँ संशोधन विधेयक 1 दिसंबर 2026 (363–166) और राज्यसभा ने 3 दिसंबर 2026 (177–65) को पारित किया। यह विधेयक लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए 33% आरक्षण लागू करने का मार्ग प्रशस्त करता है; इसके लिए कम से कम आधे राज्य विधानमंडलों का अनुसमर्थन भी आवश्यक है।"
+    },
+    "asOf": "December 2026",
+    "src": "https://www.deccanherald.com/india/parliament-passes-3-bills-for-implementation-of-33-women-quota-in-lok-sabha-assemblies-4240622"
+  }
+]

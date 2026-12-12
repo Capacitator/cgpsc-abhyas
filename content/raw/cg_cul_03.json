@@ -1,0 +1,587 @@
+[
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Hana meaning - Gaanv ke jogi jogda",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "What does the Chhattisgarhi hana (proverb) 'गाँव के जोगी जोगड़ा, आन गाँव के सिद्ध' (Gaanv ke jogi jogda, aan gaanv ke siddh) convey?",
+   "hi": "छत्तीसगढ़ी हाना 'गाँव के जोगी जोगड़ा, आन गाँव के सिद्ध' का आशय क्या है?"
+  },
+  "options": [
+   {
+    "en": "Wandering ascetics should not be trusted",
+    "hi": "घुमक्कड़ जोगियों पर भरोसा नहीं करना चाहिए"
+   },
+   {
+    "en": "A person is not valued in his own place, while outsiders are respected",
+    "hi": "अपने स्थान पर व्यक्ति का मान नहीं होता, जबकि बाहरी का आदर होता है"
+   },
+   {
+    "en": "Only hard penance turns a jogi into a siddha",
+    "hi": "कठिन तपस्या से ही जोगी सिद्ध बनता है"
+   },
+   {
+    "en": "One should never leave one's own village",
+    "hi": "व्यक्ति को अपना गाँव कभी नहीं छोड़ना चाहिए"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "In his own village the jogi is a mere 'jogda' (ordinary beggar), but in another village he is hailed as a 'siddh' (accomplished saint): familiarity breeds neglect. Its Hindi equivalent is 'Ghar ka jogi jogna, aan gaon ka siddh'.",
+   "hi": "अपने गाँव में जोगी साधारण 'जोगड़ा' माना जाता है, पर दूसरे गाँव में वही 'सिद्ध' कहलाता है; अर्थात् परिचित व्यक्ति की कद्र नहीं होती। हिंदी में इसी आशय की कहावत है 'घर का जोगी जोगना, आन गाँव का सिद्ध'।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Chhattisgarhi idioms with Naak",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The Chhattisgarhi idiom 'नाक कटाना' (Naak katana) means",
+   "hi": "छत्तीसगढ़ी मुहावरा 'नाक कटाना' का अर्थ है"
+  },
+  "options": [
+   {
+    "en": "To become proud",
+    "hi": "घमंड करना"
+   },
+   {
+    "en": "To get angry",
+    "hi": "क्रोधित होना"
+   },
+   {
+    "en": "To be disgraced / lose honour",
+    "hi": "बदनामी होना / इज्जत जाना"
+   },
+   {
+    "en": "To interfere in others' affairs",
+    "hi": "दूसरों के काम में दखल देना"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "The nose stands for honour in Chhattisgarhi (as in Hindi) idiom, so 'naak katana' is to suffer disgrace. Its opposite sense appears in 'naak oonch rahna' - to keep one's honour intact.",
+   "hi": "छत्तीसगढ़ी (और हिंदी) मुहावरों में नाक प्रतिष्ठा का प्रतीक है, इसलिए 'नाक कटाना' का अर्थ बदनामी होना है। इसके विपरीत 'नाक ऊँच रहना' का अर्थ प्रतिष्ठा बनी रहना है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Muhavare with Haath and Pet",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the Chhattisgarhi muhavare (idioms) in Column – I with their meanings in Column – II.",
+   "hi": "कॉलम – I के छत्तीसगढ़ी मुहावरों को कॉलम – II में दिए उनके अर्थों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "हाथ पिंयर करना (Haath pinyar karna)",
+     "hi": "हाथ पिंयर करना"
+    },
+    {
+     "en": "पेट म मुसवा कूदना (Pet ma muswa koodna)",
+     "hi": "पेट म मुसवा कूदना"
+    },
+    {
+     "en": "हाथ पसारना (Haath pasarna)",
+     "hi": "हाथ पसारना"
+    },
+    {
+     "en": "पेट म बात नइ पचना (Pet ma baat nai pachna)",
+     "hi": "पेट म बात नइ पचना"
+    }
+   ],
+   "right": [
+    {
+     "en": "To feel very hungry",
+     "hi": "बहुत भूख लगना"
+    },
+    {
+     "en": "To marry off a daughter",
+     "hi": "बेटी का विवाह करना"
+    },
+    {
+     "en": "Unable to keep a secret",
+     "hi": "कोई बात छिपा न पाना"
+    },
+    {
+     "en": "To beg / seek help from others",
+     "hi": "माँगना / दूसरों से सहायता चाहना"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-b, 2-a, 3-d, 4-c",
+    "hi": "1-b, 2-a, 3-d, 4-c"
+   },
+   {
+    "en": "1-a, 2-b, 3-c, 4-d",
+    "hi": "1-a, 2-b, 3-c, 4-d"
+   },
+   {
+    "en": "1-d, 2-a, 3-b, 4-c",
+    "hi": "1-d, 2-a, 3-b, 4-c"
+   },
+   {
+    "en": "1-b, 2-c, 3-d, 4-a",
+    "hi": "1-b, 2-c, 3-d, 4-a"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "'Haath pinyar karna' (to make the hands yellow with turmeric) means marrying off a daughter; 'pet ma muswa koodna' (rats jumping in the belly) is severe hunger; 'haath pasarna' is begging; 'pet ma baat nai pachna' is being unable to keep a secret.",
+   "hi": "'हाथ पिंयर करना' (हल्दी से हाथ पीले करना) का अर्थ बेटी का विवाह करना; 'पेट म मुसवा कूदना' का अर्थ तेज भूख; 'हाथ पसारना' का अर्थ माँगना और 'पेट म बात नइ पचना' का अर्थ कोई बात छिपा न पाना है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Hana, muhavara and janaula distinguished",
+  "format": "statements",
+  "difficulty": 2,
+  "shuffle": false,
+  "q": {
+   "en": "Consider the following statements about forms of Chhattisgarhi folk speech:",
+   "hi": "छत्तीसगढ़ी लोक-वाणी के रूपों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "A hana (lokokti) is a complete saying that expresses an experience-based truth and can stand on its own.",
+    "hi": "हाना (लोकोक्ति) एक पूर्ण कथन होता है जो अनुभवजन्य सत्य व्यक्त करता है और स्वतंत्र रूप से प्रयुक्त हो सकता है।"
+   },
+   {
+    "en": "A muhavara is a phrase that is not a complete sentence by itself and is fitted into a sentence to give a figurative meaning.",
+    "hi": "मुहावरा ऐसा वाक्यांश होता है जो स्वयं में पूर्ण वाक्य नहीं होता और वाक्य में प्रयुक्त होकर लाक्षणिक अर्थ देता है।"
+   },
+   {
+    "en": "In a janaula, an object is described indirectly and the listener has to guess what it is.",
+    "hi": "जनउला में किसी वस्तु का परोक्ष वर्णन किया जाता है और सुनने वाले को उसे बूझना होता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "All three are correct. A hana is a self-contained proverb, a muhavara works only inside a sentence (e.g. 'naak katana'), and a janaula is a riddle (paheli) to be solved.",
+   "hi": "तीनों कथन सही हैं। हाना स्वतंत्र लोकोक्ति है, मुहावरा वाक्य के भीतर ही अर्थ देता है (जैसे 'नाक कटाना') और जनउला बूझी जाने वाली पहेली है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Janaula - natural world",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Solve the janaula (Chhattisgarhi riddle): 'एक थारी म मोती भरे, सब के मूड़ म ओंधा परे' (A plate full of pearls lies upside down over everyone's head).",
+   "hi": "जनउला बूझिए: 'एक थारी म मोती भरे, सब के मूड़ म ओंधा परे'"
+  },
+  "options": [
+   {
+    "en": "Sky and stars",
+    "hi": "आकाश और तारे"
+   },
+   {
+    "en": "Pond and lotus flowers",
+    "hi": "तालाब और कमल के फूल"
+   },
+   {
+    "en": "Tree laden with fruit",
+    "hi": "फलों से लदा पेड़"
+   },
+   {
+    "en": "Field of ripe paddy",
+    "hi": "पके धान का खेत"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The 'plate' turned upside down over every head is the sky and the scattered 'pearls' are the stars. Riddles on the sky, moon and stars are a common class of janaula.",
+   "hi": "सबके सिर के ऊपर ओंधी पड़ी 'थारी' आकाश है और उसमें भरे 'मोती' तारे हैं। आकाश, चंद्रमा और तारों पर आधारित जनउला बहुत प्रचलित हैं।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Janaula - household object",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Solve the janaula: 'ऊपर पथरा, तरी पथरा, बीच म पिसाय दाना; घूम-घूम के गावत जाय, बहुरिया के गाना' (Stone above, stone below, grain ground in between; it turns round and round while the daughter-in-law sings).",
+   "hi": "जनउला बूझिए: 'ऊपर पथरा, तरी पथरा, बीच म पिसाय दाना; घूम-घूम के गावत जाय, बहुरिया के गाना'"
+  },
+  "options": [
+   {
+    "en": "Dhenki (husking lever)",
+    "hi": "ढेंकी"
+   },
+   {
+    "en": "Musal (pestle)",
+    "hi": "मूसल"
+   },
+   {
+    "en": "Jaata (stone hand-mill)",
+    "hi": "जाँता"
+   },
+   {
+    "en": "Chulha (earthen stove)",
+    "hi": "चूल्हा"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Two round stones with grain ground between them by turning describe the jaata, the hand-mill at which women traditionally sang 'jaata geet'. The dhenki and musal pound grain rather than grind it between rotating stones.",
+   "hi": "दो गोल पत्थरों के बीच घुमाकर अनाज पीसने वाला साधन जाँता है, जिसे चलाते समय स्त्रियाँ 'जाँता गीत' गाती थीं। ढेंकी और मूसल अनाज कूटते हैं, घूमते पत्थरों के बीच पीसते नहीं।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Janaula - fruits and vegetables",
+  "format": "match",
+  "difficulty": 3,
+  "q": {
+   "en": "Match the janaula in Column – I with their answers in Column – II.",
+   "hi": "कॉलम – I के जनउला को कॉलम – II में दिए उनके उत्तरों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "सात परत के चोला, देखत आँसू ढराय मोला (A garment of seven layers that brings tears to my eyes)",
+     "hi": "सात परत के चोला, देखत आँसू ढराय मोला"
+    },
+    {
+     "en": "हरियर रहेंव त सब ला भाएंव, लाल होके मुँह जराएंव (Green, I pleased everyone; turned red, I burned the mouth)",
+     "hi": "हरियर रहेंव त सब ला भाएंव, लाल होके मुँह जराएंव"
+    },
+    {
+     "en": "करिया टुरा, मूड़ म हरियर पागा (A dark boy wearing a green turban)",
+     "hi": "करिया टुरा, मूड़ म हरियर पागा"
+    }
+   ],
+   "right": [
+    {
+     "en": "Brinjal",
+     "hi": "भाटा (बैंगन)"
+    },
+    {
+     "en": "Onion",
+     "hi": "गोंदली (प्याज)"
+    },
+    {
+     "en": "Chilli",
+     "hi": "मिरचा (मिर्च)"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-b, 3-a",
+    "hi": "1-c, 2-b, 3-a"
+   },
+   {
+    "en": "1-b, 2-c, 3-a",
+    "hi": "1-b, 2-c, 3-a"
+   },
+   {
+    "en": "1-b, 2-a, 3-c",
+    "hi": "1-b, 2-a, 3-c"
+   },
+   {
+    "en": "1-a, 2-c, 3-b",
+    "hi": "1-a, 2-c, 3-b"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Layers that cause tears = gondli (onion); green then red and burning = mircha (chilli); dark body with a green cap = bhata (brinjal).",
+   "hi": "परतों वाला और आँसू लाने वाला = गोंदली (प्याज); हरा फिर लाल होकर मुँह जलाने वाला = मिरचा; काला शरीर और हरी टोपी = भाटा (बैंगन)।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Agricultural implements - Nangar, Kopar, Tangiya, Hasiya",
+  "format": "negative",
+  "difficulty": 1,
+  "q": {
+   "en": "Which of the following statements about traditional Chhattisgarhi farm implements is NOT correct?",
+   "hi": "छत्तीसगढ़ के पारंपरिक कृषि उपकरणों के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Nangar is the plough used to till the field",
+    "hi": "नांगर खेत जोतने का हल है"
+   },
+   {
+    "en": "Kopar is a heavy wooden plank used to level the ploughed field and break clods",
+    "hi": "कोपर जुते खेत को समतल करने और ढेले फोड़ने का भारी लकड़ी का पाटा है"
+   },
+   {
+    "en": "Hasiya is the sickle used to harvest crops",
+    "hi": "हँसिया फसल काटने की दरांती है"
+   },
+   {
+    "en": "Tangiya is a bamboo basket used to carry seed for sowing",
+    "hi": "टंगिया बुआई के लिए बीज ले जाने की बाँस की टोकरी है"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "Tangiya is an axe used to cut wood, not a basket. Nangar (plough), Kopar (levelling plank) and Hasiya (sickle) are correctly described.",
+   "hi": "टंगिया लकड़ी काटने की कुल्हाड़ी है, टोकरी नहीं। नांगर (हल), कोपर (पाटा) और हँसिया (दरांती) का वर्णन सही है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Ornaments and body parts",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following pairs of a Chhattisgarhi ornament and the body part on which it is worn is NOT correctly matched?",
+   "hi": "छत्तीसगढ़ी आभूषण और उसे पहनने के अंग का निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Painri – Ankle",
+    "hi": "पैरी – टखना (पैर)"
+   },
+   {
+    "en": "Phuli – Waist",
+    "hi": "फुली – कमर"
+   },
+   {
+    "en": "Bichhiya – Toe",
+    "hi": "बिछिया – पैर की उँगली"
+   },
+   {
+    "en": "Kardhan – Waist",
+    "hi": "करधन – कमर"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Phuli is a small stud worn on the nose, not the waist; Kardhan is the waist ornament. Painri/Paijan is worn on the ankles and Bichhiya on the toes.",
+   "hi": "फुली नाक में पहनी जाने वाली छोटी कील है, कमर का आभूषण करधन है। पैरी/पैजन टखने में और बिछिया पैर की उँगली में पहनी जाती है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Godna tattoo tradition",
+  "format": "assertion_reason",
+  "difficulty": 3,
+  "shuffle": false,
+  "q": {
+   "en": "Read the following Assertion (A) and Reason (R) and choose the correct option:",
+   "hi": "निम्नलिखित अभिकथन (A) और कारण (R) को पढ़कर सही विकल्प चुनिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): Among many communities of Chhattisgarh, godna (tattooing) is regarded as an ornament that stays with a woman even after death.",
+    "hi": "अभिकथन (A): छत्तीसगढ़ के अनेक समुदायों में गोदना को ऐसा आभूषण माना जाता है जो मृत्यु के बाद भी स्त्री के साथ जाता है।"
+   },
+   {
+    "en": "Reason (R): Unlike metal ornaments, a godna cannot be removed, sold or taken away from the body.",
+    "hi": "कारण (R): धातु के आभूषणों के विपरीत गोदना शरीर से उतारा, बेचा या छीना नहीं जा सकता।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।"
+   },
+   {
+    "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+    "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है।"
+   },
+   {
+    "en": "(A) is true, but (R) is false.",
+    "hi": "(A) सही है, परंतु (R) गलत है।"
+   },
+   {
+    "en": "(A) is false, but (R) is true.",
+    "hi": "(A) गलत है, परंतु (R) सही है।"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Both are true and R explains A: because the tattoo is permanent, folk belief holds it is the only ornament that goes with the soul. The Ramnami sect of Chhattisgarh is known for tattooing 'Ram' all over the body.",
+   "hi": "दोनों सही हैं और R, A की व्याख्या करता है: स्थायी होने के कारण लोक-विश्वास में गोदना ही वह आभूषण है जो साथ जाता है। छत्तीसगढ़ का रामनामी संप्रदाय पूरे शरीर पर 'राम' नाम गुदवाने के लिए प्रसिद्ध है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Festival foods and Bore Basi Tihar",
+  "format": "statements",
+  "difficulty": 3,
+  "shuffle": false,
+  "q": {
+   "en": "Consider the following statements about the traditional foods of Chhattisgarh:",
+   "hi": "छत्तीसगढ़ के पारंपरिक व्यंजनों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Thethri and Khurmi are dishes specially prepared on the occasion of Teeja and Pola.",
+    "hi": "ठेठरी और खुरमी विशेष रूप से तीजा और पोरा (पोला) के अवसर पर बनाए जाते हैं।"
+   },
+   {
+    "en": "Angakar roti is a thin wheat-flour roti fried in ghee.",
+    "hi": "अंगाकर रोटी गेहूँ के आटे की घी में तली पतली रोटी है।"
+   },
+   {
+    "en": "On 1 May 2022 (Labour Day), the State Government celebrated 'Bore Basi Tihar' to honour workers and farmers.",
+    "hi": "1 मई 2022 (श्रमिक दिवस) को राज्य शासन ने श्रमिकों और किसानों के सम्मान में 'बोरे बासी तिहार' मनाया।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1 and 3 only",
+    "hi": "केवल 1 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Statement 2 is wrong: angakar roti is a thick rice-flour roti baked directly on fire or embers. Other rice-based dishes include fara (steamed rice-flour rolls) and chausela (rice-flour puri).",
+   "hi": "कथन 2 गलत है: अंगाकर रोटी चावल के आटे की मोटी रोटी है जो सीधे आँच/अंगारों पर सेंकी जाती है। चावल से बने अन्य व्यंजनों में फरा (भाप में पके चावल-आटे के लच्छे) और चौसेला (चावल-आटे की पूड़ी) हैं।"
+  },
+  "asOf": "May 2022",
+  "src": "https://www.thequint.com/amp/story/news/india/chhattisgarh-bore-baasi-cm-bhupesh-baghel-promote-culture-heritage"
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Dhokra bell-metal craft",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "The Dhokra (bell-metal) craft of Bastar, practised by artisans such as the late Jaidev Baghel of Kondagaon, is made by which technique?",
+   "hi": "कोंडागाँव के स्व. जयदेव बघेल जैसे शिल्पियों द्वारा अपनाया गया बस्तर का ढोकरा (बेल मेटल) शिल्प किस तकनीक से बनाया जाता है?"
+  },
+  "options": [
+   {
+    "en": "Hammering thin metal sheets into relief (repoussé)",
+    "hi": "पतली धातु-चादर को ठोककर उभार बनाना"
+   },
+   {
+    "en": "Forging wrought iron on an anvil",
+    "hi": "निहाई पर पिटवाँ लोहे को गढ़ना"
+   },
+   {
+    "en": "Firing clay figures in a kiln",
+    "hi": "मिट्टी की आकृतियों को भट्ठे में पकाना"
+   },
+   {
+    "en": "Lost-wax (cire perdue) casting",
+    "hi": "लुप्त मोम (मोम क्षय) ढलाई"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Dhokra (Gadhwa craft) uses lost-wax casting: a wax model on a clay core is covered with clay, the wax is melted out and molten metal poured in. 'Bastar Dhokra' received a GI tag in 2008; forging wrought iron is Bastar's separate iron craft.",
+   "hi": "ढोकरा (गढ़वा शिल्प) लुप्त मोम विधि से बनता है: मिट्टी के कोर पर मोम की आकृति बनाकर उस पर मिट्टी चढ़ाई जाती है, मोम पिघलाकर निकाला जाता है और पिघली धातु डाली जाती है। 'बस्तर ढोकरा' को 2008 में GI टैग मिला; पिटवाँ लोहे का काम बस्तर का अलग लौह शिल्प है।"
+  },
+  "src": "https://en.wikipedia.org/wiki/Geographical_Indications_in_India"
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Kosa silk weaving - Champa",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Which town of Chhattisgarh, famous for kosa (tussar) silk weaving, gives its name to a Geographical Indication registered in 2010 for silk sarees and fabrics?",
+   "hi": "कोसा (टसर) रेशम बुनाई के लिए प्रसिद्ध छत्तीसगढ़ का कौन सा नगर 2010 में पंजीकृत रेशमी साड़ी और वस्त्रों के भौगोलिक संकेतक (GI) को अपना नाम देता है?"
+  },
+  "options": [
+   {
+    "en": "Kondagaon",
+    "hi": "कोंडागाँव"
+   },
+   {
+    "en": "Champa",
+    "hi": "चांपा"
+   },
+   {
+    "en": "Narayanpur",
+    "hi": "नारायणपुर"
+   },
+   {
+    "en": "Khairagarh",
+    "hi": "खैरागढ़"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "'Champa Silk Saree and Fabrics' was registered as a GI in 2010. Kosa silk is spun from cocoons of the tussar silkworm reared on arjun and saja trees; Kondagaon is known for Dhokra, not silk.",
+   "hi": "'चांपा सिल्क साड़ी एंड फैब्रिक्स' 2010 में GI के रूप में पंजीकृत हुआ। कोसा रेशम अर्जुन और साजा वृक्षों पर पलने वाले टसर कीट के कोकून से बनता है; कोंडागाँव ढोकरा के लिए प्रसिद्ध है।"
+  },
+  "src": "https://en.wikipedia.org/wiki/Geographical_Indications_in_India"
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Rajwar mural art - Sona Bai Rajwar",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Which artist of village Puhputra in Surguja became known for the clay relief wall art of the Rajwar community?",
+   "hi": "सरगुजा के ग्राम पुहपुटरा की कौन सी कलाकार रजवार समुदाय की मिट्टी की उभारदार भित्ति कला के लिए प्रसिद्ध हुईं?"
+  },
+  "options": [
+   {
+    "en": "Sona Bai Rajwar",
+    "hi": "सोना बाई रजवार"
+   },
+   {
+    "en": "Teejan Bai",
+    "hi": "तीजन बाई"
+   },
+   {
+    "en": "Surujbai Khande",
+    "hi": "सुरुजबाई खांडे"
+   },
+   {
+    "en": "Mamta Chandrakar",
+    "hi": "ममता चंद्राकर"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Sona Bai Rajwar decorated the walls of her house in Puhputra with clay reliefs and jali work, taking Rajwar mural art to national notice. Teejan Bai (Pandvani), Surujbai Khande (Bharthari) and Mamta Chandrakar (folk song) are singers.",
+   "hi": "सोना बाई रजवार ने पुहपुटरा स्थित अपने घर की दीवारों को मिट्टी के उभारदार चित्रों और जाली से सजाकर रजवार भित्ति कला को राष्ट्रीय पहचान दिलाई। तीजन बाई (पंडवानी), सुरुजबाई खांडे (भरथरी) और ममता चंद्राकर (लोकगीत) गायिकाएँ हैं।"
+  },
+  "src": "https://www.sahapedia.org/saonaabaai-rajavaara-kai-kalaa-evan-jaivanavartabiography-artist-life-and-art-sonabai-rajwar"
+ }
+]

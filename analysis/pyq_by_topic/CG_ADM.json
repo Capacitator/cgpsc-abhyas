@@ -1,0 +1,742 @@
+[
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 52,
+  "q": "Consider the following statements about the Gram Sabha. 1. Every resident of the Gram Panchayat territory shall be its member. 2. A Gram Sabha shall meet at least once in every three months. 3. In the absence of Sarpanch and Deputy Sarpanch, the senior most panch shall preside over the Gram Sabha meeting. 4. A Gram Sabha meeting shall be summoned within thirty days if more than one-third of the total members of Gram Sabha so demand in writing. Which one of the following option is correct in respect of the above statements?",
+  "options": [
+   "Both 1 and 2",
+   "Both 1 and 3",
+   "Both 2 and 3",
+   "Both 2 and 4"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Gram Sabha provisions"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 69,
+  "q": "Which of the following option is not included in the composition of a Janpad Panchayat?",
+  "options": [
+   "All members of the State Legislative Assembly returned from the Constituencies which wholly fall within the Janpad Panchayat Area.",
+   "All members of the State Legislative Assembly returned from the Constituencies which partly fall within the Janpad Panchayat Area.",
+   "One-fifth (1/5) of the Sarpanchas in the territorial area of the Janpad Panchayat by rotation for a period of one year as prescribed authority may determine by drawing lots.",
+   "Elected members of the Lok Sabha whose part of Constituency falls fully or partly in the Janpad Panchayat Area."
+  ],
+  "format": "negative",
+  "topic": "CG_ADM",
+  "subtopic": "Janpad Panchayat composition"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 86,
+  "q": "In Chhattisgarh State, division of Gram Panchayats into wards is done",
+  "options": [
+   "By the Governor",
+   "By the State Election Commission",
+   "By the Collector of the District",
+   "By the concerned Gram Sabha"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "Ward delimitation of Gram Panchayat"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 60,
+  "q": "With reference to the Chhattisgarh Panchayat Raj Act, 1993, match List-I with List-II: List-I: (a) Section 83 (b) Section 89 (c) Section 84 (d) Section 88; List-II: (i) Inquiry into affairs of Panchayat (ii) Inspection of works of Panchayats (iii) Power of State Government in regard to relief in taxes (iv) Liability of Panch etc. for loss and mis-appropriation",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+   "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)"
+  ],
+  "format": "match",
+  "topic": "CG_ADM",
+  "subtopic": "CG Panchayat Raj Act sections"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 70,
+  "q": "Which original Sections of the Chhattisgarh Municipal Corporation Act, 1956 were amended under the Chhattisgarh Municipal Corporation (Amendment) Ordinance 2024? (a) Section 9 (b) Section 11 (c) Section 24 (d) Section 17. Choose the correct option.",
+  "options": [
+   "(a) and (b)",
+   "(b) and (c)",
+   "(c) and (d)",
+   "All of the above"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Municipal Corporation Ordinance 2024"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 78,
+  "q": "In context to the Chhattisgarh Panchayat Raj Act, 1993, match List-I with List-II: List-I: (a) Punishment for illegal colonization (b) Grant in aid to Panchayat (c) Function of Chief Executive Officer and Secretary (d) District Panchayat Raj Fund; List-II: (i) Section 72 (ii) Section 61(d) (iii) Section 76 (iv) Section 64",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+   "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+   "None of the above"
+  ],
+  "format": "match",
+  "topic": "CG_ADM",
+  "subtopic": "CG Panchayat Raj Act sections"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 96,
+  "q": "Match the following Mobile Apps (List-I) of E-Governance with the concerned institutions/departments (List-II) of the State of Chhattisgarh: List-I: (a) Samadhan (b) FARMS (c) CGMMTB (d) CGPURC; List-II: (i) Agriculture (ii) Private Universities (iii) Police (iv) School Education",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+   "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+   "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)"
+  ],
+  "format": "match",
+  "topic": "CG_ADM",
+  "subtopic": "E-governance mobile apps"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 63,
+  "q": "Match the following about Chhattisgarh Panchayat Raj Adhiniyam 1993. (a) Notification of village (b) Definitions (c) Election of President and Vice President of Janpad Panchayat (d) No confidence motion against Sarpanch and Upsarpanch -- (1) Article-2 (2) Article-3 (3) Article-21 (4) Article-25. Code (a)(b)(c)(d):",
+  "options": [
+   "(1) (2) (3) (4)",
+   "(2) (1) (4) (3)",
+   "(2) (3) (1) (4)",
+   "(4) (3) (2) (1)"
+  ],
+  "format": "match",
+  "topic": "CG_ADM",
+  "subtopic": "Panchayat Raj Act 1993 sections"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 66,
+  "q": "What are defined under Article 3 of Chhattisgarh Municipalities Act 1961? (1) Assessment list (2) Balance Sheet (3) Collector (4) Colonization",
+  "options": [
+   "(1), (2), (3), (4)",
+   "(1), (2), (4)",
+   "(1), (3), (4)",
+   "(2), (3), (4)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Municipalities Act 1961 definitions"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 70,
+  "q": "As per Chhattisgarh Panchayat Raj Adhiniyam 1993 \"Every Panchayat shall establish a fund to be called the Panchayat fund and all sums received by the Panchayat shall form part of the fund.\" It is stated in",
+  "options": [
+   "Article - 62",
+   "Article - 63",
+   "Article - 65",
+   "Article - 66"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "Panchayat fund section"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 75,
+  "q": "Where are the Family Courts established in following? (1) Kanker (2) Balod (3) Janjgeer Champa (4) Kabirdham",
+  "options": [
+   "(1), (2), (3), (4)",
+   "(2), (3), (4)",
+   "(1), (3), (4)",
+   "(1) and (3)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Family court locations"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 79,
+  "q": "Who was the first Governor of Chhattisgarh State?",
+  "options": [
+   "D. N. Sahay",
+   "E. L. S. Narasimhan",
+   "K. M. Seth",
+   "Shekhar Dutt"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "First Governor"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 82,
+  "q": "What are right about Chhattisgarh Panchayat Raj Adhiniyam 1993, functions of Gram Panchayat? (1) It is mentioned in Article 49. (2) Article 49 has 30 subclauses. (3) Regulation of sale and preservation of meat. (4) The establishment, maintenance and supervision of fair price shops under public distribution system.",
+  "options": [
+   "(1), (2), (3), (4)",
+   "(1), (2), (4)",
+   "(2), (3), (4)",
+   "(1) and (4)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Gram Panchayat functions section 49"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 91,
+  "q": "Who was the first Chief Justice of Bilaspur High Court?",
+  "options": [
+   "W. A. Shishak",
+   "Ramesh Sinha",
+   "A. K. Patnaik",
+   "A. S. V. Moorthy"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "First Chief Justice High Court"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 95,
+  "q": "Which are the right about the Chhattisgarh Panchayat Raj Adhiniyam 1993 from the following? (1) It received assent of the governor on 24th January 1994. (2) First published in the Madhya Pradesh gazette (extraordinary) dated 26th January 1994. (3) \"Be it enacted by the Madhya Pradesh Legislature in the forty-fourth year of the Republic of India as follows.\" (4) Chapter 1, Preliminary Article 1(2): it extends to the whole of Chhattisgarh provided that it extends to the scheduled areas subject to the exceptions and modifications provided in Chapter XIV-A.",
+  "options": [
+   "(1), (2), (3), (4)",
+   "(2), (3), (4)",
+   "(1), (3), (4)",
+   "Only (1) and (2)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Panchayat Raj Act 1993 enactment facts"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 98,
+  "q": "Match the following about Chhattisgarh Gram Panchayat (Terms of office of members of Standing Committee and procedure for the conduct of business) Rules 1994. (a) Terms of the members of the Standing Committee (b) Decision of the certain matters (c) Quorum (d) Repeal -- (1) Article-11 (2) Article-15 (3) Article-4 (4) Article-9. Code (a)(b)(c)(d):",
+  "options": [
+   "(1) (2) (3) (4)",
+   "(2) (1) (4) (3)",
+   "(3) (1) (4) (2)",
+   "(4) (3) (1) (2)"
+  ],
+  "format": "match",
+  "topic": "CG_ADM",
+  "subtopic": "Gram Panchayat standing committee rules 1994"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 63,
+  "q": "Projects under NeGP (National e-Governance Plan) in Chhattisgarh are: (i) State Wide Area Network (ii) Citizen Contact Centre (iii) Capacity Building (iv) Agrisnet & PDS",
+  "options": [
+   "Only (i), (iii)",
+   "Only (i), (iii), (iv)",
+   "Only (i), (ii), (iv)",
+   "(i), (ii), (iii), (iv)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "NeGP projects in CG"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 64,
+  "q": "Which of the following are right about declared scheduled area in Chhattisgarh? (i) Sarguja - Entire district (ii) Korba - Entire district (iii) Raigarh - Entire district (iv) Jashpur - Entire district",
+  "options": [
+   "(i), (ii), (iii), (iv)",
+   "Only (i), (ii)",
+   "Only (i), (ii), (iii)",
+   "Only (i), (ii), (iv)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Fifth Schedule areas in CG"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 65,
+  "q": "Match the following regarding institutions/commission of Chhattisgarh: (a) Inauguration of Thakur Pyarelal Gramin Vikas Sansthan (b) Establishment of State Minority Commission (c) Establishment of Adim Jati Anusandhan Evam Prashikshan Sansthan (d) Notification for the Establishment of State Urdu Academy -- (i) 2003 (ii) 2005 (iii) 2001 (iv) 2004",
+  "options": [
+   "(a)(i) (b)(ii) (c)(iii) (d)(iv)",
+   "(a)(ii) (b)(iii) (c)(iv) (d)(i)",
+   "(a)(iii) (b)(iv) (c)(i) (d)(ii)",
+   "(a)(iv) (b)(i) (c)(ii) (d)(iii)"
+  ],
+  "format": "match",
+  "topic": "CG_ADM",
+  "subtopic": "CG institutions establishment years"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 67,
+  "q": "Which are right about the organisation of Zila Panchayat in Chhattisgarh? (i) Elected members of the constituency. (ii) Every member of Parliament (Lok Sabha) who represents the constituency fully or partially, is a part of district. (iii) Every elected member of Rajya Sabha from Chhattisgarh State who have enrolled as voter in the voter list of respected Gram Panchayat of respective district. (iv) Such members of Lok Sabha and State Vidhan Sabha whom election constituency comes under fully urban area.",
+  "options": [
+   "(i), (ii), (iii), (iv)",
+   "Only (i), (ii), (iii)",
+   "Only (i), (ii)",
+   "Only (i), (iii), (iv)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Zila Panchayat composition"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 68,
+  "q": "In Tribal Development Administration, MADA areas are: (i) Baloda Bazar (ii) Nachaniya (iii) Kawardha (iv) Gaurela",
+  "options": [
+   "(i), (ii), (iii), (iv)",
+   "Only (i), (ii), (iv)",
+   "Only (i), (ii), (iii)",
+   "Only (ii), (iii), (iv)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "MADA pockets in CG"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 69,
+  "q": "What approximate area comes under Tribal Sub-plan of Chhattisgarh, according to Census 2011?",
+  "options": [
+   "78000 sq. km",
+   "88000 sq. km",
+   "98000 sq. km",
+   "108000 sq. km"
+  ],
+  "format": "numeric",
+  "topic": "CG_ADM",
+  "subtopic": "Tribal Sub-Plan area"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 26,
+  "q": "The State Government controls over urban local bodies:\n(a) in legislative matters\n(b) in financial matters\n(c) in personnel matters\n(d) in respect of citizens' grievances\nSelect the correct answer from the codes given below-",
+  "options": [
+   "(a) and (b)",
+   "(b) and (c)",
+   "(b), (c) and (d)",
+   "(a), (b) and (c)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "State control over urban local bodies"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 27,
+  "q": "In the following questions, there are two statements. One is labelled as Assertion (A) and other is labelled as Reason (R):\nAssertion (A): Municipal corporations are formed in big cities having a definite area and population.\nReason (R): Urban administrations of big cities are very complex in nature.\nIn the context of the above two statements which of the following is correct?",
+  "options": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are true but Reason (R) is not correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "format": "assertion_reason",
+  "topic": "CG_ADM",
+  "subtopic": "Municipal corporations formation"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 28,
+  "q": "Which of the following has been provided in the 74th Amendment Act, 1992 of the Constitution?\n(i) Municipal Committees\n(ii) Ward Committees\n(iii) Metropolitan Planning Committee\n(iv) District Planning Committee\nSelect the correct answer from the codes given below-",
+  "options": [
+   "(i) and (iv)",
+   "(i), (ii), (iii) and (iv)",
+   "(i), (ii) and (iv)",
+   "(ii), (iii) and (iv)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "74th Amendment urban local bodies"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 29,
+  "q": "Match the articles related to State legislature:\n(a) Constitution of legislature in States - (i) Article 178\n(b) The Speaker and Deputy Speaker of the Legislative Assembly - (ii) Article 199\n(c) Salaries and allowances of members - (iii) Article 168\n(d) Definition of 'Money Bills' - (iv) Article 195",
+  "options": [],
+  "format": "match",
+  "topic": "CG_ADM",
+  "subtopic": "Articles on State legislature",
+  "note": "The scan has NO answer options (code lines) printed for Q29 in either language; the printed paper omitted them."
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 30,
+  "q": "Which of the following pairs is/are correctly matched?\n(a) Rationalisation of Panchayat Statistics - V. R. Rao\n(b) Panchayat Raj Training - A. S. Trivedi\n(c) Working Group on Panchayats and Co-operative - S. D. Mishra\n(d) Administrative Arrangement for Rural Development and Poverty Alleviation Programmes - G.K. V. Rao\nCode:",
+  "options": [
+   "(a), (c) and (d)",
+   "Only (b)",
+   "(a), (b) and (c)",
+   "(a) and (b)"
+  ],
+  "format": "pair",
+  "topic": "CG_ADM",
+  "subtopic": "Panchayati raj committees and chairmen"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 31,
+  "q": "In the following questions, there are two statements. One is labelled as Assertion (A) and other is labelled as Reason (R):\nAssertion (A): The District Judge is the highest judicial authority in the district.\nReason (R): The District Judge has both judicial and administrative powers. He has also supervisory powers over all the subordinate courts in the district.\nIn the context of the above two statements which of the following is correct?",
+  "options": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are true but Reason (R) is not correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "format": "assertion_reason",
+  "topic": "CG_ADM",
+  "subtopic": "District Judge powers"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 32,
+  "q": "The main force forming the principles of the procedure for the work of State Government is:",
+  "options": [
+   "Planning Commission",
+   "Minister",
+   "Chief Minister",
+   "Secretariat"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "State government work procedure"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 33,
+  "q": "In the following questions, there are two statements. One is labelled as Assertion (A) and other is labelled as Reason (R):\nAssertion (A): The courts are barred from enquiring into the advice rendered by the ministers to the Governor.\nReason (R): There is no provision in the Indian Constitution for the system of legal responsibility of the ministers in the States.\nIn the context of the above two statements which of the following is correct?",
+  "options": [
+   "Both Assertion (A) and Reason (R) are true and Reason (R) is correct explanation of Assertion (A)",
+   "Both Assertion (A) and Reason (R) are true but Reason (R) is not correct explanation of Assertion (A)",
+   "Assertion (A) is true but Reason (R) is false",
+   "Assertion (A) is false but Reason (R) is true"
+  ],
+  "format": "assertion_reason",
+  "topic": "CG_ADM",
+  "subtopic": "Ministers' advice and legal responsibility"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 62,
+  "q": "Under E-Panchayat Award (2020), which place did Chhattisgarh get all over the country in the use of 'ICT' for empowerment of Panchayats?",
+  "options": [
+   "First",
+   "Second",
+   "Third",
+   "Fourth"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "e-Panchayat Puraskar 2020 rank"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 90,
+  "q": "Match the elected women MLA's of Chhattisgarh in the Legislative Assembly's Election of 2018 with their Legislative Assembly's seats and choose the correct answer from the code given below:\nWomen MLA: (a) Mamta Chandrakar; (b) Rashmi Singh; (c) Indu Banjare; (d) Ranjana Sahoo\nElectoral Constituency: (i) Takhatpur; (ii) Dhamtari; (iii) Pandaria; (iv) Pamgarh",
+  "options": [
+   "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+   "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)"
+  ],
+  "format": "match",
+  "topic": "CG_ADM",
+  "subtopic": "Women MLAs of Chhattisgarh 2018"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 68,
+  "q": "In which Article is the provision for superintendence, direction and control of all elections to the Municipalities in Chhattisgarh?",
+  "options": [
+   "Article 248 (kha)",
+   "Article 243 (ka)",
+   "Article 241 (ga)",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "Municipal elections constitutional article",
+  "note": "Options printed with Devanagari letters (kha, ka, ga) alongside article numbers"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 71,
+  "q": "Who among the following is the Lokayukt of Chhattisgarh State?",
+  "options": [
+   "Justice C.L. Bhadu",
+   "Justice T.P. Sharma",
+   "Justice Minhajuddin",
+   "Justice Naveen Sinha"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "Lokayukt of Chhattisgarh"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 72,
+  "q": "Which of the following cities are covered under the Smart City Mission in Chhattisgarh?",
+  "options": [
+   "Raipur",
+   "Atalnagar (Naya Raipur)",
+   "Bilaspur",
+   "All of these"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "Smart City Mission cities in CG"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 73,
+  "q": "How many districts of Chhattisgarh State are selected as 'Aspirational Districts' in the country?",
+  "options": [
+   "08",
+   "09",
+   "10",
+   "11"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "Aspirational districts count CG"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 74,
+  "q": "When was the notification of the three-tier Panchayati Raj election declared in Chhattisgarh?",
+  "options": [
+   "23rd November, 2019",
+   "23rd December, 2019",
+   "25th November, 2019",
+   "26th December, 2019"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "Panchayat election notification 2019"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 99,
+  "q": "Match List-I with List-II and select the correct answer from the code given below.\nList-I (Names of the Panchayat Samities): A. Janpad Panchayat; B. Kshetra Panchayat; C. Taluka Parishad; D. Anchalik Parishad\nList-II (Names of the related provinces of India): 1. West Bengal; 2. Gujarat; 3. Madhya Pradesh; 4. Uttar Pradesh",
+  "options": [
+   "A-2, B-1, C-3, D-4",
+   "A-4, B-3, C-1, D-2",
+   "A-3, B-4, C-2, D-1",
+   "A-1, B-2, C-4, D-3"
+  ],
+  "format": "match",
+  "topic": "CG_ADM",
+  "subtopic": "Intermediate panchayat names by state"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 100,
+  "q": "Who recommends to the Governor the principles which should govern the distribution between the State and the panchayats of the net proceeds of the taxes and fees leviable by the State, which may be divided between them?",
+  "options": [
+   "Chief Minister",
+   "Finance Minister of the State",
+   "State Finance Commission",
+   "Zilla Parishad"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "State Finance Commission panchayat role"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 90,
+  "q": "What is not legal?",
+  "options": [
+   "An MLA who is ex-officio member of Janpad Panchayat can nominate representative to participate in the meeting.",
+   "An member of Lok Sabha who is ex-officio member of Zila Panchayat can nominate representative to participate in the meeting.",
+   "A member of Rajya Sabha who is ex-officio member of Zila Panchayat can nominate representative to participate in the meeting.",
+   "A woman Sarpanch can nominate her husband to participate in the meeting of Gram Panchayat and Jannpad Panchayat."
+  ],
+  "format": "negative",
+  "topic": "CG_ADM",
+  "subtopic": "Panchayat member nominee rules"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 91,
+  "q": "What is correct?\n(i) In a Gram Panchayat there can be more than one village.\n(ii) Meeting of Gram Sabha held in each village.\n(iii) Meeting of Gram Sabha held in the headquarter of Gram Panchayat.\n(iv) Meeting of Gram Panchayat held in each village\n(v) Meeting of Gram Panchayat held in the headquarter of Gram Panchayat.\nCode :",
+  "options": [
+   "(i) (iii) (iv)",
+   "(ii) (iv) (v)",
+   "(ii) (iii) (iv)",
+   "(i) (ii) (v)"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Gram Sabha and Gram Panchayat meetings"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 92,
+  "q": "Election was held on 20 Jan. 2014 for a Gram Panchayat. Its first meeting was called on 10 Feb. 2014. Thereafter Gram Panchayat was dissolved on 20th Feb. 2016. Election was held on 15th May 2016 for New Gram Panchayat and, its first meeting was called on 25th May 2016. What shall be tenure of the new constituted Gram Panchayat?",
+  "options": [
+   "20th Jan., 2019",
+   "10th Feb., 2019",
+   "15th May, 2021",
+   "25th May, 2021"
+  ],
+  "format": "numeric",
+  "topic": "CG_ADM",
+  "subtopic": "Tenure of reconstituted Gram Panchayat"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 67,
+  "q": "If the President of Zilla Panchayat is suspended, what will be happened?",
+  "options": [
+   "The Vice President of Zilla Panchayat will be act as acting President",
+   "The Vice President will become President",
+   "The office of the President will be vacant",
+   "The members will elect President temporarily",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "Suspension of Zilla Panchayat president"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 68,
+  "q": "What is correct about the tenure of municipal council?\ni. The tenure of municipal council is counted from the date of declaration of election result.\nii. The tenure of municipal council is counted from the date of its first meeting.\niii. The tenure of municipal council is 5 years.\niv. If municipal council is dissolved in two years, then new municipal council will be organised for three years.\nv. If municipal council is dissolved in two years, then new municipal council will be organised for 5 years.",
+  "options": [
+   "i, iii, v",
+   "ii, iii, iv",
+   "i, iii, iv",
+   "ii, iii, v",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Tenure of municipal council"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 69,
+  "q": "When the Sarpanch of Gram Panchayat is elected indirectly? (According to Chhattisgarh Panchayati Raj Act, 1993 Article 13)",
+  "options": [
+   "When the Sarpanch tenders his resignation",
+   "When the Sarpanch is recalled",
+   "When the Sarpanch is dismissed",
+   "When the election of Sarpanch is pending",
+   "All the above"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "Indirect election of Sarpanch"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 70,
+  "q": "If a Councillor as a legal practitioner acts on behalf of any other person against the Municipal Council, what will be happened?",
+  "options": [
+   "Collector will remove him from the office",
+   "Councillor can act as a legal practitioner",
+   "Councillor will remain his office",
+   "It is a privilege of the Councillor",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "CG_ADM",
+  "subtopic": "Municipal councillor as legal practitioner"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 90,
+  "q": "If a candidate expired before polling in Panchayat election then what shall be happened?\ni. Polling shall be postponed.\nii. Polling shall not be postponed.\niii. If remained only one candidate, then polling will be postponed.\niv. If remained more than one, then polling will not be postponed.",
+  "options": [
+   "i, ii",
+   "ii, iii",
+   "iii, iv",
+   "ii, iv",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Candidate death before panchayat polling"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 91,
+  "q": "What is correct about Panchayat election?\ni. There is one district election officer.\nii. There are one or more returning officers.\niii. State election commission appoints returning officer.\niv. With the consent of commission District Election Officer can appoint returning officer.\nv. Naib Tahsildar may be returning officer for Janpad Panchayat.\nvi. Naib Tahsildar may be returning officer for Gram Panchayat.\nvii. Naib Tahsildar may be returning officer for Zilla Panchayat.\nviii. District election officer himself only returning officer.",
+  "options": [
+   "i, ii, iii, iv, v, vi",
+   "ii, iii, iv, v, vi, vii",
+   "iii, iv, v, vi, vii, viii",
+   "i, iii, iv, v, vii, vii",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Returning officers in panchayat elections",
+  "note": "Option (d) printed as 'i, iii, iv, v, vii, vii' in both languages (probable misprint); transcribed as printed."
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 97,
+  "q": "What is correct about the wards committee of Nagar Panchayat?\ni. Wards committee is formed with some wards of Nagar Panchayat.\nii. Councillor elected from the wards become its member.\niii. Two persons are nominated in the committee residing in the ward.\niv. Chairman of the wards committee is nominated by the President of Nagar Panchayat.",
+  "options": [
+   "i",
+   "i, ii",
+   "i, ii, iii",
+   "i, ii, iii, iv",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "CG_ADM",
+  "subtopic": "Wards committee of Nagar Panchayat"
+ }
+]

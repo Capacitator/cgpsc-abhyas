@@ -1,0 +1,633 @@
+[
+  {
+    "topic": "CA",
+    "subtopic": "ICC Women's Cricket World Cup 2025",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "India won its first ICC Women's Cricket World Cup in November 2025 by defeating South Africa in the final at Navi Mumbai. Who was named Player of the Tournament?",
+      "hi": "नवंबर 2025 में भारत ने नवी मुंबई में फाइनल में दक्षिण अफ्रीका को हराकर पहली बार आईसीसी महिला क्रिकेट विश्व कप जीता। 'प्लेयर ऑफ द टूर्नामेंट' किसे चुना गया?"
+    },
+    "options": [
+      {
+        "en": "Smriti Mandhana",
+        "hi": "स्मृति मंधाना"
+      },
+      {
+        "en": "Deepti Sharma",
+        "hi": "दीप्ति शर्मा"
+      },
+      {
+        "en": "Shafali Verma",
+        "hi": "शेफाली वर्मा"
+      },
+      {
+        "en": "Harmanpreet Kaur",
+        "hi": "हरमनप्रीत कौर"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "All-rounder Deepti Sharma was Player of the Tournament. In the final (2 Nov 2025) India made 298/7 and won by 52 runs; Shafali Verma, who scored 87, was Player of the Match.",
+      "hi": "हरफनमौला दीप्ति शर्मा प्लेयर ऑफ द टूर्नामेंट रहीं। फाइनल (2 नवंबर 2025) में भारत ने 298/7 बनाकर 52 रन से जीत दर्ज की; 87 रन बनाने वाली शेफाली वर्मा प्लेयर ऑफ द मैच रहीं।"
+    },
+    "asOf": "November 2025",
+    "src": "https://www.aljazeera.com/sports/2025/11/2/indias-women-defeat-south-africa-to-seal-first-cricket-world-cup"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Asia Cup 2025 and India's cricket titles 2025-26",
+    "format": "chronology",
+    "difficulty": 2,
+    "q": {
+      "en": "Arrange the following title wins of Indian cricket teams in chronological order (earliest first):",
+      "hi": "भारतीय क्रिकेट टीमों की निम्नलिखित खिताबी जीतों को कालानुक्रम में (सबसे पहले वाली से) व्यवस्थित कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Men's T20 World Cup final at Ahmedabad against New Zealand",
+        "hi": "अहमदाबाद में न्यूज़ीलैंड के विरुद्ध पुरुष टी20 विश्व कप फाइनल"
+      },
+      {
+        "en": "Women's ODI World Cup final at Navi Mumbai against South Africa",
+        "hi": "नवी मुंबई में दक्षिण अफ्रीका के विरुद्ध महिला एकदिवसीय विश्व कप फाइनल"
+      },
+      {
+        "en": "Asia Cup final at Dubai against Pakistan",
+        "hi": "दुबई में पाकिस्तान के विरुद्ध एशिया कप फाइनल"
+      },
+      {
+        "en": "ICC Champions Trophy final at Dubai against New Zealand",
+        "hi": "दुबई में न्यूज़ीलैंड के विरुद्ध आईसीसी चैंपियंस ट्रॉफी फाइनल"
+      }
+    ],
+    "tail": {
+      "en": "Select the correct answer using the code given below:",
+      "hi": "नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:"
+    },
+    "options": [
+      {
+        "en": "3, 4, 2, 1",
+        "hi": "3, 4, 2, 1"
+      },
+      {
+        "en": "4, 2, 3, 1",
+        "hi": "4, 2, 3, 1"
+      },
+      {
+        "en": "4, 3, 2, 1",
+        "hi": "4, 3, 2, 1"
+      },
+      {
+        "en": "3, 2, 4, 1",
+        "hi": "3, 2, 4, 1"
+      }
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {
+      "en": "Champions Trophy (March 2025), Asia Cup final (28 Sep 2025, India beat Pakistan by 5 wickets, Tilak Varma 69*), Women's World Cup final (2 Nov 2025), Men's T20 World Cup final (8 Mar 2026).",
+      "hi": "चैंपियंस ट्रॉफी (मार्च 2025), एशिया कप फाइनल (28 सितंबर 2025, भारत ने पाकिस्तान को 5 विकेट से हराया, तिलक वर्मा 69*), महिला विश्व कप फाइनल (2 नवंबर 2025), पुरुष टी20 विश्व कप फाइनल (8 मार्च 2026)।"
+    },
+    "asOf": "March 2026",
+    "src": "https://www.aljazeera.com/sports/2025/9/28/india-defeat-pakistan-by-five-wickets-in-controversy-hit-asia-cup-final"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "FIDE Women's World Cup 2025",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "Divya Deshmukh won the FIDE Women's World Cup 2025 at Batumi (Georgia) and became a Grandmaster. Whom did she defeat in the final?",
+      "hi": "दिव्या देशमुख ने बटुमी (जॉर्जिया) में फिडे महिला विश्व कप 2025 जीता और ग्रैंडमास्टर बनीं। फाइनल में उन्होंने किसे हराया?"
+    },
+    "options": [
+      {
+        "en": "Harika Dronavalli",
+        "hi": "हरिका द्रोणावल्ली"
+      },
+      {
+        "en": "R. Vaishali",
+        "hi": "आर. वैशाली"
+      },
+      {
+        "en": "Koneru Humpy",
+        "hi": "कोनेरू हम्पी"
+      },
+      {
+        "en": "Ju Wenjun",
+        "hi": "जू वेनजुन"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "In an all-Indian final, 19-year-old Divya Deshmukh beat Koneru Humpy in the tiebreaks (28 July 2025); the title also gave her the Grandmaster title.",
+      "hi": "पूरी तरह भारतीय फाइनल में 19 वर्षीय दिव्या देशमुख ने टाईब्रेक में कोनेरू हम्पी को हराया (28 जुलाई 2025); इस खिताब से उन्हें ग्रैंडमास्टर का खिताब भी मिला।"
+    },
+    "asOf": "July 2025",
+    "src": "https://www.fide.com/divya-deshmukh-becomes-third-womens-world-cup-champion-defeats-humpy-koneru-in-tiebreak/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "ICC Men's T20 World Cup 2026",
+    "format": "pair",
+    "difficulty": 2,
+    "q": {
+      "en": "With reference to the ICC Men's T20 World Cup 2026 won by India, which of the following pairs is NOT correctly matched?",
+      "hi": "भारत द्वारा जीते गए आईसीसी पुरुष टी20 विश्व कप 2026 के संदर्भ में, निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Venue of the final – Ahmedabad",
+        "hi": "फाइनल का स्थल – अहमदाबाद"
+      },
+      {
+        "en": "Runner-up – New Zealand",
+        "hi": "उपविजेता – न्यूज़ीलैंड"
+      },
+      {
+        "en": "Margin of victory in the final – 96 runs",
+        "hi": "फाइनल में जीत का अंतर – 96 रन"
+      },
+      {
+        "en": "Player of the Tournament – Jasprit Bumrah",
+        "hi": "प्लेयर ऑफ द टूर्नामेंट – जसप्रीत बुमराह"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Sanju Samson was Player of the Tournament; Bumrah was Player of the Final. It was India's third T20 World Cup title (after 2007 and 2024) and the first won at home.",
+      "hi": "प्लेयर ऑफ द टूर्नामेंट संजू सैमसन थे; बुमराह प्लेयर ऑफ द फाइनल रहे। यह भारत का तीसरा टी20 विश्व कप खिताब (2007 और 2024 के बाद) था और पहली बार घरेलू धरती पर जीता गया।"
+    },
+    "asOf": "March 2026",
+    "src": "https://www.aljazeera.com/sports/2026/3/8/t20-world-cup-final-india-defeat-new-zealand-by-96-runs-for-third-title"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Commonwealth Games Glasgow 2026",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {
+      "en": "Consider the following statements about the Commonwealth Games held at Glasgow in 2026:",
+      "hi": "वर्ष 2026 में ग्लासगो में आयोजित राष्ट्रमंडल खेलों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "India finished fourth in the medal table with 39 medals.",
+        "hi": "भारत 39 पदकों के साथ पदक तालिका में चौथे स्थान पर रहा।"
+      },
+      {
+        "en": "India won more gold medals than silver medals.",
+        "hi": "भारत ने रजत पदकों से अधिक स्वर्ण पदक जीते।"
+      },
+      {
+        "en": "The next Commonwealth Games, in 2030, will be held at Ahmedabad.",
+        "hi": "अगले राष्ट्रमंडल खेल वर्ष 2030 में अहमदाबाद में आयोजित होंगे।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "1 and 3 only",
+        "hi": "केवल 1 और 3"
+      },
+      {
+        "en": "2 and 3 only",
+        "hi": "केवल 2 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "India won 39 medals (13 gold, 17 silver, 9 bronze), so statement 2 is wrong. Ahmedabad will host the 2030 Commonwealth Games.",
+      "hi": "भारत ने 39 पदक (13 स्वर्ण, 17 रजत, 9 कांस्य) जीते, अतः कथन 2 गलत है। 2030 के राष्ट्रमंडल खेलों की मेज़बानी अहमदाबाद करेगा।"
+    },
+    "asOf": "August 2026",
+    "src": "https://www.tribuneindia.com/news/sports/cwg-2026-india-sign-off-fourth-with-39-medals-jaismine-lamboria-to-lead-tricolour-before-ahmedabad-2030-handover/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Asian Games Aichi-Nagoya 2026",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "At the 2026 Asian Games in Aichi-Nagoya (Japan), the Indian women's hockey team won the gold medal after a gap of how many years?",
+      "hi": "आइची-नागोया (जापान) में आयोजित 2026 एशियाई खेलों में भारतीय महिला हॉकी टीम ने कितने वर्षों के अंतराल के बाद स्वर्ण पदक जीता?"
+    },
+    "options": [
+      {
+        "en": "28 years",
+        "hi": "28 वर्ष"
+      },
+      {
+        "en": "36 years",
+        "hi": "36 वर्ष"
+      },
+      {
+        "en": "40 years",
+        "hi": "40 वर्ष"
+      },
+      {
+        "en": "44 years",
+        "hi": "44 वर्ष"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "India beat China 1-0 in the final for the women's team's first Asian Games gold in 44 years; the only earlier gold was at Delhi 1982 (in 1998 India lost the final and took silver). India finished with 85 medals, including 21 gold.",
+      "hi": "फाइनल में भारत ने चीन को 1-0 से हराया; यह महिला टीम का 44 वर्षों में पहला एशियाई खेल स्वर्ण था, पिछला एकमात्र स्वर्ण 1982 दिल्ली में मिला था (1998 में भारत फाइनल हारकर रजत ही जीत सका)। भारत ने 21 स्वर्ण सहित कुल 85 पदक जीते।"
+    },
+    "asOf": "October 2026",
+    "src": "https://www.businesstoday.in/sports/story/asian-games-2026-india-end-historic-campaign-with-85-medals-including-21-gold-559326-2026-10-03"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "FIFA World Cup 2026",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Which country won the FIFA World Cup 2026 by defeating Argentina in the final at MetLife Stadium (New York/New Jersey)?",
+      "hi": "मेटलाइफ स्टेडियम (न्यूयॉर्क/न्यू जर्सी) में फाइनल में अर्जेंटीना को हराकर फीफा विश्व कप 2026 किस देश ने जीता?"
+    },
+    "options": [
+      {
+        "en": "Spain",
+        "hi": "स्पेन"
+      },
+      {
+        "en": "France",
+        "hi": "फ्रांस"
+      },
+      {
+        "en": "Brazil",
+        "hi": "ब्राज़ील"
+      },
+      {
+        "en": "England",
+        "hi": "इंग्लैंड"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "Spain beat Argentina 1-0 after extra time in the final on 19 July 2026. The 2026 World Cup was co-hosted by the USA, Canada and Mexico.",
+      "hi": "19 जुलाई 2026 को फाइनल में स्पेन ने अतिरिक्त समय के बाद अर्जेंटीना को 1-0 से हराया। 2026 विश्व कप की सह-मेज़बानी अमेरिका, कनाडा और मेक्सिको ने की।"
+    },
+    "asOf": "July 2026",
+    "src": "https://inside.fifa.com/en/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Padma Awards 2026",
+    "format": "direct",
+    "difficulty": 3,
+    "q": {
+      "en": "Of the 131 Padma Awards announced for 2026, how many were Padma Vibhushan?",
+      "hi": "वर्ष 2026 के लिए घोषित 131 पद्म पुरस्कारों में से कितने पद्म विभूषण थे?"
+    },
+    "options": [
+      {
+        "en": "5",
+        "hi": "5"
+      },
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "13",
+        "hi": "13"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "The 2026 list had 5 Padma Vibhushan, 13 Padma Bhushan and 113 Padma Shri. Film actor Dharmendra received the Padma Vibhushan posthumously.",
+      "hi": "2026 की सूची में 5 पद्म विभूषण, 13 पद्म भूषण और 113 पद्म श्री थे। फिल्म अभिनेता धर्मेंद्र को मरणोपरांत पद्म विभूषण दिया गया।"
+    },
+    "asOf": "January 2026",
+    "src": "https://www.newsonair.gov.in/president-murmu-approves-conferment-of-131-padma-awards-for-year-2026/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Nobel Peace Prize 2025",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Maria Corina Machado, awarded the Nobel Peace Prize 2025, is an opposition leader from which country?",
+      "hi": "नोबेल शांति पुरस्कार 2025 से सम्मानित मारिया कोरिना मचाडो किस देश की विपक्षी नेता हैं?"
+    },
+    "options": [
+      {
+        "en": "Colombia",
+        "hi": "कोलंबिया"
+      },
+      {
+        "en": "Venezuela",
+        "hi": "वेनेज़ुएला"
+      },
+      {
+        "en": "Bolivia",
+        "hi": "बोलीविया"
+      },
+      {
+        "en": "Nicaragua",
+        "hi": "निकारागुआ"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "The Norwegian Nobel Committee announced the prize on 10 October 2025, citing her struggle for democracy in Venezuela.",
+      "hi": "नॉर्वेजियन नोबेल समिति ने 10 अक्टूबर 2025 को यह पुरस्कार घोषित किया, जो वेनेज़ुएला में लोकतंत्र के लिए उनके संघर्ष हेतु दिया गया।"
+    },
+    "asOf": "October 2025",
+    "src": "https://time.com/7324861/nobel-prize-2025-winners/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Nobel Prize in Chemistry 2025",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "The Nobel Prize in Chemistry 2025 (Susumu Kitagawa, Richard Robson and Omar Yaghi) was awarded for the development of:",
+      "hi": "रसायन विज्ञान का नोबेल पुरस्कार 2025 (सुसुमु कितागावा, रिचर्ड रॉबसन और उमर याघी) किसके विकास के लिए दिया गया?"
+    },
+    "options": [
+      {
+        "en": "CRISPR-Cas9 genome editing",
+        "hi": "क्रिस्पर-कैस9 जीनोम संपादन"
+      },
+      {
+        "en": "Quantum dots",
+        "hi": "क्वांटम डॉट्स"
+      },
+      {
+        "en": "Lithium-ion batteries",
+        "hi": "लिथियम-आयन बैटरी"
+      },
+      {
+        "en": "Metal-organic frameworks",
+        "hi": "धातु-कार्बनिक ढाँचे (मेटल-ऑर्गेनिक फ्रेमवर्क)"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Metal-organic frameworks (MOFs) are porous crystals that can capture gases such as CO2 or harvest water from air. CRISPR (2020), lithium-ion batteries (2019) and quantum dots (2023) won earlier.",
+      "hi": "धातु-कार्बनिक ढाँचे (MOF) सरंध्र क्रिस्टल हैं जो CO2 जैसी गैसें पकड़ सकते हैं या हवा से जल निकाल सकते हैं। क्रिस्पर (2020), लिथियम-आयन बैटरी (2019) और क्वांटम डॉट्स (2023) पहले पुरस्कृत हुए।"
+    },
+    "asOf": "October 2025",
+    "src": "https://time.com/7324861/nobel-prize-2025-winners/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Nobel Prize in Economic Sciences 2025",
+    "format": "assertion_reason",
+    "difficulty": 2,
+    "q": {
+      "en": "Consider the following Assertion (A) and Reason (R):",
+      "hi": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Assertion (A): The Nobel Prize in Economic Sciences 2025 was awarded to Joel Mokyr, Philippe Aghion and Peter Howitt.",
+        "hi": "अभिकथन (A): आर्थिक विज्ञान का नोबेल पुरस्कार 2025 जोएल मोकिर, फिलिप अघियन और पीटर हॉविट को दिया गया।"
+      },
+      {
+        "en": "Reason (R): Their work explained how innovation and 'creative destruction' drive sustained economic growth.",
+        "hi": "कारण (R): उनके कार्य ने समझाया कि नवाचार और 'रचनात्मक विनाश' किस प्रकार सतत आर्थिक विकास को आगे बढ़ाते हैं।"
+      }
+    ],
+    "options": [
+      {
+        "en": "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।"
+      },
+      {
+        "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+        "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है।"
+      },
+      {
+        "en": "(A) is true, but (R) is false.",
+        "hi": "(A) सही है, परंतु (R) गलत है।"
+      },
+      {
+        "en": "(A) is false, but (R) is true.",
+        "hi": "(A) गलत है, परंतु (R) सही है।"
+      }
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "exp": {
+      "en": "The prize was for explaining innovation-driven growth: half to Mokyr (historical prerequisites for growth through technology) and half jointly to Aghion and Howitt (theory of growth through creative destruction).",
+      "hi": "पुरस्कार नवाचार-प्रेरित विकास की व्याख्या के लिए था: आधा मोकिर को (प्रौद्योगिकी द्वारा विकास की ऐतिहासिक पूर्वशर्तें) और आधा संयुक्त रूप से अघियन व हॉविट को (रचनात्मक विनाश द्वारा विकास का सिद्धांत)।"
+    },
+    "asOf": "October 2025",
+    "src": "https://time.com/7324861/nobel-prize-2025-winners/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Nobel Prize in Literature 2025",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Laszlo Krasznahorkai, winner of the Nobel Prize in Literature 2025, is a writer from which country?",
+      "hi": "साहित्य का नोबेल पुरस्कार 2025 जीतने वाले लास्लो क्रास्नाहोरकाई किस देश के लेखक हैं?"
+    },
+    "options": [
+      {
+        "en": "Poland",
+        "hi": "पोलैंड"
+      },
+      {
+        "en": "Czech Republic",
+        "hi": "चेक गणराज्य"
+      },
+      {
+        "en": "Hungary",
+        "hi": "हंगरी"
+      },
+      {
+        "en": "Romania",
+        "hi": "रोमानिया"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Krasznahorkai is a Hungarian novelist, known for 'Satantango'. The 2024 Literature prize went to Han Kang of South Korea.",
+      "hi": "क्रास्नाहोरकाई हंगरी के उपन्यासकार हैं, जो 'सातानटैंगो' के लिए प्रसिद्ध हैं। 2024 का साहित्य पुरस्कार दक्षिण कोरिया की हान कांग को मिला था।"
+    },
+    "asOf": "October 2025",
+    "src": "https://time.com/7324861/nobel-prize-2025-winners/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Nobel Prize in Physics 2025",
+    "format": "match",
+    "difficulty": 3,
+    "q": {
+      "en": "Match the year of the Nobel Prize in Physics in Column – I with the work honoured in Column – II.",
+      "hi": "कॉलम – I में भौतिकी नोबेल पुरस्कार के वर्ष को कॉलम – II में सम्मानित कार्य से सुमेलित कीजिए।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "2022",
+          "hi": "2022"
+        },
+        {
+          "en": "2023",
+          "hi": "2023"
+        },
+        {
+          "en": "2024",
+          "hi": "2024"
+        },
+        {
+          "en": "2025",
+          "hi": "2025"
+        }
+      ],
+      "right": [
+        {
+          "en": "Macroscopic quantum tunnelling and energy quantisation in an electric circuit",
+          "hi": "विद्युत परिपथ में स्थूल (मैक्रोस्कोपिक) क्वांटम टनलिंग और ऊर्जा क्वांटीकरण"
+        },
+        {
+          "en": "Experiments with entangled photons",
+          "hi": "उलझे (एंटैंगल्ड) फोटॉनों के साथ प्रयोग"
+        },
+        {
+          "en": "Attosecond pulses of light",
+          "hi": "प्रकाश के एटोसेकंड स्पंद"
+        },
+        {
+          "en": "Machine learning with artificial neural networks",
+          "hi": "कृत्रिम तंत्रिका नेटवर्क द्वारा मशीन लर्निंग"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-b, 2-c, 3-d, 4-a",
+        "hi": "1-b, 2-c, 3-d, 4-a"
+      },
+      {
+        "en": "1-c, 2-b, 3-d, 4-a",
+        "hi": "1-c, 2-b, 3-d, 4-a"
+      },
+      {
+        "en": "1-b, 2-c, 3-a, 4-d",
+        "hi": "1-b, 2-c, 3-a, 4-d"
+      },
+      {
+        "en": "1-d, 2-c, 3-b, 4-a",
+        "hi": "1-d, 2-c, 3-b, 4-a"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "The 2025 prize went to John Clarke, Michel Devoret and John Martinis for showing quantum tunnelling in a circuit big enough to hold in the hand, work that underpins superconducting quantum computers.",
+      "hi": "2025 का पुरस्कार जॉन क्लार्क, मिशेल डेवोरेट और जॉन मार्टिनिस को हाथ में पकड़े जा सकने जितने बड़े परिपथ में क्वांटम टनलिंग दिखाने के लिए मिला; यह कार्य अतिचालक क्वांटम कंप्यूटरों का आधार है।"
+    },
+    "asOf": "October 2025",
+    "src": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "60th Jnanpith Award",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {
+      "en": "Consider the following statements about the Jnanpith Award:",
+      "hi": "ज्ञानपीठ पुरस्कार के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "The 60th Jnanpith Award, given to Tamil poet R. Vairamuthu, is for the year 2024.",
+        "hi": "तमिल कवि आर. वैरमुत्तु को दिया गया 60वाँ ज्ञानपीठ पुरस्कार वर्ष 2024 के लिए है।"
+      },
+      {
+        "en": "The 59th Jnanpith Award was conferred on Vinod Kumar Shukla of Chhattisgarh.",
+        "hi": "59वाँ ज्ञानपीठ पुरस्कार छत्तीसगढ़ के विनोद कुमार शुक्ल को प्रदान किया गया।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "Only 2",
+        "hi": "केवल 2"
+      },
+      {
+        "en": "Both 1 and 2",
+        "hi": "1 और 2 दोनों"
+      },
+      {
+        "en": "Neither 1 nor 2",
+        "hi": "न तो 1 और न ही 2"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "The 60th Jnanpith (for 2025) went to R. Vairamuthu, announced in March 2026; the 59th (for 2024) went to Vinod Kumar Shukla, Chhattisgarh's first Jnanpith laureate.",
+      "hi": "60वाँ ज्ञानपीठ (वर्ष 2025 हेतु) आर. वैरमुत्तु को मिला, जिसकी घोषणा मार्च 2026 में हुई; 59वाँ (वर्ष 2024 हेतु) विनोद कुमार शुक्ल को मिला, जो छत्तीसगढ़ के पहले ज्ञानपीठ विजेता हैं।"
+    },
+    "asOf": "March 2026",
+    "src": "https://www.tribuneindia.com/news/india/tamil-poet-vairamuthu-wins-60th-jnanpith-award/"
+  },
+  {
+    "topic": "CA",
+    "subtopic": "Dadasaheb Phalke Award (for 2023, conferred 2025)",
+    "format": "negative",
+    "difficulty": 2,
+    "q": {
+      "en": "Which of the following statements about the Dadasaheb Phalke Award conferred in September 2025 is NOT correct?",
+      "hi": "सितंबर 2025 में प्रदान किए गए दादा साहब फाल्के पुरस्कार के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"
+    },
+    "options": [
+      {
+        "en": "It was conferred on actor Mohanlal.",
+        "hi": "यह अभिनेता मोहनलाल को प्रदान किया गया।"
+      },
+      {
+        "en": "It was presented at the 71st National Film Awards ceremony.",
+        "hi": "यह 71वें राष्ट्रीय फिल्म पुरस्कार समारोह में प्रदान किया गया।"
+      },
+      {
+        "en": "Mohanlal became the first Malayalam film personality to receive this award.",
+        "hi": "मोहनलाल यह पुरस्कार पाने वाले पहले मलयालम फिल्म व्यक्तित्व बने।"
+      },
+      {
+        "en": "It is India's highest award in the field of cinema.",
+        "hi": "यह सिनेमा के क्षेत्र में भारत का सर्वोच्च पुरस्कार है।"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Malayalam director Adoor Gopalakrishnan had received the Phalke Award earlier (for 2004), so Mohanlal was not the first. Mohanlal's award is for the year 2023; the award was instituted in 1969 and Devika Rani was its first recipient.",
+      "hi": "मलयालम निर्देशक अडूर गोपालकृष्णन को यह पुरस्कार पहले (2004 हेतु) मिल चुका था, अतः मोहनलाल पहले नहीं थे। मोहनलाल का पुरस्कार वर्ष 2023 के लिए है; यह पुरस्कार 1969 में स्थापित हुआ और पहली प्राप्तकर्ता देविका रानी थीं।"
+    },
+    "asOf": "September 2025",
+    "src": "https://www.newsonair.gov.in/71st-national-film-awards-2023-underway-in-new-delhi-president-droupadi-murmu-presents-honours"
+  }
+]

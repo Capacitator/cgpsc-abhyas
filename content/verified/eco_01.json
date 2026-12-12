@@ -1,0 +1,543 @@
+[
+ {
+  "topic": "ECO",
+  "subtopic": "GNP, GDP and NNP at factor cost",
+  "format": "numeric",
+  "difficulty": 2,
+  "q": {
+   "en": "For an economy, GDP at market prices = Rs 500 crore, net factor income from abroad = (-) Rs 10 crore, depreciation = Rs 40 crore and net indirect taxes = Rs 30 crore. What is its NNP at factor cost (National Income)?",
+   "hi": "किसी अर्थव्यवस्था में बाज़ार मूल्य पर GDP = 500 करोड़ रुपये, विदेशों से शुद्ध साधन आय = (-) 10 करोड़ रुपये, मूल्यह्रास = 40 करोड़ रुपये तथा शुद्ध अप्रत्यक्ष कर = 30 करोड़ रुपये हैं। इसकी साधन लागत पर NNP (राष्ट्रीय आय) कितनी होगी?"
+  },
+  "options": [
+   {
+    "en": "Rs 440 crore",
+    "hi": "440 करोड़ रुपये"
+   },
+   {
+    "en": "Rs 420 crore",
+    "hi": "420 करोड़ रुपये"
+   },
+   {
+    "en": "Rs 460 crore",
+    "hi": "460 करोड़ रुपये"
+   },
+   {
+    "en": "Rs 400 crore",
+    "hi": "400 करोड़ रुपये"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "GNP at market prices = GDP + NFIA = 500 - 10 = 490; NNP at market prices = 490 - 40 = 450; NNP at factor cost = 450 - 30 = 420. NFIA is what separates 'domestic' from 'national' aggregates.",
+   "hi": "बाज़ार मूल्य पर GNP = GDP + NFIA = 500 - 10 = 490; बाज़ार मूल्य पर NNP = 490 - 40 = 450; साधन लागत पर NNP = 450 - 30 = 420। विदेशों से शुद्ध साधन आय (NFIA) ही 'घरेलू' और 'राष्ट्रीय' समुच्चयों में अंतर करती है।"
+  }
+ },
+ {
+  "topic": "ECO",
+  "subtopic": "GVA at basic prices and GDP at market prices",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements regarding national income aggregates used in India:",
+   "hi": "भारत में प्रयुक्त राष्ट्रीय आय समुच्चयों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "GDP at market prices = GVA at basic prices + product taxes - product subsidies.",
+    "hi": "बाज़ार मूल्य पर GDP = आधार मूल्य पर GVA + उत्पाद कर - उत्पाद सब्सिडी।"
+   },
+   {
+    "en": "GVA at basic prices = GVA at factor cost + production taxes - production subsidies.",
+    "hi": "आधार मूल्य पर GVA = साधन लागत पर GVA + उत्पादन कर - उत्पादन सब्सिडी।"
+   },
+   {
+    "en": "GDP at market prices can never exceed GVA at basic prices.",
+    "hi": "बाज़ार मूल्य पर GDP कभी भी आधार मूल्य पर GVA से अधिक नहीं हो सकता।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1 and 3",
+    "hi": "केवल 1 और 3"
+   },
+   {
+    "en": "Only 2",
+    "hi": "केवल 2"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   },
+   {
+    "en": "Only 1 and 2",
+    "hi": "केवल 1 और 2"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "Statements 1 and 2 are the standard identities adopted by India since the 2011-12 series. Statement 3 is wrong: when product taxes exceed product subsidies (the usual case in India), GDP is larger than GVA.",
+   "hi": "कथन 1 और 2 वे मानक सर्वसमिकाएँ हैं जिन्हें भारत ने 2011-12 श्रृंखला से अपनाया है। कथन 3 गलत है: जब उत्पाद कर उत्पाद सब्सिडी से अधिक हों (भारत में सामान्यतः यही स्थिति है), तब GDP, GVA से अधिक होता है।"
+  }
+ },
+ {
+  "topic": "ECO",
+  "subtopic": "New GDP series base year 2022-23",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The new series of National Accounts (GDP) released by MoSPI on 27 February 2026 has which base year?",
+   "hi": "सांख्यिकी एवं कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) द्वारा 27 फरवरी 2026 को जारी राष्ट्रीय लेखा (GDP) की नई श्रृंखला का आधार वर्ष कौन सा है?"
+  },
+  "options": [
+   {
+    "en": "2017-18",
+    "hi": "2017-18"
+   },
+   {
+    "en": "2020-21",
+    "hi": "2020-21"
+   },
+   {
+    "en": "2022-23",
+    "hi": "2022-23"
+   },
+   {
+    "en": "2023-24",
+    "hi": "2023-24"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "The new series uses 2022-23 as base year, replacing 2011-12. In that release (Second Advance Estimates), real GDP growth for 2025-26 was estimated at 7.6%.",
+   "hi": "नई श्रृंखला का आधार वर्ष 2022-23 है, जिसने 2011-12 का स्थान लिया। इसी विज्ञप्ति (द्वितीय अग्रिम अनुमान) में 2025-26 की वास्तविक GDP वृद्धि दर 7.6% अनुमानित की गई।"
+  },
+  "asOf": "December 2026",
+  "src": "https://www.businesstoday.in/latest/economy/story/fy26-real-gdp-seen-at-rs32258-lakh-crore-as-new-base-year-projects-76-growth-518361-2026-02-27"
+ },
+ {
+  "topic": "ECO",
+  "subtopic": "New CPI series base 2024",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following correctly describes the new Consumer Price Index (CPI) series launched in February 2026?",
+   "hi": "फरवरी 2026 में शुरू की गई उपभोक्ता मूल्य सूचकांक (CPI) की नई श्रृंखला का सही वर्णन निम्नलिखित में से कौन सा है?"
+  },
+  "options": [
+   {
+    "en": "Base year 2024; weight of food reduced compared with the 2012 series",
+    "hi": "आधार वर्ष 2024; 2012 श्रृंखला की तुलना में खाद्य का भार घटाया गया"
+   },
+   {
+    "en": "Base year 2022-23; weight of food reduced compared with the 2012 series",
+    "hi": "आधार वर्ष 2022-23; 2012 श्रृंखला की तुलना में खाद्य का भार घटाया गया"
+   },
+   {
+    "en": "Base year 2024; weight of food increased compared with the 2012 series",
+    "hi": "आधार वर्ष 2024; 2012 श्रृंखला की तुलना में खाद्य का भार बढ़ाया गया"
+   },
+   {
+    "en": "Base year 2023; weight of food left unchanged",
+    "hi": "आधार वर्ष 2023; खाद्य का भार अपरिवर्तित रखा गया"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The new CPI has base 2024=100, replacing 2012=100, and the food weight was cut to about 36.8%, reflecting the lower share of food in household spending. January 2026 retail inflation on it was 2.75%.",
+   "hi": "नए CPI का आधार 2024=100 है, जिसने 2012=100 का स्थान लिया, और खाद्य का भार घटाकर लगभग 36.8% किया गया, क्योंकि परिवारों के व्यय में खाद्य का हिस्सा घटा है। इसके अनुसार जनवरी 2026 की खुदरा मुद्रास्फीति 2.75% रही।"
+  },
+  "asOf": "February 2026",
+  "src": "https://theprint.in/economy/india-unveils-new-cpi-series-with-2024-base-wider-basket-jan-retail-inflation-at-2-75/2853215"
+ },
+ {
+  "topic": "ECO",
+  "subtopic": "Wholesale Price Index",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following statements about India's Wholesale Price Index (WPI) is NOT correct?",
+   "hi": "भारत के थोक मूल्य सूचकांक (WPI) के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"
+  },
+  "options": [
+   {
+    "en": "It is compiled and released by the Office of the Economic Adviser, DPIIT.",
+    "hi": "इसका संकलन और प्रकाशन आर्थिक सलाहकार कार्यालय, DPIIT द्वारा किया जाता है।"
+   },
+   {
+    "en": "Its three major groups are primary articles, fuel and power, and manufactured products.",
+    "hi": "इसके तीन प्रमुख समूह प्राथमिक वस्तुएँ, ईंधन एवं बिजली तथा विनिर्मित उत्पाद हैं।"
+   },
+   {
+    "en": "The series released in June 2026 replaced the 2011-12 base year.",
+    "hi": "जून 2026 में जारी श्रृंखला ने 2011-12 आधार वर्ष का स्थान लिया।"
+   },
+   {
+    "en": "The base year of the series released in June 2026 is 2024.",
+    "hi": "जून 2026 में जारी श्रृंखला का आधार वर्ष 2024 है।"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The revised WPI released on 15 June 2026 has base year 2022-23 (not 2024, which is the new CPI base); the basket grew from 697 to 957 items. Manufactured products carry the highest weight among the three groups.",
+   "hi": "15 जून 2026 को जारी संशोधित WPI का आधार वर्ष 2022-23 है (2024 नहीं, जो नए CPI का आधार है); वस्तुओं की संख्या 697 से बढ़कर 957 हो गई। तीनों समूहों में विनिर्मित उत्पादों का भार सर्वाधिक है।"
+  },
+  "asOf": "June 2026",
+  "src": "https://www.drishtiias.com/daily-updates/daily-news-analysis/wpi-base-year-revised-to-2022-23-and-producer-price-index/print_manually"
+ },
+ {
+  "topic": "ECO",
+  "subtopic": "Five Year Plans models",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match Column – I with Column – II.",
+   "hi": "कॉलम – I को कॉलम – II से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Harrod-Domar model",
+     "hi": "हैरोड-डोमर मॉडल"
+    },
+    {
+     "en": "Mahalanobis model",
+     "hi": "महालनोबिस मॉडल"
+    },
+    {
+     "en": "Gadgil formula",
+     "hi": "गाडगिल फॉर्मूला"
+    },
+    {
+     "en": "Rolling Plan",
+     "hi": "अनवरत योजना (रोलिंग प्लान)"
+    }
+   ],
+   "right": [
+    {
+     "en": "Janata Government, 1978-80",
+     "hi": "जनता सरकार, 1978-80"
+    },
+    {
+     "en": "First Five Year Plan",
+     "hi": "प्रथम पंचवर्षीय योजना"
+    },
+    {
+     "en": "Second Five Year Plan",
+     "hi": "द्वितीय पंचवर्षीय योजना"
+    },
+    {
+     "en": "Central assistance to States from the Fourth Plan",
+     "hi": "चौथी योजना से राज्यों को केंद्रीय सहायता"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-b, 3-a, 4-d",
+    "hi": "1-c, 2-b, 3-a, 4-d"
+   },
+   {
+    "en": "1-b, 2-c, 3-d, 4-a",
+    "hi": "1-b, 2-c, 3-d, 4-a"
+   },
+   {
+    "en": "1-b, 2-c, 3-a, 4-d",
+    "hi": "1-b, 2-c, 3-a, 4-d"
+   },
+   {
+    "en": "1-c, 2-b, 3-d, 4-a",
+    "hi": "1-c, 2-b, 3-d, 4-a"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "The First Plan (1951-56) used the Harrod-Domar model; the Second (1956-61) the Mahalanobis model with stress on heavy industry. The Gadgil formula (1969) shared plan assistance among States from the Fourth Plan; the Janata Government's Rolling Plan ran 1978-80.",
+   "hi": "प्रथम योजना (1951-56) हैरोड-डोमर मॉडल पर और द्वितीय (1956-61) भारी उद्योगों पर बल वाले महालनोबिस मॉडल पर आधारित थी। गाडगिल फॉर्मूला (1969) से चौथी योजना से राज्यों में योजना सहायता बाँटी गई; जनता सरकार की अनवरत योजना 1978-80 में चली।"
+  }
+ },
+ {
+  "topic": "ECO",
+  "subtopic": "Plan holiday and annual plans",
+  "format": "chronology",
+  "difficulty": 2,
+  "q": {
+   "en": "Arrange the following plan periods of India in chronological order:",
+   "hi": "भारत की निम्नलिखित योजना अवधियों को कालानुक्रम में व्यवस्थित कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Annual Plans after the Seventh Plan",
+    "hi": "सातवीं योजना के बाद की वार्षिक योजनाएँ"
+   },
+   {
+    "en": "Plan holiday",
+    "hi": "योजना अवकाश"
+   },
+   {
+    "en": "Rolling Plan",
+    "hi": "अनवरत योजना"
+   },
+   {
+    "en": "Fourth Five Year Plan",
+    "hi": "चौथी पंचवर्षीय योजना"
+   }
+  ],
+  "options": [
+   {
+    "en": "2, 3, 4, 1",
+    "hi": "2, 3, 4, 1"
+   },
+   {
+    "en": "4, 2, 3, 1",
+    "hi": "4, 2, 3, 1"
+   },
+   {
+    "en": "2, 4, 3, 1",
+    "hi": "2, 4, 3, 1"
+   },
+   {
+    "en": "2, 4, 1, 3",
+    "hi": "2, 4, 1, 3"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Plan holiday with three Annual Plans: 1966-69 (after war and drought); Fourth Plan: 1969-74; Rolling Plan: 1978-80; Annual Plans: 1990-92, before the Eighth Plan began in 1992.",
+   "hi": "योजना अवकाश (तीन वार्षिक योजनाएँ): 1966-69 (युद्ध और सूखे के बाद); चौथी योजना: 1969-74; अनवरत योजना: 1978-80; वार्षिक योजनाएँ: 1990-92, जिसके बाद 1992 में आठवीं योजना शुरू हुई।"
+  }
+ },
+ {
+  "topic": "ECO",
+  "subtopic": "NITI Aayog",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about NITI Aayog:",
+   "hi": "नीति आयोग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "It was set up on 1 January 2015, replacing the Planning Commission.",
+    "hi": "इसकी स्थापना 1 जनवरी 2015 को योजना आयोग के स्थान पर की गई।"
+   },
+   {
+    "en": "The Prime Minister is its Chairperson.",
+    "hi": "प्रधानमंत्री इसके अध्यक्ष हैं।"
+   },
+   {
+    "en": "Its Governing Council includes the Chief Ministers of all States.",
+    "hi": "इसकी शासी परिषद में सभी राज्यों के मुख्यमंत्री शामिल होते हैं।"
+   },
+   {
+    "en": "It was established by an Act of Parliament.",
+    "hi": "इसकी स्थापना संसद के एक अधिनियम द्वारा की गई।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन से सही हैं?"
+  },
+  "options": [
+   {
+    "en": "1, 2 and 3 only",
+    "hi": "केवल 1, 2 और 3"
+   },
+   {
+    "en": "1 and 4 only",
+    "hi": "केवल 1 और 4"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2, 3 and 4",
+    "hi": "1, 2, 3 और 4"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "NITI Aayog was created by a Union Cabinet (executive) resolution, not by an Act, so it is neither constitutional nor statutory. Its Governing Council has the PM, Chief Ministers of all States and UTs with legislature and Lieutenant Governors of other UTs.",
+   "hi": "नीति आयोग केंद्रीय मंत्रिमंडल के (कार्यकारी) संकल्प से बना, किसी अधिनियम से नहीं; अतः यह न संवैधानिक है न वैधानिक। इसकी शासी परिषद में प्रधानमंत्री, सभी राज्यों और विधानसभा वाले केंद्रशासित प्रदेशों के मुख्यमंत्री तथा अन्य केंद्रशासित प्रदेशों के उपराज्यपाल होते हैं।"
+  }
+ },
+ {
+  "topic": "ECO",
+  "subtopic": "Poverty estimation committees",
+  "format": "match",
+  "difficulty": 3,
+  "q": {
+   "en": "Match the poverty estimation bodies in Column – I with their feature in Column – II.",
+   "hi": "कॉलम – I के गरीबी आकलन निकायों को कॉलम – II में उनकी विशेषता से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Alagh Task Force (1979)",
+     "hi": "अलघ कार्यदल (1979)"
+    },
+    {
+     "en": "Lakdawala Expert Group (1993)",
+     "hi": "लकड़ावाला विशेषज्ञ समूह (1993)"
+    },
+    {
+     "en": "Tendulkar Expert Group (2009)",
+     "hi": "तेंदुलकर विशेषज्ञ समूह (2009)"
+    },
+    {
+     "en": "Rangarajan Expert Group (2014)",
+     "hi": "रंगराजन विशेषज्ञ समूह (2014)"
+    }
+   ],
+   "right": [
+    {
+     "en": "Single uniform poverty line basket for rural and urban areas on MRP basis; dropped the calorie anchor",
+     "hi": "MRP आधार पर ग्रामीण और शहरी क्षेत्रों के लिए एक ही समान गरीबी रेखा टोकरी; कैलोरी आधार छोड़ा"
+    },
+    {
+     "en": "Estimated poverty at 29.5% for 2011-12",
+     "hi": "2011-12 के लिए गरीबी 29.5% आँकी"
+    },
+    {
+     "en": "Poverty line based on 2400 (rural) and 2100 (urban) calories",
+     "hi": "2400 (ग्रामीण) और 2100 (शहरी) कैलोरी पर आधारित गरीबी रेखा"
+    },
+    {
+     "en": "State-specific poverty lines updated with CPI-AL and CPI-IW",
+     "hi": "CPI-AL और CPI-IW से अद्यतन राज्य-विशिष्ट गरीबी रेखाएँ"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-d, 2-c, 3-a, 4-b",
+    "hi": "1-d, 2-c, 3-a, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   },
+   {
+    "en": "1-d, 2-c, 3-b, 4-a",
+    "hi": "1-d, 2-c, 3-b, 4-a"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Alagh fixed the calorie norms; Lakdawala made poverty lines State-specific, using CPI-AL (rural) and CPI-IW (urban); Tendulkar moved to an MRP-based uniform basket (21.9% poor in 2011-12); Rangarajan returned to a separate rural-urban basket and put poverty at 29.5%.",
+   "hi": "अलघ ने कैलोरी मानक तय किए; लकड़ावाला ने CPI-AL (ग्रामीण) और CPI-IW (शहरी) से राज्य-विशिष्ट गरीबी रेखाएँ बनाईं; तेंदुलकर ने MRP आधारित एकसमान टोकरी अपनाई (2011-12 में 21.9% गरीब); रंगराजन ने अलग ग्रामीण-शहरी टोकरी अपनाकर गरीबी 29.5% आँकी।"
+  }
+ },
+ {
+  "topic": "ECO",
+  "subtopic": "Lorenz curve and Gini coefficient",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The Gini coefficient, derived from the Lorenz curve, measures inequality of income distribution. What is its range of values?",
+   "hi": "लॉरेंज वक्र से प्राप्त गिनी गुणांक आय वितरण की असमानता को मापता है। इसके मानों का परिसर क्या है?"
+  },
+  "options": [
+   {
+    "en": "0 to 1",
+    "hi": "0 से 1"
+   },
+   {
+    "en": "-1 to +1",
+    "hi": "-1 से +1"
+   },
+   {
+    "en": "1 to 10",
+    "hi": "1 से 10"
+   },
+   {
+    "en": "0 to infinity",
+    "hi": "0 से अनंत"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Gini = 0 means perfect equality (Lorenz curve on the line of equality) and 1 means perfect inequality; the farther the Lorenz curve sags from the line of equality, the higher the Gini. It is often quoted as 0-100 when multiplied by 100.",
+   "hi": "गिनी = 0 पूर्ण समानता (लॉरेंज वक्र समानता रेखा पर) और 1 पूर्ण असमानता दर्शाता है; लॉरेंज वक्र समानता रेखा से जितना दूर होगा, गिनी उतना अधिक होगा। 100 से गुणा कर इसे 0-100 में भी व्यक्त किया जाता है।"
+  }
+ },
+ {
+  "topic": "ECO",
+  "subtopic": "Human Development Index",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "According to UNDP's Human Development Report 2026 (released December 2026), what was India's rank and HDI category?",
+   "hi": "UNDP की मानव विकास रिपोर्ट 2026 (दिसंबर 2026 में जारी) के अनुसार भारत का स्थान और मानव विकास सूचकांक (HDI) श्रेणी क्या थी?"
+  },
+  "options": [
+   {
+    "en": "130th; Medium human development",
+    "hi": "130वाँ; मध्यम मानव विकास"
+   },
+   {
+    "en": "127th; High human development",
+    "hi": "127वाँ; उच्च मानव विकास"
+   },
+   {
+    "en": "127th; Medium human development",
+    "hi": "127वाँ; मध्यम मानव विकास"
+   },
+   {
+    "en": "134th; High human development",
+    "hi": "134वाँ; उच्च मानव विकास"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "With an HDI of 0.700, India ranked 127th of 193 countries and entered the High category for the first time (it was 130th in HDR 2025). HDI combines three dimensions: a long and healthy life, knowledge and a decent standard of living (GNI per capita, PPP).",
+   "hi": "0.700 के HDI के साथ भारत 193 देशों में 127वें स्थान पर रहा और पहली बार उच्च श्रेणी में पहुँचा (HDR 2025 में 130वाँ था)। HDI तीन आयामों को जोड़ता है: दीर्घ एवं स्वस्थ जीवन, ज्ञान और सभ्य जीवन स्तर (प्रति व्यक्ति GNI, PPP)।"
+  },
+  "asOf": "December 2026",
+  "src": "https://www.business-standard.com/india-news/india-breaks-into-high-human-development-league-for-the-first-time-126120101256_1.html"
+ },
+ {
+  "topic": "ECO",
+  "subtopic": "Sectoral classification of economic activities",
+  "format": "pair",
+  "difficulty": 1,
+  "q": {
+   "en": "Which of the following pairs of economic activity and sector is NOT correctly matched?",
+   "hi": "आर्थिक गतिविधि और क्षेत्र का निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Fishing – Primary sector",
+    "hi": "मत्स्यन (मछली पकड़ना) – प्राथमिक क्षेत्र"
+   },
+   {
+    "en": "Construction – Secondary sector",
+    "hi": "निर्माण कार्य – द्वितीयक क्षेत्र"
+   },
+   {
+    "en": "Banking and insurance – Secondary sector",
+    "hi": "बैंकिंग और बीमा – द्वितीयक क्षेत्र"
+   },
+   {
+    "en": "Electricity, gas and water supply – Secondary sector",
+    "hi": "विद्युत, गैस एवं जल आपूर्ति – द्वितीयक क्षेत्र"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Banking and insurance are services, i.e. the tertiary sector. Services form the largest share of India's GVA, more than agriculture and industry.",
+   "hi": "बैंकिंग और बीमा सेवाएँ हैं, अर्थात तृतीयक क्षेत्र। भारत के GVA में सेवा क्षेत्र का हिस्सा सबसे बड़ा है, जो कृषि और उद्योग दोनों से अधिक है।"
+  }
+ }
+]

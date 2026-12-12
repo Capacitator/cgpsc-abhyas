@@ -1,0 +1,1078 @@
+[
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 8,
+  "q": "Golden Quadrilateral National Highway Development Project connects which four big metro cities of India?",
+  "options": [
+   "Mumbai - Cochin - Jaipur - Kolkata",
+   "Delhi - Mumbai - Chennai - Kolkata",
+   "Delhi - Rajkot - Indore - Kolkata",
+   "Chandigarh - Surat - Bengaluru - Mumbai"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Golden Quadrilateral"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 18,
+  "q": "In which mountain range of Himalaya, the world's longest Atal Highway Tunnel has been built?",
+  "options": [
+   "Shivalik mountain range",
+   "Karakoram mountain range",
+   "Pir Panjal mountain range",
+   "Zanskar mountain range"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Atal Tunnel range"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 29,
+  "q": "In context of rock formation, who first used the term \"Pleistocene\"?",
+  "options": [
+   "Sir Charles Lyell",
+   "Kober",
+   "Fox and Weddell",
+   "Edward Suess"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Pleistocene term origin"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 31,
+  "q": "A model of the Earth, which is represented by the reduced scale on a flat sheet of paper, is called",
+  "options": [
+   "Flat Earth Model",
+   "Reduced Earth Model",
+   "Distance Earth Model",
+   "Scale Earth Model"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Map definition"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 34,
+  "q": "Which of the following States is not a beneficiary of water resources under the Sardar Sarovar Dam?",
+  "options": [
+   "Gujarat",
+   "Madhya Pradesh",
+   "Punjab",
+   "Rajasthan"
+  ],
+  "format": "negative",
+  "topic": "GEO",
+  "subtopic": "Sardar Sarovar beneficiaries"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 40,
+  "q": "Consider the following four types of rural-urban streams of internal migration in India. i. From rural areas to rural areas ii. From rural areas to urban areas iii. From urban areas to urban areas iv. From urban areas to rural areas. Arrange the above in descending order of percentage as given in the Periodic Labour Force Survey 2020-21 conducted by the Ministry of Statistics and Programme Implementation.",
+  "options": [
+   "(ii) (iii) (i) (iv)",
+   "(iii) (ii) (iv) (i)",
+   "(i) (ii) (iii) (iv)",
+   "(ii) (iv) (i) (iii)"
+  ],
+  "format": "chronology",
+  "topic": "GEO",
+  "subtopic": "Migration streams PLFS 2020-21"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 44,
+  "q": "In context of the rivers of India and its tributaries, match List-I with List-II. List-I (Rivers): a. Indus, b. Ganga, c. Brahmaputra, d. Meghna. List-II (Tributaries): i. Subansiri, ii. Kosi, iii. Jatinga, iv. Chenab. Code (a)(b)(c)(d):",
+  "options": [
+   "(iv) (ii) (iii) (i)",
+   "(ii) (iv) (i) (iii)",
+   "(iii) (i) (ii) (iv)",
+   "(iv) (ii) (i) (iii)"
+  ],
+  "format": "match",
+  "topic": "GEO",
+  "subtopic": "Rivers and tributaries"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 47,
+  "q": "With reference to solar energy potential of States in India, consider the following statements. 1. Rajasthan has the highest solar energy potential. 2. Sikkim has the lowest solar energy potential. Choose the correct option.",
+  "options": [
+   "Both the statements (1) and (2) are correct",
+   "Only the statement (1) is correct",
+   "Only the statement (2) is correct",
+   "Both the statements (1) and (2) are incorrect"
+  ],
+  "format": "statements",
+  "topic": "GEO",
+  "subtopic": "State solar potential"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 3,
+  "q": "The Eastern and the Western Ghats meet each other at",
+  "options": [
+   "Kaimur ranges",
+   "Vindhyan ranges",
+   "Nilgiri hills",
+   "Rajmahal hills"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Meeting point of Ghats"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 13,
+  "q": "Which of the following is not a tribe of middle Indian region?",
+  "options": [
+   "Baigas",
+   "Kadars",
+   "Muria",
+   "Kharia"
+  ],
+  "format": "negative",
+  "topic": "GEO",
+  "subtopic": "Tribes of central India"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 23,
+  "q": "Which of the following Himalayan peaks is not situated in India?",
+  "options": [
+   "Kamet",
+   "Dhaulagiri",
+   "Namcha Barwa",
+   "Nanga Parbat"
+  ],
+  "format": "negative",
+  "topic": "GEO",
+  "subtopic": "Himalayan peaks location"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 34,
+  "q": "In India classification of cities on the basis of size of population are in how many categories?",
+  "options": [
+   "03",
+   "04",
+   "05",
+   "06"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Census city size classes"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 38,
+  "q": "Match List-I (Scheduled Tribe) with List-II (Dominating region) and select the correct answer using the code given below the lists. List-I: (a) Jarawa (b) Munda (c) Bhil (d) Gaddi. List-II: (1) Rajasthan (2) Himachal Pradesh (3) Andaman and Nicobar Islands (4) Jharkhand. Code (a)(b)(c)(d):",
+  "options": [
+   "(1) (2) (3) (4)",
+   "(2) (1) (4) (3)",
+   "(4) (3) (1) (2)",
+   "(3) (4) (1) (2)"
+  ],
+  "format": "match",
+  "topic": "GEO",
+  "subtopic": "Tribes and their regions"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 42,
+  "q": "Which of the following State was the highest iron-ore producing State in the year 2023-24 in India?",
+  "options": [
+   "Odisha",
+   "Karnataka",
+   "Chhattisgarh",
+   "Jharkhand"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Iron ore production by state"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 47,
+  "q": "As per the census of India 2011, the Union Territory having lowest sex ratio in the country is",
+  "options": [
+   "Dadra and Nagar Haveli",
+   "Andaman and Nicobar Islands",
+   "Daman and Diu",
+   "Chandigarh"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Census 2011 UT sex ratio"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 7,
+  "q": "Majuli, is the largest inhabited riverine island in the World is formed by",
+  "options": [
+   "Ganga river",
+   "Narmada river",
+   "Brahmaputra river",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Majuli river island"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 13,
+  "q": "The outer-most range of the Himalayas is called as",
+  "options": [
+   "Shiwaliks",
+   "Kumaon Himalayas",
+   "Kashmir Himalayas",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Himalayan ranges"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 22,
+  "q": "Consider the following statements and choose the right options given below. (1) Earth's surface re-emits heat in the form of Ultra-violet radiation. (2) Clouds and gases reflect about one fourth of the incoming solar radiation.",
+  "options": [
+   "Only the statement (1) is correct",
+   "Only the statement (2) is correct",
+   "Both the statements (1) and (2) are in-correct",
+   "Both the statements (1) and (2) are correct"
+  ],
+  "format": "statements",
+  "topic": "GEO",
+  "subtopic": "Insolation and heat budget"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 28,
+  "q": "Which one of the following statements about the Indian desert is/are correct?",
+  "options": [
+   "The Indian desert lies towards the western margins of the Aravali Hills",
+   "This region receives very low rainfall below 150 mm per year",
+   "Luni is the only large river in this region",
+   "All the above"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Thar desert"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 30,
+  "q": "Slash and burn agriculture, commonly called as Jhum cultivation practiced in the",
+  "options": [
+   "North eastern States of India",
+   "North western States of India",
+   "Western coast of India",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Jhum cultivation"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 31,
+  "q": "Consider the following statements about Peninsular plateau. (1) Rising from the height of 150 m above the river plains up to an elevation of 600-900 m is the irregular triangle known as the Peninsular plateau. (2) Delhi ridge in the northwest, the Rajmahal hills in the east, Gir range in the west and the Cardamom hills in the south constitute the outer extent of the Peninsular plateau. Which of the statements given above is/are correct?",
+  "options": [
+   "(1) only",
+   "(2) only",
+   "Both (1) and (2)",
+   "Neither (1) nor (2)"
+  ],
+  "format": "statements",
+  "topic": "GEO",
+  "subtopic": "Peninsular plateau"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 38,
+  "q": "Which one of the following is the first multipurpose river valley project of independent India?",
+  "options": [
+   "Bhakra-Nangal Project",
+   "Damodar Valley Project",
+   "Hirakud Multipurpose Project",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Multipurpose river valley projects"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 40,
+  "q": "Consider the following statements about Lakshadweep islands. (1) This group of islands is composed of small coral islands. (2) Earlier they were known as Laccadive, Minicoy and Amindive. (3) Islands group lying close to the Coramandal Coast of Tamil Nadu. Which of the statements given above is/are correct?",
+  "options": [
+   "Only (1)",
+   "Only (1) and (2)",
+   "Only (3)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "GEO",
+  "subtopic": "Lakshadweep islands"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 48,
+  "q": "Devprayag is situated at the confluence of rivers Alaknanda and",
+  "options": [
+   "Bhagirathi",
+   "Mandakini",
+   "Nandakini",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Himalayan river confluences"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 32,
+  "q": "Correctly match the following: (I) (a) North-Western Himalayas (b) Himachal and Uttarakhand Himalaya (c) Darjeeling and Sikkim Himalaya (d) Arunachal Himalaya; (II) (i) Zaskar (ii) Shivalik Range (iii) Namcha Barwa (iv) Lepcha tribe",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+   "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+   "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)"
+  ],
+  "format": "match",
+  "topic": "GEO",
+  "subtopic": "Himalayan regional divisions"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 33,
+  "q": "What are not true about the Peninsular Plateau? (i) Height of this plateau is approximately 1000-1500 meters. (ii) Height of this plateau generally decreases from West to East. (iii) On its East there are Gir Ranges and on West there are Rajmahal Hills.",
+  "options": [
+   "(i) and (ii)",
+   "(ii) and (iii)",
+   "(i) and (iii)",
+   "None of the above"
+  ],
+  "format": "negative",
+  "topic": "GEO",
+  "subtopic": "Peninsular plateau features"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 34,
+  "q": "What are true in relation to jet stream? (i) Jet stream blow across Asian Continent at latitudes North of Himalayas parallel to Tibetan highlands. (ii) Tibetan highland divides jet stream into North and South branches. (iii) The northern branch of jet stream plays important role in winter weather in India.",
+  "options": [
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "(i), (ii) and (iii)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "GEO",
+  "subtopic": "Jet stream and Indian climate"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 36,
+  "q": "Arrange the following soils of India as per soil classification of USDA by ICAR in decreasing order of their area coverage:",
+  "options": [
+   "Ultisols > Entisols > Alfisols > Aridisols",
+   "Entisols > Alfisols > Ultisols > Aridisols",
+   "Entisols > Alfisols > Aridisols > Ultisols",
+   "Alfisols > Aridisols > Ultisols > Entisols"
+  ],
+  "format": "chronology",
+  "topic": "GEO",
+  "subtopic": "USDA soil orders area in India"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 37,
+  "q": "Read the following statements and choose the correct option: (i) Moving away from the sea, force of tropical cyclone decreases. (ii) Tropical cyclone gets its energy from release of latent heat on account of condensation of moisture that wind gathers after moving over the ocean which decreases as it moves away from sea.",
+  "options": [
+   "(i) and (ii) both are true, and (ii) is correct reasoning of (i)",
+   "(i) and (ii) both are true, but (ii) is not correct reasoning of (i)",
+   "(i) is true, but (ii) is false",
+   "(i) and (ii) both are false"
+  ],
+  "format": "assertion_reason",
+  "topic": "GEO",
+  "subtopic": "Tropical cyclone energy source"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 38,
+  "q": "Match the Crops shown in Column-I to States given in Column-II, where they are grown maximum: Column-I (Crops) (a) Ragi (b) Bazra (c) Jowar (d) Urad; Column-II (States) (i) Karnataka (ii) Maharashtra (iii) Rajasthan (iv) Madhya Pradesh",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+   "(a)-(i), (b)-(iv), (c)-(iii), (d)-(ii)"
+  ],
+  "format": "match",
+  "topic": "GEO",
+  "subtopic": "Leading states for crops"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 39,
+  "q": "Which of the following statements is not true?",
+  "options": [
+   "On the basis of wind power installed capacity, India ranks fourth in the world",
+   "The total wind power installed capacity of India is about 400 GW",
+   "Among Indian States, maximum wind power potential (at 100 m above ground level) is in Gujarat",
+   "None of the above"
+  ],
+  "format": "negative",
+  "topic": "GEO",
+  "subtopic": "Wind energy capacity India"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 52,
+  "q": "Read the following statements and choose the correct option:\nStatement-I: First All India Census was attempted in 1871\nStatement-II: From 1881 onwards decennial censuses became a regular feature\nStatement-III: In forty years from 1900 to 1940, urban population increased from 10% of total population to 18%",
+  "options": [
+   "Statement-I, II, III all are true",
+   "Only Statement-I is true",
+   "Only Statement-II is true",
+   "Only Statement-III is true"
+  ],
+  "format": "statements",
+  "topic": "GEO",
+  "subtopic": "Census history of India"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 65,
+  "q": "Which of the following is not the correct match?",
+  "options": [
+   "Central Railway - Mumbai",
+   "Western Railway - Churchgate",
+   "North Frontier Railway - Prayagraj",
+   "South Eastern Railway - Garden Reach, Kolkata"
+  ],
+  "format": "negative",
+  "topic": "GEO",
+  "subtopic": "Indian Railway zone headquarters"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 80,
+  "q": "Read the following statements and choose the correct option:\nStatement-I: J. D. Dana prepared a special Geological Time Scale to indicate the geological history of Indian subcontinent rocks\nStatement-II: As per Geological Time Scale, Indian rocks are subdivided into Archean Puranic, Dravidian and Aryan period",
+  "options": [
+   "Statement-I and Statement-II both are true",
+   "Statement-I and Statement-II both are false",
+   "Statement-I is true but Statement-II is false",
+   "Statement-I is false but Statement-II is true"
+  ],
+  "format": "statements",
+  "topic": "GEO",
+  "subtopic": "Geological time scale of India"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 81,
+  "q": "Choose the correct chronological order of given Epochs, oldest one will come first:",
+  "options": [
+   "Holocene > Pleistocene > Pliocene > Miocene > Eocene",
+   "Eocene > Miocene > Pliocene > Pleistocene > Holocene",
+   "Eocene > Miocene > Pleistocene > Pliocene > Holocene",
+   "Holocene > Pliocene > Pleistocene > Miocene > Eocene"
+  ],
+  "format": "chronology",
+  "topic": "GEO",
+  "subtopic": "Geological epochs order"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 82,
+  "q": "Match the following geological heritage sites with their locations:\nGeological Heritage Sites - Locations\n(a) National Fossil Wood Park - (i) Buldhana\n(b) Shivalik Park - (ii) Chittaurgarh\n(c) Stromatolite Park - (iii) Tiruchirappalli\n(d) Lonar Lake - (iv) Sirmaur",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+   "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)"
+  ],
+  "format": "match",
+  "topic": "GEO",
+  "subtopic": "Geological heritage sites of India"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 83,
+  "q": "Based on following statements choose the correct option:\nStatement-I: Theory of Plate Tectonics was given by H. H. Hess in 1967\nStatement-II: Theory of Plate Tectonics is based on Theory of Seafloor Spreading",
+  "options": [
+   "Statement-I and Statement-II both are true",
+   "Statement-I and Statement-II both are false",
+   "Statement-I is true but Statement-II is false",
+   "Statement-I is false but Statement-II is true"
+  ],
+  "format": "statements",
+  "topic": "GEO",
+  "subtopic": "Plate tectonics theory"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 84,
+  "q": "Arrange the following glaciers in decreasing order of their lengths:",
+  "options": [
+   "Biafo > Hispar > Sonapani > Bara Shigri > Drang Drung",
+   "Hispar > Drang Drung > Biafo > Sonapani > Bara Shigri",
+   "Hispar > Biafo > Drang Drung > Sonapani > Bara Shigri",
+   "Biafo > Hispar > Bara Shigri > Sonapani > Drang Drung"
+  ],
+  "format": "chronology",
+  "topic": "GEO",
+  "subtopic": "Himalayan glaciers lengths"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 85,
+  "q": "Arrange the following States in descending order with respect to number of large dams constructed there:",
+  "options": [
+   "Madhya Pradesh > Gujarat > Rajasthan > Telangana > Andhra Pradesh",
+   "Gujarat > Madhya Pradesh > Rajasthan > Andhra Pradesh > Telangana",
+   "Gujarat > Madhya Pradesh > Rajasthan > Telangana > Andhra Pradesh",
+   "Madhya Pradesh > Gujarat > Telangana > Rajasthan > Andhra Pradesh"
+  ],
+  "format": "chronology",
+  "topic": "GEO",
+  "subtopic": "Large dams by state"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 9,
+  "q": "Choose the correct statement out of the four statements given regarding alluvial soil:",
+  "options": [
+   "This soil is found in about 14% portion of India's land surface",
+   "Phosphoric acid is found in rich quantity in this soil",
+   "This soil is also known by names such as 'Reh', 'Thur', 'Chopan'",
+   "Thus soil is not fertile"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Alluvial soil features"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 10,
+  "q": "Four rivers have been mentioned below. What will be the decreasing order of these rivers in length (starting from the longest to the shortest)?\n(i) Mahanadi\n(ii) Krishna\n(iii) Godavari\n(iv) Narmada",
+  "options": [
+   "(iv), (i), (ii), (iii)",
+   "(ii), (iii), (i), (iv)",
+   "(i), (ii), (iv), (iii)",
+   "(iii), (ii), (iv), (i)"
+  ],
+  "format": "chronology",
+  "topic": "GEO",
+  "subtopic": "Length of Indian peninsular rivers"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 17,
+  "q": "Match List-I with List-II and choose the correct answer from the code given below:\nList-I (Interstate Water Disputes): (a) Mahadayi Water Disputes Tribunal; (b) Godavari Water Disputes Tribunal; (c) Narmada Water Disputes Tribunal; (d) Mahanadi Water Disputes Tribunal\nList-II (No. of States Involved): (i) 3; (ii) 5; (iii) 4; (iv) 2",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+   "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+   "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)"
+  ],
+  "format": "match",
+  "topic": "GEO",
+  "subtopic": "Interstate water dispute tribunals"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 23,
+  "q": "Which of the following statements are correct regarding the solar system?\nI. Mercury is the hottest planet in the solar system\nII. Ganymede, satellite of Saturn, is the largest satellite in the solar system\nIII. Neptune is surrounded by methane gas rings of sub-zero temperature\nIV. Phobos and Deimos are two satellites of Mars",
+  "options": [
+   "Only I and II are correct",
+   "Only II and III are correct",
+   "Only III and IV are correct",
+   "I, II, III and IV all are correct"
+  ],
+  "format": "statements",
+  "topic": "GEO",
+  "subtopic": "Solar system planets and satellites"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 24,
+  "q": "The instrument, used for measuring angular distances in vertical plane (elevation) and the horizontal plane (azimuth), is:",
+  "options": [
+   "Bevel protractor",
+   "Altimeter",
+   "Synclyne",
+   "Theodolite"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Theodolite surveying instrument"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 25,
+  "q": "Consider the following statements about the Jute cultivation in India:\nI. Jute is a Rabi crop\nII. Jute crop requires humid climate with high temperature\nIII. The cultivation of Jute in India is mainly confined to the eastern region of the country.\nWhich of the following statements is/are correct?",
+  "options": [
+   "Only I is correct",
+   "Only II and III are correct",
+   "I, II and III all are correct",
+   "Only I and III are correct"
+  ],
+  "format": "statements",
+  "topic": "GEO",
+  "subtopic": "Jute cultivation in India"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 45,
+  "q": "Read the following statements related to 'Earthquake shadow zone' and choose the correct option:\nStatement I: The shadow zone of one earthquake is totally different from the shadow zone of another earthquake\nStatement II: Seismometers record both 'P' and 'S' waves at any distance out of 105 degrees from earthquake's epicentre",
+  "options": [
+   "Statement I and Statement II both are true",
+   "Statement I is true, but Statement II is false",
+   "Statement I is false, but Statement II is true",
+   "Statement I and Statement II both are false"
+  ],
+  "format": "statements",
+  "topic": "GEO",
+  "subtopic": "Earthquake shadow zone"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 47,
+  "q": "Read the following statements and choose the correct option:\nStatement I: India has been divided into 20 agro-climatic regions\nStatement II: India has been divided into 15 agro-ecological regions\nStatement III: Coverage area of Western Himalaya cold arid ecoregion is more than coverage area of Western Himalaya region",
+  "options": [
+   "Statement I, II and III all are correct",
+   "Statement I, II and III all are incorrect",
+   "Only Statement I and II are correct",
+   "Only Statement I is correct"
+  ],
+  "format": "statements",
+  "topic": "GEO",
+  "subtopic": "Agro-climatic and agro-ecological regions"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 48,
+  "q": "Choose the correct option representing the following Pipeline Transports in decreasing order of their lengths:\n(i) Salaya-Koyali-Mathura pipeline\n(ii) Hajira-Bijapur-Jagdishpur gas pipeline\n(iii) Jamnagar-Loni (LPG) pipeline\n(iv) Kandala-Bhatinda pipeline",
+  "options": [
+   "(i) > (ii) > (iii) > (iv)",
+   "(ii) > (iv) > (i) > (iii)",
+   "(ii) > (iv) > (iii) > (i)",
+   "(ii) > (iii) > (iv) > (i)"
+  ],
+  "format": "chronology",
+  "topic": "GEO",
+  "subtopic": "Oil and gas pipelines of India"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 84,
+  "q": "Cherrapunji is situated in",
+  "options": [
+   "Naga Hills",
+   "Garo Hills",
+   "Khasi Hills",
+   "Mikir Hills"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Cherrapunji location, Khasi Hills"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 85,
+  "q": "Which of the following pairs is not correctly matched?\nCrop - State",
+  "options": [
+   "Maize - Uttar Pradesh",
+   "Jute - West Bengal",
+   "Cotton - Maharashtra",
+   "Soyabean - Andhra Pradesh"
+  ],
+  "format": "pair",
+  "topic": "GEO",
+  "subtopic": "Crop-leading state matching"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 89,
+  "q": "In which State of India is the percentage of urban population (2011) the highest?",
+  "options": [
+   "Goa",
+   "Maharashtra",
+   "Kerala",
+   "Mizoram"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Highest urban population percent 2011"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 90,
+  "q": "The Buckingham canal is situated",
+  "options": [
+   "On Kalinga coast",
+   "On Malabar coast",
+   "On Coromandel coast",
+   "On Kutch coast"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Buckingham canal location"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 11,
+  "q": "Which of the following is the leading soyabean producing state?",
+  "options": [
+   "Maharashtra",
+   "Madhya Pradesh",
+   "Uttar Pradesh",
+   "Gujarat"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Soyabean producing state"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 12,
+  "q": "In which of the following states is the population of Scheduled Tribes largest in the country in 2011?",
+  "options": [
+   "Mizoram",
+   "Gujarat",
+   "Madhya Pradesh",
+   "Maharashtra"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "ST population by state 2011"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 13,
+  "q": "Which one of the following types of migration has contributed most in population movement in India in 2011?",
+  "options": [
+   "Rural to rural",
+   "Urban to rural",
+   "Rural to urban",
+   "Urban to Urban"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Migration streams Census 2011"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 14,
+  "q": "Which of the following industries uses bauxite as a principal raw material?",
+  "options": [
+   "Aluminium",
+   "Cement",
+   "Fertilizer",
+   "Ferro-manganese"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Bauxite based industry"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 15,
+  "q": "Which one of the following iron and steel plants is located neither on iron ore area nor on coalfield but approximately at the midway between them?",
+  "options": [
+   "Jamshedpur",
+   "Bhadravati",
+   "Durgapur",
+   "Bokaro"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Iron and steel plant location"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 16,
+  "q": "Which of the following ranges is the most recent one?",
+  "options": [
+   "Aravallis",
+   "Vindhyachal Range",
+   "The Himalayas",
+   "The Eastern Ghats"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Youngest mountain range"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 18,
+  "q": "Malanjkhand in Madhya Pradesh is the leading producer of which one of the following minerals?",
+  "options": [
+   "Iron ore",
+   "Manganese",
+   "Copper ore",
+   "Bauxite"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Malanjkhand copper mine"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 29,
+  "q": "In which state are the Halam and Notiya tribes mainly seen?",
+  "options": [
+   "Maharashtra",
+   "Kerala",
+   "Tripura",
+   "Chhattisgarh"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Tribes of Tripura"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 4,
+  "q": "Which of the following is not a correct pair of crop and its leading producing State?",
+  "options": [
+   "Rice : West Bengal",
+   "Wheat : Uttar Pradesh",
+   "Cotton : Gujarat",
+   "Rape and Mustard : Rajasthan",
+   "None of these"
+  ],
+  "format": "pair",
+  "topic": "GEO",
+  "subtopic": "Crops and leading producing states"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 5,
+  "q": "Which one of the following river valleys is most important in respect of coal reserves of Gondwana period?",
+  "options": [
+   "The Son river valley",
+   "Mahanadi river valley",
+   "Damodar river valley",
+   "Godavari river valley",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Gondwana coalfields river valleys"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 6,
+  "q": "In the scheme of the physiographic division of India by S. P. Chatterjee, in which sub-division of the Peninsular Plateau is the Mahanadi Basin included?",
+  "options": [
+   "The Northern Deccan Plateau",
+   "The Southern Deccan Plateau",
+   "The Eastern Plateau",
+   "The Eastern Ghats",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "S. P. Chatterjee physiographic division"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 7,
+  "q": "Which year is known as 'Demographic Divide' in India?",
+  "options": [
+   "1901",
+   "1921",
+   "1951",
+   "1971",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Census year of demographic divide"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 19,
+  "q": "Out of the following types of iron ore, reserve of which type is largest in India?",
+  "options": [
+   "Hematite",
+   "Magnetite",
+   "Siderite",
+   "Limonite",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Iron ore types and reserves"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 29,
+  "q": "'Kodaikanal' is situated in which hill?",
+  "options": [
+   "Anamalai",
+   "Bundi",
+   "Palni",
+   "Amarkantak",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Kodaikanal hill location"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 30,
+  "q": "Match List - I with List - II and select the correct answer from the codes given below:\nList - I (Tribes): A. Santhals; B. Bhil; C. Toda; D. Jarawas\nList - II: i. Tamil Nadu; ii. Andaman and Nicobar; iii. Jharkhand; iv. Rajasthan\nCodes: A B C D",
+  "options": [
+   "iv, iii, ii, i",
+   "iii, iv, i, ii",
+   "i, ii, iii, iv",
+   "ii, iii, i, iv",
+   "None of the above"
+  ],
+  "format": "match",
+  "topic": "GEO",
+  "subtopic": "Tribes and their states"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 31,
+  "q": "Which of the following is the National Water Way number 1?",
+  "options": [
+   "Godavari - Krishna Basin Water Way",
+   "Mahanadi - Brahmani River Water Way",
+   "Brahmaputra River Water Way",
+   "Ganga - Bhagirathi - Hugli River Water Way",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "National Waterway No. 1"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 32,
+  "q": "Which one of the following geographical regions is the oldest in the country?",
+  "options": [
+   "Himalayan Mountainous Region",
+   "Great Plains of North India",
+   "Indian Peninsular Plateau",
+   "Eastern Coastal Plains",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Oldest physiographic region of India"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 33,
+  "q": "Which one of the following is the most widespread category of soils in India?",
+  "options": [
+   "Alluvium soils",
+   "Black soils",
+   "Red soils",
+   "Forest soils",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Most widespread soil category"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 46,
+  "q": "Which one of the following industries uses limestone as a principal raw material?",
+  "options": [
+   "Aluminium",
+   "Cement",
+   "Fertilizer",
+   "Ferromanganese",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Limestone-based industry"
+ }
+]

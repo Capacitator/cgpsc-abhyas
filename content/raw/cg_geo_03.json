@@ -1,0 +1,238 @@
+[
+  {
+    "topic": "CG_GEO",
+    "subtopic": "Sirpur Laxman temple in the chronology of CG monuments",
+    "format": "chronology",
+    "difficulty": 3,
+    "q": {"en": "Arrange the following monuments/records of Chhattisgarh in chronological order (earliest first):", "hi": "छत्तीसगढ़ के निम्नलिखित स्मारकों/अभिलेखों को कालक्रमानुसार (सबसे प्राचीन पहले) व्यवस्थित कीजिए:"},
+    "statements": [
+      {"en": "Bhoramdev temple", "hi": "भोरमदेव मंदिर"},
+      {"en": "Brick Laxman temple of Sirpur", "hi": "सिरपुर का ईंटों से निर्मित लक्ष्मण मंदिर"},
+      {"en": "Madwa Mahal", "hi": "मड़वा महल"},
+      {"en": "Sutanuka inscription of Jogimara cave", "hi": "जोगीमारा गुफा का सुतनुका अभिलेख"}
+    ],
+    "options": [
+      {"en": "2, 4, 1, 3", "hi": "2, 4, 1, 3"},
+      {"en": "4, 2, 3, 1", "hi": "4, 2, 3, 1"},
+      {"en": "4, 1, 2, 3", "hi": "4, 1, 2, 3"},
+      {"en": "4, 2, 1, 3", "hi": "4, 2, 1, 3"}
+    ],
+    "answer": 3,
+    "shuffle": false,
+    "exp": {"en": "The Sutanuka inscription in Brahmi dates to about the 3rd century BCE; the Laxman temple of Sirpur was built by Queen Vasata in the Panduvanshi period (about 7th century CE); Bhoramdev belongs to the 11th century and Madwa Mahal to the 14th century (Phani Nagvanshi rulers).", "hi": "ब्राह्मी लिपि का सुतनुका अभिलेख लगभग ईसा पूर्व तीसरी शताब्दी का है; सिरपुर का लक्ष्मण मंदिर पांडुवंशी काल (लगभग सातवीं शताब्दी ई.) में रानी वासटा ने बनवाया; भोरमदेव ग्यारहवीं शताब्दी का और मड़वा महल चौदहवीं शताब्दी का है (फणि नागवंशी शासक)।"}
+  },
+  {
+    "topic": "CG_GEO",
+    "subtopic": "Malhar temples",
+    "format": "negative",
+    "difficulty": 2,
+    "q": {"en": "Which of the following temples is NOT located at Malhar in Bilaspur district?", "hi": "निम्नलिखित में से कौन सा मंदिर बिलासपुर जिले के मल्हार में स्थित नहीं है?"},
+    "options": [
+      {"en": "Pataleshwar Kedar temple", "hi": "पातालेश्वर केदार मंदिर"},
+      {"en": "Laxman temple", "hi": "लक्ष्मण मंदिर"},
+      {"en": "Dindeshwari temple", "hi": "डिडिनेश्वरी मंदिर"},
+      {"en": "Deur temple", "hi": "देउर मंदिर"}
+    ],
+    "answer": 1,
+    "exp": {"en": "The brick Laxman temple is at Sirpur (Mahasamund). Malhar, the ancient Mallal, has the Pataleshwar Kedar, Dindeshwari and Deur temples, and excavations there have yielded remains from several historical periods.", "hi": "ईंटों से निर्मित लक्ष्मण मंदिर सिरपुर (महासमुंद) में है। प्राचीन मल्लाल अर्थात मल्हार में पातालेश्वर केदार, डिडिनेश्वरी और देउर मंदिर हैं तथा यहाँ के उत्खनन में अनेक ऐतिहासिक कालों के अवशेष मिले हैं।"}
+  },
+  {
+    "topic": "CG_GEO",
+    "subtopic": "Bhoramdev temple",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {"en": "Consider the following statements about the Bhoramdev temple complex:", "hi": "भोरमदेव मंदिर परिसर के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+    "statements": [
+      {"en": "The Bhoramdev temple is associated with the Phani Nagvanshi rulers and is called the 'Khajuraho of Chhattisgarh'.", "hi": "भोरमदेव मंदिर फणि नागवंशी शासकों से संबंधित है और इसे 'छत्तीसगढ़ का खजुराहो' कहा जाता है।"},
+      {"en": "Madwa Mahal nearby was built to commemorate a royal marriage.", "hi": "निकट स्थित मड़वा महल एक राजकीय विवाह की स्मृति में बनवाया गया था।"},
+      {"en": "The complex is located in Mungeli district.", "hi": "यह परिसर मुंगेली जिले में स्थित है।"}
+    ],
+    "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+    "options": [
+      {"en": "Only 1", "hi": "केवल 1"},
+      {"en": "1 and 2", "hi": "1 और 2"},
+      {"en": "2 and 3", "hi": "2 और 3"},
+      {"en": "1, 2 and 3", "hi": "1, 2 और 3"}
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {"en": "Bhoramdev (11th century, Phani Nagvanshi) and the Madwa Mahal, built to mark the marriage of a Nagvanshi king with a Haihayvanshi princess, are in Kabirdham district, not Mungeli. Cherki Mahal is another shrine of the same complex.", "hi": "भोरमदेव (ग्यारहवीं शताब्दी, फणि नागवंशी) तथा नागवंशी राजा और हैहयवंशी राजकुमारी के विवाह की स्मृति में बना मड़वा महल कबीरधाम जिले में हैं, मुंगेली में नहीं। छेरकी महल भी इसी परिसर का एक मंदिर है।"}
+  },
+  {
+    "topic": "CG_GEO",
+    "subtopic": "Rajim Triveni and Rajiv Lochan temple",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {"en": "Rajim, known for the Rajiv Lochan temple and the confluence of the Mahanadi, Pairi and Sondur, is in which district?", "hi": "राजीव लोचन मंदिर तथा महानदी, पैरी और सोंढूर के संगम के लिए प्रसिद्ध राजिम किस जिले में है?"},
+    "options": [
+      {"en": "Dhamtari", "hi": "धमतरी"},
+      {"en": "Mahasamund", "hi": "महासमुंद"},
+      {"en": "Gariaband", "hi": "गरियाबंद"},
+      {"en": "Balodabazar", "hi": "बलौदाबाजार"}
+    ],
+    "answer": 2,
+    "exp": {"en": "Rajim lies in Gariaband district. Its Triveni Sangam earns it the name 'Prayag of Chhattisgarh', and a large fair is held there from Magh Purnima to Mahashivratri.", "hi": "राजिम गरियाबंद जिले में है। त्रिवेणी संगम के कारण इसे 'छत्तीसगढ़ का प्रयाग' कहते हैं और यहाँ माघ पूर्णिमा से महाशिवरात्रि तक विशाल मेला लगता है।"}
+  },
+  {
+    "topic": "CG_GEO",
+    "subtopic": "Jogimara cave Sutanuka inscription",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {"en": "The Sutanuka inscription found in the Jogimara cave of Ramgarh hill (Surguja) is written in which script?", "hi": "रामगढ़ पहाड़ी (सरगुजा) की जोगीमारा गुफा में प्राप्त सुतनुका अभिलेख किस लिपि में लिखा है?"},
+    "options": [
+      {"en": "Brahmi", "hi": "ब्राह्मी"},
+      {"en": "Kharoshthi", "hi": "खरोष्ठी"},
+      {"en": "Nagari", "hi": "नागरी"},
+      {"en": "Sharada", "hi": "शारदा"}
+    ],
+    "answer": 0,
+    "exp": {"en": "The Sutanuka inscription is in Brahmi script and Magadhi Prakrit; the Jogimara cave also bears some of the oldest painted murals of the region. The nearby Sitabengra cave is known as an ancient theatre.", "hi": "सुतनुका अभिलेख ब्राह्मी लिपि और मागधी प्राकृत में है; जोगीमारा गुफा में क्षेत्र के प्राचीनतम भित्तिचित्र भी हैं। पास की सीताबेंगरा गुफा प्राचीन नाट्यशाला के रूप में प्रसिद्ध है।"}
+  },
+  {
+    "topic": "CG_GEO",
+    "subtopic": "Singhanpur and Kabra Pahad rock paintings",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {"en": "The prehistoric rock-shelter paintings of Singhanpur and Kabra Pahad are located in which district of Chhattisgarh?", "hi": "सिंघनपुर और कबरा पहाड़ के प्रागैतिहासिक शैलाश्रय चित्र छत्तीसगढ़ के किस जिले में स्थित हैं?"},
+    "options": [
+      {"en": "Bilaspur", "hi": "बिलासपुर"},
+      {"en": "Raigarh", "hi": "रायगढ़"},
+      {"en": "Surguja", "hi": "सरगुजा"},
+      {"en": "Kanker", "hi": "कांकेर"}
+    ],
+    "answer": 1,
+    "exp": {"en": "Both rock-shelter sites are in Raigarh district and show red-ochre paintings of animals and human hunting scenes. Ramgarh hill with the Jogimara cave, a tempting option, is in Surguja.", "hi": "दोनों शैलाश्रय रायगढ़ जिले में हैं, जिनमें गेरुए रंग से पशुओं और मानव शिकार के दृश्य बने हैं। जोगीमारा गुफा वाली रामगढ़ पहाड़ी सरगुजा में है।"}
+  },
+  {
+    "topic": "CG_GEO",
+    "subtopic": "Tala Rudra Shiva",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {"en": "Consider the following statements about Tala (Talagaon) in Bilaspur district:", "hi": "बिलासपुर जिले के ताला (तालागाँव) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+    "statements": [
+      {"en": "It is situated on the bank of the Maniyari river.", "hi": "यह मनियारी नदी के तट पर स्थित है।"},
+      {"en": "The Rudra Shiva image was found in excavations near the Devrani temple here.", "hi": "रुद्र शिव की प्रतिमा यहाँ देवरानी मंदिर के निकट उत्खनन में मिली थी।"},
+      {"en": "The body parts of the Rudra Shiva image are shaped as animals and other creatures.", "hi": "रुद्र शिव प्रतिमा के अंग पशुओं और अन्य जीवों की आकृतियों से बने हैं।"}
+    ],
+    "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+    "options": [
+      {"en": "1 and 2", "hi": "1 और 2"},
+      {"en": "2 and 3", "hi": "2 और 3"},
+      {"en": "1 and 3", "hi": "1 और 3"},
+      {"en": "1, 2 and 3", "hi": "1, 2 और 3"}
+    ],
+    "answer": 3,
+    "shuffle": false,
+    "exp": {"en": "All three are correct. Tala on the Maniyari has the Devrani-Jethani temples; the Rudra Shiva image from the Devrani temple site is unique because creatures such as a lizard, peacock and fish form parts of its body.", "hi": "तीनों कथन सही हैं। मनियारी तट पर स्थित ताला में देवरानी-जेठानी मंदिर हैं; देवरानी मंदिर स्थल से मिली रुद्र शिव प्रतिमा अद्वितीय है क्योंकि गिरगिट, मोर, मछली जैसे जीव इसके अंग बनाते हैं।"}
+  },
+  {
+    "topic": "CG_GEO",
+    "subtopic": "Shivrinarayan",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {"en": "Which pilgrimage centre of Chhattisgarh, linked with the legend of Shabari and known for the Narnarayan temple, lies near the confluence of the Mahanadi, Shivnath and Jonk?", "hi": "शबरी की कथा से जुड़ा तथा नरनारायण मंदिर के लिए प्रसिद्ध छत्तीसगढ़ का कौन सा तीर्थ महानदी, शिवनाथ और जोंक के संगम के निकट है?"},
+    "options": [
+      {"en": "Rajim", "hi": "राजिम"},
+      {"en": "Kharod", "hi": "खरौद"},
+      {"en": "Shivrinarayan", "hi": "शिवरीनारायण"},
+      {"en": "Champaran", "hi": "चंपारण"}
+    ],
+    "answer": 2,
+    "exp": {"en": "Shivrinarayan, the traditional site of Shabari's meeting with Rama, is also called the 'Gupt Prayag'. Rajim lies at a different confluence, that of the Mahanadi, Pairi and Sondur.", "hi": "शिवरीनारायण, जहाँ परंपरा के अनुसार शबरी और राम की भेंट हुई, 'गुप्त प्रयाग' भी कहलाता है। राजिम अलग संगम पर है: महानदी, पैरी और सोंढूर।"}
+  },
+  {
+    "topic": "CG_GEO",
+    "subtopic": "Barsur temples",
+    "format": "pair",
+    "difficulty": 2,
+    "q": {"en": "Which of the following pairs is correctly matched?", "hi": "निम्नलिखित में से कौन सा युग्म सही सुमेलित है?"},
+    "options": [
+      {"en": "Battisa temple – Barsur", "hi": "बत्तीसा मंदिर – बारसूर"},
+      {"en": "Mama-Bhanja temple – Rajim", "hi": "मामा-भांजा मंदिर – राजिम"},
+      {"en": "Twin Ganesh images – Sirpur", "hi": "जुड़वाँ गणेश प्रतिमाएँ – सिरपुर"},
+      {"en": "Barsur – bank of the Mahanadi", "hi": "बारसूर – महानदी का तट"}
+    ],
+    "answer": 0,
+    "exp": {"en": "The Battisa temple (named for its 32 pillars), the Mama-Bhanja temple and the twin Ganesh images are all at Barsur in Dantewada district, a Nagvanshi-period centre near the Indravati, not the Mahanadi.", "hi": "बत्तीसा मंदिर (32 स्तंभों के कारण नाम), मामा-भांजा मंदिर और जुड़वाँ गणेश प्रतिमाएँ सभी दंतेवाड़ा जिले के बारसूर में हैं, जो इंद्रावती के निकट नागवंशी काल का केंद्र है, महानदी के नहीं।"}
+  },
+  {
+    "topic": "CG_GEO",
+    "subtopic": "Kutumsar and Kailash caves",
+    "format": "assertion_reason",
+    "difficulty": 2,
+    "q": {"en": "Consider the following Assertion (A) and Reason (R) about the caves of Kanger Valley:", "hi": "कांगेर घाटी की गुफाओं के संबंध में निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:"},
+    "statements": [
+      {"en": "Assertion (A): Kutumsar and Kailash caves contain stalactites and stalagmites.", "hi": "अभिकथन (A): कुटुमसर और कैलाश गुफाओं में स्टैलेक्टाइट और स्टैलेग्माइट पाए जाते हैं।"},
+      {"en": "Reason (R): These caves are formed in limestone, where water dissolves calcium carbonate and redeposits it as it drips.", "hi": "कारण (R): ये गुफाएँ चूना पत्थर में बनी हैं, जहाँ जल कैल्शियम कार्बोनेट को घोलता है और टपकते समय उसे पुनः जमा करता है।"}
+    ],
+    "options": [
+      {"en": "Both A and R are true, and R is the correct explanation of A", "hi": "A और R दोनों सही हैं, और R, A की सही व्याख्या है"},
+      {"en": "Both A and R are true, but R is not the correct explanation of A", "hi": "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है"},
+      {"en": "A is true, but R is false", "hi": "A सही है, परंतु R गलत है"},
+      {"en": "A is false, but R is true", "hi": "A गलत है, परंतु R सही है"}
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "exp": {"en": "Both are limestone (karst) caves in Kanger Valley National Park; dripping lime-rich water builds stalactites from the roof and stalagmites from the floor. Kutumsar is also known for its blind fish adapted to permanent darkness.", "hi": "दोनों कांगेर घाटी राष्ट्रीय उद्यान की चूना पत्थर (कार्स्ट) गुफाएँ हैं; चूनायुक्त टपकता जल छत से स्टैलेक्टाइट और फर्श से स्टैलेग्माइट बनाता है। कुटुमसर स्थायी अंधकार के अनुकूल अंधी मछलियों के लिए भी प्रसिद्ध है।"}
+  },
+  {
+    "topic": "CG_GEO",
+    "subtopic": "Chitrakote waterfall",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {"en": "The horseshoe-shaped Chitrakote waterfall, often called the 'Niagara of India', is on which river?", "hi": "घोड़े की नाल के आकार का चित्रकोट जलप्रपात, जिसे प्रायः 'भारत का नियाग्रा' कहा जाता है, किस नदी पर है?"},
+    "options": [
+      {"en": "Mahanadi", "hi": "महानदी"},
+      {"en": "Shabari", "hi": "शबरी"},
+      {"en": "Indravati", "hi": "इंद्रावती"},
+      {"en": "Narangi", "hi": "नारंगी"}
+    ],
+    "answer": 2,
+    "exp": {"en": "Chitrakote is on the Indravati in Bastar district, west of Jagdalpur; it is the widest waterfall of India. Tirathgarh, the other famous Bastar fall, is on the Mungabahar in Kanger Valley.", "hi": "चित्रकोट बस्तर जिले में जगदलपुर के पश्चिम में इंद्रावती पर है; यह भारत का सबसे चौड़ा जलप्रपात है। बस्तर का दूसरा प्रसिद्ध तीरथगढ़ प्रपात कांगेर घाटी में मुनगाबहार पर है।"}
+  },
+  {
+    "topic": "CG_GEO",
+    "subtopic": "Waterfalls of northern Chhattisgarh",
+    "format": "match",
+    "difficulty": 3,
+    "q": {"en": "Match the waterfalls of northern Chhattisgarh in Column – I with their rivers in Column – II.", "hi": "कॉलम – I के उत्तरी छत्तीसगढ़ के जलप्रपातों को कॉलम – II की नदियों से सुमेलित कीजिए।"},
+    "match": {
+      "left": [
+        {"en": "Rakasganda", "hi": "रक्सगंडा"},
+        {"en": "Ramdaha", "hi": "रामदहा"},
+        {"en": "Amritdhara", "hi": "अमृतधारा"},
+        {"en": "Pawai", "hi": "पवई"}
+      ],
+      "right": [
+        {"en": "Hasdeo", "hi": "हसदेव"},
+        {"en": "Rehar", "hi": "रेहर"},
+        {"en": "Chanan", "hi": "चनान"},
+        {"en": "Banas", "hi": "बनास"}
+      ]
+    },
+    "options": [
+      {"en": "1-d, 2-b, 3-a, 4-c", "hi": "1-d, 2-b, 3-a, 4-c"},
+      {"en": "1-b, 2-d, 3-c, 4-a", "hi": "1-b, 2-d, 3-c, 4-a"},
+      {"en": "1-a, 2-d, 3-b, 4-c", "hi": "1-a, 2-d, 3-b, 4-c"},
+      {"en": "1-b, 2-d, 3-a, 4-c", "hi": "1-b, 2-d, 3-a, 4-c"}
+    ],
+    "answer": 3,
+    "exp": {"en": "Rakasganda (Surajpur) is on the Rehar (Rihand), Ramdaha (Bharatpur area, Manendragarh-Chirmiri-Bharatpur) on the Banas, Amritdhara on the Hasdeo and Pawai (Semarsot sanctuary, Balrampur) on the Chanan.", "hi": "रक्सगंडा (सूरजपुर) रेहर (रिहंद) पर, रामदहा (भरतपुर क्षेत्र, मनेंद्रगढ़-चिरमिरी-भरतपुर) बनास पर, अमृतधारा हसदेव पर और पवई (सेमरसोत अभयारण्य, बलरामपुर) चनान नदी पर है।"},
+    "src": "https://balrampur.gov.in/en/tourist-place/pawai-waterfall/"
+  },
+  {
+    "topic": "CG_GEO",
+    "subtopic": "Danteshwari temple Dantewada",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {"en": "The Danteshwari temple of Dantewada, whose deity is central to the Bastar Dussehra, stands at the confluence of which rivers?", "hi": "दंतेवाड़ा का दंतेश्वरी मंदिर, जिसकी देवी बस्तर दशहरा में केंद्रीय स्थान रखती हैं, किन नदियों के संगम पर स्थित है?"},
+    "options": [
+      {"en": "Indravati and Narangi", "hi": "इंद्रावती और नारंगी"},
+      {"en": "Mahanadi and Pairi", "hi": "महानदी और पैरी"},
+      {"en": "Kotri and Indravati", "hi": "कोटरी और इंद्रावती"},
+      {"en": "Shankini and Dankini", "hi": "शंखिनी और डंकिनी"}
+    ],
+    "answer": 3,
+    "exp": {"en": "The temple stands at the Shankini-Dankini confluence and is revered as a Shaktipeeth. During Bastar Dussehra the goddess's doli and chhatra are brought from Dantewada to Jagdalpur.", "hi": "मंदिर शंखिनी-डंकिनी संगम पर है और शक्तिपीठ के रूप में पूजित है। बस्तर दशहरा में देवी की डोली और छत्र दंतेवाड़ा से जगदलपुर लाए जाते हैं।"}
+  }
+]

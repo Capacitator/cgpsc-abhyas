@@ -1,0 +1,810 @@
+[
+ {
+  "topic": "POL",
+  "subtopic": "Objectives Resolution and Constituent Assembly timeline",
+  "format": "chronology",
+  "difficulty": 2,
+  "q": {
+   "en": "Arrange the following events of the Constituent Assembly in chronological order:",
+   "hi": "संविधान सभा से संबंधित निम्नलिखित घटनाओं को कालक्रमानुसार व्यवस्थित कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Setting up of the Drafting Committee",
+    "hi": "प्रारूप समिति का गठन"
+   },
+   {
+    "en": "Jawaharlal Nehru moves the Objectives Resolution",
+    "hi": "जवाहरलाल नेहरू द्वारा उद्देश्य प्रस्ताव प्रस्तुत किया जाना"
+   },
+   {
+    "en": "Adoption of the Constitution by the Assembly",
+    "hi": "सभा द्वारा संविधान को अंगीकृत किया जाना"
+   },
+   {
+    "en": "Adoption of the Objectives Resolution by the Assembly",
+    "hi": "सभा द्वारा उद्देश्य प्रस्ताव को स्वीकार किया जाना"
+   }
+  ],
+  "tail": {
+   "en": "Select the correct order using the code given below:",
+   "hi": "नीचे दिए गए कूट से सही क्रम चुनिए:"
+  },
+  "options": [
+   {
+    "en": "1, 2, 4, 3",
+    "hi": "1, 2, 4, 3"
+   },
+   {
+    "en": "2, 4, 1, 3",
+    "hi": "2, 4, 1, 3"
+   },
+   {
+    "en": "2, 1, 4, 3",
+    "hi": "2, 1, 4, 3"
+   },
+   {
+    "en": "4, 2, 1, 3",
+    "hi": "4, 2, 1, 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Nehru moved the Objectives Resolution on 13 December 1946; it was adopted on 22 January 1947. The Drafting Committee was set up on 29 August 1947 and the Constitution was adopted on 26 November 1949. The Objectives Resolution later became the basis of the Preamble.",
+   "hi": "नेहरू ने 13 दिसंबर 1946 को उद्देश्य प्रस्ताव प्रस्तुत किया, जिसे 22 जनवरी 1947 को स्वीकार किया गया। प्रारूप समिति 29 अगस्त 1947 को गठित हुई और संविधान 26 नवंबर 1949 को अंगीकृत हुआ। उद्देश्य प्रस्ताव ही आगे चलकर उद्देशिका (प्रस्तावना) का आधार बना।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Drafting Committee members",
+  "format": "negative",
+  "difficulty": 3,
+  "q": {
+   "en": "Who among the following was NOT a member of the Drafting Committee of the Constituent Assembly set up on 29 August 1947?",
+   "hi": "29 अगस्त 1947 को गठित संविधान सभा की प्रारूप समिति के सदस्य निम्नलिखित में से कौन नहीं थे?"
+  },
+  "options": [
+   {
+    "en": "K. M. Munshi",
+    "hi": "के. एम. मुंशी"
+   },
+   {
+    "en": "N. Gopalaswami Ayyangar",
+    "hi": "एन. गोपालस्वामी आयंगर"
+   },
+   {
+    "en": "Alladi Krishnaswami Ayyar",
+    "hi": "अल्लादि कृष्णस्वामी अय्यर"
+   },
+   {
+    "en": "B. N. Rau",
+    "hi": "बी. एन. राव"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "B. N. Rau was the Constitutional Adviser to the Assembly and prepared its first draft, but he was not a member of the Drafting Committee. The Committee was chaired by B. R. Ambedkar; its other original members included Munshi, Ayyangar, Alladi Krishnaswami Ayyar, Syed Mohammad Saadulla, B. L. Mitter and D. P. Khaitan (later replaced by N. Madhava Rau and T. T. Krishnamachari).",
+   "hi": "बी. एन. राव संविधान सभा के संवैधानिक सलाहकार थे और उन्होंने प्रारंभिक प्रारूप तैयार किया, परंतु वे प्रारूप समिति के सदस्य नहीं थे। समिति के अध्यक्ष बी. आर. आंबेडकर थे; अन्य मूल सदस्यों में मुंशी, आयंगर, अल्लादि कृष्णस्वामी अय्यर, सैयद मोहम्मद सादुल्ला, बी. एल. मित्तर तथा डी. पी. खेतान थे (बाद में इनके स्थान पर एन. माधव राव और टी. टी. कृष्णमाचारी आए)।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Borrowed features of the Constitution",
+  "format": "match",
+  "difficulty": 1,
+  "q": {
+   "en": "Match the source countries in Column – I with the features of the Indian Constitution borrowed from them in Column – II.",
+   "hi": "कॉलम – I के स्रोत देशों को कॉलम – II में उनसे ग्रहण की गई भारतीय संविधान की विशेषताओं से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Ireland",
+     "hi": "आयरलैंड"
+    },
+    {
+     "en": "Canada",
+     "hi": "कनाडा"
+    },
+    {
+     "en": "USA",
+     "hi": "संयुक्त राज्य अमेरिका"
+    },
+    {
+     "en": "Britain",
+     "hi": "ब्रिटेन"
+    }
+   ],
+   "right": [
+    {
+     "en": "Parliamentary system of government",
+     "hi": "संसदीय शासन प्रणाली"
+    },
+    {
+     "en": "Judicial review",
+     "hi": "न्यायिक पुनरावलोकन"
+    },
+    {
+     "en": "Directive Principles of State Policy",
+     "hi": "राज्य के नीति निदेशक तत्व"
+    },
+    {
+     "en": "Residuary powers vested in the Centre",
+     "hi": "अवशिष्ट शक्तियों का केंद्र में निहित होना"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   },
+   {
+    "en": "1-c, 2-b, 3-d, 4-a",
+    "hi": "1-c, 2-b, 3-d, 4-a"
+   },
+   {
+    "en": "1-d, 2-c, 3-b, 4-a",
+    "hi": "1-d, 2-c, 3-b, 4-a"
+   },
+   {
+    "en": "1-a, 2-d, 3-b, 4-c",
+    "hi": "1-a, 2-d, 3-b, 4-c"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "DPSP came from the Irish Constitution, a federation with a strong Centre and residuary powers with the Centre from Canada, judicial review from the USA and the parliamentary system from Britain. Note that the Fundamental Rights too were inspired by the US Bill of Rights.",
+   "hi": "नीति निदेशक तत्व आयरलैंड से, सशक्त केंद्र वाला संघ और केंद्र में अवशिष्ट शक्तियाँ कनाडा से, न्यायिक पुनरावलोकन अमेरिका से तथा संसदीय प्रणाली ब्रिटेन से ली गई। मौलिक अधिकार भी अमेरिकी अधिकार-पत्र (बिल ऑफ राइट्स) से प्रेरित हैं।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Preamble - 42nd Amendment and Kesavananda Bharati",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about the Preamble of the Constitution of India:",
+   "hi": "भारतीय संविधान की उद्देशिका (प्रस्तावना) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "The words 'Socialist', 'Secular' and 'Integrity' were added to it by the 42nd Amendment Act, 1976.",
+    "hi": "'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द इसमें 42वें संशोधन अधिनियम, 1976 द्वारा जोड़े गए।"
+   },
+   {
+    "en": "In the Kesavananda Bharati case (1973), the Supreme Court held that the Preamble is a part of the Constitution.",
+    "hi": "केशवानंद भारती मामले (1973) में सर्वोच्च न्यायालय ने निर्णय दिया कि उद्देशिका संविधान का भाग है।"
+   },
+   {
+    "en": "The Preamble has been amended more than once since 1950.",
+    "hi": "1950 से अब तक उद्देशिका में एक से अधिक बार संशोधन किया गया है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "2 and 3",
+    "hi": "2 और 3"
+   },
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "The 42nd Amendment (1976) is the only amendment of the Preamble so far; it added 'Socialist', 'Secular' and 'Integrity'. Kesavananda Bharati (1973) overruled the Berubari view (1960) and held the Preamble to be part of the Constitution.",
+   "hi": "42वाँ संशोधन (1976) उद्देशिका का अब तक का एकमात्र संशोधन है; इससे 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द जुड़े। केशवानंद भारती (1973) ने बेरुबाड़ी मामले (1960) के मत को पलटते हुए उद्देशिका को संविधान का भाग माना।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Schedules of the Constitution",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the Schedules of the Constitution in Column – I with their subject matter in Column – II.",
+   "hi": "कॉलम – I की संविधान की अनुसूचियों को कॉलम – II में उनकी विषय-वस्तु से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Seventh Schedule",
+     "hi": "सातवीं अनुसूची"
+    },
+    {
+     "en": "Ninth Schedule",
+     "hi": "नौवीं अनुसूची"
+    },
+    {
+     "en": "Tenth Schedule",
+     "hi": "दसवीं अनुसूची"
+    },
+    {
+     "en": "Twelfth Schedule",
+     "hi": "बारहवीं अनुसूची"
+    }
+   ],
+   "right": [
+    {
+     "en": "Disqualification on the ground of defection",
+     "hi": "दल-बदल के आधार पर निरर्हता"
+    },
+    {
+     "en": "Powers and functions of Municipalities",
+     "hi": "नगरपालिकाओं की शक्तियाँ और कार्य"
+    },
+    {
+     "en": "Union, State and Concurrent Lists",
+     "hi": "संघ, राज्य और समवर्ती सूचियाँ"
+    },
+    {
+     "en": "Validation of certain Acts and Regulations",
+     "hi": "कुछ अधिनियमों और विनियमों का विधिमान्यकरण"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-a, 3-d, 4-b",
+    "hi": "1-c, 2-a, 3-d, 4-b"
+   },
+   {
+    "en": "1-d, 2-c, 3-a, 4-b",
+    "hi": "1-d, 2-c, 3-a, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Seventh: the three legislative lists; Ninth (added by the 1st Amendment, 1951): Acts shielded from challenge under Article 31B; Tenth (52nd Amendment, 1985): anti-defection; Twelfth (74th Amendment, 1992): 18 subjects for Municipalities. The Eleventh Schedule (29 subjects) is for Panchayats.",
+   "hi": "सातवीं: तीनों विधायी सूचियाँ; नौवीं (पहला संशोधन, 1951): अनुच्छेद 31ख के अंतर्गत संरक्षित अधिनियम; दसवीं (52वाँ संशोधन, 1985): दल-बदल विरोधी; बारहवीं (74वाँ संशोधन, 1992): नगरपालिकाओं के 18 विषय। ग्यारहवीं अनुसूची (29 विषय) पंचायतों से संबंधित है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Article 12 State and Article 13",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements:",
+   "hi": "निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Under Article 12, 'the State' includes the Government and Parliament of India, the Government and Legislature of each State and all local or other authorities within the territory of India or under the control of the Government of India.",
+    "hi": "अनुच्छेद 12 के अंतर्गत 'राज्य' में भारत की सरकार और संसद, प्रत्येक राज्य की सरकार और विधान-मंडल तथा भारत के राज्यक्षेत्र के भीतर या भारत सरकार के नियंत्रण के अधीन सभी स्थानीय और अन्य प्राधिकारी सम्मिलित हैं।"
+   },
+   {
+    "en": "For the purposes of Article 13, 'law' does not include an Ordinance.",
+    "hi": "अनुच्छेद 13 के प्रयोजनों के लिए 'विधि' में अध्यादेश सम्मिलित नहीं है।"
+   },
+   {
+    "en": "Clause (4) of Article 13, inserted by the 24th Amendment, states that Article 13 does not apply to an amendment of the Constitution made under Article 368.",
+    "hi": "24वें संशोधन द्वारा जोड़ा गया अनुच्छेद 13 का खंड (4) यह कहता है कि अनुच्छेद 368 के अधीन किए गए संविधान संशोधन पर अनुच्छेद 13 लागू नहीं होगा।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "1 and 3",
+    "hi": "1 और 3"
+   },
+   {
+    "en": "2 and 3",
+    "hi": "2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Article 13(3)(a) expressly includes an Ordinance in 'law', so statement 2 is wrong. Statement 1 reproduces the definition in Article 12, and clause (4) was added to Article 13 by the 24th Amendment Act, 1971. Article 13 makes laws inconsistent with Fundamental Rights void to the extent of the inconsistency and is the textual basis of judicial review of laws.",
+   "hi": "अनुच्छेद 13(3)(क) में 'विधि' के अंतर्गत अध्यादेश स्पष्ट रूप से सम्मिलित है, अतः कथन 2 गलत है। कथन 1 अनुच्छेद 12 की परिभाषा ही है और अनुच्छेद 13 में खंड (4) 24वें संशोधन अधिनियम, 1971 द्वारा जोड़ा गया। अनुच्छेद 13 मौलिक अधिकारों से असंगत विधियों को असंगति की सीमा तक शून्य घोषित करता है और विधियों के न्यायिक पुनरावलोकन का आधार है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "103rd Amendment EWS reservation",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The 103rd Constitutional Amendment Act, 2019 enabled up to 10% reservation for economically weaker sections by inserting which of the following provisions?",
+   "hi": "103वें संविधान संशोधन अधिनियम, 2019 ने निम्नलिखित में से किन प्रावधानों को जोड़कर आर्थिक रूप से कमज़ोर वर्गों के लिए अधिकतम 10% आरक्षण संभव बनाया?"
+  },
+  "options": [
+   {
+    "en": "Articles 15(4) and 16(4)",
+    "hi": "अनुच्छेद 15(4) और 16(4)"
+   },
+   {
+    "en": "Articles 15(5) and 16(4A)",
+    "hi": "अनुच्छेद 15(5) और 16(4A)"
+   },
+   {
+    "en": "Articles 15(6) and 16(6)",
+    "hi": "अनुच्छेद 15(6) और 16(6)"
+   },
+   {
+    "en": "Articles 46 and 335",
+    "hi": "अनुच्छेद 46 और 335"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Article 15(6) allows EWS reservation in educational institutions and Article 16(6) in public employment, capped at 10%. A five-judge bench upheld the amendment in Janhit Abhiyan v. Union of India (2022).",
+   "hi": "अनुच्छेद 15(6) शिक्षण संस्थानों में तथा अनुच्छेद 16(6) सार्वजनिक नियोजन में EWS आरक्षण (अधिकतम 10%) की अनुमति देता है। पाँच न्यायाधीशों की पीठ ने जनहित अभियान बनाम भारत संघ (2022) में इस संशोधन को वैध ठहराया।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Article 19 reasonable restrictions - 16th Amendment",
+  "format": "direct",
+  "difficulty": 3,
+  "q": {
+   "en": "Which of the following grounds of reasonable restriction on the freedoms under Article 19 was added by the 16th Constitutional Amendment Act, 1963?",
+   "hi": "अनुच्छेद 19 की स्वतंत्रताओं पर युक्तियुक्त निर्बंधन का निम्नलिखित में से कौन सा आधार 16वें संविधान संशोधन अधिनियम, 1963 द्वारा जोड़ा गया?"
+  },
+  "options": [
+   {
+    "en": "Sovereignty and integrity of India",
+    "hi": "भारत की संप्रभुता और अखंडता"
+   },
+   {
+    "en": "Friendly relations with foreign States",
+    "hi": "विदेशी राज्यों के साथ मैत्रीपूर्ण संबंध"
+   },
+   {
+    "en": "Public order",
+    "hi": "लोक व्यवस्था"
+   },
+   {
+    "en": "Decency or morality",
+    "hi": "शिष्टाचार या सदाचार"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The 16th Amendment added 'sovereignty and integrity of India' as a ground in clauses (2), (3) and (4) of Article 19. 'Friendly relations with foreign States' and 'public order' had been added by the 1st Amendment, 1951. Article 19(1) now guarantees six freedoms after the right to property (19(1)(f)) was removed in 1978.",
+   "hi": "16वें संशोधन ने अनुच्छेद 19 के खंड (2), (3) और (4) में 'भारत की संप्रभुता और अखंडता' का आधार जोड़ा। 'विदेशी राज्यों के साथ मैत्रीपूर्ण संबंध' और 'लोक व्यवस्था' पहले संशोधन, 1951 द्वारा जोड़े गए थे। 1978 में संपत्ति का अधिकार (19(1)(च)) हटने के बाद अनुच्छेद 19(1) छह स्वतंत्रताएँ देता है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Article 20 protections",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following pairs is correctly matched?",
+   "hi": "निम्नलिखित में से कौन सा युग्म सही सुमेलित है?"
+  },
+  "options": [
+   {
+    "en": "Article 20(1) – Protection against double jeopardy",
+    "hi": "अनुच्छेद 20(1) – दोहरे दंड से संरक्षण"
+   },
+   {
+    "en": "Article 20(3) – Protection against ex post facto criminal laws",
+    "hi": "अनुच्छेद 20(3) – भूतलक्षी (कार्योत्तर) आपराधिक विधियों से संरक्षण"
+   },
+   {
+    "en": "Article 21 – No person accused of an offence shall be compelled to be a witness against himself",
+    "hi": "अनुच्छेद 21 – किसी अपराध के अभियुक्त व्यक्ति को स्वयं अपने विरुद्ध साक्षी होने के लिए बाध्य नहीं किया जाएगा"
+   },
+   {
+    "en": "Article 20(2) – No person shall be prosecuted and punished for the same offence more than once",
+    "hi": "अनुच्छेद 20(2) – किसी व्यक्ति को एक ही अपराध के लिए एक से अधिक बार अभियोजित और दंडित नहीं किया जाएगा"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Article 20(1) bars ex post facto criminal laws, 20(2) bars double jeopardy and 20(3) protects against self-incrimination. Since the 44th Amendment (1978), Articles 20 and 21 cannot be suspended even during a National Emergency.",
+   "hi": "अनुच्छेद 20(1) भूतलक्षी आपराधिक विधियों, 20(2) दोहरे दंड तथा 20(3) आत्म-अभिशंसन से संरक्षण देता है। 44वें संशोधन (1978) के बाद राष्ट्रीय आपातकाल में भी अनुच्छेद 20 और 21 निलंबित नहीं किए जा सकते।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Article 21A Right to Education",
+  "format": "assertion_reason",
+  "difficulty": 1,
+  "q": {
+   "en": "Consider the following Assertion (A) and Reason (R) and choose the correct answer using the code given below.",
+   "hi": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए तथा नीचे दिए गए कूट से सही उत्तर चुनिए।"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): Free and compulsory education for all children of 6 to 14 years of age is a Fundamental Right.",
+    "hi": "अभिकथन (A): 6 से 14 वर्ष की आयु के सभी बच्चों के लिए निःशुल्क और अनिवार्य शिक्षा एक मौलिक अधिकार है।"
+   },
+   {
+    "en": "Reason (R): Article 21A was inserted in the Constitution by the 44th Amendment Act, 1978.",
+    "hi": "कारण (R): अनुच्छेद 21A को 44वें संशोधन अधिनियम, 1978 द्वारा संविधान में जोड़ा गया।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"
+   },
+   {
+    "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+   },
+   {
+    "en": "(A) is true, but (R) is false",
+    "hi": "(A) सही है, परंतु (R) गलत है"
+   },
+   {
+    "en": "(A) is false, but (R) is true",
+    "hi": "(A) गलत है, परंतु (R) सही है"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Article 21A was inserted by the 86th Amendment Act, 2002, so (R) is false. The same amendment rewrote Article 45 (early childhood care for children below six) and added Fundamental Duty 51A(k). The 44th Amendment is known for removing the right to property from Part III.",
+   "hi": "अनुच्छेद 21A को 86वें संशोधन अधिनियम, 2002 द्वारा जोड़ा गया, अतः (R) गलत है। इसी संशोधन ने अनुच्छेद 45 (छह वर्ष से कम आयु के बच्चों की प्रारंभिक देखभाल) को बदला और मौलिक कर्तव्य 51A(ट) जोड़ा। 44वाँ संशोधन संपत्ति के अधिकार को भाग III से हटाने के लिए जाना जाता है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Writs - certiorari",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Which writ is issued by a higher court to a lower court or tribunal to quash an order already passed by it in excess of its jurisdiction?",
+   "hi": "किसी उच्चतर न्यायालय द्वारा निचले न्यायालय या अधिकरण को उसके द्वारा अधिकारिता से बाहर जाकर पहले ही पारित आदेश को रद्द करने के लिए कौन सी रिट जारी की जाती है?"
+  },
+  "options": [
+   {
+    "en": "Certiorari",
+    "hi": "उत्प्रेषण (Certiorari)"
+   },
+   {
+    "en": "Prohibition",
+    "hi": "प्रतिषेध (Prohibition)"
+   },
+   {
+    "en": "Mandamus",
+    "hi": "परमादेश (Mandamus)"
+   },
+   {
+    "en": "Habeas corpus",
+    "hi": "बंदी प्रत्यक्षीकरण (Habeas corpus)"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Certiorari ('to be certified') quashes an order already made; prohibition stops a lower court while proceedings are still pending. Mandamus orders a public authority to perform its duty, habeas corpus secures release from unlawful detention and quo warranto questions the right to hold a public office.",
+   "hi": "उत्प्रेषण (Certiorari) पहले से पारित आदेश को रद्द करता है, जबकि प्रतिषेध (Prohibition) कार्यवाही लंबित रहते हुए निचले न्यायालय को रोकता है। परमादेश सार्वजनिक प्राधिकारी को कर्तव्य पालन का आदेश देता है, बंदी प्रत्यक्षीकरण अवैध निरोध से मुक्ति दिलाता है और अधिकार-पृच्छा (Quo warranto) किसी लोक पद पर बने रहने के अधिकार को चुनौती देता है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Gandhian principles in DPSP",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Which one of the following Articles of the Directive Principles of State Policy is regarded as based on Gandhian principles?",
+   "hi": "राज्य के नीति निदेशक तत्वों में से निम्नलिखित में से कौन सा अनुच्छेद गांधीवादी सिद्धांतों पर आधारित माना जाता है?"
+  },
+  "options": [
+   {
+    "en": "Article 39A – Equal justice and free legal aid",
+    "hi": "अनुच्छेद 39क – समान न्याय और निःशुल्क विधिक सहायता"
+   },
+   {
+    "en": "Article 43 – Promotion of cottage industries in rural areas",
+    "hi": "अनुच्छेद 43 – ग्रामीण क्षेत्रों में कुटीर उद्योगों को बढ़ावा"
+   },
+   {
+    "en": "Article 44 – Uniform civil code",
+    "hi": "अनुच्छेद 44 – समान सिविल संहिता"
+   },
+   {
+    "en": "Article 45 – Early childhood care and education",
+    "hi": "अनुच्छेद 45 – प्रारंभिक बाल्यावस्था देखभाल और शिक्षा"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "The Gandhian DPSPs are Article 40 (village panchayats), 43 (cottage industries), 43B (co-operative societies), 46 (interests of SCs, STs and weaker sections), 47 (prohibition of intoxicating drinks) and 48 (prohibition of slaughter of cows and calves). Articles 39A and 44/45 are usually classed as socialist and liberal-intellectual principles respectively.",
+   "hi": "गांधीवादी नीति निदेशक तत्व हैं: अनुच्छेद 40 (ग्राम पंचायत), 43 (कुटीर उद्योग), 43ख (सहकारी समितियाँ), 46 (अनुसूचित जाति, जनजाति एवं दुर्बल वर्गों के हित), 47 (मादक पेयों का प्रतिषेध) तथा 48 (गायों और बछड़ों के वध का प्रतिषेध)। अनुच्छेद 39क को समाजवादी तथा 44/45 को उदार-बौद्धिक सिद्धांतों में रखा जाता है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "DPSP articles",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the Articles of Part IV in Column – I with their subjects in Column – II.",
+   "hi": "कॉलम – I के भाग IV के अनुच्छेदों को कॉलम – II में उनके विषयों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Article 44",
+     "hi": "अनुच्छेद 44"
+    },
+    {
+     "en": "Article 48A",
+     "hi": "अनुच्छेद 48क"
+    },
+    {
+     "en": "Article 50",
+     "hi": "अनुच्छेद 50"
+    },
+    {
+     "en": "Article 51",
+     "hi": "अनुच्छेद 51"
+    }
+   ],
+   "right": [
+    {
+     "en": "Protection and improvement of environment and safeguarding of forests and wildlife",
+     "hi": "पर्यावरण का संरक्षण तथा संवर्धन और वन एवं वन्यजीवों की रक्षा"
+    },
+    {
+     "en": "Uniform civil code for the citizens",
+     "hi": "नागरिकों के लिए समान सिविल संहिता"
+    },
+    {
+     "en": "Promotion of international peace and security",
+     "hi": "अंतरराष्ट्रीय शांति और सुरक्षा की अभिवृद्धि"
+    },
+    {
+     "en": "Separation of judiciary from executive",
+     "hi": "कार्यपालिका से न्यायपालिका का पृथक्करण"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-b, 2-a, 3-c, 4-d",
+    "hi": "1-b, 2-a, 3-c, 4-d"
+   },
+   {
+    "en": "1-a, 2-b, 3-d, 4-c",
+    "hi": "1-a, 2-b, 3-d, 4-c"
+   },
+   {
+    "en": "1-b, 2-a, 3-d, 4-c",
+    "hi": "1-b, 2-a, 3-d, 4-c"
+   },
+   {
+    "en": "1-d, 2-a, 3-b, 4-c",
+    "hi": "1-d, 2-a, 3-b, 4-c"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Article 44 – uniform civil code; 48A – environment, forests and wildlife (added by the 42nd Amendment, 1976); 50 – separation of judiciary from executive in public services of the State; 51 – international peace and security.",
+   "hi": "अनुच्छेद 44 – समान सिविल संहिता; 48क – पर्यावरण, वन और वन्यजीव (42वें संशोधन, 1976 द्वारा जोड़ा गया); 50 – राज्य की लोक सेवाओं में कार्यपालिका से न्यायपालिका का पृथक्करण; 51 – अंतरराष्ट्रीय शांति और सुरक्षा।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Fundamental Duties",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about the Fundamental Duties:",
+   "hi": "मौलिक कर्तव्यों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "They were included on the recommendation of the Swaran Singh Committee.",
+    "hi": "इन्हें स्वर्ण सिंह समिति की सिफारिश पर सम्मिलित किया गया।"
+   },
+   {
+    "en": "They were added as Article 51A in a new Part IVA by the 42nd Amendment Act, 1976.",
+    "hi": "इन्हें 42वें संशोधन अधिनियम, 1976 द्वारा नए भाग IVक में अनुच्छेद 51क के रूप में जोड़ा गया।"
+   },
+   {
+    "en": "The eleventh duty, relating to education of children aged 6 to 14, was added by the 86th Amendment Act, 2002.",
+    "hi": "6 से 14 वर्ष के बच्चों की शिक्षा से संबंधित ग्यारहवाँ कर्तव्य 86वें संशोधन अधिनियम, 2002 द्वारा जोड़ा गया।"
+   },
+   {
+    "en": "A citizen can directly enforce them against another citizen through a writ under Article 32.",
+    "hi": "कोई नागरिक अनुच्छेद 32 के अंतर्गत रिट द्वारा इन्हें किसी अन्य नागरिक के विरुद्ध सीधे प्रवर्तित करा सकता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   },
+   {
+    "en": "1 and 4",
+    "hi": "1 और 4"
+   },
+   {
+    "en": "2, 3 and 4",
+    "hi": "2, 3 और 4"
+   },
+   {
+    "en": "1, 2, 3 and 4",
+    "hi": "1, 2, 3 और 4"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "Fundamental Duties are non-justiciable: no writ lies to enforce them directly, though courts may refer to them while judging the reasonableness of a law. The 42nd Amendment added ten duties; the 86th Amendment added the eleventh, Article 51A(k).",
+   "hi": "मौलिक कर्तव्य न्यायालय द्वारा प्रवर्तनीय नहीं हैं: इन्हें सीधे लागू कराने के लिए रिट नहीं होती, यद्यपि न्यायालय किसी विधि की युक्तियुक्तता परखते समय इनका सहारा ले सकते हैं। 42वें संशोधन ने दस कर्तव्य जोड़े; 86वें संशोधन ने ग्यारहवाँ कर्तव्य, अनुच्छेद 51क(ट), जोड़ा।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Article 368 ratification by States",
+  "format": "direct",
+  "difficulty": 3,
+  "q": {
+   "en": "An amendment of which of the following, besides a special majority in Parliament, also requires ratification by the Legislatures of not less than one-half of the States?",
+   "hi": "निम्नलिखित में से किसके संशोधन के लिए संसद में विशेष बहुमत के साथ-साथ कम से कम आधे राज्यों के विधान-मंडलों का अनुसमर्थन भी आवश्यक है?"
+  },
+  "options": [
+   {
+    "en": "Fundamental Rights in Part III",
+    "hi": "भाग III के मौलिक अधिकार"
+   },
+   {
+    "en": "Provisions relating to citizenship",
+    "hi": "नागरिकता से संबंधित प्रावधान"
+   },
+   {
+    "en": "Directive Principles of State Policy",
+    "hi": "राज्य के नीति निदेशक तत्व"
+   },
+   {
+    "en": "Representation of States in Parliament",
+    "hi": "संसद में राज्यों का प्रतिनिधित्व"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The proviso to Article 368(2) lists the federal provisions needing State ratification: election of the President, extent of Union and State executive power, the Supreme Court and High Courts, distribution of legislative powers and the Seventh Schedule, representation of States in Parliament, the GST Council (Article 279A) and Article 368 itself. Fundamental Rights and DPSP need only a special majority; citizenship can be changed by Parliament through ordinary law.",
+   "hi": "अनुच्छेद 368(2) का परंतुक राज्यों के अनुसमर्थन वाले संघीय प्रावधान गिनाता है: राष्ट्रपति का निर्वाचन, संघ और राज्यों की कार्यपालिका शक्ति का विस्तार, सर्वोच्च न्यायालय और उच्च न्यायालय, विधायी शक्तियों का वितरण और सातवीं अनुसूची, संसद में राज्यों का प्रतिनिधित्व, GST परिषद (अनुच्छेद 279क) तथा स्वयं अनुच्छेद 368। मौलिक अधिकारों और नीति निदेशक तत्वों के लिए केवल विशेष बहुमत चाहिए; नागरिकता संबंधी परिवर्तन संसद साधारण विधि से कर सकती है।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Eighth Schedule languages - 92nd Amendment",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Bodo, Dogri, Maithili and Santhali were included in the Eighth Schedule of the Constitution by which Amendment Act?",
+   "hi": "बोडो, डोगरी, मैथिली और संथाली भाषाओं को संविधान की आठवीं अनुसूची में किस संशोधन अधिनियम द्वारा सम्मिलित किया गया?"
+  },
+  "options": [
+   {
+    "en": "71st Amendment Act, 1992",
+    "hi": "71वाँ संशोधन अधिनियम, 1992"
+   },
+   {
+    "en": "92nd Amendment Act, 2003",
+    "hi": "92वाँ संशोधन अधिनियम, 2003"
+   },
+   {
+    "en": "96th Amendment Act, 2011",
+    "hi": "96वाँ संशोधन अधिनियम, 2011"
+   },
+   {
+    "en": "21st Amendment Act, 1967",
+    "hi": "21वाँ संशोधन अधिनियम, 1967"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "The 92nd Amendment (2003) raised the Eighth Schedule to its present 22 languages. Sindhi was added by the 21st Amendment (1967); Konkani, Manipuri and Nepali by the 71st (1992); the 96th (2011) only changed 'Oriya' to 'Odia'.",
+   "hi": "92वें संशोधन (2003) से आठवीं अनुसूची में भाषाओं की संख्या वर्तमान 22 हुई। सिंधी 21वें संशोधन (1967) से, कोंकणी, मणिपुरी और नेपाली 71वें (1992) से जोड़ी गईं; 96वें (2011) ने केवल 'उड़िया' को 'ओड़िया' किया।"
+  }
+ },
+ {
+  "topic": "POL",
+  "subtopic": "Constitutional amendments by subject",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the Constitutional Amendment Acts in Column – I with their subjects in Column – II.",
+   "hi": "कॉलम – I के संविधान संशोधन अधिनियमों को कॉलम – II में उनके विषयों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "7th Amendment",
+     "hi": "7वाँ संशोधन"
+    },
+    {
+     "en": "69th Amendment",
+     "hi": "69वाँ संशोधन"
+    },
+    {
+     "en": "97th Amendment",
+     "hi": "97वाँ संशोधन"
+    },
+    {
+     "en": "101st Amendment",
+     "hi": "101वाँ संशोधन"
+    }
+   ],
+   "right": [
+    {
+     "en": "Goods and Services Tax",
+     "hi": "वस्तु एवं सेवा कर (GST)"
+    },
+    {
+     "en": "Co-operative societies (Part IXB)",
+     "hi": "सहकारी समितियाँ (भाग IXख)"
+    },
+    {
+     "en": "Reorganisation of States (1956)",
+     "hi": "राज्यों का पुनर्गठन (1956)"
+    },
+    {
+     "en": "Special provisions for Delhi as National Capital Territory",
+     "hi": "राष्ट्रीय राजधानी राज्यक्षेत्र के रूप में दिल्ली के लिए विशेष उपबंध"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-b, 3-d, 4-a",
+    "hi": "1-c, 2-b, 3-d, 4-a"
+   },
+   {
+    "en": "1-d, 2-c, 3-b, 4-a",
+    "hi": "1-d, 2-c, 3-b, 4-a"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "7th (1956): implemented the States Reorganisation Commission report, abolishing Part A/B/C/D States; 69th (1991): Articles 239AA and 239AB for the NCT of Delhi; 97th (2011): Part IXB and Article 43B on co-operative societies; 101st (2016): GST and the GST Council.",
+   "hi": "7वाँ (1956): राज्य पुनर्गठन आयोग की रिपोर्ट लागू की और भाग क/ख/ग/घ राज्यों का वर्गीकरण समाप्त किया; 69वाँ (1991): दिल्ली राष्ट्रीय राजधानी राज्यक्षेत्र हेतु अनुच्छेद 239कक और 239कख; 97वाँ (2011): सहकारी समितियों हेतु भाग IXख और अनुच्छेद 43ख; 101वाँ (2016): GST और GST परिषद।"
+  }
+ }
+]

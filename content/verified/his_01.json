@@ -1,0 +1,588 @@
+[
+  {
+    "topic": "HIS",
+    "subtopic": "Neolithic Burzahom",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "At which Neolithic site in Kashmir have pit dwellings and graves in which domestic dogs were buried with their masters been found?",
+      "hi": "कश्मीर के किस नवपाषाणकालीन स्थल से गर्त-आवास (गड्ढा घर) तथा ऐसी कब्रें मिली हैं जिनमें पालतू कुत्तों को उनके स्वामियों के साथ दफनाया गया था?"
+    },
+    "options": [
+      {
+        "en": "Mehrgarh",
+        "hi": "मेहरगढ़"
+      },
+      {
+        "en": "Burzahom",
+        "hi": "बुर्जहोम"
+      },
+      {
+        "en": "Chirand",
+        "hi": "चिरांद"
+      },
+      {
+        "en": "Koldihwa",
+        "hi": "कोल्डिहवा"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "Burzahom near Srinagar is known for pit dwellings and for burials of dogs along with their masters. Chirand (Bihar) is a Neolithic site known for bone tools, and Mehrgarh lies in Balochistan.",
+      "hi": "श्रीनगर के निकट बुर्जहोम गर्त-आवासों तथा स्वामियों के साथ कुत्तों को दफनाने के लिए प्रसिद्ध है। चिरांद (बिहार) हड्डी के औज़ारों के लिए प्रसिद्ध नवपाषाणिक स्थल है और मेहरगढ़ बलूचिस्तान में है।"
+    }
+  },
+  {
+    "topic": "HIS",
+    "subtopic": "Harappan sites and rivers",
+    "format": "match",
+    "difficulty": 1,
+    "q": {
+      "en": "Match the Harappan sites in Column – I with the rivers on which they are located in Column – II.",
+      "hi": "कॉलम – I के हड़प्पाई स्थलों को कॉलम – II की उन नदियों से सुमेलित कीजिए जिनके तट पर वे स्थित हैं।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "Harappa",
+          "hi": "हड़प्पा"
+        },
+        {
+          "en": "Lothal",
+          "hi": "लोथल"
+        },
+        {
+          "en": "Kalibangan",
+          "hi": "कालीबंगा"
+        },
+        {
+          "en": "Mohenjodaro",
+          "hi": "मोहनजोदड़ो"
+        }
+      ],
+      "right": [
+        {
+          "en": "Indus",
+          "hi": "सिंधु"
+        },
+        {
+          "en": "Ravi",
+          "hi": "रावी"
+        },
+        {
+          "en": "Ghaggar",
+          "hi": "घग्गर"
+        },
+        {
+          "en": "Bhogava",
+          "hi": "भोगवा"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-b, 2-c, 3-d, 4-a",
+        "hi": "1-b, 2-c, 3-d, 4-a"
+      },
+      {
+        "en": "1-a, 2-d, 3-c, 4-b",
+        "hi": "1-a, 2-d, 3-c, 4-b"
+      },
+      {
+        "en": "1-b, 2-d, 3-c, 4-a",
+        "hi": "1-b, 2-d, 3-c, 4-a"
+      },
+      {
+        "en": "1-c, 2-d, 3-b, 4-a",
+        "hi": "1-c, 2-d, 3-b, 4-a"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Harappa is on the Ravi, Lothal on the Bhogava (near the Gulf of Khambhat), Kalibangan on the Ghaggar and Mohenjodaro on the Indus.",
+      "hi": "हड़प्पा रावी पर, लोथल भोगवा पर (खंभात की खाड़ी के निकट), कालीबंगा घग्गर पर और मोहनजोदड़ो सिंधु नदी पर स्थित है।"
+    }
+  },
+  {
+    "topic": "HIS",
+    "subtopic": "Dholavira",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {
+      "en": "Consider the following statements about Dholavira:",
+      "hi": "धोलावीरा के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "It is located on Khadir island in the Rann of Kutch, Gujarat.",
+        "hi": "यह गुजरात के कच्छ के रण में खदिर द्वीप पर स्थित है।"
+      },
+      {
+        "en": "A large 'signboard' inscription of ten Harappan signs and an elaborate system of water reservoirs have been found here.",
+        "hi": "यहाँ से दस हड़प्पाई चिह्नों वाला एक बड़ा 'सूचना-पट्ट' (साइनबोर्ड) अभिलेख तथा जलाशयों की विस्तृत व्यवस्था मिली है।"
+      },
+      {
+        "en": "It was inscribed on the UNESCO World Heritage List in 2021.",
+        "hi": "इसे वर्ष 2021 में यूनेस्को की विश्व धरोहर सूची में शामिल किया गया।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "1 and 2 only",
+        "hi": "केवल 1 और 2"
+      },
+      {
+        "en": "2 and 3 only",
+        "hi": "केवल 2 और 3"
+      },
+      {
+        "en": "1 and 3 only",
+        "hi": "केवल 1 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 3,
+    "shuffle": false,
+    "exp": {
+      "en": "All three are correct. Dholavira, between the Mansar and Manhar streams, was inscribed in July 2021 as the first Indus Valley site in India on the World Heritage List.",
+      "hi": "तीनों कथन सही हैं। मनसर और मनहर नालों के बीच स्थित धोलावीरा को जुलाई 2021 में भारत के पहले सिंधु घाटी स्थल के रूप में विश्व धरोहर सूची में शामिल किया गया।"
+    },
+    "src": "https://whc.unesco.org/en/list/1645"
+  },
+  {
+    "topic": "HIS",
+    "subtopic": "Lothal dockyard and Meluhha",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "The dockyard at Lothal shows that the Harappans traded by sea. By which name do Mesopotamian texts most probably refer to the Harappan region?",
+      "hi": "लोथल का गोदीबाड़ा (डॉकयार्ड) दर्शाता है कि हड़प्पावासी समुद्री व्यापार करते थे। मेसोपोटामिया के लेखों में हड़प्पा क्षेत्र को संभवतः किस नाम से संबोधित किया गया है?"
+    },
+    "options": [
+      {
+        "en": "Meluhha",
+        "hi": "मेलुहा"
+      },
+      {
+        "en": "Dilmun",
+        "hi": "दिलमुन"
+      },
+      {
+        "en": "Magan",
+        "hi": "मगान"
+      },
+      {
+        "en": "Elam",
+        "hi": "एलाम"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "Mesopotamian records mention trade with Meluhha, taken to be the Indus region. Dilmun is identified with Bahrain and Magan with the Oman coast, both intermediate trading stations.",
+      "hi": "मेसोपोटामियाई अभिलेखों में मेलुहा से व्यापार का उल्लेख है, जिसे सिंधु क्षेत्र माना जाता है। दिलमुन की पहचान बहरीन से और मगान की ओमान तट से की जाती है, जो बीच के व्यापारिक केंद्र थे।"
+    }
+  },
+  {
+    "topic": "HIS",
+    "subtopic": "Rigvedic rivers Nadistuti",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "In the Nadistuti hymn of the Rigveda, the river 'Parushni' refers to which present-day river?",
+      "hi": "ऋग्वेद के नदीसूक्त (नदीस्तुति) में वर्णित 'परुष्णी' नदी वर्तमान में कौन सी नदी है?"
+    },
+    "options": [
+      {
+        "en": "Jhelum",
+        "hi": "झेलम"
+      },
+      {
+        "en": "Chenab",
+        "hi": "चिनाब"
+      },
+      {
+        "en": "Ravi",
+        "hi": "रावी"
+      },
+      {
+        "en": "Beas",
+        "hi": "ब्यास"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Parushni is the Ravi. In the same hymn (Rigveda X.75) Vitasta is the Jhelum, Asikni the Chenab, Vipas the Beas and Shutudri the Sutlej.",
+      "hi": "परुष्णी रावी नदी है। इसी सूक्त (ऋग्वेद 10.75) में वितस्ता झेलम, असिक्नी चिनाब, विपाशा ब्यास और शुतुद्री सतलुज है।"
+    }
+  },
+  {
+    "topic": "HIS",
+    "subtopic": "Later Vedic polity ratnins",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "In the later Vedic period, during the Rajasuya sacrifice the king made offerings at the houses of his high functionaries. These functionaries were called:",
+      "hi": "उत्तर वैदिक काल में राजसूय यज्ञ के दौरान राजा अपने उच्च पदाधिकारियों के घर जाकर आहुति देता था। इन पदाधिकारियों को क्या कहा जाता था?"
+    },
+    "options": [
+      {
+        "en": "Vrajapati",
+        "hi": "व्रजपति"
+      },
+      {
+        "en": "Ratnins",
+        "hi": "रत्निन्"
+      },
+      {
+        "en": "Kulapa",
+        "hi": "कुलप"
+      },
+      {
+        "en": "Spasha",
+        "hi": "स्पश"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "The ratnins (such as the senani, purohita, gramani and mahishi) received the king's offerings in the ratnahavimshi rite. Among popular assemblies the vidatha is the oldest, while the sabha and samiti lost importance in later Vedic times.",
+      "hi": "रत्निन् (जैसे सेनानी, पुरोहित, ग्रामणी और महिषी) के घर रत्नहवींषि अनुष्ठान में राजा आहुति देता था। जन-सभाओं में विदथ सबसे प्राचीन है, जबकि उत्तर वैदिक काल में सभा और समिति का महत्त्व घट गया।"
+    }
+  },
+  {
+    "topic": "HIS",
+    "subtopic": "Mahajanapadas and capitals",
+    "format": "pair",
+    "difficulty": 2,
+    "q": {
+      "en": "Which one of the following pairs (Mahajanapada – Capital) is NOT correctly matched?",
+      "hi": "निम्नलिखित में से कौन सा युग्म (महाजनपद – राजधानी) सही सुमेलित नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Avanti – Ujjayini",
+        "hi": "अवंति – उज्जयिनी"
+      },
+      {
+        "en": "Vatsa – Kaushambi",
+        "hi": "वत्स – कौशांबी"
+      },
+      {
+        "en": "Ashmaka – Potana",
+        "hi": "अश्मक – पोतन"
+      },
+      {
+        "en": "Kuru – Mathura",
+        "hi": "कुरु – मथुरा"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "The capital of Kuru was Indraprastha; Mathura was the capital of Shurasena. Ashmaka, with its capital Potana (Potali) on the Godavari, was the only Mahajanapada south of the Vindhyas.",
+      "hi": "कुरु की राजधानी इंद्रप्रस्थ थी; मथुरा शूरसेन की राजधानी थी। गोदावरी तट पर पोतन (पोतलि) राजधानी वाला अश्मक विंध्य के दक्षिण में स्थित एकमात्र महाजनपद था।"
+    }
+  },
+  {
+    "topic": "HIS",
+    "subtopic": "Haryanka and Shishunaga Magadha",
+    "format": "chronology",
+    "difficulty": 3,
+    "q": {
+      "en": "Arrange the following events in the history of Magadha in chronological order:",
+      "hi": "मगध के इतिहास की निम्नलिखित घटनाओं को कालानुक्रम में व्यवस्थित कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Shishunaga becomes king of Magadha",
+        "hi": "शिशुनाग का मगध का राजा बनना"
+      },
+      {
+        "en": "Bimbisara's marriage alliances with the ruling families of Kosala and the Lichchhavis",
+        "hi": "बिंबिसार द्वारा कोसल और लिच्छवि राजवंशों से वैवाहिक संबंध"
+      },
+      {
+        "en": "Udayin makes Pataliputra the capital",
+        "hi": "उदायिन द्वारा पाटलिपुत्र को राजधानी बनाना"
+      },
+      {
+        "en": "Ajatashatru fortifies Pataligrama during his war with the Vajji confederacy",
+        "hi": "वज्जि संघ से युद्ध के दौरान अजातशत्रु द्वारा पाटलिग्राम की किलेबंदी"
+      }
+    ],
+    "tail": {
+      "en": "Select the correct answer using the code given below:",
+      "hi": "नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:"
+    },
+    "options": [
+      {
+        "en": "2, 4, 3, 1",
+        "hi": "2, 4, 3, 1"
+      },
+      {
+        "en": "4, 2, 3, 1",
+        "hi": "4, 2, 3, 1"
+      },
+      {
+        "en": "2, 4, 1, 3",
+        "hi": "2, 4, 1, 3"
+      },
+      {
+        "en": "2, 3, 4, 1",
+        "hi": "2, 3, 4, 1"
+      }
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "exp": {
+      "en": "Bimbisara was followed by his son Ajatashatru, who fortified Pataligrama; Ajatashatru's son Udayin shifted the capital from Rajagriha to Pataliputra. The Haryankas were later replaced by Shishunaga, who briefly made Vaishali a capital.",
+      "hi": "बिंबिसार के बाद उसका पुत्र अजातशत्रु आया, जिसने पाटलिग्राम की किलेबंदी की; अजातशत्रु के पुत्र उदायिन ने राजधानी राजगृह से पाटलिपुत्र स्थानांतरित की। हर्यंकों के बाद शिशुनाग आया, जिसने कुछ समय के लिए वैशाली को राजधानी बनाया।"
+    }
+  },
+  {
+    "topic": "HIS",
+    "subtopic": "Four great events of the Buddha",
+    "format": "match",
+    "difficulty": 1,
+    "q": {
+      "en": "Match the places in Column – I with the events of the Buddha's life in Column – II.",
+      "hi": "कॉलम – I के स्थानों को कॉलम – II में दी गई बुद्ध के जीवन की घटनाओं से सुमेलित कीजिए।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "Lumbini",
+          "hi": "लुंबिनी"
+        },
+        {
+          "en": "Bodh Gaya",
+          "hi": "बोधगया"
+        },
+        {
+          "en": "Sarnath",
+          "hi": "सारनाथ"
+        },
+        {
+          "en": "Kushinagar",
+          "hi": "कुशीनगर"
+        }
+      ],
+      "right": [
+        {
+          "en": "First sermon",
+          "hi": "प्रथम उपदेश"
+        },
+        {
+          "en": "Mahaparinirvana",
+          "hi": "महापरिनिर्वाण"
+        },
+        {
+          "en": "Birth",
+          "hi": "जन्म"
+        },
+        {
+          "en": "Enlightenment",
+          "hi": "ज्ञान प्राप्ति"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-c, 2-a, 3-d, 4-b",
+        "hi": "1-c, 2-a, 3-d, 4-b"
+      },
+      {
+        "en": "1-c, 2-d, 3-a, 4-b",
+        "hi": "1-c, 2-d, 3-a, 4-b"
+      },
+      {
+        "en": "1-d, 2-c, 3-a, 4-b",
+        "hi": "1-d, 2-c, 3-a, 4-b"
+      },
+      {
+        "en": "1-c, 2-d, 3-b, 4-a",
+        "hi": "1-c, 2-d, 3-b, 4-a"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "The Buddha was born at Lumbini, attained enlightenment at Bodh Gaya, gave his first sermon (Dharmachakra-pravartana) at Sarnath and attained mahaparinirvana at Kushinagar.",
+      "hi": "बुद्ध का जन्म लुंबिनी में हुआ, बोधगया में ज्ञान प्राप्त हुआ, सारनाथ में प्रथम उपदेश (धर्मचक्र प्रवर्तन) दिया और कुशीनगर में महापरिनिर्वाण हुआ।"
+    }
+  },
+  {
+    "topic": "HIS",
+    "subtopic": "Jain councils and sects",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {
+      "en": "Consider the following statements about Jainism:",
+      "hi": "जैन धर्म के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "The first Jain council was held at Pataliputra under the presidency of Sthulabhadra.",
+        "hi": "प्रथम जैन संगीति स्थूलभद्र की अध्यक्षता में पाटलिपुत्र में हुई थी।"
+      },
+      {
+        "en": "At the council held at Vallabhi under Devardhi Kshamashramana, the Jain canon was compiled in written form.",
+        "hi": "देवर्धि क्षमाश्रमण की अध्यक्षता में वल्लभी में हुई संगीति में जैन आगमों को लिखित रूप में संकलित किया गया।"
+      },
+      {
+        "en": "The Digambaras trace their tradition to the monks who stayed back in Magadha with Sthulabhadra.",
+        "hi": "दिगंबर अपनी परंपरा उन भिक्षुओं से जोड़ते हैं जो स्थूलभद्र के साथ मगध में ही रुक गए थे।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "1 only",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "2 and 3 only",
+        "hi": "केवल 2 और 3"
+      },
+      {
+        "en": "1 and 2 only",
+        "hi": "केवल 1 और 2"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {
+      "en": "Statement 3 is wrong: the monks who stayed in Magadha with Sthulabhadra came to be called Svetambaras, while those who went south with Bhadrabahu during the famine became the Digambaras. The Vallabhi council was held in the 5th century CE (980 or 993 years after Mahavira's nirvana, by Jain tradition).",
+      "hi": "कथन 3 गलत है: स्थूलभद्र के साथ मगध में रुके भिक्षु श्वेतांबर कहलाए, जबकि अकाल के समय भद्रबाहु के साथ दक्षिण गए भिक्षु दिगंबर कहलाए। वल्लभी संगीति 5वीं शताब्दी ईस्वी में हुई थी (जैन परंपरा के अनुसार महावीर के निर्वाण के 980 या 993 वर्ष बाद)।"
+    }
+  },
+  {
+    "topic": "HIS",
+    "subtopic": "Ashoka's edicts",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {
+      "en": "Consider the following statements about the edicts of Ashoka:",
+      "hi": "अशोक के अभिलेखों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Major Rock Edict XIII describes the Kalinga war and Ashoka's remorse over it.",
+        "hi": "बृहद् शिलालेख XIII में कलिंग युद्ध और उस पर अशोक के पश्चाताप का वर्णन है।"
+      },
+      {
+        "en": "According to Major Rock Edict V, Ashoka appointed Dhamma Mahamatras thirteen years after his consecration.",
+        "hi": "बृहद् शिलालेख V के अनुसार अशोक ने अपने अभिषेक के तेरह वर्ष बाद धम्म महामात्रों की नियुक्ति की।"
+      },
+      {
+        "en": "Major Rock Edict XIII is engraved at Dhauli and Jaugada in the Kalinga region.",
+        "hi": "बृहद् शिलालेख XIII कलिंग क्षेत्र के धौली और जौगढ़ में उत्कीर्ण है।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "1 and 2 only",
+        "hi": "केवल 1 और 2"
+      },
+      {
+        "en": "2 and 3 only",
+        "hi": "केवल 2 और 3"
+      },
+      {
+        "en": "1 and 3 only",
+        "hi": "केवल 1 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "exp": {
+      "en": "Statement 3 is wrong: at Dhauli and Jaugada, Rock Edicts XI–XIII are left out and two Separate Kalinga Edicts appear instead. Rock Edict XIII also names Greek kings such as Antiochus II.",
+      "hi": "कथन 3 गलत है: धौली और जौगढ़ में शिलालेख XI–XIII नहीं हैं, उनके स्थान पर दो पृथक कलिंग अभिलेख हैं। शिलालेख XIII में एंटियोकस द्वितीय जैसे यूनानी राजाओं का भी उल्लेख है।"
+    }
+  },
+  {
+    "topic": "HIS",
+    "subtopic": "Megasthenes Indica Pataliputra",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "According to Megasthenes' Indica, how was the city of Pataliputra administered?",
+      "hi": "मेगस्थनीज़ की इंडिका के अनुसार पाटलिपुत्र नगर का प्रशासन किस प्रकार चलाया जाता था?"
+    },
+    "options": [
+      {
+        "en": "By five committees of six members each",
+        "hi": "छह-छह सदस्यों वाली पाँच समितियों द्वारा"
+      },
+      {
+        "en": "By a single council of twelve elders",
+        "hi": "बारह वृद्धों की एक परिषद् द्वारा"
+      },
+      {
+        "en": "By four boards of eight members each",
+        "hi": "आठ-आठ सदस्यों वाले चार मंडलों द्वारा"
+      },
+      {
+        "en": "By six committees of five members each",
+        "hi": "पाँच-पाँच सदस्यों वाली छह समितियों द्वारा"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Megasthenes, the envoy of Seleucus Nicator at Chandragupta Maurya's court, describes thirty city officials divided into six committees of five members each (not five of six), looking after crafts, foreigners, births and deaths, trade, sale of goods and collection of sales tax. He describes a similar six-board structure for the army.",
+      "hi": "चंद्रगुप्त मौर्य के दरबार में सेल्यूकस निकेटर के राजदूत मेगस्थनीज़ ने तीस नगर अधिकारियों का वर्णन किया है जो पाँच-पाँच सदस्यों वाली छह समितियों में बँटे थे (छह-छह सदस्यों की पाँच नहीं), जो शिल्प, विदेशियों, जन्म-मृत्यु, व्यापार, वस्तुओं की बिक्री और बिक्री कर की देखरेख करती थीं। सेना के लिए भी उसने ऐसे ही छह मंडलों का वर्णन किया है।"
+    }
+  },
+  {
+    "topic": "HIS",
+    "subtopic": "Arthashastra saptanga",
+    "format": "negative",
+    "difficulty": 1,
+    "q": {
+      "en": "Which one of the following is NOT one of the seven limbs (saptanga) of the state described in Kautilya's Arthashastra?",
+      "hi": "कौटिल्य के अर्थशास्त्र में वर्णित राज्य के सात अंगों (सप्तांग) में से निम्नलिखित में से कौन सा एक नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Amatya",
+        "hi": "अमात्य"
+      },
+      {
+        "en": "Durga",
+        "hi": "दुर्ग"
+      },
+      {
+        "en": "Purohita",
+        "hi": "पुरोहित"
+      },
+      {
+        "en": "Mitra",
+        "hi": "मित्र"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "The seven limbs are Swami (king), Amatya, Janapada, Durga, Kosha, Danda and Mitra. The purohita was an important official but not a limb of the state.",
+      "hi": "सात अंग हैं: स्वामी (राजा), अमात्य, जनपद, दुर्ग, कोष, दंड और मित्र। पुरोहित एक महत्त्वपूर्ण पदाधिकारी था, पर राज्य का अंग नहीं।"
+    }
+  }
+]

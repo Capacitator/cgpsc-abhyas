@@ -1,0 +1,491 @@
+[
+ {
+  "topic": "CG_ADM",
+  "subtopic": "73rd Amendment - Eleventh Schedule",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The Eleventh Schedule, added by the 73rd Constitutional Amendment Act, 1992, lists matters that may be entrusted to Panchayats under Article 243G. How many subjects does it contain?",
+   "hi": "73वें संविधान संशोधन अधिनियम, 1992 द्वारा जोड़ी गई ग्यारहवीं अनुसूची में वे विषय हैं जो अनुच्छेद 243G के अंतर्गत पंचायतों को सौंपे जा सकते हैं। इसमें कितने विषय हैं?"
+  },
+  "options": [
+   {
+    "en": "29",
+    "hi": "29"
+   },
+   {
+    "en": "18",
+    "hi": "18"
+   },
+   {
+    "en": "22",
+    "hi": "22"
+   },
+   {
+    "en": "32",
+    "hi": "32"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The Eleventh Schedule has 29 subjects (agriculture, minor forest produce, drinking water, etc.). The 18 functions belong to the Twelfth Schedule for municipalities, added by the 74th Amendment.",
+   "hi": "ग्यारहवीं अनुसूची में 29 विषय हैं (कृषि, लघु वनोपज, पेयजल आदि)। 18 कार्य बारहवीं अनुसूची में हैं, जो 74वें संशोधन द्वारा नगरपालिकाओं के लिए जोड़ी गई।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "74th Amendment - Twelfth Schedule and Ward Committees",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about the 74th Constitutional Amendment Act, 1992:",
+   "hi": "74वें संविधान संशोधन अधिनियम, 1992 के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "The Twelfth Schedule contains 18 functions of municipalities.",
+    "hi": "बारहवीं अनुसूची में नगरपालिकाओं के 18 कार्य हैं।"
+   },
+   {
+    "en": "Ward Committees must be constituted within the territorial area of a municipality having a population of three lakh or more.",
+    "hi": "तीन लाख या उससे अधिक जनसंख्या वाली नगरपालिका के क्षेत्र में वार्ड समितियों का गठन अनिवार्य है।"
+   },
+   {
+    "en": "Minor forest produce is one of the items of the Twelfth Schedule.",
+    "hi": "लघु वनोपज बारहवीं अनुसूची की एक प्रविष्टि है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1 and 2",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "Only 1 and 3",
+    "hi": "केवल 1 और 3"
+   },
+   {
+    "en": "Only 2 and 3",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "Statements 1 and 2 are correct; Ward Committees are required by Article 243S. Minor forest produce is in the Eleventh Schedule (Panchayats), not the Twelfth.",
+   "hi": "कथन 1 और 2 सही हैं; वार्ड समितियों का प्रावधान अनुच्छेद 243S में है। लघु वनोपज ग्यारहवीं अनुसूची (पंचायत) में है, बारहवीं में नहीं।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Classification of urban bodies - Article 243Q",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Under Article 243Q of the Constitution, which body is constituted for 'a transitional area', that is, an area in transition from a rural area to an urban area?",
+   "hi": "संविधान के अनुच्छेद 243Q के अंतर्गत 'संक्रमणशील क्षेत्र', अर्थात ग्रामीण क्षेत्र से नगरीय क्षेत्र में परिवर्तित हो रहे क्षेत्र के लिए किस निकाय का गठन किया जाता है?"
+  },
+  "options": [
+   {
+    "en": "Municipal Corporation (Nagar Nigam)",
+    "hi": "नगर पालिक निगम (नगर निगम)"
+   },
+   {
+    "en": "Municipal Council (Nagar Palika Parishad)",
+    "hi": "नगर पालिका परिषद"
+   },
+   {
+    "en": "Nagar Panchayat",
+    "hi": "नगर पंचायत"
+   },
+   {
+    "en": "Gram Panchayat",
+    "hi": "ग्राम पंचायत"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Article 243Q: Nagar Panchayat for a transitional area, Municipal Council for a smaller urban area and Municipal Corporation for a larger urban area. The Governor classifies an area by public notification, having regard to population, density, revenue, share of non-agricultural employment and economic importance.",
+   "hi": "अनुच्छेद 243Q: संक्रमणशील क्षेत्र के लिए नगर पंचायत, लघुतर नगरीय क्षेत्र के लिए नगर पालिका परिषद और वृहत्तर नगरीय क्षेत्र के लिए नगर पालिक निगम। राज्यपाल जनसंख्या, घनत्व, राजस्व, गैर-कृषि रोजगार के अनुपात और आर्थिक महत्व को ध्यान में रखकर लोक अधिसूचना द्वारा क्षेत्र का वर्गीकरण करता है।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Municipal Corporations of Chhattisgarh",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "en": "Chhattisgarh had 14 Municipal Corporations at the time of the February 2025 urban body elections. Which of the following was NOT a Municipal Corporation then?",
+   "hi": "फरवरी 2025 के नगरीय निकाय चुनावों के समय छत्तीसगढ़ में 14 नगर निगम थे। निम्नलिखित में से कौन सा उस समय नगर निगम नहीं था?"
+  },
+  "options": [
+   {
+    "en": "Risali",
+    "hi": "रिसाली"
+   },
+   {
+    "en": "Birgaon",
+    "hi": "बीरगांव"
+   },
+   {
+    "en": "Chirmiri",
+    "hi": "चिरमिरी"
+   },
+   {
+    "en": "Mahasamund",
+    "hi": "महासमुंद"
+   }
+  ],
+  "answer": 3,
+  "asOf": "February 2025",
+  "src": "https://en.wikipedia.org/wiki/List_of_urban_local_bodies_in_Chhattisgarh",
+  "exp": {
+   "en": "Mahasamund is a Nagar Palika Parishad. The 14 corporations are Raipur, Birgaon, Bilaspur, Durg, Bhilai, Bhilai-Charoda, Risali, Rajnandgaon, Korba, Raigarh, Jagdalpur, Ambikapur, Chirmiri and Dhamtari.",
+   "hi": "महासमुंद नगर पालिका परिषद है। 14 नगर निगम हैं: रायपुर, बीरगांव, बिलासपुर, दुर्ग, भिलाई, भिलाई-चरोदा, रिसाली, राजनांदगांव, कोरबा, रायगढ़, जगदलपुर, अंबिकापुर, चिरमिरी और धमतरी।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "CG Municipal Corporation (Amendment) 2024 - direct election",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "In December 2024 the Chhattisgarh Cabinet approved amendments to the Chhattisgarh Municipal Corporation Act, 1956 and the Chhattisgarh Municipalities Act, 1961. What was their main purpose?",
+   "hi": "दिसंबर 2024 में छत्तीसगढ़ मंत्रिपरिषद ने छत्तीसगढ़ नगर पालिक निगम अधिनियम, 1956 और छत्तीसगढ़ नगरपालिका अधिनियम, 1961 में संशोधनों को स्वीकृति दी। इनका मुख्य उद्देश्य क्या था?"
+  },
+  "options": [
+   {
+    "en": "Direct election of Mayors and chairpersons of Municipal Councils and Nagar Panchayats by the voters",
+    "hi": "महापौरों तथा नगर पालिका परिषदों और नगर पंचायतों के अध्यक्षों का मतदाताओं द्वारा प्रत्यक्ष निर्वाचन"
+   },
+   {
+    "en": "Election of Mayors by the elected councillors instead of the voters",
+    "hi": "महापौरों का निर्वाचन मतदाताओं के स्थान पर निर्वाचित पार्षदों द्वारा"
+   },
+   {
+    "en": "Raising the term of urban bodies from five years to six years",
+    "hi": "नगरीय निकायों का कार्यकाल पाँच वर्ष से बढ़ाकर छह वर्ष करना"
+   },
+   {
+    "en": "Transferring the conduct of municipal elections to the Election Commission of India",
+    "hi": "नगरीय निकाय चुनाव कराने का दायित्व भारत निर्वाचन आयोग को सौंपना"
+   }
+  ],
+  "answer": 0,
+  "asOf": "December 2024",
+  "src": "https://www.theweek.in/wire-updates/national/2024/12/02/bes14-cg-direct-voting-mayors.html",
+  "exp": {
+   "en": "The amendments restored direct election of Mayors and urban body chairpersons, reversing the indirect system (election by councillors) adopted under the previous government. The February 2025 polls were held under the direct system.",
+   "hi": "इन संशोधनों से महापौरों और नगरीय निकाय अध्यक्षों का प्रत्यक्ष निर्वाचन बहाल हुआ और पिछली सरकार द्वारा अपनाई गई अप्रत्यक्ष प्रणाली (पार्षदों द्वारा चुनाव) समाप्त हुई। फरवरी 2025 के चुनाव प्रत्यक्ष प्रणाली से हुए।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Urban body elections February 2025",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "In the Chhattisgarh urban body elections held on 11 February 2025 (results on 15 February 2025), how many of the Municipal Corporation Mayor posts that went to the polls were won by the BJP?",
+   "hi": "11 फरवरी 2025 को हुए छत्तीसगढ़ नगरीय निकाय चुनावों (परिणाम 15 फरवरी 2025) में जिन नगर निगमों में महापौर पद के चुनाव हुए, उनमें से कितने महापौर पद भाजपा ने जीते?"
+  },
+  "options": [
+   {
+    "en": "8 out of 10",
+    "hi": "10 में से 8"
+   },
+   {
+    "en": "All 10",
+    "hi": "सभी 10"
+   },
+   {
+    "en": "12 out of 14",
+    "hi": "14 में से 12"
+   },
+   {
+    "en": "All 14",
+    "hi": "सभी 14"
+   }
+  ],
+  "answer": 1,
+  "asOf": "February 2025",
+  "src": "https://www.newsonair.gov.in/chhattisgarh-urban-body-elections-bjp-wins-126-congress-wins-39",
+  "exp": {
+   "en": "Polling covered 173 urban bodies, including 10 Municipal Corporations, and the BJP won all 10 directly elected Mayor posts. Overall turnout was about 72%.",
+   "hi": "मतदान 173 नगरीय निकायों में हुआ, जिनमें 10 नगर निगम थे, और प्रत्यक्ष निर्वाचित सभी 10 महापौर पद भाजपा ने जीते। कुल मतदान लगभग 72% रहा।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "State Election Commission - Article 243K",
+  "format": "assertion_reason",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following Assertion (A) and Reason (R) and choose the correct answer:",
+   "hi": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए तथा सही उत्तर चुनिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): The State Election Commissioner of Chhattisgarh is appointed by the Chief Minister.",
+    "hi": "अभिकथन (A): छत्तीसगढ़ के राज्य निर्वाचन आयुक्त की नियुक्ति मुख्यमंत्री द्वारा की जाती है।"
+   },
+   {
+    "en": "Reason (R): Under Article 243K, the superintendence, direction and control of the preparation of electoral rolls for, and the conduct of, all elections to the Panchayats is vested in the State Election Commission.",
+    "hi": "कारण (R): अनुच्छेद 243K के अंतर्गत पंचायतों के सभी निर्वाचनों के लिए निर्वाचक नामावली तैयार कराने और निर्वाचन संचालन का अधीक्षण, निदेशन और नियंत्रण राज्य निर्वाचन आयोग में निहित है।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।"
+   },
+   {
+    "en": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+    "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है।"
+   },
+   {
+    "en": "(A) is true but (R) is false.",
+    "hi": "(A) सही है, परंतु (R) गलत है।"
+   },
+   {
+    "en": "(A) is false but (R) is true.",
+    "hi": "(A) गलत है, परंतु (R) सही है।"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "(A) is false: the State Election Commissioner is appointed by the Governor and can be removed only in the manner and on the grounds of a High Court judge. (R) is true; Article 243ZA gives the Commission the same role for municipal elections.",
+   "hi": "(A) गलत है: राज्य निर्वाचन आयुक्त की नियुक्ति राज्यपाल करता है और उसे केवल उच्च न्यायालय के न्यायाधीश की रीति और आधारों पर ही हटाया जा सकता है। (R) सही है; अनुच्छेद 243ZA नगरपालिका चुनावों के लिए आयोग को यही भूमिका देता है।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "State Finance Commission - Article 243I/243Y",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Under Article 243I of the Constitution, the State Finance Commission to review the financial position of the Panchayats is constituted by whom and at what interval?",
+   "hi": "संविधान के अनुच्छेद 243I के अंतर्गत पंचायतों की वित्तीय स्थिति का पुनर्विलोकन करने हेतु राज्य वित्त आयोग का गठन किसके द्वारा और कितने अंतराल पर किया जाता है?"
+  },
+  "options": [
+   {
+    "en": "By the President, every five years",
+    "hi": "राष्ट्रपति द्वारा, प्रत्येक पाँच वर्ष पर"
+   },
+   {
+    "en": "By the Governor, every three years",
+    "hi": "राज्यपाल द्वारा, प्रत्येक तीन वर्ष पर"
+   },
+   {
+    "en": "By the Governor, every five years",
+    "hi": "राज्यपाल द्वारा, प्रत्येक पाँच वर्ष पर"
+   },
+   {
+    "en": "By the State Legislature, every five years",
+    "hi": "राज्य विधानमंडल द्वारा, प्रत्येक पाँच वर्ष पर"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "The Governor constitutes it every fifth year. It recommends how the net proceeds of State taxes, duties, tolls and fees are shared between the State and local bodies, and on grants-in-aid; Article 243Y applies the same Commission to municipalities.",
+   "hi": "राज्यपाल प्रत्येक पाँचवें वर्ष इसका गठन करता है। यह राज्य के करों, शुल्कों, पथकरों और फीसों के शुद्ध आगमों के राज्य और स्थानीय निकायों के बीच वितरण तथा सहायता अनुदान की सिफारिश करता है; अनुच्छेद 243Y के अंतर्गत यही आयोग नगरपालिकाओं के लिए भी काम करता है।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "PESA Act 1996 and CG PESA Rules 2022",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about the PESA Act, 1996 and its implementation in Chhattisgarh:",
+   "hi": "पेसा (PESA) अधिनियम, 1996 और छत्तीसगढ़ में उसके क्रियान्वयन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "The PESA Act extends Part IX of the Constitution to the Sixth Schedule areas.",
+    "hi": "पेसा अधिनियम संविधान के भाग IX को छठी अनुसूची के क्षेत्रों पर विस्तारित करता है।"
+   },
+   {
+    "en": "It endows the Panchayats at the appropriate level and the Gram Sabha with ownership of minor forest produce.",
+    "hi": "यह उपयुक्त स्तर की पंचायतों और ग्राम सभा को लघु वनोपज का स्वामित्व प्रदान करता है।"
+   },
+   {
+    "en": "It gives the Panchayats at the appropriate level and the Gram Sabha the power to manage village markets.",
+    "hi": "यह उपयुक्त स्तर की पंचायतों और ग्राम सभा को ग्राम बाजारों के प्रबंधन की शक्ति देता है।"
+   },
+   {
+    "en": "Chhattisgarh notified its PESA Rules in August 2022.",
+    "hi": "छत्तीसगढ़ ने अपने पेसा नियम अगस्त 2022 में अधिसूचित किए।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1 and 2",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "Only 2, 3 and 4",
+    "hi": "केवल 2, 3 और 4"
+   },
+   {
+    "en": "Only 1, 3 and 4",
+    "hi": "केवल 1, 3 और 4"
+   },
+   {
+    "en": "1, 2, 3 and 4",
+    "hi": "1, 2, 3 और 4"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "asOf": "August 2022",
+  "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1876869",
+  "exp": {
+   "en": "PESA extends Part IX to the Fifth Schedule Scheduled Areas, not the Sixth Schedule areas, so statement 1 is wrong. Statements 2 and 3 are among its powers, along with preventing land alienation and controlling money-lending. Chhattisgarh notified its PESA Rules on 8 August 2022.",
+   "hi": "पेसा भाग IX को पाँचवीं अनुसूची के अनुसूचित क्षेत्रों पर विस्तारित करता है, छठी अनुसूची के क्षेत्रों पर नहीं, अतः कथन 1 गलत है। कथन 2 और 3 इसकी शक्तियों में हैं; भूमि हस्तांतरण रोकना और साहूकारी पर नियंत्रण भी इनमें शामिल हैं। छत्तीसगढ़ ने अपने पेसा नियम 8 अगस्त 2022 को अधिसूचित किए।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Fifth Schedule Scheduled Areas in Chhattisgarh",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "en": "Under the Scheduled Areas (States of Chhattisgarh, Jharkhand and Madhya Pradesh) Order, 2003, which of the following pairs of district and its status is NOT correctly matched?",
+   "hi": "अनुसूचित क्षेत्र (छत्तीसगढ़, झारखंड और मध्य प्रदेश राज्य) आदेश, 2003 के अनुसार जिला और उसकी स्थिति का निम्नलिखित में से कौन सा युग्म सुमेलित नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Korba – Entire district scheduled",
+    "hi": "कोरबा – संपूर्ण जिला अनुसूचित"
+   },
+   {
+    "en": "Jashpur – Entire district scheduled",
+    "hi": "जशपुर – संपूर्ण जिला अनुसूचित"
+   },
+   {
+    "en": "Raigarh – Entire district scheduled",
+    "hi": "रायगढ़ – संपूर्ण जिला अनुसूचित"
+   },
+   {
+    "en": "Kanker – Entire district scheduled",
+    "hi": "कांकेर – संपूर्ण जिला अनुसूचित"
+   }
+  ],
+  "answer": 2,
+  "src": "https://www.latestlaws.com/mobile/app/bare-acts/87220",
+  "exp": {
+   "en": "The 2003 Order schedules the whole of Surguja, Koriya, Bastar, Dantewada, Kanker, Korba and Jashpur (districts as they stood in 2003). In Raigarh only the Dharamjaigarh, Gharghoda, Tamnar, Lailunga and Kharsia tribal development blocks are scheduled.",
+   "hi": "2003 के आदेश में सरगुजा, कोरिया, बस्तर, दंतेवाड़ा, कांकेर, कोरबा और जशपुर (2003 के जिले) पूर्णतः अनुसूचित हैं। रायगढ़ में केवल धरमजयगढ़, घरघोड़ा, तमनार, लैलूंगा और खरसिया आदिवासी विकासखंड अनुसूचित हैं।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Tribes Advisory Council and Governor under Fifth Schedule",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Under the Fifth Schedule, as nearly as may be three-fourths of the members of the Tribes Advisory Council of a State are to be:",
+   "hi": "पाँचवीं अनुसूची के अनुसार किसी राज्य की जनजाति सलाहकार परिषद के यथासंभव तीन-चौथाई सदस्य होने चाहिए:"
+  },
+  "options": [
+   {
+    "en": "Members of Parliament elected from Scheduled Tribe constituencies of the State",
+    "hi": "राज्य के अनुसूचित जनजाति निर्वाचन क्षेत्रों से निर्वाचित सांसद"
+   },
+   {
+    "en": "Representatives of the Scheduled Tribes in the State Legislative Assembly",
+    "hi": "राज्य विधानसभा में अनुसूचित जनजातियों के प्रतिनिधि"
+   },
+   {
+    "en": "Presidents of District Panchayats of the Scheduled Areas",
+    "hi": "अनुसूचित क्षेत्रों की जिला पंचायतों के अध्यक्ष"
+   },
+   {
+    "en": "Tribal experts nominated by the Governor",
+    "hi": "राज्यपाल द्वारा मनोनीत जनजातीय विशेषज्ञ"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "The Council has not more than 20 members, about three-fourths of them ST members of the State Assembly. The Governor reports to the President on the administration of Scheduled Areas, and may direct by public notification that an Act of Parliament or of the State Legislature shall not apply, or apply with modifications, to a Scheduled Area.",
+   "hi": "परिषद में अधिकतम 20 सदस्य होते हैं, जिनमें लगभग तीन-चौथाई राज्य विधानसभा के अनुसूचित जनजाति सदस्य होते हैं। राज्यपाल अनुसूचित क्षेत्रों के प्रशासन पर राष्ट्रपति को प्रतिवेदन देता है और लोक अधिसूचना द्वारा निर्देश दे सकता है कि संसद या राज्य विधानमंडल का कोई अधिनियम किसी अनुसूचित क्षेत्र पर लागू न हो या संशोधनों सहित लागू हो।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "ITDP, MADA pockets and clusters",
+  "format": "match",
+  "difficulty": 3,
+  "q": {
+   "en": "Match the units of tribal development administration in Column – I with their description in Column – II.",
+   "hi": "कॉलम – I की जनजातीय विकास प्रशासन की इकाइयों को कॉलम – II में दिए विवरण से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Integrated Tribal Development Project (ITDP)",
+     "hi": "एकीकृत आदिवासी विकास परियोजना (ITDP)"
+    },
+    {
+     "en": "MADA pocket",
+     "hi": "माडा पॉकेट"
+    },
+    {
+     "en": "Cluster",
+     "hi": "लघु अंचल (क्लस्टर)"
+    }
+   ],
+   "right": [
+    {
+     "en": "Contiguous area of about 10,000 population with 50% or more Scheduled Tribes",
+     "hi": "लगभग 10,000 जनसंख्या का सन्निहित क्षेत्र, जिसमें 50% या अधिक अनुसूचित जनजाति हो"
+    },
+    {
+     "en": "Contiguous area of about 5,000 population with 50% or more Scheduled Tribes",
+     "hi": "लगभग 5,000 जनसंख्या का सन्निहित क्षेत्र, जिसमें 50% या अधिक अनुसूचित जनजाति हो"
+    },
+    {
+     "en": "Large tribal-majority area of one or more blocks; Chhattisgarh has 19 of these",
+     "hi": "एक या अधिक विकासखंडों का बड़ा जनजाति-बहुल क्षेत्र; छत्तीसगढ़ में ऐसी 19 इकाइयाँ हैं"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-a, 2-b, 3-c",
+    "hi": "1-a, 2-b, 3-c"
+   },
+   {
+    "en": "1-c, 2-b, 3-a",
+    "hi": "1-c, 2-b, 3-a"
+   },
+   {
+    "en": "1-b, 2-c, 3-a",
+    "hi": "1-b, 2-c, 3-a"
+   },
+   {
+    "en": "1-c, 2-a, 3-b",
+    "hi": "1-c, 2-a, 3-b"
+   }
+  ],
+  "answer": 3,
+  "src": "https://ncst.nic.in/uploads-dev/important_references/word_29_05_2024_NCST_5R_20ANNEXURE_202_II1725629166.doc",
+  "exp": {
+   "en": "Under the Tribal Sub-Plan, large tribal areas form ITDPs, smaller pockets outside them form MADA (Modified Area Development Approach) pockets and still smaller ones form clusters. Chhattisgarh has 19 ITDPs, 9 MADA pockets and 2 clusters.",
+   "hi": "जनजातीय उपयोजना में बड़े जनजातीय क्षेत्र ITDP बनाते हैं, उनके बाहर के छोटे क्षेत्र माडा (संशोधित क्षेत्र विकास दृष्टिकोण) पॉकेट और उनसे भी छोटे क्षेत्र क्लस्टर बनाते हैं। छत्तीसगढ़ में 19 ITDP, 9 माडा पॉकेट और 2 क्लस्टर हैं।"
+  }
+ }
+]

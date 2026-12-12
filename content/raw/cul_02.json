@@ -1,0 +1,678 @@
+[
+ {
+  "topic": "CUL",
+  "subtopic": "Nagara, Dravida and Vesara temple styles",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about Indian temple architecture:",
+   "hi": "भारतीय मंदिर स्थापत्य के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "In the Nagara style, the curvilinear tower rising above the sanctum (garbhagriha) is called the shikhara.",
+    "hi": "नागर शैली में गर्भगृह के ऊपर उठने वाले वक्ररेखीय शिखर को 'शिखर' कहा जाता है।"
+   },
+   {
+    "en": "In the Dravida style, the pyramidal tower over the sanctum is called the vimana, and large gateway towers called gopurams are a prominent feature.",
+    "hi": "द्रविड़ शैली में गर्भगृह के ऊपर के पिरामिडनुमा बुर्ज को विमान कहा जाता है तथा गोपुरम नामक विशाल प्रवेश-द्वार बुर्ज इसकी प्रमुख विशेषता हैं।"
+   },
+   {
+    "en": "The Vesara style is mainly associated with the temples of Odisha such as the Lingaraja temple.",
+    "hi": "वेसर शैली मुख्यतः ओडिशा के लिंगराज मंदिर जैसे मंदिरों से संबद्ध है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Statements 1 and 2 are correct. Vesara is a hybrid of Nagara and Dravida features developed in the Deccan under the later Chalukyas and Hoysalas; Odisha's Lingaraja temple is a Kalinga sub-type of the Nagara style.",
+   "hi": "कथन 1 और 2 सही हैं। वेसर शैली नागर और द्रविड़ विशेषताओं का मिश्रण है, जो दक्कन में उत्तरकालीन चालुक्यों और होयसलों के अधीन विकसित हुई; ओडिशा का लिंगराज मंदिर नागर शैली की कलिंग उप-शैली का उदाहरण है।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Khajuraho temples",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The Kandariya Mahadeva temple at Khajuraho was built under which dynasty?",
+   "hi": "खजुराहो का कंदरिया महादेव मंदिर किस राजवंश के शासनकाल में बनाया गया था?"
+  },
+  "options": [
+   {
+    "en": "Paramara",
+    "hi": "परमार"
+   },
+   {
+    "en": "Kalachuri",
+    "hi": "कलचुरि"
+   },
+   {
+    "en": "Chandela",
+    "hi": "चंदेल"
+   },
+   {
+    "en": "Gurjara-Pratihara",
+    "hi": "गुर्जर-प्रतिहार"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "The Khajuraho temples were built by the Chandela rulers; the Kandariya Mahadeva temple is the largest of them. The Khajuraho Group of Monuments (Madhya Pradesh) was inscribed as a UNESCO World Heritage Site in 1986.",
+   "hi": "खजुराहो के मंदिर चंदेल शासकों ने बनवाए; कंदरिया महादेव इनमें सबसे बड़ा मंदिर है। खजुराहो स्मारक समूह (मध्य प्रदेश) को 1986 में यूनेस्को विश्व धरोहर स्थल घोषित किया गया।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Gandhara, Mathura and Amaravati schools of sculpture",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the schools of sculpture in Column – I with the material mainly used by them in Column – II.",
+   "hi": "कॉलम – I के मूर्तिकला शैलियों को कॉलम – II में उनके द्वारा मुख्य रूप से प्रयुक्त सामग्री से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Gandhara",
+     "hi": "गांधार"
+    },
+    {
+     "en": "Mathura",
+     "hi": "मथुरा"
+    },
+    {
+     "en": "Amaravati",
+     "hi": "अमरावती"
+    }
+   ],
+   "right": [
+    {
+     "en": "White marble",
+     "hi": "सफेद संगमरमर"
+    },
+    {
+     "en": "Grey (blue-grey) schist",
+     "hi": "स्लेटी (नीला-स्लेटी) शिस्ट"
+    },
+    {
+     "en": "Spotted red sandstone",
+     "hi": "चित्तीदार लाल बलुआ पत्थर"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-a, 2-b, 3-c",
+    "hi": "1-a, 2-b, 3-c"
+   },
+   {
+    "en": "1-c, 2-b, 3-a",
+    "hi": "1-c, 2-b, 3-a"
+   },
+   {
+    "en": "1-b, 2-a, 3-c",
+    "hi": "1-b, 2-a, 3-c"
+   },
+   {
+    "en": "1-b, 2-c, 3-a",
+    "hi": "1-b, 2-c, 3-a"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Gandhara images were carved in grey schist with Greco-Roman influence, Mathura used local spotted red sandstone, and the Amaravati school of the Krishna valley used white marble. Gandhara and Mathura both flourished under Kushana patronage.",
+   "hi": "गांधार शैली की मूर्तियाँ यूनानी-रोमन प्रभाव के साथ स्लेटी शिस्ट में, मथुरा शैली स्थानीय चित्तीदार लाल बलुआ पत्थर में और कृष्णा घाटी की अमरावती शैली सफेद संगमरमर में बनीं। गांधार और मथुरा दोनों शैलियाँ कुषाण संरक्षण में फली-फूलीं।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Ajanta caves and Vakataka patronage",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The later group of Buddhist caves and murals at Ajanta (5th century CE) was created mainly under the patronage of which dynasty?",
+   "hi": "अजंता की बौद्ध गुफाओं और भित्तिचित्रों का परवर्ती समूह (5वीं शताब्दी ई.) मुख्य रूप से किस राजवंश के संरक्षण में बना?"
+  },
+  "options": [
+   {
+    "en": "Vakataka",
+    "hi": "वाकाटक"
+   },
+   {
+    "en": "Rashtrakuta",
+    "hi": "राष्ट्रकूट"
+   },
+   {
+    "en": "Pallava",
+    "hi": "पल्लव"
+   },
+   {
+    "en": "Chola",
+    "hi": "चोल"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The later Mahayana caves of Ajanta were excavated under the Vakataka king Harishena and his feudatories; the earlier caves date to the Satavahana period. The murals mostly depict Jataka stories and the life of the Buddha.",
+   "hi": "अजंता की परवर्ती महायान गुफाएँ वाकाटक राजा हरिषेण और उसके सामंतों के काल में बनीं; प्रारंभिक गुफाएँ सातवाहन काल की हैं। भित्तिचित्रों में मुख्यतः जातक कथाएँ और बुद्ध का जीवन चित्रित है।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Kailasa temple, Ellora",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "The rock-cut Kailasa temple (Cave 16) at Ellora is credited to which Rashtrakuta ruler?",
+   "hi": "एलोरा का शैलकृत कैलाश मंदिर (गुफा 16) किस राष्ट्रकूट शासक की देन माना जाता है?"
+  },
+  "options": [
+   {
+    "en": "Dantidurga",
+    "hi": "दंतिदुर्ग"
+   },
+   {
+    "en": "Krishna I",
+    "hi": "कृष्ण प्रथम"
+   },
+   {
+    "en": "Amoghavarsha I",
+    "hi": "अमोघवर्ष प्रथम"
+   },
+   {
+    "en": "Govinda III",
+    "hi": "गोविंद तृतीय"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "The Kailasa temple was carved top-down out of a single rock in the 8th century under Krishna I. Ellora has Buddhist, Hindu and Jain caves and became a UNESCO World Heritage Site in 1983; Dantidurga was the founder of the Rashtrakuta dynasty.",
+   "hi": "कैलाश मंदिर 8वीं शताब्दी में कृष्ण प्रथम के शासनकाल में एक ही चट्टान को ऊपर से नीचे काटकर बनाया गया। एलोरा में बौद्ध, हिंदू और जैन गुफाएँ हैं तथा यह 1983 में यूनेस्को विश्व धरोहर स्थल बना; दंतिदुर्ग राष्ट्रकूट वंश का संस्थापक था।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Indo-Islamic monuments chronology",
+  "format": "chronology",
+  "difficulty": 3,
+  "q": {
+   "en": "Arrange the following monuments in the chronological order of their construction (earliest first):",
+   "hi": "निम्नलिखित स्मारकों को उनके निर्माण के कालक्रम (सबसे पहले से) में व्यवस्थित कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Buland Darwaza, Fatehpur Sikri",
+    "hi": "बुलंद दरवाज़ा, फतेहपुर सीकरी"
+   },
+   {
+    "en": "Alai Darwaza, Delhi",
+    "hi": "अलाई दरवाज़ा, दिल्ली"
+   },
+   {
+    "en": "Quwwat-ul-Islam mosque, Delhi",
+    "hi": "कुव्वत-उल-इस्लाम मस्जिद, दिल्ली"
+   },
+   {
+    "en": "Humayun's Tomb, Delhi",
+    "hi": "हुमायूँ का मकबरा, दिल्ली"
+   }
+  ],
+  "tail": {
+   "en": "Select the correct answer using the code given below:",
+   "hi": "नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:"
+  },
+  "options": [
+   {
+    "en": "2, 3, 4, 1",
+    "hi": "2, 3, 4, 1"
+   },
+   {
+    "en": "3, 2, 1, 4",
+    "hi": "3, 2, 1, 4"
+   },
+   {
+    "en": "3, 2, 4, 1",
+    "hi": "3, 2, 4, 1"
+   },
+   {
+    "en": "2, 3, 1, 4",
+    "hi": "2, 3, 1, 4"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Quwwat-ul-Islam mosque (1190s, Qutbuddin Aibak) → Alai Darwaza (1311, Alauddin Khalji; first building with true arches and a true dome in India) → Humayun's Tomb (1560s) → Buland Darwaza (built by Akbar to commemorate his victory over Gujarat).",
+   "hi": "कुव्वत-उल-इस्लाम मस्जिद (1190 का दशक, कुतुबुद्दीन ऐबक) → अलाई दरवाज़ा (1311, अलाउद्दीन खिलजी; भारत में वास्तविक मेहराब और वास्तविक गुंबद वाली पहली इमारत) → हुमायूँ का मकबरा (1560 का दशक) → बुलंद दरवाज़ा (अकबर ने गुजरात विजय की स्मृति में बनवाया)।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Classical Sanskrit dramatists",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Who is the author of the Sanskrit drama 'Uttararamacharita'?",
+   "hi": "संस्कृत नाटक 'उत्तररामचरित' के रचयिता कौन हैं?"
+  },
+  "options": [
+   {
+    "en": "Kalidasa",
+    "hi": "कालिदास"
+   },
+   {
+    "en": "Shudraka",
+    "hi": "शूद्रक"
+   },
+   {
+    "en": "Banabhatta",
+    "hi": "बाणभट्ट"
+   },
+   {
+    "en": "Bhavabhuti",
+    "hi": "भवभूति"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Bhavabhuti wrote Uttararamacharita, Mahaviracharita and Malatimadhava. Shudraka wrote Mrichchhakatika, Banabhatta wrote Kadambari and Harshacharita, and Kalidasa wrote Abhijnanashakuntalam.",
+   "hi": "भवभूति ने उत्तररामचरित, महावीरचरित और मालतीमाधव की रचना की। शूद्रक ने मृच्छकटिकम्, बाणभट्ट ने कादम्बरी और हर्षचरित तथा कालिदास ने अभिज्ञानशाकुन्तलम् लिखा।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Ancient Indian scientific texts",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the texts in Column – I with their authors in Column – II.",
+   "hi": "कॉलम – I के ग्रंथों को कॉलम – II के उनके रचनाकारों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Aryabhatiya",
+     "hi": "आर्यभटीय"
+    },
+    {
+     "en": "Charaka Samhita",
+     "hi": "चरक संहिता"
+    },
+    {
+     "en": "Sushruta Samhita",
+     "hi": "सुश्रुत संहिता"
+    },
+    {
+     "en": "Lilavati",
+     "hi": "लीलावती"
+    }
+   ],
+   "right": [
+    {
+     "en": "Charaka",
+     "hi": "चरक"
+    },
+    {
+     "en": "Bhaskaracharya (Bhaskara II)",
+     "hi": "भास्कराचार्य (भास्कर द्वितीय)"
+    },
+    {
+     "en": "Aryabhata",
+     "hi": "आर्यभट"
+    },
+    {
+     "en": "Sushruta",
+     "hi": "सुश्रुत"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-a, 3-d, 4-b",
+    "hi": "1-c, 2-a, 3-d, 4-b"
+   },
+   {
+    "en": "1-b, 2-a, 3-d, 4-c",
+    "hi": "1-b, 2-a, 3-d, 4-c"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   },
+   {
+    "en": "1-a, 2-c, 3-b, 4-d",
+    "hi": "1-a, 2-c, 3-b, 4-d"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Aryabhata wrote the Aryabhatiya (499 CE), Charaka Samhita is a classic of Ayurvedic medicine, Sushruta Samhita deals with surgery, and Lilavati, the arithmetic part of the Siddhanta Shiromani, is by Bhaskaracharya.",
+   "hi": "आर्यभटीय (499 ई.) आर्यभट की रचना है, चरक संहिता आयुर्वेदिक चिकित्सा का प्रमुख ग्रंथ है, सुश्रुत संहिता शल्य चिकित्सा से संबंधित है और सिद्धांत शिरोमणि का अंकगणित भाग लीलावती भास्कराचार्य द्वारा रचित है।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Classical languages - 2024 additions",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "en": "In October 2024 the Government of India granted classical language status to five more languages. Which of the following was NOT among them?",
+   "hi": "अक्टूबर 2024 में भारत सरकार ने पाँच और भाषाओं को शास्त्रीय भाषा का दर्जा दिया। निम्नलिखित में से कौन सी भाषा उनमें शामिल नहीं थी?"
+  },
+  "options": [
+   {
+    "en": "Marathi",
+    "hi": "मराठी"
+   },
+   {
+    "en": "Pali",
+    "hi": "पालि"
+   },
+   {
+    "en": "Odia",
+    "hi": "ओड़िया"
+   },
+   {
+    "en": "Bengali",
+    "hi": "बांग्ला"
+   }
+  ],
+  "answer": 2,
+  "asOf": "October 2024",
+  "exp": {
+   "en": "The October 2024 additions were Marathi, Pali, Prakrit, Assamese and Bengali, taking the total to 11. Odia had already been declared a classical language in 2014; Tamil was the first, in 2004.",
+   "hi": "अक्टूबर 2024 में मराठी, पालि, प्राकृत, असमिया और बांग्ला जोड़ी गईं, जिससे कुल संख्या 11 हो गई। ओड़िया को 2014 में ही शास्त्रीय भाषा घोषित किया जा चुका था; 2004 में तमिल पहली शास्त्रीय भाषा बनी थी।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Bhakti literature and languages",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following pairs is NOT correctly matched?",
+   "hi": "निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Ramcharitmanas – Awadhi",
+    "hi": "रामचरितमानस – अवधी"
+   },
+   {
+    "en": "Sursagar – Awadhi",
+    "hi": "सूरसागर – अवधी"
+   },
+   {
+    "en": "Bijak – Kabir",
+    "hi": "बीजक – कबीर"
+   },
+   {
+    "en": "Padmavat – Malik Muhammad Jayasi",
+    "hi": "पद्मावत – मलिक मुहम्मद जायसी"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Surdas composed the Sursagar in Braj Bhasha, not Awadhi. Tulsidas wrote the Ramcharitmanas in Awadhi, Kabir's sayings are collected in the Bijak, and Jayasi's Sufi romance Padmavat is also in Awadhi.",
+   "hi": "सूरदास ने सूरसागर की रचना ब्रजभाषा में की, अवधी में नहीं। तुलसीदास ने रामचरितमानस अवधी में लिखा, कबीर की वाणी बीजक में संकलित है और जायसी का सूफी प्रेमाख्यान पद्मावत भी अवधी में है।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Classical dances and states",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Sattriya, recognised as a classical dance by the Sangeet Natak Akademi in 2000, belongs to which state?",
+   "hi": "वर्ष 2000 में संगीत नाटक अकादमी द्वारा शास्त्रीय नृत्य के रूप में मान्य सत्रिया किस राज्य से संबंधित है?"
+  },
+  "options": [
+   {
+    "en": "Manipur",
+    "hi": "मणिपुर"
+   },
+   {
+    "en": "Odisha",
+    "hi": "ओडिशा"
+   },
+   {
+    "en": "Kerala",
+    "hi": "केरल"
+   },
+   {
+    "en": "Assam",
+    "hi": "असम"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Sattriya was developed in the sattras (monasteries) of Assam by Srimanta Sankardeva. Among other classical dances, Mohiniyattam is from Kerala, Kuchipudi from Andhra Pradesh and Manipuri from Manipur.",
+   "hi": "सत्रिया का विकास श्रीमंत शंकरदेव द्वारा असम के सत्रों (मठों) में हुआ। अन्य शास्त्रीय नृत्यों में मोहिनीअट्टम केरल का, कुचिपुड़ी आंध्र प्रदेश का और मणिपुरी मणिपुर का है।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Purandara Dasa and Carnatic music",
+  "format": "assertion_reason",
+  "difficulty": 3,
+  "q": {
+   "en": "Read the following Assertion (A) and Reason (R) and choose the correct answer:",
+   "hi": "निम्नलिखित अभिकथन (A) और कारण (R) को पढ़िए तथा सही उत्तर चुनिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): Purandara Dasa is called the 'Pitamaha' (father) of Carnatic music.",
+    "hi": "अभिकथन (A): पुरंदर दास को कर्नाटक संगीत का 'पितामह' कहा जाता है।"
+   },
+   {
+    "en": "Reason (R): He framed the graded basic lessons, such as sarali varisai and alankaras in raga Mayamalavagowla, that are still used to teach beginners.",
+    "hi": "कारण (R): उन्होंने राग मायामालवगौल में सरली वरिसै और अलंकार जैसे क्रमिक प्रारंभिक पाठ तैयार किए, जिनसे आज भी नौसिखियों को सिखाया जाता है।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both A and R are true, and R is the correct explanation of A.",
+    "hi": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।"
+   },
+   {
+    "en": "Both A and R are true, but R is not the correct explanation of A.",
+    "hi": "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है।"
+   },
+   {
+    "en": "A is true, but R is false.",
+    "hi": "A सही है, परंतु R गलत है।"
+   },
+   {
+    "en": "A is false, but R is true.",
+    "hi": "A गलत है, परंतु R सही है।"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "Purandara Dasa (16th century, Vijayanagara period) earned the title because he systematised the teaching of Carnatic music through these graded lessons. In Hindustani music, Amir Khusrau is traditionally credited with developing qawwali and tarana.",
+   "hi": "पुरंदर दास (16वीं शताब्दी, विजयनगर काल) को यह उपाधि इसलिए मिली क्योंकि उन्होंने इन क्रमिक पाठों के माध्यम से कर्नाटक संगीत की शिक्षा को व्यवस्थित किया। हिंदुस्तानी संगीत में परंपरागत रूप से अमीर खुसरो को कव्वाली और तराना के विकास का श्रेय दिया जाता है।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Folk and tribal paintings and states",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the painting traditions in Column – I with the states in Column – II.",
+   "hi": "कॉलम – I की चित्रकला परंपराओं को कॉलम – II के राज्यों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Madhubani",
+     "hi": "मधुबनी"
+    },
+    {
+     "en": "Warli",
+     "hi": "वारली"
+    },
+    {
+     "en": "Pithora",
+     "hi": "पिथोरा"
+    },
+    {
+     "en": "Kalamkari",
+     "hi": "कलमकारी"
+    }
+   ],
+   "right": [
+    {
+     "en": "Gujarat",
+     "hi": "गुजरात"
+    },
+    {
+     "en": "Andhra Pradesh",
+     "hi": "आंध्र प्रदेश"
+    },
+    {
+     "en": "Bihar",
+     "hi": "बिहार"
+    },
+    {
+     "en": "Maharashtra",
+     "hi": "महाराष्ट्र"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-a, 3-d, 4-b",
+    "hi": "1-c, 2-a, 3-d, 4-b"
+   },
+   {
+    "en": "1-d, 2-c, 3-a, 4-b",
+    "hi": "1-d, 2-c, 3-a, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Madhubani (Mithila) painting is from Bihar, Warli from the tribal belt of Maharashtra, Pithora is the ritual wall painting of the Rathwa Bhils of Gujarat, and Kalamkari (pen-drawn textile art) comes from Srikalahasti and Machilipatnam in Andhra Pradesh.",
+   "hi": "मधुबनी (मिथिला) चित्रकला बिहार की, वारली महाराष्ट्र के जनजातीय क्षेत्र की, पिथोरा गुजरात के राठवा भीलों की अनुष्ठानिक भित्ति चित्रकला है और कलमकारी (कलम से बनी वस्त्र कला) आंध्र प्रदेश के श्रीकालहस्ती और मछलीपट्टनम से संबंधित है।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Bengal School and Bharat Mata",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The painting 'Bharat Mata' (1905), made during the Swadeshi movement, was painted by:",
+   "hi": "स्वदेशी आंदोलन के दौरान बनाया गया चित्र 'भारत माता' (1905) किसने चित्रित किया था?"
+  },
+  "options": [
+   {
+    "en": "Abanindranath Tagore",
+    "hi": "अवनींद्रनाथ टैगोर"
+   },
+   {
+    "en": "Raja Ravi Varma",
+    "hi": "राजा रवि वर्मा"
+   },
+   {
+    "en": "Nandalal Bose",
+    "hi": "नंदलाल बोस"
+   },
+   {
+    "en": "Amrita Sher-Gil",
+    "hi": "अमृता शेरगिल"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Abanindranath Tagore, founder of the Bengal School, painted Bharat Mata in a watercolour style inspired by Indian traditions. Raja Ravi Varma used European oil technique and spread his mythological images through oleographs printed at his own press near Bombay.",
+   "hi": "बंगाल शैली के संस्थापक अवनींद्रनाथ टैगोर ने भारतीय परंपरा से प्रेरित जलरंग शैली में भारत माता चित्रित की। राजा रवि वर्मा ने यूरोपीय तैल तकनीक अपनाई और बंबई के निकट अपने छापेखाने से छपे ओलियोग्राफ द्वारा अपने पौराणिक चित्रों को लोकप्रिय बनाया।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Jnanpith Award",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about the Jnanpith Award:",
+   "hi": "ज्ञानपीठ पुरस्कार के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "The first Jnanpith Award (1965) was given to the Malayalam poet G. Sankara Kurup.",
+    "hi": "प्रथम ज्ञानपीठ पुरस्कार (1965) मलयालम कवि जी. शंकर कुरुप को दिया गया था।"
+   },
+   {
+    "en": "Vinod Kumar Shukla, selected in March 2025 for the 59th Jnanpith Award, was the first Jnanpith laureate from Chhattisgarh.",
+    "hi": "मार्च 2025 में 59वें ज्ञानपीठ पुरस्कार के लिए चुने गए विनोद कुमार शुक्ल छत्तीसगढ़ के पहले ज्ञानपीठ पुरस्कार विजेता थे।"
+   },
+   {
+    "en": "Vinod Kumar Shukla was given the award for his writing in the Chhattisgarhi language.",
+    "hi": "विनोद कुमार शुक्ल को यह पुरस्कार छत्तीसगढ़ी भाषा में उनके लेखन के लिए दिया गया।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "asOf": "March 2025",
+  "src": "https://www.newsonair.gov.in/hindi-writer-vinod-kumar-shukla-wins-jnanpith-award",
+  "exp": {
+   "en": "Statements 1 and 2 are correct. G. Sankara Kurup won the first award for 'Odakkuzhal'. Vinod Kumar Shukla, author of 'Naukar Ki Kameez' and 'Deewar Mein Ek Khidki Rehti Thi', wrote in Hindi, so statement 3 is wrong.",
+   "hi": "कथन 1 और 2 सही हैं। जी. शंकर कुरुप को प्रथम पुरस्कार 'ओडक्कुझल' के लिए मिला। 'नौकर की कमीज़' और 'दीवार में एक खिड़की रहती थी' के रचयिता विनोद कुमार शुक्ल हिंदी में लिखते थे, अतः कथन 3 गलत है।"
+  }
+ }
+]

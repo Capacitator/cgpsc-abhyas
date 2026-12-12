@@ -1,0 +1,752 @@
+[
+{
+"year": 2023,
+"paper": 1,
+"n": 51,
+"q": "Match the location of following industries in Chhattisgarh. (a) Bharat Aluminium Company Limited (b) Jute industry (c) Lafarge Cement Limited (d) Kosa cloth industry -- (i) Sonadih (ii) Janjgir Champa (iii) Korba (iv) Raigarh. Code (a)(b)(c)(d):",
+"options": [
+"(iii) (iv) (i) (ii)",
+"(i) (ii) (iii) (iv)",
+"(iv) (iii) (ii) (i)",
+"(iii) (ii) (iv) (i)"
+],
+"format": "match",
+"topic": "CG_IND",
+"subtopic": "Industry locations in CG"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 52,
+"q": "Who is author of the book \"Adivasi Sangeet\"?",
+"options": [
+"Dr. Hiralal Shukla",
+"Shiv Kumar Pandey",
+"Smt. Tara Shukla",
+"Verrier Elwin"
+],
+"format": "direct",
+"topic": "CG_CUL",
+"subtopic": "Author of Adivasi Sangeet"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 53,
+"q": "Given below are two statements, one is labelled as Assertion (A) and the other as Reason (R). Assertion (A): 'Lingo Pen' is the founder of origin of Ghotul. Reason (R): 'Lingo Pen' is also an agriculture god of Bastar land.",
+"options": [
+"Both (A) and (R) are correct",
+"(A) is wrong and (R) is correct",
+"(A) is correct and (R) is wrong",
+"Both (A) and (R) are wrong"
+],
+"format": "assertion_reason",
+"topic": "CG_TRB",
+"subtopic": "Lingo Pen and Ghotul"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 54,
+"q": "In which of the following districts the number of women in sex ratio is highest?",
+"options": [
+"Kanker",
+"Kondagaon",
+"Koriya",
+"Korba"
+],
+"format": "direct",
+"topic": "CG_GEO",
+"subtopic": "District with highest sex ratio"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 55,
+"q": "With reference to Demographic Dividend in Chhattisgarh, which of the following age group has the highest population?",
+"options": [
+"0 - 14 years",
+"15 - 64 years",
+"More than 64 years",
+"More than 100 years"
+],
+"format": "direct",
+"topic": "CG_GEO",
+"subtopic": "Demographic dividend age group"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 56,
+"q": "Roka-Chheka Abhiyan 2023 in Chhattisgarh is started",
+"options": [
+"5 June",
+"5 July",
+"6 June",
+"6 July"
+],
+"format": "direct",
+"topic": "CG_CA",
+"subtopic": "Roka-Chheka Abhiyan start date"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 57,
+"q": "Females of which tribe celebrate 'Kappal Pandum' festival?",
+"options": [
+"Dorla",
+"Bhatra",
+"Halba",
+"Muria"
+],
+"format": "direct",
+"topic": "CG_TRB",
+"subtopic": "Kappal Pandum festival tribe"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 58,
+"q": "Identify the correct sequence of the following districts of Chhattisgarh in ascending order of their year of declaration.",
+"options": [
+"Bilaspur -> Surguja -> Bastar -> Durg",
+"Surguja -> Bastar -> Durg -> Bilaspur",
+"Bilaspur -> Bastar -> Surguja -> Durg",
+"Surguja -> Durg -> Bastar -> Bilaspur"
+],
+"format": "chronology",
+"topic": "CG_HIS",
+"subtopic": "Order of formation of old districts"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 59,
+"q": "Who is the winner of the IACP International Award of first female IPS of Chhattisgarh?",
+"options": [
+"Richa Sharma",
+"Lalita Mehar",
+"Ankita Sharma",
+"Bhavana Gupta"
+],
+"format": "direct",
+"topic": "CG_CA",
+"subtopic": "IACP award female IPS"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 60,
+"q": "In the inscriptions of Mahashivagupta Balarjuna, the ruler of Pandu dynasty of Sirpur, the name of following poet or citation writer is not found",
+"options": [
+"Ishan",
+"Dev Dandi",
+"Sumangal",
+"Bhaskar"
+],
+"format": "negative",
+"topic": "CG_HIS",
+"subtopic": "Panduvanshi Balarjuna inscription poets"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 61,
+"q": "Which of the following is/are not true? (i) Javanphool and Motichoor are aromatic varieties of paddy in Chhattisgarh. (ii) Rainfed Area Development aims to increase the productivity and sustainability of agriculture through integrated cropping. (iii) Kali Kamod and Loctimanchi are pulse and oil-seed crops.",
+"options": [
+"Only (iii)",
+"(ii) and (iii)",
+"(i) and (iii)",
+"Only (i)"
+],
+"format": "negative",
+"topic": "CG_ECO",
+"subtopic": "Aromatic paddy varieties, RAD scheme"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 62,
+"q": "Who among the following is regarded as the first literary in 'Halbi'?",
+"options": [
+"Lala Jagdalpuri",
+"Thakur Puran Singh",
+"Babu Rewaram",
+"Harisingh Thakur"
+],
+"format": "direct",
+"topic": "CG_CUL",
+"subtopic": "First Halbi litterateur"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 63,
+"q": "Match the following about Chhattisgarh Panchayat Raj Adhiniyam 1993. (a) Notification of village (b) Definitions (c) Election of President and Vice President of Janpad Panchayat (d) No confidence motion against Sarpanch and Upsarpanch -- (1) Article-2 (2) Article-3 (3) Article-21 (4) Article-25. Code (a)(b)(c)(d):",
+"options": [
+"(1) (2) (3) (4)",
+"(2) (1) (4) (3)",
+"(2) (3) (1) (4)",
+"(4) (3) (2) (1)"
+],
+"format": "match",
+"topic": "CG_ADM",
+"subtopic": "Panchayat Raj Act 1993 sections"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 64,
+"q": "Select the right option of the British administrators, according to their period of service, in right order, during the period of British control in Chhattisgarh. (i) Captain Crafaurd (ii) Major Agnew (iii) Mr. Sendis (iv) Captain Edmand",
+"options": [
+"(iii) (i) (iv) (ii)",
+"(i) (ii) (iii) (iv)",
+"(iv) (ii) (iii) (i)",
+"(ii) (iv) (i) (iii)"
+],
+"format": "chronology",
+"topic": "CG_HIS",
+"subtopic": "British superintendents order"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 65,
+"q": "Names of major musical instruments of 'Gadwa Baja' are (a) Jhanjh (b) Nagada (c) Mohri (d) Bansuri",
+"options": [
+"(a), (b) and (d)",
+"(b), (c) and (d)",
+"(a), (c) and (d)",
+"(a), (b) and (c)"
+],
+"format": "statements",
+"topic": "CG_CUL",
+"subtopic": "Gadwa Baja instruments"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 66,
+"q": "What are defined under Article 3 of Chhattisgarh Municipalities Act 1961? (1) Assessment list (2) Balance Sheet (3) Collector (4) Colonization",
+"options": [
+"(1), (2), (3), (4)",
+"(1), (2), (4)",
+"(1), (3), (4)",
+"(2), (3), (4)"
+],
+"format": "statements",
+"topic": "CG_ADM",
+"subtopic": "Municipalities Act 1961 definitions"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 67,
+"q": "Every year on which date 'Chhattisgarhi Rajbhasa Diwas' is celebrated?",
+"options": [
+"01 November",
+"14 November",
+"27 November",
+"28 November"
+],
+"format": "direct",
+"topic": "CG_CUL",
+"subtopic": "Chhattisgarhi Rajbhasha Diwas date"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 68,
+"q": "STPI - Software Technology Parks of India's Centre is situated at",
+"options": [
+"Nawa Raipur",
+"Bhilai",
+"Rajnand Gaon",
+"Bilaspur"
+],
+"format": "direct",
+"topic": "CG_IND",
+"subtopic": "STPI centre location"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 69,
+"q": "Select the right option of the reign of the following Kalchuri rulers of Raipur, according to Babu Revaram. (i) Chamund Singh Dev (ii) Somdatt (iii) Jait Singh Dev (iv) Man Singh Dev",
+"options": [
+"(i) (ii) (iii) (iv)",
+"(iv) (i) (iii) (ii)",
+"(iv) (iii) (ii) (i)",
+"(i) (iii) (iv) (ii)"
+],
+"format": "chronology",
+"topic": "CG_HIS",
+"subtopic": "Raipur Kalchuri rulers order"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 70,
+"q": "As per Chhattisgarh Panchayat Raj Adhiniyam 1993 \"Every Panchayat shall establish a fund to be called the Panchayat fund and all sums received by the Panchayat shall form part of the fund.\" It is stated in",
+"options": [
+"Article - 62",
+"Article - 63",
+"Article - 65",
+"Article - 66"
+],
+"format": "direct",
+"topic": "CG_ADM",
+"subtopic": "Panchayat fund section"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 71,
+"q": "In Muria tribe, the song sung at the time of death by the aged people is known as",
+"options": [
+"Lingo Pata",
+"Ghotul Pata",
+"Maram Pata",
+"Hulki Pata"
+],
+"format": "direct",
+"topic": "CG_TRB",
+"subtopic": "Muria death song"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 72,
+"q": "In the first cabinet of the legislative council of the Central Provinces and Berar, after the elections of 1937, Pt. Ravishankar Shukla was on which position?",
+"options": [
+"Prime Minister",
+"Chief Minister",
+"P.W.D. Minister",
+"Education Minister"
+],
+"format": "direct",
+"topic": "CG_HIS",
+"subtopic": "Ravishankar Shukla 1937 cabinet"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 73,
+"q": "Who is the first Deputy Chief Minister of Chhattisgarh?",
+"options": [
+"Arun Sao",
+"Mohan Markam",
+"T. S. Singhdeo",
+"Vijay Sharma"
+],
+"format": "direct",
+"topic": "CG_CA",
+"subtopic": "First Deputy CM"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 74,
+"q": "Match the following sites of precious minerals in Chhattisgarh. (a) Alexandrite (b) Corundum (c) Gold (d) Diamond -- (i) Bijapur (ii) Devbhog (iii) Mainpur (iv) Balodabazar. Code (a)(b)(c)(d):",
+"options": [
+"(ii) (i) (iv) (iii)",
+"(i) (ii) (iii) (iv)",
+"(iv) (iii) (ii) (i)",
+"(iii) (ii) (i) (iv)"
+],
+"format": "match",
+"topic": "CG_IND",
+"subtopic": "Precious mineral sites"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 75,
+"q": "Where are the Family Courts established in following? (1) Kanker (2) Balod (3) Janjgeer Champa (4) Kabirdham",
+"options": [
+"(1), (2), (3), (4)",
+"(2), (3), (4)",
+"(1), (3), (4)",
+"(1) and (3)"
+],
+"format": "statements",
+"topic": "CG_ADM",
+"subtopic": "Family court locations"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 76,
+"q": "Select the right group of forts from the following group of forts being ruled from Ratanpur during the Kalchuri period.",
+"options": [
+"Kharod, Lafa, Chhuri, Pander Bhattha",
+"Uparoda, Khallari, Navagarh, Mohandi",
+"Lafa, Navagarh, Simga, Matin",
+"Akalvada, Tengangarh, Lavan, Maaro"
+],
+"format": "direct",
+"topic": "CG_HIS",
+"subtopic": "Ratanpur Kalchuri garhs"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 77,
+"q": "According to the Economic Survey 2022-23 the forest area of the State is",
+"options": [
+"60,038 square kilometer",
+"59,772 square kilometer",
+"59,702 square kilometer",
+"57,972 square kilometer"
+],
+"format": "direct",
+"topic": "CG_ECO",
+"subtopic": "State forest area Economic Survey"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 78,
+"q": "In folk culture of Bastar which among the following wood is used to prepare 'Mongrahan Kham' in 'Vivah-Mando' (Mandap)?",
+"options": [
+"Mahua",
+"Bel",
+"Aam",
+"Sarai"
+],
+"format": "direct",
+"topic": "CG_TRB",
+"subtopic": "Bastar marriage mandap wood"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 79,
+"q": "Who was the first Governor of Chhattisgarh State?",
+"options": [
+"D. N. Sahay",
+"E. L. S. Narasimhan",
+"K. M. Seth",
+"Shekhar Dutt"
+],
+"format": "direct",
+"topic": "CG_ADM",
+"subtopic": "First Governor"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 80,
+"q": "Match the folk festival based on agriculture of Bastar with the agriculture work. (a) Kare Pandum (b) Botigati Pandum (c) Pachchig Pandum (d) Toram Pandum -- (i) Festival of cutting (ii) Festival of Biyasi (iii) Festival of cutting tree and burning (iv) Festival of seed sowing. Code (a)(b)(c)(d):",
+"options": [
+"(iii) (iv) (ii) (i)",
+"(i) (ii) (iii) (iv)",
+"(iv) (iii) (ii) (i)",
+"(ii) (iv) (iii) (i)"
+],
+"format": "match",
+"topic": "CG_TRB",
+"subtopic": "Bastar agricultural pandum festivals"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 81,
+"q": "'Lakh' is not obtained from which of the following trees of Chhattisgarh?",
+"options": [
+"Palash",
+"Kusum",
+"Parijat",
+"Ber"
+],
+"format": "negative",
+"topic": "CG_ECO",
+"subtopic": "Lac host trees"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 82,
+"q": "What are right about Chhattisgarh Panchayat Raj Adhiniyam 1993, functions of Gram Panchayat? (1) It is mentioned in Article 49. (2) Article 49 has 30 subclauses. (3) Regulation of sale and preservation of meat. (4) The establishment, maintenance and supervision of fair price shops under public distribution system.",
+"options": [
+"(1), (2), (3), (4)",
+"(1), (2), (4)",
+"(2), (3), (4)",
+"(1) and (4)"
+],
+"format": "statements",
+"topic": "CG_ADM",
+"subtopic": "Gram Panchayat functions section 49"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 83,
+"q": "As per the Census 2011, how many districts of the Chhattisgarh State have more than 25% scheduled tribe population?",
+"options": [
+"14",
+"16",
+"17",
+"15"
+],
+"format": "direct",
+"topic": "CG_GEO",
+"subtopic": "Districts with >25% ST population"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 84,
+"q": "Who is awarded with Rohini Nayyer Award 2023?",
+"options": [
+"Amolkar Sangam",
+"Deenanath Rajput",
+"Neil Shanker",
+"Surya Charan"
+],
+"format": "direct",
+"topic": "CG_CA",
+"subtopic": "Rohini Nayyar Award 2023"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 85,
+"q": "What are the criteria of classify some of the scheduled tribes as 'PVTG'? (i) Caste (ii) Declining population or static population (iii) Extremely low literacy (iv) Sex ratio",
+"options": [
+"(i) and (ii) are correct",
+"(iii) and (iv) are correct",
+"(i) and (iv) are correct",
+"(ii) and (iii) are correct"
+],
+"format": "statements",
+"topic": "CG_TRB",
+"subtopic": "PVTG criteria"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 86,
+"q": "The Maratha rulers of Ratanpur used the following language in their administrative documents",
+"options": [
+"Marathi",
+"Modi",
+"Urdu",
+"All the above"
+],
+"format": "direct",
+"topic": "CG_HIS",
+"subtopic": "Maratha administrative language"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 87,
+"q": "Read the following statements and choose the correct option. Statement I: At present irrigation facility is available in more than 49 percent area from all the irrigation sources of the State. Statement II: Shakambhari scheme helps small marginal farmers to install irrigation wells and pumps. Statement III: Use of treated (certified) seeds is the main basis for increasing agricultural production and productivity.",
+"options": [
+"Statement I, II and III all are correct",
+"Statement I, II and III all are incorrect",
+"Only Statement I and III are correct",
+"Only Statement I is incorrect"
+],
+"format": "statements",
+"topic": "CG_ECO",
+"subtopic": "Irrigation, Shakambhari scheme, seeds"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 88,
+"q": "Who was founder of 'Kaktiya dynasty' in Bastar?",
+"options": [
+"Bhairav Dev",
+"Jaysingh Dev",
+"Annamdev",
+"Praveerchandra Bhanjdev"
+],
+"format": "direct",
+"topic": "CG_HIS",
+"subtopic": "Kakatiya dynasty founder Bastar"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 89,
+"q": "In which of the following districts of Chhattisgarh Geo-thermal Power Plant is proposed for establishment?",
+"options": [
+"Korba",
+"Balrampur",
+"Durg",
+"Kanker"
+],
+"format": "direct",
+"topic": "CG_IND",
+"subtopic": "Geothermal power plant"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 90,
+"q": "Which is the smallest district of Chhattisgarh in area?",
+"options": [
+"Koriya",
+"Durg",
+"Gaurella-Pendra-Marwahi",
+"Bemetara"
+],
+"format": "direct",
+"topic": "CG_GEO",
+"subtopic": "Smallest district by area"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 91,
+"q": "Who was the first Chief Justice of Bilaspur High Court?",
+"options": [
+"W. A. Shishak",
+"Ramesh Sinha",
+"A. K. Patnaik",
+"A. S. V. Moorthy"
+],
+"format": "direct",
+"topic": "CG_ADM",
+"subtopic": "First Chief Justice High Court"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 92,
+"q": "Which of the following latitudes passes through Chhattisgarh?",
+"options": [
+"0 degree latitude",
+"23 1/2 degree North latitude",
+"23 1/2 degree South latitude",
+"66 1/2 degree North latitude"
+],
+"format": "direct",
+"topic": "CG_GEO",
+"subtopic": "Tropic of Cancer through CG"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 93,
+"q": "The following event did not happen during the reign of Raghuji third in Chhattisgarh",
+"options": [
+"Eradication of the Sati system",
+"The revolt of the Gond King of Dhamdha",
+"Ban on human sacrifice",
+"The arrival of British Traveller George Forester to Chhattisgarh"
+],
+"format": "negative",
+"topic": "CG_HIS",
+"subtopic": "Raghuji III reign events"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 94,
+"q": "Match an item in List-I with an item in List-II. List-I: (a) 'Tat' musical instrument (b) 'Vitat' musical instrument (c) 'Ghan' musical instrument (d) 'Sushir' musical instrument. List-II: (i) 'Chitkul' (ii) 'Karnal' (iii) 'Tasa' (iv) 'Dhankul'. Code (a)(b)(c)(d):",
+"options": [
+"(iv) (i) (ii) (iii)",
+"(iv) (iii) (i) (ii)",
+"(iv) (ii) (i) (iii)",
+"(ii) (iv) (iii) (i)"
+],
+"format": "match",
+"topic": "CG_CUL",
+"subtopic": "Folk instrument classes"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 95,
+"q": "Which are the right about the Chhattisgarh Panchayat Raj Adhiniyam 1993 from the following? (1) It received assent of the governor on 24th January 1994. (2) First published in the Madhya Pradesh gazette (extraordinary) dated 26th January 1994. (3) \"Be it enacted by the Madhya Pradesh Legislature in the forty-fourth year of the Republic of India as follows.\" (4) Chapter 1, Preliminary Article 1(2): it extends to the whole of Chhattisgarh provided that it extends to the scheduled areas subject to the exceptions and modifications provided in Chapter XIV-A.",
+"options": [
+"(1), (2), (3), (4)",
+"(2), (3), (4)",
+"(1), (3), (4)",
+"Only (1) and (2)"
+],
+"format": "statements",
+"topic": "CG_ADM",
+"subtopic": "Panchayat Raj Act 1993 enactment facts"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 96,
+"q": "Match the ornaments in List-I with an item in List-II. List-I: (a) Sutia (b) Khonchni (c) Eithi (d) Lurki. List-II: (i) Wrist (ii) Hair (iii) Ear (iv) Neck. Code (a)(b)(c)(d):",
+"options": [
+"(iv) (ii) (i) (iii)",
+"(iv) (i) (ii) (iii)",
+"(iv) (iii) (ii) (i)",
+"(iv) (i) (iii) (ii)"
+],
+"format": "match",
+"topic": "CG_CUL",
+"subtopic": "Traditional ornaments and body parts"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 97,
+"q": "How many States touch Chhattisgarh State?",
+"options": [
+"5",
+"6",
+"7",
+"8"
+],
+"format": "direct",
+"topic": "CG_GEO",
+"subtopic": "Neighbouring states count"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 98,
+"q": "Match the following about Chhattisgarh Gram Panchayat (Terms of office of members of Standing Committee and procedure for the conduct of business) Rules 1994. (a) Terms of the members of the Standing Committee (b) Decision of the certain matters (c) Quorum (d) Repeal -- (1) Article-11 (2) Article-15 (3) Article-4 (4) Article-9. Code (a)(b)(c)(d):",
+"options": [
+"(1) (2) (3) (4)",
+"(2) (1) (4) (3)",
+"(3) (1) (4) (2)",
+"(4) (3) (1) (2)"
+],
+"format": "match",
+"topic": "CG_ADM",
+"subtopic": "Gram Panchayat standing committee rules 1994"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 99,
+"q": "Godawari - Sabri catchment area lies in which of the physical region of Chhattisgarh?",
+"options": [
+"Plain of Mahanadi",
+"Jashpur-Samri pat",
+"Eastern part of Baghelkhand plateau",
+"Dandakaranya"
+],
+"format": "direct",
+"topic": "CG_GEO",
+"subtopic": "Physical region of Godavari-Sabari basin"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 100,
+"q": "Match an item in List-I (Chhattisgarhi riddles) with an item in List-II. List-I: (a) Arar barar bandhna chor, Teen mur chai gorh. (b) Argar upar bargar, bargar upar dor. Gai bhains la chor ke, kotha la lege chor. (c) Arki tike tikai peela. Parvat jake ladai hela. (d) Atpati cheri ke fatfati kan, Aau cheri khay kai gona dhan. List-II: (i) Dhenki (ii) Gai aur bachra (iii) Madhumakhi ka chatta (iv) Tangiya, kulhari. Code (a)(b)(c)(d):",
+"options": [
+"(i) (iii) (iv) (ii)",
+"(ii) (iii) (iv) (i)",
+"(ii) (i) (iii) (iv)",
+"(i) (ii) (iv) (iii)"
+],
+"format": "match",
+"topic": "CG_CUL",
+"subtopic": "Chhattisgarhi riddles (janaula)"
+}
+]

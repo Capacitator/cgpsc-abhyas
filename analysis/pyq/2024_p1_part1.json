@@ -1,0 +1,752 @@
+[
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 1,
+  "q": "What is the maximum limit of loan at present, provided under the Prime Minister Mudra Yojana?",
+  "options": [
+   "Rupees 10 Lakh",
+   "Rupees 15 Lakh",
+   "Rupees 20 Lakh",
+   "Rupees 25 Lakh"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "PM Mudra Yojana loan limit"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 2,
+  "q": "A group of individual organism with fundamental similarities is called as a",
+  "options": [
+   "Family",
+   "Species",
+   "Genus",
+   "Order"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Biological classification - species"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 3,
+  "q": "The Eastern and the Western Ghats meet each other at",
+  "options": [
+   "Kaimur ranges",
+   "Vindhyan ranges",
+   "Nilgiri hills",
+   "Rajmahal hills"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Meeting point of Ghats"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 4,
+  "q": "Maximum Diversity of species is found at",
+  "options": [
+   "Temperate region",
+   "Tropical region",
+   "Polar region",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "ENV",
+  "subtopic": "Latitudinal biodiversity gradient"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 5,
+  "q": "What is the scientific name of Leopard?",
+  "options": [
+   "Panthera leo",
+   "Panthera pardus",
+   "Panthera tigris",
+   "Panthera uncia"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Scientific name of leopard"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 6,
+  "q": "As per the Economic Survey 2022-23, which of the following commodities has highest percent share in the export from India in the financial year 2021-22?",
+  "options": [
+   "Agriculture and allied products",
+   "Crude oil and petroleum products",
+   "Manufactured goods",
+   "Ore and minerals"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Export composition Economic Survey"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 7,
+  "q": "By which of the following names is \"Gandhara\" style known?",
+  "options": [
+   "Indo Persian Art",
+   "Indo Greek Art",
+   "Indo Chinese Art",
+   "Indo European Art"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Gandhara art"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 8,
+  "q": "Which of the following Article is called the \"Heart and Soul\" of the Indian Constitution?",
+  "options": [
+   "Article 32",
+   "Article 14",
+   "Article 15",
+   "Article 19"
+  ],
+  "format": "direct",
+  "topic": "POL",
+  "subtopic": "Article 32 heart and soul"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 9,
+  "q": "With reference to \"ANNA DARPAN\" project consider the following statements. (a) It is initiated by the Ministry of Agriculture and Farmer's Welfare Government of India. (b) Its objective is to modernise the Supply Chain Management System. (c) It is also known as 'Depot Online system'. (d) It will not cover its operations at Mandis, Mills and Depots (both owned and hired) as well as divisional, regional, zonal and headquarters levels. Which of the statement/s given above is/are correct?",
+  "options": [
+   "Only (a), (b) and (d)",
+   "Only (b) and (c)",
+   "Only (a), (c) and (d)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "ECO",
+  "subtopic": "Anna Darpan FCI supply chain"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 10,
+  "q": "The dimension of dielectric constant is",
+  "options": [
+   "M0L0T0",
+   "ML0T0",
+   "MLT0",
+   "M0L0T"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Dimensional formula dielectric constant"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 11,
+  "q": "Where is Devnimori Stupa situated?",
+  "options": [
+   "Andhra Pradesh",
+   "Chhattisgarh",
+   "Rajasthan",
+   "Gujarat"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Devnimori stupa location"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 12,
+  "q": "'PM-AASHA' Scheme is related to the welfare of",
+  "options": [
+   "Women",
+   "Disabled",
+   "Farmer",
+   "Student"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "PM-AASHA scheme"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 13,
+  "q": "Which of the following is not a tribe of middle Indian region?",
+  "options": [
+   "Baigas",
+   "Kadars",
+   "Muria",
+   "Kharia"
+  ],
+  "format": "negative",
+  "topic": "GEO",
+  "subtopic": "Tribes of central India"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 14,
+  "q": "Which among the following pair is an example of paramagnetic and ferromagnetic substances?",
+  "options": [
+   "H2O and Fe",
+   "Cu2+ and Gd",
+   "Cr3+ and MnO",
+   "Fe and Cu2+"
+  ],
+  "format": "pair",
+  "topic": "SCI",
+  "subtopic": "Paramagnetic vs ferromagnetic"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 15,
+  "q": "The two great leaders of the revolution of 1857, who escaped to Nepal?",
+  "options": [
+   "Nana Saheb and Begum Zeenat Mahal",
+   "Kunwar Singh and Nana Saheb",
+   "Prince Firoz Shah and Begum Hazrat Mahal",
+   "Nana Saheb and Begum Hazrat Mahal"
+  ],
+  "format": "direct",
+  "topic": "HIS",
+  "subtopic": "1857 leaders fled to Nepal"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 16,
+  "q": "Ahar or Banas culture was a contemporary of which culture?",
+  "options": [
+   "Harappa culture",
+   "Mughal period culture",
+   "Mauryan period culture",
+   "Gupta period culture"
+  ],
+  "format": "direct",
+  "topic": "HIS",
+  "subtopic": "Ahar-Banas chalcolithic culture"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 17,
+  "q": "Who was the first Deputy Prime Minister of India?",
+  "options": [
+   "Sri Morarji Desai",
+   "Sri Jagjivan Ram",
+   "Chaudhary Charan Singh",
+   "Sardar Vallabhbhai Patel"
+  ],
+  "format": "direct",
+  "topic": "POL",
+  "subtopic": "First Deputy PM"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 18,
+  "q": "With reference to Asia-Pacific Deaf Games 2024 held at Kualalumpur consider the following statements. (a) It was 11th (Eleventh) Asia-Pacific Deaf Games. (b) India received 5th (Fifth) rank in it. (c) Indian team bagged 8 Gold, 18 Silver and 29 Bronze medal in it. (d) India did not participated in this games. Which of the statement/s given above is/are correct?",
+  "options": [
+   "only (a) and (b)",
+   "only (b) and (c)",
+   "only (a) and (c)",
+   "only (d)"
+  ],
+  "format": "statements",
+  "topic": "CA",
+  "subtopic": "Asia-Pacific Deaf Games 2024"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 19,
+  "q": "A Minister who for any period of six (6) consecutive months is not a member of either House of Parliament shall cease to be a Minister after the expiry of this period. This is mentioned in which Article of the Constitution?",
+  "options": [
+   "Article 75(5)",
+   "Article 75(3)",
+   "Article 75(4)",
+   "Article 75(2)"
+  ],
+  "format": "direct",
+  "topic": "POL",
+  "subtopic": "Article 75(5) non-member minister"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 20,
+  "q": "Green Plants in Ecosystem are",
+  "options": [
+   "Primary Producer",
+   "Primary Consumer",
+   "Secondary Consumer",
+   "Decomposer"
+  ],
+  "format": "direct",
+  "topic": "ENV",
+  "subtopic": "Trophic levels"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 21,
+  "q": "Who among the following traveller visited the court of Vijaynagar ruler Devray II as a Persian Ambassador?",
+  "options": [
+   "Barbosa",
+   "Nicolo-de-Conti",
+   "Afanasy Nikitin",
+   "Abdur Razzaq"
+  ],
+  "format": "direct",
+  "topic": "HIS",
+  "subtopic": "Foreign travellers to Vijayanagara"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 22,
+  "q": "Which of the following memory of the computer is used to speed up the computer processing?",
+  "options": [
+   "Cache memory",
+   "RAM",
+   "ROM",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Computer memory - cache"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 23,
+  "q": "Which of the following Himalayan peaks is not situated in India?",
+  "options": [
+   "Kamet",
+   "Dhaulagiri",
+   "Namcha Barwa",
+   "Nanga Parbat"
+  ],
+  "format": "negative",
+  "topic": "GEO",
+  "subtopic": "Himalayan peaks location"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 24,
+  "q": "Whose composition is \"Natyashastra\"?",
+  "options": [
+   "Vishwanath",
+   "Bhamah",
+   "Bharatamuni",
+   "Bhavbhuti"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Natyashastra author"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 25,
+  "q": "On the basis of Chellaiah Committee's recommendations, in which of the following field reforms were initiated?",
+  "options": [
+   "Monetary Policy",
+   "Trade Policy",
+   "Foreign Exchange Policy",
+   "Tax Policy"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Chelliah Committee tax reform"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 26,
+  "q": "Under which Article of the Indian Constitution, the Governor reserves a Bill passed by the State Legislature for President's consideration?",
+  "options": [
+   "Article 199",
+   "Article 200",
+   "Article 201",
+   "Article 356"
+  ],
+  "format": "direct",
+  "topic": "POL",
+  "subtopic": "Governor reserving bills"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 27,
+  "q": "Who among the following is not a member of a high level committee constituted on simultaneous elections?",
+  "options": [
+   "Dr. Niten Chandra",
+   "Dr. Subhash C. Kashyap",
+   "Sri Tushar Mehta",
+   "Sri N.K. Singh"
+  ],
+  "format": "negative",
+  "topic": "CA",
+  "subtopic": "One Nation One Election committee"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 28,
+  "q": "Central Government in its Union Budget 2023-24 adopted seven priorities of the Government, these 7 priorities are named as",
+  "options": [
+   "Saptadev",
+   "Saptarishi",
+   "Saat Vachan",
+   "Saptadwar"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Budget 2023-24 Saptarishi"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 29,
+  "q": "Which of the following film won the 96th Academy Award 2024 in the best picture category?",
+  "options": [
+   "The Holdovers",
+   "Barbie",
+   "Oppenheimer",
+   "Anatomy of a Fall"
+  ],
+  "format": "direct",
+  "topic": "CA",
+  "subtopic": "Oscars 2024 best picture"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 30,
+  "q": "Which of the following Constitutional Amendments restricts the total number of Ministers, including the Prime Minister in the Council of Ministers shall not exceed fifteen percent of the total number of members of the House of the People?",
+  "options": [
+   "86th Amendment",
+   "52nd Amendment",
+   "91st Amendment",
+   "73rd Amendment"
+  ],
+  "format": "direct",
+  "topic": "POL",
+  "subtopic": "91st Amendment council size"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 31,
+  "q": "In the Nyaya Philosophy, the synonym of Knowledge is",
+  "options": [
+   "Cognition",
+   "Apprehension",
+   "Both (A) and (B)",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Nyaya philosophy knowledge"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 32,
+  "q": "Who among the following was conferred with the title of 'Jagat guru' by Akbar?",
+  "options": [
+   "Jinchandra Suri",
+   "Hir Vijay Suri",
+   "Shanti Chandra",
+   "Birbal"
+  ],
+  "format": "direct",
+  "topic": "HIS",
+  "subtopic": "Akbar and Jain monks"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 33,
+  "q": "Who has said that 'Conscious body is the soul'?",
+  "options": [
+   "Nagarjuna",
+   "Charvak",
+   "Mimamsa",
+   "Asang"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Charvaka philosophy"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 34,
+  "q": "In India classification of cities on the basis of size of population are in how many categories?",
+  "options": [
+   "03",
+   "04",
+   "05",
+   "06"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Census city size classes"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 35,
+  "q": "Who is the founder of the \"Indian Statistical Institute\"?",
+  "options": [
+   "V. K. R. V. Rao",
+   "Prof. Raj Krishna",
+   "P. C. Mahalanobis",
+   "D. T. Lakdawala"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Indian Statistical Institute founder"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 36,
+  "q": "The Ministry of Tribal Affairs in India was established in the year",
+  "options": [
+   "1991",
+   "1995",
+   "1999",
+   "2001"
+  ],
+  "format": "direct",
+  "topic": "POL",
+  "subtopic": "Ministry of Tribal Affairs established"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 37,
+  "q": "What are Residuary subjects?",
+  "options": [
+   "Subjects included in the State list",
+   "Subjects included in the Concurrent list",
+   "Subjects not included in any list",
+   "Subjects included in the Union list"
+  ],
+  "format": "direct",
+  "topic": "POL",
+  "subtopic": "Residuary subjects"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 38,
+  "q": "Match List-I (Scheduled Tribe) with List-II (Dominating region) and select the correct answer using the code given below the lists. List-I: (a) Jarawa (b) Munda (c) Bhil (d) Gaddi. List-II: (1) Rajasthan (2) Himachal Pradesh (3) Andaman and Nicobar Islands (4) Jharkhand. Code (a)(b)(c)(d):",
+  "options": [
+   "(1) (2) (3) (4)",
+   "(2) (1) (4) (3)",
+   "(4) (3) (1) (2)",
+   "(3) (4) (1) (2)"
+  ],
+  "format": "match",
+  "topic": "GEO",
+  "subtopic": "Tribes and their regions"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 39,
+  "q": "Which one of the following Gupta ruler is referred to as \"Lichchavi Dauhitara\" (son of the daughter of the Lichchavis)?",
+  "options": [
+   "Chandragupta-I",
+   "Samudragupta",
+   "Chandragupta-II",
+   "Skandagupta"
+  ],
+  "format": "direct",
+  "topic": "HIS",
+  "subtopic": "Gupta rulers - Lichchhavi dauhitra"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 40,
+  "q": "Which of the following statements are correct regarding National Judicial Appointments Commission? It consists of (a) The Chief Justice of India as the Ex-officio Chairperson. (b) Two other Senior Judges of the Supreme Court next to the Chief Justice of India, as the Ex-officio Members. (c) The Union Minister of Law and Justice as the Ex-officio Member. (d) Two eminent persons to be nominated by the Committee consisting of the Prime Minister, the Chief Justice of India and the Leader of Opposition in the House of the People or where there is no such Leader of Opposition, then, Leader of single largest opposition party in the House of the People Members. Choose the correct options.",
+  "options": [
+   "(a) and (c)",
+   "(b) and (d)",
+   "(a) and (d)",
+   "All of the above"
+  ],
+  "format": "statements",
+  "topic": "POL",
+  "subtopic": "NJAC composition"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 41,
+  "q": "Which of the following is not a green house gas?",
+  "options": [
+   "Methane",
+   "Chlorofluorocarbon",
+   "Carbon dioxide",
+   "Nitrogen"
+  ],
+  "format": "negative",
+  "topic": "ENV",
+  "subtopic": "Greenhouse gases"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 42,
+  "q": "Which of the following State was the highest iron-ore producing State in the year 2023-24 in India?",
+  "options": [
+   "Odisha",
+   "Karnataka",
+   "Chhattisgarh",
+   "Jharkhand"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Iron ore production by state"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 43,
+  "q": "As per Union Budget 2024-25 of India, estimated Fiscal Deficit for the Financial year 2024-25 as percentage of Gross Domestic Product is",
+  "options": [
+   "4.9 percent",
+   "3.9 percent",
+   "2.9 percent",
+   "3.5 percent"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Budget 2024-25 fiscal deficit"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 44,
+  "q": "According to Buddhist Philosophy, the cause of Sanskar (impressions) is",
+  "options": [
+   "Vigyan (Consciousness)",
+   "Vedana (Sense-Experience)",
+   "Avidya (Ignorance)",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Buddhist dependent origination"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 45,
+  "q": "Which of the following Bangla newspaper underwent a rapid transformation, changing overnight into an English newspaper in order to circumvent the Vernacular Press Act of 1878?",
+  "options": [
+   "Yugantar Patrika",
+   "Anand Bazar Patrika",
+   "Samachar Darpan",
+   "Amrita Bazar Patrika"
+  ],
+  "format": "direct",
+  "topic": "HIS",
+  "subtopic": "Vernacular Press Act 1878"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 46,
+  "q": "Why \"MITTI\" cafe are famous?",
+  "options": [
+   "Because they are completely managed by the senior citizens",
+   "Because they are completely managed by the women",
+   "Because they are completely managed by the differently abled persons",
+   "Because they are completely managed by the third gender people"
+  ],
+  "format": "direct",
+  "topic": "CA",
+  "subtopic": "Mitti Cafe"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 47,
+  "q": "As per the census of India 2011, the Union Territory having lowest sex ratio in the country is",
+  "options": [
+   "Dadra and Nagar Haveli",
+   "Andaman and Nicobar Islands",
+   "Daman and Diu",
+   "Chandigarh"
+  ],
+  "format": "direct",
+  "topic": "GEO",
+  "subtopic": "Census 2011 UT sex ratio"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 48,
+  "q": "Which of the following was a tax levied on pastures in ancient India?",
+  "options": [
+   "Akshayanivi",
+   "Bhaga",
+   "Bhagna-Pravistaka",
+   "Viveet"
+  ],
+  "format": "direct",
+  "topic": "HIS",
+  "subtopic": "Ancient Indian taxes"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 49,
+  "q": "'Kanika Siwach' is related to which game?",
+  "options": [
+   "Weightlifting",
+   "Long Jump",
+   "Hockey",
+   "Archery"
+  ],
+  "format": "direct",
+  "topic": "CA",
+  "subtopic": "Sports personalities"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 50,
+  "q": "According to Jain Philosophy, the characteristics of Tatva (Reality) is",
+  "options": [
+   "Origination",
+   "Decay",
+   "Permanence",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Jain philosophy reality"
+ }
+]

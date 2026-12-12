@@ -1,0 +1,670 @@
+[
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 1,
+  "q": "Khajuraho was the main centre of art of which time period?",
+  "options": [
+   "Chandel period",
+   "Mughal period",
+   "Gupta period",
+   "Mauryan period"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Khajuraho temple art"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 3,
+  "q": "Which language was first accorded the status of classical language of India by the Government of India?",
+  "options": [
+   "Pali",
+   "Prakrit",
+   "Sanskrit",
+   "Tamil"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "First classical language"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 14,
+  "q": "Who is the author of the book \"Tilakmanjari\"?",
+  "options": [
+   "Dhananjay",
+   "Dhanpal",
+   "Dhanik",
+   "Padmagupta"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Tilakmanjari author"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 15,
+  "q": "Which of the following sources of knowledge is accepted by Kumarilabhatta but not accepted by Prabhakara?",
+  "options": [
+   "Testimony",
+   "Comparison",
+   "Postulation",
+   "Non-perception"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Mimamsa pramanas"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 33,
+  "q": "Among the texts given below, which is written in Sanskrit language and describes the rules of Buddhism?",
+  "options": [
+   "Vaipulya Sutra",
+   "Vinay Pitaka",
+   "Dipavamsa-Mahavamsa",
+   "Jataka Tales"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Buddhist Sanskrit texts"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 35,
+  "q": "Which philosophy is not called a heterodox system?",
+  "options": [
+   "Carvaka",
+   "Nyaya",
+   "Bauddha",
+   "Digambara Jain"
+  ],
+  "format": "negative",
+  "topic": "CUL",
+  "subtopic": "Orthodox vs heterodox darshanas"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 50,
+  "q": "Which of the following texts is considered to be the best text in Pali language?",
+  "options": [
+   "Dipavamsa",
+   "Mahavamsa",
+   "Vinay Pitaka",
+   "Milinda Panha"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Pali literature"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 7,
+  "q": "By which of the following names is \"Gandhara\" style known?",
+  "options": [
+   "Indo Persian Art",
+   "Indo Greek Art",
+   "Indo Chinese Art",
+   "Indo European Art"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Gandhara art"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 11,
+  "q": "Where is Devnimori Stupa situated?",
+  "options": [
+   "Andhra Pradesh",
+   "Chhattisgarh",
+   "Rajasthan",
+   "Gujarat"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Devnimori stupa location"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 24,
+  "q": "Whose composition is \"Natyashastra\"?",
+  "options": [
+   "Vishwanath",
+   "Bhamah",
+   "Bharatamuni",
+   "Bhavbhuti"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Natyashastra author"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 31,
+  "q": "In the Nyaya Philosophy, the synonym of Knowledge is",
+  "options": [
+   "Cognition",
+   "Apprehension",
+   "Both (A) and (B)",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Nyaya philosophy knowledge"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 33,
+  "q": "Who has said that 'Conscious body is the soul'?",
+  "options": [
+   "Nagarjuna",
+   "Charvak",
+   "Mimamsa",
+   "Asang"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Charvaka philosophy"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 44,
+  "q": "According to Buddhist Philosophy, the cause of Sanskar (impressions) is",
+  "options": [
+   "Vigyan (Consciousness)",
+   "Vedana (Sense-Experience)",
+   "Avidya (Ignorance)",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Buddhist dependent origination"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 50,
+  "q": "According to Jain Philosophy, the characteristics of Tatva (Reality) is",
+  "options": [
+   "Origination",
+   "Decay",
+   "Permanence",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Jain philosophy reality"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 3,
+  "q": "Which of the following is the Nastika school of thought?",
+  "options": [
+   "Sankhya",
+   "Yoga",
+   "Nyaya",
+   "Bauddha"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Nastika schools of philosophy"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 21,
+  "q": "Consider the following statements about Jaina Philosophy. (1) The Jaina philosophy revolves around two main doctrines, i.e., Anekantavada and Syadvada. (2) According to anekantavada, every being has numerous properties. The permanent property that constitutes the nature of a thing is called attribute (guna). Which of the statement/s given above is/are correct?",
+  "options": [
+   "(1) only",
+   "(2) only",
+   "Both (1) and (2)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "CUL",
+  "subtopic": "Jaina philosophy"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 29,
+  "q": "Which of the following temple are an example for Vesara style of architecture?",
+  "options": [
+   "Hoysaleshwara Temple",
+   "Kandariya Mahadeva Temple",
+   "Sri Rama Temple Ayodhya",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Temple architecture styles"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 41,
+  "q": "Consider the following about the features of Buddhist philosophy. (1) The seed of Buddhist philosophy is traced in the teachings of Gautama Buddha itself. (2) Buddha always emphasised on leading a moral life for the emancipation of human sufferings rather than indulging into philosophical problems. Which of the statement/s given above is/are correct?",
+  "options": [
+   "(1) only",
+   "(2) only",
+   "Both (1) and (2)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "CUL",
+  "subtopic": "Buddhist philosophy"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 49,
+  "q": "Consider the following statements about Minars (Tower) of middle India. (1) The Qutub Minar, built in the Thirteenth century, is a 180-feet-high tapering tower divided into five storeys. (2) Chand Minar, built in the fifteenth century, is a 210-feet-high tapering tower divided into four storeys. Which of the statement/s given above is/are correct?",
+  "options": [
+   "(1) only",
+   "(2) only",
+   "Both (1) and (2)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "CUL",
+  "subtopic": "Medieval minars"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 5,
+  "q": "Which of the following is not written by Varahamihira?",
+  "options": [
+   "Panchasiddhantika",
+   "Brihat Samhita",
+   "Brihat Jataka",
+   "Amarkosha"
+  ],
+  "format": "negative",
+  "topic": "CUL",
+  "subtopic": "Varahamihira works"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 97,
+  "q": "What is/are correct in reference to Udayagiri and Khandagiri caves?\n(i) It has both natural and artificial caves\n(ii) Udayagiri has 18 and Khandagiri has 15 caves\n(iii) Khandagiri caves are famous for Hathigumpha inscription",
+  "options": [
+   "(i), (ii) and (iii)",
+   "(i) and (iii)",
+   "(i) and (ii)",
+   "Only (i)"
+  ],
+  "format": "statements",
+  "topic": "CUL",
+  "subtopic": "Udayagiri and Khandagiri caves"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 98,
+  "q": "Who is the author of 'Visuddhimagga'?",
+  "options": [
+   "Nagarjuna",
+   "Padmasambhav",
+   "Vasubandhu",
+   "Buddhaghosha"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Visuddhimagga Buddhist text author"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 100,
+  "q": "Match the following embroidery arts with their related States:\nEmbroidery Arts - States\n(a) Phulkari - (i) Karnataka\n(b) Dharaniya - (ii) Punjab\n(c) Kasuti - (iii) Rajasthan\n(d) Karchobi - (iv) Gujarat",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)",
+   "(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+   "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)"
+  ],
+  "format": "match",
+  "topic": "CUL",
+  "subtopic": "Indian embroidery arts by state"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 6,
+  "q": "In which year did Nandalal Bose, a famous painter, become the Principal of Kala Bhawan (Shantiniketan)?",
+  "options": [
+   "1942",
+   "1932",
+   "1922",
+   "1912"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Nandalal Bose Kala Bhawan principal",
+  "note": "Hindi option list prints (b) twice; English version used"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 22,
+  "q": "In which year was Raja Ravi Verma, a famous painter of the Modern Age, born?",
+  "options": [
+   "1848",
+   "1858",
+   "1868",
+   "1878"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Raja Ravi Varma birth year"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 43,
+  "q": "Read the following statements related to Jaina literature and choose the appropriate option:\nStatement I: The Shvetambara canon includes the 12 Angas\nStatement II: According to Shvetambara tradition, the Angas were compiled at a council held at Vallabhi",
+  "options": [
+   "Statement I and Statement II both are true",
+   "Statement I is false, but Statement II is true",
+   "Statement I and Statement II both are false",
+   "Statement I is true, but Statement II is false"
+  ],
+  "format": "statements",
+  "topic": "CUL",
+  "subtopic": "Jaina canon Angas Vallabhi"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 44,
+  "q": "Read the following statements and choose the correct option:\nStatement I: Kapila is the earliest exponent of Samkhya system\nStatement II: Kapila teaches that a man's life is shaped by the forces of nature and not by any divine agency",
+  "options": [
+   "Statement I and Statement II both are true",
+   "Statement I is false, but Statement II is true",
+   "Statement I and Statement II both are false",
+   "Statement I is true, but Statement II is false"
+  ],
+  "format": "statements",
+  "topic": "CUL",
+  "subtopic": "Kapila and Samkhya philosophy"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 50,
+  "q": "Consider the following statements related to folk paintings of India and choose the correct answer:\nStatement I: The themes of Pattachitra paintings are inspired from Jagannath and Vaishnav Cults\nStatement II: Manjusha paintings are executed on boxes of jute and paper\nStatement III: Pithora paintings are made by some tribal communities of Gujarat and Madhya Pradesh",
+  "options": [
+   "Only Statement I and II are correct",
+   "Only Statement II and III are correct",
+   "Only Statement I and III are correct",
+   "All the four statements are correct"
+  ],
+  "format": "statements",
+  "topic": "CUL",
+  "subtopic": "Folk paintings of India",
+  "note": "Option (d) says 'four statements' though only three are given"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 8,
+  "q": "The idols of Lord Jagannath, Subhadra and Balbhadra in the sanctum sanctorum of Jagannath Puri Temple are made of",
+  "options": [
+   "Stone",
+   "Metal",
+   "Wood",
+   "Glass"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Jagannath Puri temple idols"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 14,
+  "q": "Which is called Lokayata Darshan?",
+  "options": [
+   "Jain",
+   "Buddha",
+   "Charvaka",
+   "Samkhya"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Lokayata philosophy, Charvaka"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 15,
+  "q": "Who is called 'Prachchhanna-Bauddha' (Crypto-Buddhist)?",
+  "options": [
+   "Shankara",
+   "Kapil",
+   "Ramanuja",
+   "Patanjali"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Crypto-Buddhist Shankara"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 16,
+  "q": "Who advocated Neo-Buddhism?",
+  "options": [
+   "Radhakrishnan",
+   "Tagore",
+   "Ambedkar",
+   "Vivekananda"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Neo-Buddhism proponent"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 17,
+  "q": "Shankara's philosophy is called",
+  "options": [
+   "Monism",
+   "Integral Monism",
+   "Dualism",
+   "Non-dualism"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Shankara's Advaita philosophy"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 18,
+  "q": "Who has advocated 'Practical Vedanta'?",
+  "options": [
+   "Dayanand",
+   "Raja Ram Mohan Roy",
+   "Gandhi",
+   "Vivekananda"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Practical Vedanta, Vivekananda"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 39,
+  "q": "The author of 'Vinaya-Patrika' is :",
+  "options": [
+   "Tulsidas",
+   "Surdas",
+   "Kabir",
+   "Keshavdas"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Author of Vinay Patrika"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 40,
+  "q": "Who accepts only Perception?",
+  "options": [
+   "Jaina",
+   "Charvaka",
+   "Bauddha",
+   "Samkhya"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Charvaka pratyaksha pramana"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 41,
+  "q": "Who is the propounder of Nyaya Philosophy?",
+  "options": [
+   "Gautam",
+   "Kapil",
+   "Samkara",
+   "Vallabha"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Founder of Nyaya darshan"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 42,
+  "q": "'Syadvada' is related to :",
+  "options": [
+   "Charvaka",
+   "Jaina",
+   "Bauddha",
+   "Samkhya"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Syadvada in Jainism"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 43,
+  "q": "The doctrine of Apurva is related to :",
+  "options": [
+   "Charvaka",
+   "Jaina",
+   "Bauddha",
+   "Mimamsa"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Apurva doctrine in Mimamsa"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 14,
+  "q": "Which one of the following is main teaching of Gita?",
+  "options": [
+   "Karma yoga",
+   "Gyan yoga",
+   "Bhakti yoga",
+   "Nishkama karma yoga",
+   "Asparsha yoga"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Main teaching of the Gita"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 16,
+  "q": "Which one of the following is highest value according to Charvaka?",
+  "options": [
+   "Dharma",
+   "Artha",
+   "Kama",
+   "Moksha",
+   "Bhakti"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Charvaka philosophy highest value"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 42,
+  "q": "Which philosophy accepts 'Triratna'?",
+  "options": [
+   "Buddhism",
+   "Nyaya philosophy",
+   "Yoga philosophy",
+   "Jainism",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Triratna in Indian philosophy",
+  "note": "English text printed 'Trirama'; Hindi reads त्रिरत्न (Triratna)."
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 43,
+  "q": "Who has propounded the doctrine of momentariness (Kshanikvad)?",
+  "options": [
+   "Buddha",
+   "Jaina",
+   "Charvaka",
+   "Nyaya",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Doctrine of momentariness"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 44,
+  "q": "Anatmavada (no-self) is the doctrine of:",
+  "options": [
+   "Sankhya",
+   "Vedanta",
+   "Buddhism",
+   "Jainism",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CUL",
+  "subtopic": "Anatmavada doctrine"
+ }
+]

@@ -1,0 +1,697 @@
+[
+  {
+    "topic": "GEO",
+    "subtopic": "Trans-Himalayan ranges order",
+    "format": "chronology",
+    "difficulty": 3,
+    "q": {
+      "en": "Arrange the following ranges of the north-western Himalaya from north to south:",
+      "hi": "उत्तर-पश्चिमी हिमालय की निम्नलिखित श्रेणियों को उत्तर से दक्षिण के क्रम में व्यवस्थित कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Zaskar range",
+        "hi": "जास्कर श्रेणी"
+      },
+      {
+        "en": "Karakoram range",
+        "hi": "काराकोरम श्रेणी"
+      },
+      {
+        "en": "Pir Panjal range",
+        "hi": "पीर पंजाल श्रेणी"
+      },
+      {
+        "en": "Ladakh range",
+        "hi": "लद्दाख श्रेणी"
+      }
+    ],
+    "options": [
+      {
+        "en": "4, 2, 1, 3",
+        "hi": "4, 2, 1, 3"
+      },
+      {
+        "en": "2, 4, 1, 3",
+        "hi": "2, 4, 1, 3"
+      },
+      {
+        "en": "2, 1, 4, 3",
+        "hi": "2, 1, 4, 3"
+      },
+      {
+        "en": "4, 2, 3, 1",
+        "hi": "4, 2, 3, 1"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "From north to south the order is Karakoram, Ladakh, Zaskar (all north of the Great Himalaya) and then Pir Panjal, which belongs to the Lesser Himalaya. K2 (Godwin Austen), India's highest peak, lies in the Karakoram.",
+      "hi": "उत्तर से दक्षिण क्रम काराकोरम, लद्दाख, जास्कर (तीनों महान हिमालय के उत्तर में) और फिर पीर पंजाल है, जो लघु हिमालय का भाग है। भारत की सर्वोच्च चोटी K2 (गॉडविन ऑस्टिन) काराकोरम में स्थित है।"
+    }
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Duns of the Shiwalik",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "Longitudinal valleys such as Dehradun and Patli Dun lie between which of the following?",
+      "hi": "देहरादून और पाटली दून जैसी अनुदैर्ध्य घाटियाँ किनके मध्य स्थित हैं?"
+    },
+    "options": [
+      {
+        "en": "Great Himalaya and Zaskar range",
+        "hi": "महान हिमालय और जास्कर श्रेणी"
+      },
+      {
+        "en": "Zaskar range and Ladakh range",
+        "hi": "जास्कर श्रेणी और लद्दाख श्रेणी"
+      },
+      {
+        "en": "Lesser Himalaya and Shiwalik range",
+        "hi": "लघु हिमालय और शिवालिक श्रेणी"
+      },
+      {
+        "en": "Shiwalik range and the Ganga plain",
+        "hi": "शिवालिक श्रेणी और गंगा का मैदान"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Duns lie between the Lesser Himalaya and the Shiwalik. As the Shiwalik rose it blocked rivers to form temporary lakes, which later filled with gravel and alluvium, leaving flat-floored valleys.",
+      "hi": "दून लघु हिमालय और शिवालिक के बीच स्थित हैं। शिवालिक के उत्थान से नदियाँ अवरुद्ध होकर अस्थायी झीलें बनीं, जो बाद में बजरी और जलोढ़ से भर गईं और समतल तल वाली घाटियाँ बन गईं।"
+    }
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Himalayan passes",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Shipki La pass, through which the Sutlej enters India, is located in which State?",
+      "hi": "शिपकी ला दर्रा, जिससे होकर सतलज भारत में प्रवेश करती है, किस राज्य में स्थित है?"
+    },
+    "options": [
+      {
+        "en": "Sikkim",
+        "hi": "सिक्किम"
+      },
+      {
+        "en": "Uttarakhand",
+        "hi": "उत्तराखंड"
+      },
+      {
+        "en": "Arunachal Pradesh",
+        "hi": "अरुणाचल प्रदेश"
+      },
+      {
+        "en": "Himachal Pradesh",
+        "hi": "हिमाचल प्रदेश"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Shipki La is in Kinnaur district of Himachal Pradesh. Nathu La is in Sikkim, Bomdi La in Arunachal Pradesh and Zoji La links the Kashmir valley (Srinagar) with Kargil and Leh in Ladakh.",
+      "hi": "शिपकी ला हिमाचल प्रदेश के किन्नौर जिले में है। नाथू ला सिक्किम में, बोमडी ला अरुणाचल प्रदेश में है तथा जोजी ला कश्मीर घाटी (श्रीनगर) को लद्दाख के कारगिल और लेह से जोड़ता है।"
+    }
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Purvanchal hills and Meghalaya plateau",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {
+      "en": "Consider the following statements about the hills of north-east India:",
+      "hi": "उत्तर-पूर्वी भारत की पहाड़ियों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "The Patkai Bum hills lie along the boundary between Arunachal Pradesh and Myanmar.",
+        "hi": "पटकाई बूम पहाड़ियाँ अरुणाचल प्रदेश और म्यांमार की सीमा के साथ स्थित हैं।"
+      },
+      {
+        "en": "The Mizo hills are also known as the Lushai hills.",
+        "hi": "मिज़ो पहाड़ियों को लुशाई पहाड़ियाँ भी कहा जाता है।"
+      },
+      {
+        "en": "The Meghalaya plateau is a part of the Himalayan fold mountains.",
+        "hi": "मेघालय पठार हिमालय के वलित पर्वतों का भाग है।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "1 and 2 only",
+        "hi": "केवल 1 और 2"
+      },
+      {
+        "en": "2 and 3 only",
+        "hi": "केवल 2 और 3"
+      },
+      {
+        "en": "1 and 3 only",
+        "hi": "केवल 1 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "exp": {
+      "en": "Patkai Bum, Naga, Manipur and Mizo (Lushai) hills form the Purvanchal. The Meghalaya (Shillong) plateau is an extension of the Peninsular plateau, separated from the Chotanagpur plateau by the Garo-Rajmahal (Malda) gap.",
+      "hi": "पटकाई बूम, नागा, मणिपुर और मिज़ो (लुशाई) पहाड़ियाँ पूर्वांचल बनाती हैं। मेघालय (शिलांग) पठार प्रायद्वीपीय पठार का विस्तार है, जो छोटानागपुर पठार से गारो-राजमहल (मालदा) गैप द्वारा अलग होता है।"
+    }
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Highest peak of Western Ghats",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Which of the following is the highest peak of the Western Ghats?",
+      "hi": "निम्नलिखित में से कौन सी पश्चिमी घाट की सबसे ऊँची चोटी है?"
+    },
+    "options": [
+      {
+        "en": "Doddabetta",
+        "hi": "डोडाबेटा"
+      },
+      {
+        "en": "Anaimudi",
+        "hi": "अनाईमुडी"
+      },
+      {
+        "en": "Mahendragiri",
+        "hi": "महेंद्रगिरि"
+      },
+      {
+        "en": "Jindhagada",
+        "hi": "जिंधगड़ा"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "Anaimudi (about 2,695 m) in the Anamalai hills of Kerala is the highest peak of the Western Ghats and of peninsular India; Doddabetta (about 2,637 m) is the highest peak of the Nilgiris. Jindhagada (Andhra Pradesh) and Mahendragiri (Odisha) lie in the Eastern Ghats.",
+      "hi": "केरल की अन्नामलाई पहाड़ियों में स्थित अनाईमुडी (लगभग 2,695 मी.) पश्चिमी घाट और प्रायद्वीपीय भारत की सबसे ऊँची चोटी है; डोडाबेटा (लगभग 2,637 मी.) नीलगिरि की सबसे ऊँची चोटी है। जिंधगड़ा (आंध्र प्रदेश) और महेंद्रगिरि (ओडिशा) पूर्वी घाट में हैं।"
+    }
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Aravalli and Guru Shikhar",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Which is the highest peak of the Aravalli range, among the oldest fold mountains of India?",
+      "hi": "भारत के प्राचीनतम वलित पर्वतों में से एक, अरावली श्रेणी की सबसे ऊँची चोटी कौन सी है?"
+    },
+    "options": [
+      {
+        "en": "Dhupgarh",
+        "hi": "धूपगढ़"
+      },
+      {
+        "en": "Mahendragiri",
+        "hi": "महेंद्रगिरि"
+      },
+      {
+        "en": "Guru Shikhar",
+        "hi": "गुरु शिखर"
+      },
+      {
+        "en": "Doddabetta",
+        "hi": "डोडाबेटा"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Guru Shikhar (about 1,722 m) stands on Mount Abu in Sirohi district of Rajasthan. Dhupgarh near Pachmarhi is the highest point of the Satpura range.",
+      "hi": "गुरु शिखर (लगभग 1,722 मी.) राजस्थान के सिरोही जिले में माउंट आबू पर स्थित है। पचमढ़ी के निकट धूपगढ़ सतपुड़ा श्रेणी का सर्वोच्च बिंदु है।"
+    }
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Coastal stretches of India",
+    "format": "match",
+    "difficulty": 2,
+    "q": {
+      "en": "Match the coastal stretches in Column – I with the States in Column – II.",
+      "hi": "कॉलम – I के तटीय भागों को कॉलम – II के राज्यों से सुमेलित कीजिए।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "Konkan coast",
+          "hi": "कोंकण तट"
+        },
+        {
+          "en": "Kanara coast",
+          "hi": "कन्नड़ (कनारा) तट"
+        },
+        {
+          "en": "Malabar coast",
+          "hi": "मालाबार तट"
+        },
+        {
+          "en": "Coromandel coast",
+          "hi": "कोरोमंडल तट"
+        }
+      ],
+      "right": [
+        {
+          "en": "Karnataka",
+          "hi": "कर्नाटक"
+        },
+        {
+          "en": "Tamil Nadu",
+          "hi": "तमिलनाडु"
+        },
+        {
+          "en": "Maharashtra",
+          "hi": "महाराष्ट्र"
+        },
+        {
+          "en": "Kerala",
+          "hi": "केरल"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-c, 2-d, 3-a, 4-b",
+        "hi": "1-c, 2-d, 3-a, 4-b"
+      },
+      {
+        "en": "1-a, 2-c, 3-d, 4-b",
+        "hi": "1-a, 2-c, 3-d, 4-b"
+      },
+      {
+        "en": "1-c, 2-a, 3-b, 4-d",
+        "hi": "1-c, 2-a, 3-b, 4-d"
+      },
+      {
+        "en": "1-c, 2-a, 3-d, 4-b",
+        "hi": "1-c, 2-a, 3-d, 4-b"
+      }
+    ],
+    "answer": 3,
+    "shuffle": false,
+    "exp": {
+      "en": "Konkan is the Maharashtra (and Goa) coast, Kanara the Karnataka coast, Malabar the Kerala coast and Coromandel the Tamil Nadu coast. The coast of Andhra Pradesh and southern Odisha is called the Northern Circars.",
+      "hi": "कोंकण महाराष्ट्र (और गोवा) का तट, कनारा कर्नाटक का तट, मालाबार केरल का तट और कोरोमंडल तमिलनाडु का तट है। आंध्र प्रदेश और दक्षिणी ओडिशा के तट को उत्तरी सरकार कहते हैं।"
+    }
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Andaman and Nicobar features",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {
+      "en": "Consider the following statements about the Andaman and Nicobar Islands:",
+      "hi": "अंडमान और निकोबार द्वीपसमूह के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "The Ten Degree Channel separates the Andaman group from the Nicobar group.",
+        "hi": "दस डिग्री चैनल अंडमान समूह को निकोबार समूह से अलग करता है।"
+      },
+      {
+        "en": "Barren Island, India's only active volcano, lies in the Nicobar group.",
+        "hi": "भारत का एकमात्र सक्रिय ज्वालामुखी बैरन द्वीप निकोबार समूह में स्थित है।"
+      },
+      {
+        "en": "Saddle Peak, the highest point of the Andaman Islands, is in North Andaman.",
+        "hi": "अंडमान द्वीपों का सर्वोच्च बिंदु सैडल पीक उत्तरी अंडमान में है।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "1 and 3 only",
+        "hi": "केवल 1 और 3"
+      },
+      {
+        "en": "2 and 3 only",
+        "hi": "केवल 2 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "Statement 2 is wrong: Barren Island lies in the Andaman Sea, north-east of Port Blair, in the Andaman group. The Ten Degree Channel runs between Little Andaman and Car Nicobar.",
+      "hi": "कथन 2 गलत है: बैरन द्वीप अंडमान सागर में, पोर्ट ब्लेयर के उत्तर-पूर्व में, अंडमान समूह में स्थित है। दस डिग्री चैनल लिटिल अंडमान और कार निकोबार के बीच है।"
+    }
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Indus Waters Treaty 1960",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Under the Indus Waters Treaty of 1960, which group of 'eastern rivers' was allocated to India?",
+      "hi": "1960 की सिंधु जल संधि के अंतर्गत 'पूर्वी नदियों' का कौन सा समूह भारत को आवंटित किया गया था?"
+    },
+    "options": [
+      {
+        "en": "Ravi, Beas and Sutlej",
+        "hi": "रावी, ब्यास और सतलज"
+      },
+      {
+        "en": "Indus, Jhelum and Chenab",
+        "hi": "सिंधु, झेलम और चिनाब"
+      },
+      {
+        "en": "Jhelum, Ravi and Beas",
+        "hi": "झेलम, रावी और ब्यास"
+      },
+      {
+        "en": "Chenab, Sutlej and Indus",
+        "hi": "चिनाब, सतलज और सिंधु"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "The treaty, brokered by the World Bank and signed in Karachi by Jawaharlal Nehru and Ayub Khan, gave the eastern rivers (Ravi, Beas, Sutlej) to India and the western rivers (Indus, Jhelum, Chenab) mainly to Pakistan. India placed the treaty in abeyance in April 2025.",
+      "hi": "विश्व बैंक की मध्यस्थता से कराची में जवाहरलाल नेहरू और अयूब खान द्वारा हस्ताक्षरित इस संधि में पूर्वी नदियाँ (रावी, ब्यास, सतलज) भारत को और पश्चिमी नदियाँ (सिंधु, झेलम, चिनाब) मुख्यतः पाकिस्तान को मिलीं। अप्रैल 2025 में भारत ने इस संधि को स्थगित (abeyance) कर दिया।"
+    },
+    "asOf": "December 2026",
+    "src": "https://www.businesstoday.in/india/story/indus-waters-treaty-india-informs-pakistan-of-abeyance-with-immediate-effect-over-cross-border-terror-473531-2025-04-24"
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Narmada and Tapi rift valleys",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {
+      "en": "Consider the following statements about the Narmada and the Tapi:",
+      "hi": "नर्मदा और तापी के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Both flow westward through rift valleys.",
+        "hi": "दोनों भ्रंश घाटियों से होकर पश्चिम की ओर बहती हैं।"
+      },
+      {
+        "en": "Both form estuaries instead of deltas at their mouths.",
+        "hi": "दोनों अपने मुहाने पर डेल्टा के बजाय ज्वारनदमुख (एस्चुअरी) बनाती हैं।"
+      },
+      {
+        "en": "Both rise at Amarkantak.",
+        "hi": "दोनों का उद्गम अमरकंटक से होता है।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "1 and 3 only",
+        "hi": "केवल 1 और 3"
+      },
+      {
+        "en": "Only 2",
+        "hi": "केवल 2"
+      },
+      {
+        "en": "1 and 2 only",
+        "hi": "केवल 1 और 2"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {
+      "en": "The Narmada rises at Amarkantak, but the Tapi rises near Multai in Betul district of Madhya Pradesh. Both flow through rift valleys over hard rock and carry little silt, so they form estuaries where they enter the Arabian Sea through the Gulf of Khambhat.",
+      "hi": "नर्मदा का उद्गम अमरकंटक से होता है, परंतु तापी मध्य प्रदेश के बैतूल जिले में मुलताई के निकट से निकलती है। दोनों कठोर चट्टानों वाली भ्रंश घाटियों से बहती हैं और कम अवसाद लाती हैं, अतः खंभात की खाड़ी से होकर अरब सागर में गिरते समय ज्वारनदमुख बनाती हैं।"
+    }
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Brahmaputra names",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "After entering Bangladesh, and before it meets the Ganga, the main channel of the Brahmaputra is known by which name?",
+      "hi": "बांग्लादेश में प्रवेश करने के बाद और गंगा से मिलने से पहले ब्रह्मपुत्र की मुख्य धारा किस नाम से जानी जाती है?"
+    },
+    "options": [
+      {
+        "en": "Padma",
+        "hi": "पद्मा"
+      },
+      {
+        "en": "Meghna",
+        "hi": "मेघना"
+      },
+      {
+        "en": "Tsangpo",
+        "hi": "सांगपो"
+      },
+      {
+        "en": "Jamuna",
+        "hi": "जमुना"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "The Brahmaputra is the Tsangpo in Tibet, the Siang or Dihang in Arunachal Pradesh and the Jamuna in Bangladesh. Padma is the name of the Ganga in Bangladesh; after the Jamuna joins it, the combined flow keeps the name Padma and later joins the Meghna.",
+      "hi": "ब्रह्मपुत्र तिब्बत में सांगपो, अरुणाचल प्रदेश में सियांग या दिहांग और बांग्लादेश में जमुना कहलाती है। पद्मा बांग्लादेश में गंगा का नाम है; जमुना के मिलने के बाद संयुक्त धारा पद्मा ही कहलाती है और आगे मेघना से मिलती है।"
+    }
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Lakes of India by type",
+    "format": "pair",
+    "difficulty": 2,
+    "q": {
+      "en": "Which of the following pairs of lake and its type is NOT correctly matched?",
+      "hi": "झील और उसके प्रकार का निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Sambhar – Freshwater lake",
+        "hi": "सांभर – मीठे पानी की झील"
+      },
+      {
+        "en": "Wular – Freshwater lake",
+        "hi": "वुलर – मीठे पानी की झील"
+      },
+      {
+        "en": "Loktak – Lake with floating phumdis",
+        "hi": "लोकटक – तैरते फुमदी वाली झील"
+      },
+      {
+        "en": "Chilika – Brackish-water lagoon",
+        "hi": "चिल्का – खारे पानी का लैगून"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "Sambhar in Rajasthan is India's largest inland salt lake. Wular (Jammu and Kashmir) is a large freshwater lake, Loktak (Manipur) has floating phumdis, and Chilika (Odisha) is a coastal lagoon.",
+      "hi": "राजस्थान की सांभर भारत की सबसे बड़ी अंतर्देशीय खारी झील है। वुलर (जम्मू-कश्मीर) मीठे पानी की बड़ी झील है, लोकटक (मणिपुर) में तैरते फुमदी हैं और चिल्का (ओडिशा) एक तटीय लैगून है।"
+    }
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Western disturbances",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "The western disturbances that bring winter rain to north-west India originate over which of the following?",
+      "hi": "उत्तर-पश्चिम भारत में शीतकालीन वर्षा लाने वाले पश्चिमी विक्षोभ कहाँ उत्पन्न होते हैं?"
+    },
+    "options": [
+      {
+        "en": "Bay of Bengal",
+        "hi": "बंगाल की खाड़ी"
+      },
+      {
+        "en": "Mediterranean Sea",
+        "hi": "भूमध्य सागर"
+      },
+      {
+        "en": "Arabian Sea",
+        "hi": "अरब सागर"
+      },
+      {
+        "en": "South China Sea",
+        "hi": "दक्षिण चीन सागर"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "Western disturbances are low-pressure systems from the Mediterranean region carried eastward by the westerly jet stream. Their winter rain in Punjab, Haryana and nearby areas is valuable for rabi crops such as wheat.",
+      "hi": "पश्चिमी विक्षोभ भूमध्य सागरीय क्षेत्र से उत्पन्न निम्न दाब तंत्र हैं, जिन्हें पछुआ जेट धारा पूर्व की ओर लाती है। पंजाब, हरियाणा आदि में इनसे होने वाली शीतकालीन वर्षा गेहूँ जैसी रबी फसलों के लिए लाभदायक है।"
+    }
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Retreating monsoon and Tamil Nadu rain",
+    "format": "assertion_reason",
+    "difficulty": 2,
+    "q": {
+      "en": "Read the following Assertion (A) and Reason (R) and choose the correct option:",
+      "hi": "निम्नलिखित अभिकथन (A) और कारण (R) को पढ़िए तथा सही विकल्प चुनिए:"
+    },
+    "statements": [
+      {
+        "en": "Assertion (A): The Tamil Nadu coast receives a large part of its annual rainfall in October and November.",
+        "hi": "अभिकथन (A): तमिलनाडु तट को अपनी वार्षिक वर्षा का बड़ा भाग अक्टूबर और नवंबर में प्राप्त होता है।"
+      },
+      {
+        "en": "Reason (R): During the retreating monsoon, north-east winds pick up moisture while crossing the Bay of Bengal.",
+        "hi": "कारण (R): लौटते मानसून के दौरान उत्तर-पूर्वी पवनें बंगाल की खाड़ी को पार करते हुए नमी ग्रहण करती हैं।"
+      }
+    ],
+    "options": [
+      {
+        "en": "Both A and R are true, and R is the correct explanation of A",
+        "hi": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है"
+      },
+      {
+        "en": "Both A and R are true, but R is not the correct explanation of A",
+        "hi": "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है"
+      },
+      {
+        "en": "A is true, but R is false",
+        "hi": "A सही है, परंतु R गलत है"
+      },
+      {
+        "en": "A is false, but R is true",
+        "hi": "A गलत है, परंतु R सही है"
+      }
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "exp": {
+      "en": "Both are true and R explains A: the north-east winds become moist over the Bay of Bengal and shed rain on the Coromandel coast. The same season brings hot, humid 'October heat' to the northern plains as the monsoon withdraws.",
+      "hi": "दोनों सही हैं और R, A की व्याख्या करता है: उत्तर-पूर्वी पवनें बंगाल की खाड़ी पर नम होकर कोरोमंडल तट पर वर्षा करती हैं। इसी ऋतु में मानसून लौटने पर उत्तरी मैदानों में उष्ण-आर्द्र 'अक्टूबर की गर्मी' अनुभव होती है।"
+    }
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Koppen climatic regions of India",
+    "format": "match",
+    "difficulty": 3,
+    "q": {
+      "en": "Match Koppen's climate types in Column – I with the regions of India in Column – II.",
+      "hi": "कॉलम – I के कोपेन जलवायु प्रकारों को कॉलम – II के भारत के क्षेत्रों से सुमेलित कीजिए।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "Amw",
+          "hi": "Amw"
+        },
+        {
+          "en": "As",
+          "hi": "As"
+        },
+        {
+          "en": "BWhw",
+          "hi": "BWhw"
+        },
+        {
+          "en": "Dfc",
+          "hi": "Dfc"
+        }
+      ],
+      "right": [
+        {
+          "en": "Coromandel coast of Tamil Nadu",
+          "hi": "तमिलनाडु का कोरोमंडल तट"
+        },
+        {
+          "en": "Arunachal Pradesh",
+          "hi": "अरुणाचल प्रदेश"
+        },
+        {
+          "en": "West coast south of Goa",
+          "hi": "गोवा के दक्षिण का पश्चिमी तट"
+        },
+        {
+          "en": "Extreme western Rajasthan",
+          "hi": "सुदूर पश्चिमी राजस्थान"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-a, 2-c, 3-d, 4-b",
+        "hi": "1-a, 2-c, 3-d, 4-b"
+      },
+      {
+        "en": "1-c, 2-a, 3-b, 4-d",
+        "hi": "1-c, 2-a, 3-b, 4-d"
+      },
+      {
+        "en": "1-c, 2-a, 3-d, 4-b",
+        "hi": "1-c, 2-a, 3-d, 4-b"
+      },
+      {
+        "en": "1-d, 2-a, 3-c, 4-b",
+        "hi": "1-d, 2-a, 3-c, 4-b"
+      }
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {
+      "en": "Amw (monsoon with short dry season) covers the west coast south of Goa; As (dry summer) the Coromandel coast; BWhw (hot desert) extreme western Rajasthan; Dfc (cold humid winter, short summer) Arunachal Pradesh.",
+      "hi": "Amw (लघु शुष्क ऋतु वाला मानसूनी) गोवा के दक्षिण का पश्चिमी तट; As (शुष्क ग्रीष्म) कोरोमंडल तट; BWhw (उष्ण मरुस्थल) सुदूर पश्चिमी राजस्थान; Dfc (ठंडी आर्द्र शीत, लघु ग्रीष्म) अरुणाचल प्रदेश।"
+    }
+  },
+  {
+    "topic": "GEO",
+    "subtopic": "Black (regur) soil",
+    "format": "negative",
+    "difficulty": 2,
+    "q": {
+      "en": "Which of the following is NOT a characteristic of the black (regur) soil of India?",
+      "hi": "निम्नलिखित में से कौन सी भारत की काली (रेगुर) मिट्टी की विशेषता नहीं है?"
+    },
+    "options": [
+      {
+        "en": "It has developed largely from the weathering of Deccan trap lava rocks",
+        "hi": "इसका विकास मुख्यतः दक्कन ट्रैप की लावा चट्टानों के अपक्षय से हुआ है"
+      },
+      {
+        "en": "Deep cracks form in the dry season, so it is called 'self-ploughing'",
+        "hi": "शुष्क ऋतु में इसमें गहरी दरारें पड़ती हैं, अतः इसे 'स्वतः जुताई' वाली मिट्टी कहते हैं"
+      },
+      {
+        "en": "It is generally rich in lime and magnesium but poor in phosphorus",
+        "hi": "यह सामान्यतः चूना और मैग्नीशियम में समृद्ध परंतु फॉस्फोरस में निर्धन होती है"
+      },
+      {
+        "en": "It has low water-holding capacity, making it unsuitable for cotton",
+        "hi": "इसकी जलधारण क्षमता कम होती है, अतः यह कपास के लिए अनुपयुक्त है"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Black soil is clayey and retains moisture for a long time, which is why it suits cotton and is also called black cotton soil. It is widespread on the Deccan plateau in Maharashtra, Gujarat and Madhya Pradesh.",
+      "hi": "काली मिट्टी चिकनी होती है और लंबे समय तक नमी धारण करती है, इसलिए यह कपास के लिए उपयुक्त है और 'काली कपास मिट्टी' भी कहलाती है। यह महाराष्ट्र, गुजरात और मध्य प्रदेश के दक्कन पठार पर विस्तृत है।"
+    }
+  }
+]

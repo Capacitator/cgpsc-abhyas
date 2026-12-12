@@ -1,0 +1,525 @@
+[
+ {
+  "topic": "GEO",
+  "subtopic": "Census 2011 population density",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "According to Census 2011, which of the following pairs gives the States with the highest and the lowest population density respectively?",
+   "hi": "जनगणना 2011 के अनुसार, निम्नलिखित में से कौन सा युग्म क्रमशः सर्वाधिक और न्यूनतम जनसंख्या घनत्व वाले राज्यों को दर्शाता है?"
+  },
+  "options": [
+   {
+    "en": "West Bengal and Sikkim",
+    "hi": "पश्चिम बंगाल और सिक्किम"
+   },
+   {
+    "en": "Kerala and Mizoram",
+    "hi": "केरल और मिजोरम"
+   },
+   {
+    "en": "Bihar and Arunachal Pradesh",
+    "hi": "बिहार और अरुणाचल प्रदेश"
+   },
+   {
+    "en": "Uttar Pradesh and Arunachal Pradesh",
+    "hi": "उत्तर प्रदेश और अरुणाचल प्रदेश"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Census 2011 recorded Bihar as the most densely populated State (1,106 persons per sq km) and Arunachal Pradesh as the least (17 per sq km); the national average was 382. West Bengal (1,028) came second, which makes the first option tempting.",
+   "hi": "जनगणना 2011 में बिहार सर्वाधिक घनत्व वाला राज्य (1,106 व्यक्ति प्रति वर्ग किमी) और अरुणाचल प्रदेश न्यूनतम घनत्व वाला राज्य (17 प्रति वर्ग किमी) रहा; राष्ट्रीय औसत 382 था। पश्चिम बंगाल (1,028) दूसरे स्थान पर था, इसलिए पहला विकल्प भ्रामक है।"
+  }
+ },
+ {
+  "topic": "GEO",
+  "subtopic": "Census 2011 literacy",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements regarding literacy as per Census 2011:",
+   "hi": "जनगणना 2011 के अनुसार साक्षरता के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Kerala recorded the highest literacy rate among the States.",
+    "hi": "राज्यों में सर्वाधिक साक्षरता दर केरल की दर्ज की गई।"
+   },
+   {
+    "en": "Bihar recorded the lowest literacy rate among the States.",
+    "hi": "राज्यों में न्यूनतम साक्षरता दर बिहार की दर्ज की गई।"
+   },
+   {
+    "en": "The literacy rate of India as a whole was above 80 percent.",
+    "hi": "संपूर्ण भारत की साक्षरता दर 80 प्रतिशत से अधिक थी।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Kerala led with about 94% and Bihar was last with about 61.8%. India's overall literacy rate was 74.04%, so statement 3 is wrong.",
+   "hi": "केरल लगभग 94% के साथ प्रथम और बिहार लगभग 61.8% के साथ अंतिम रहा। भारत की कुल साक्षरता दर 74.04% थी, अतः कथन 3 गलत है।"
+  }
+ },
+ {
+  "topic": "GEO",
+  "subtopic": "Census 2027 reference dates",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "For Census 2027, India's first digital census, the reference date for the snow-bound, non-synchronous areas (such as Ladakh) has been fixed as",
+   "hi": "भारत की पहली डिजिटल जनगणना, जनगणना 2027 के लिए हिमाच्छादित असमकालिक क्षेत्रों (जैसे लद्दाख) की संदर्भ तिथि निर्धारित की गई है"
+  },
+  "options": [
+   {
+    "en": "1 March 2027",
+    "hi": "1 मार्च 2027"
+   },
+   {
+    "en": "1 April 2026",
+    "hi": "1 अप्रैल 2026"
+   },
+   {
+    "en": "1 January 2027",
+    "hi": "1 जनवरी 2027"
+   },
+   {
+    "en": "1 October 2026",
+    "hi": "1 अक्टूबर 2026"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The reference date for most of the country is 00:00 hours of 1 March 2027, but for snow-bound areas it is 1 October 2026. The houselisting phase ran from 1 April to 30 September 2026.",
+   "hi": "देश के अधिकांश भाग के लिए संदर्भ तिथि 1 मार्च 2027 (00:00 बजे) है, किंतु हिमाच्छादित क्षेत्रों के लिए यह 1 अक्टूबर 2026 है। मकान सूचीकरण चरण 1 अप्रैल से 30 सितंबर 2026 तक चला।"
+  },
+  "asOf": "April 2026",
+  "src": "https://www.newsonair.gov.in/worlds-largest-and-first-digitallly-conducted-indias-census-2027-begins-today"
+ },
+ {
+  "topic": "GEO",
+  "subtopic": "Tribes of south and island India",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the tribes in Column – I with their regions in Column – II.",
+   "hi": "कॉलम – I की जनजातियों को कॉलम – II के उनके क्षेत्रों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Toda",
+     "hi": "टोडा"
+    },
+    {
+     "en": "Jarawa",
+     "hi": "जारवा"
+    },
+    {
+     "en": "Shompen",
+     "hi": "शोम्पेन"
+    },
+    {
+     "en": "Onge",
+     "hi": "ओंगे"
+    }
+   ],
+   "right": [
+    {
+     "en": "Great Nicobar",
+     "hi": "ग्रेट निकोबार"
+    },
+    {
+     "en": "Nilgiri Hills",
+     "hi": "नीलगिरि पहाड़ियाँ"
+    },
+    {
+     "en": "South and Middle Andaman (western coast)",
+     "hi": "दक्षिण एवं मध्य अंडमान (पश्चिमी तट)"
+    },
+    {
+     "en": "Little Andaman",
+     "hi": "लिटिल अंडमान"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-b, 2-c, 3-a, 4-d",
+    "hi": "1-b, 2-c, 3-a, 4-d"
+   },
+   {
+    "en": "1-b, 2-a, 3-c, 4-d",
+    "hi": "1-b, 2-a, 3-c, 4-d"
+   },
+   {
+    "en": "1-c, 2-b, 3-d, 4-a",
+    "hi": "1-c, 2-b, 3-d, 4-a"
+   },
+   {
+    "en": "1-b, 2-d, 3-a, 4-c",
+    "hi": "1-b, 2-d, 3-a, 4-c"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The pastoral Toda live in the Nilgiris of Tamil Nadu; the Jarawa on the western side of South and Middle Andaman; the Shompen in the interior forests of Great Nicobar; and the Onge on Little Andaman. Jarawa, Onge, Shompen and Sentinelese are all Particularly Vulnerable Tribal Groups.",
+   "hi": "पशुपालक टोडा तमिलनाडु की नीलगिरि पहाड़ियों में, जारवा दक्षिण एवं मध्य अंडमान के पश्चिमी भाग में, शोम्पेन ग्रेट निकोबार के आंतरिक वनों में और ओंगे लिटिल अंडमान में रहते हैं। जारवा, ओंगे, शोम्पेन और सेंटिनली सभी विशेष रूप से कमजोर जनजातीय समूह (PVTG) हैं।"
+  }
+ },
+ {
+  "topic": "GEO",
+  "subtopic": "Earth's interior discontinuities",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The Gutenberg discontinuity in the interior of the Earth lies between",
+   "hi": "पृथ्वी के आंतरिक भाग में गुटेनबर्ग असांतत्य किनके बीच स्थित है?"
+  },
+  "options": [
+   {
+    "en": "the crust and the mantle",
+    "hi": "भूपर्पटी और मेंटल"
+   },
+   {
+    "en": "the mantle and the outer core",
+    "hi": "मेंटल और बाह्य क्रोड"
+   },
+   {
+    "en": "the outer core and the inner core",
+    "hi": "बाह्य क्रोड और आंतरिक क्रोड"
+   },
+   {
+    "en": "the upper crust and the lower crust",
+    "hi": "ऊपरी भूपर्पटी और निचली भूपर्पटी"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "The Gutenberg discontinuity, at a depth of about 2,900 km, separates the mantle from the outer core. The Mohorovicic (Moho) discontinuity separates the crust from the mantle, and the Lehmann discontinuity separates the outer and inner core.",
+   "hi": "लगभग 2,900 किमी गहराई पर स्थित गुटेनबर्ग असांतत्य मेंटल को बाह्य क्रोड से अलग करता है। मोहोरोविसिक (मोहो) असांतत्य भूपर्पटी और मेंटल के बीच तथा लेहमैन असांतत्य बाह्य एवं आंतरिक क्रोड के बीच है।"
+  }
+ },
+ {
+  "topic": "GEO",
+  "subtopic": "Metamorphic rocks",
+  "format": "pair",
+  "difficulty": 1,
+  "q": {
+   "en": "Which of the following pairs of an original rock and its metamorphosed form is NOT correctly matched?",
+   "hi": "मूल शैल और उसके कायांतरित रूप का निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Limestone – Marble",
+    "hi": "चूना पत्थर – संगमरमर"
+   },
+   {
+    "en": "Shale – Slate",
+    "hi": "शेल – स्लेट"
+   },
+   {
+    "en": "Sandstone – Marble",
+    "hi": "बलुआ पत्थर – संगमरमर"
+   },
+   {
+    "en": "Granite – Gneiss",
+    "hi": "ग्रेनाइट – नीस"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Sandstone metamorphoses into quartzite, not marble; marble forms from limestone. Shale changes to slate, and granite to gneiss.",
+   "hi": "बलुआ पत्थर कायांतरित होकर क्वार्टजाइट बनता है, संगमरमर नहीं; संगमरमर चूना पत्थर से बनता है। शेल से स्लेट और ग्रेनाइट से नीस बनती है।"
+  }
+ },
+ {
+  "topic": "GEO",
+  "subtopic": "Layers of the atmosphere",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about the layers of the atmosphere:",
+   "hi": "वायुमंडल की परतों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Most of the atmospheric ozone is found in the stratosphere.",
+    "hi": "वायुमंडलीय ओज़ोन का अधिकांश भाग समतापमंडल में पाया जाता है।"
+   },
+   {
+    "en": "The ionosphere reflects radio waves transmitted from the Earth back to the Earth.",
+    "hi": "आयनमंडल पृथ्वी से प्रेषित रेडियो तरंगों को वापस पृथ्वी की ओर परावर्तित करता है।"
+   },
+   {
+    "en": "The tropopause is higher over the equator than over the poles.",
+    "hi": "क्षोभसीमा ध्रुवों की अपेक्षा विषुवत रेखा के ऊपर अधिक ऊँचाई पर होती है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "1 only",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "All three are correct. The ozone layer lies in the stratosphere; the ionosphere, with its charged particles, reflects radio waves; and the tropopause is about 18 km high at the equator but only about 8 km at the poles because of stronger convection over the equator.",
+   "hi": "तीनों कथन सही हैं। ओज़ोन परत समतापमंडल में है; आवेशित कणों वाला आयनमंडल रेडियो तरंगों को परावर्तित करता है; और प्रबल संवहन के कारण क्षोभसीमा विषुवत रेखा पर लगभग 18 किमी तथा ध्रुवों पर लगभग 8 किमी ऊँचाई पर होती है।"
+  }
+ },
+ {
+  "topic": "GEO",
+  "subtopic": "Ocean currents",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following is NOT a cold ocean current?",
+   "hi": "निम्नलिखित में से कौन सी ठंडी महासागरीय धारा नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Kuroshio Current",
+    "hi": "क्यूरोशियो धारा"
+   },
+   {
+    "en": "Labrador Current",
+    "hi": "लैब्रेडोर धारा"
+   },
+   {
+    "en": "Humboldt (Peru) Current",
+    "hi": "हम्बोल्ट (पेरू) धारा"
+   },
+   {
+    "en": "Canary Current",
+    "hi": "कैनरी धारा"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The Kuroshio is a warm current flowing north-east past Japan, like the Gulf Stream in the Atlantic. The Labrador, Humboldt (Peru) and Canary currents are cold currents.",
+   "hi": "क्यूरोशियो एक गर्म धारा है जो जापान के पास उत्तर-पूर्व की ओर बहती है, जैसे अटलांटिक में गल्फ स्ट्रीम। लैब्रेडोर, हम्बोल्ट (पेरू) और कैनरी ठंडी धाराएँ हैं।"
+  }
+ },
+ {
+  "topic": "GEO",
+  "subtopic": "Standard meridian and Tropic of Cancer",
+  "format": "direct",
+  "difficulty": 3,
+  "q": {
+   "en": "Which of the following States is crossed by both the Standard Meridian of India (82°30′ E) and the Tropic of Cancer?",
+   "hi": "निम्नलिखित में से किस राज्य से भारत की मानक याम्योत्तर (82°30′ पूर्व) और कर्क रेखा दोनों गुजरती हैं?"
+  },
+  "options": [
+   {
+    "en": "Odisha",
+    "hi": "ओडिशा"
+   },
+   {
+    "en": "Jharkhand",
+    "hi": "झारखंड"
+   },
+   {
+    "en": "Uttar Pradesh",
+    "hi": "उत्तर प्रदेश"
+   },
+   {
+    "en": "Chhattisgarh",
+    "hi": "छत्तीसगढ़"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Both lines pass through Chhattisgarh. The 82°30′ E meridian also crosses Uttar Pradesh and Odisha, but the Tropic of Cancer does not; Jharkhand lies on the Tropic of Cancer but east of 82°30′ E.",
+   "hi": "दोनों रेखाएँ छत्तीसगढ़ से गुजरती हैं। 82°30′ पूर्व याम्योत्तर उत्तर प्रदेश और ओडिशा से भी गुजरती है, पर कर्क रेखा नहीं; झारखंड से कर्क रेखा गुजरती है, किंतु वह 82°30′ पूर्व के पूर्व में स्थित है।"
+  }
+ },
+ {
+  "topic": "GEO",
+  "subtopic": "Temperate grasslands",
+  "format": "match",
+  "difficulty": 1,
+  "q": {
+   "en": "Match the temperate grasslands in Column – I with their regions in Column – II.",
+   "hi": "कॉलम – I के शीतोष्ण घास के मैदानों को कॉलम – II के उनके क्षेत्रों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Pampas",
+     "hi": "पम्पास"
+    },
+    {
+     "en": "Steppes",
+     "hi": "स्टेपीज़"
+    },
+    {
+     "en": "Veld",
+     "hi": "वेल्ड"
+    },
+    {
+     "en": "Downs",
+     "hi": "डाउन्स"
+    }
+   ],
+   "right": [
+    {
+     "en": "Australia",
+     "hi": "ऑस्ट्रेलिया"
+    },
+    {
+     "en": "South Africa",
+     "hi": "दक्षिण अफ्रीका"
+    },
+    {
+     "en": "Argentina",
+     "hi": "अर्जेंटीना"
+    },
+    {
+     "en": "Eurasia",
+     "hi": "यूरेशिया"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-a, 3-b, 4-d",
+    "hi": "1-c, 2-a, 3-b, 4-d"
+   },
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   },
+   {
+    "en": "1-d, 2-c, 3-a, 4-b",
+    "hi": "1-d, 2-c, 3-a, 4-b"
+   },
+   {
+    "en": "1-b, 2-d, 3-c, 4-a",
+    "hi": "1-b, 2-d, 3-c, 4-a"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Pampas are in Argentina, Steppes stretch across Eurasia, the Veld is in South Africa and the Downs are in Australia. The Prairies of North America and the Canterbury grasslands of New Zealand belong to the same type.",
+   "hi": "पम्पास अर्जेंटीना में, स्टेपीज़ यूरेशिया में, वेल्ड दक्षिण अफ्रीका में और डाउन्स ऑस्ट्रेलिया में हैं। उत्तरी अमेरिका के प्रेयरी और न्यूज़ीलैंड के कैंटरबरी भी इसी प्रकार के घास के मैदान हैं।"
+  }
+ },
+ {
+  "topic": "GEO",
+  "subtopic": "Pressure belts and planetary winds",
+  "format": "assertion_reason",
+  "difficulty": 2,
+  "q": {
+   "en": "Read the following Assertion (A) and Reason (R) and choose the correct answer:",
+   "hi": "निम्नलिखित अभिकथन (A) और कारण (R) को पढ़िए और सही उत्तर चुनिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): The subtropical high-pressure belts near 30°–35° latitude, called the horse latitudes, have calm and dry conditions.",
+    "hi": "अभिकथन (A): लगभग 30°–35° अक्षांशों के पास स्थित उपोष्ण उच्च वायुदाब पेटियाँ, जिन्हें अश्व अक्षांश कहते हैं, शांत और शुष्क दशाओं वाली होती हैं।"
+   },
+   {
+    "en": "Reason (R): In these belts air subsides from above, so there is little horizontal wind and little rainfall.",
+    "hi": "कारण (R): इन पेटियों में वायु ऊपर से नीचे की ओर उतरती है, इसलिए क्षैतिज पवन और वर्षा बहुत कम होती है।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"
+   },
+   {
+    "en": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+   },
+   {
+    "en": "(A) is true but (R) is false",
+    "hi": "(A) सही है, परंतु (R) गलत है"
+   },
+   {
+    "en": "(A) is false but (R) is true",
+    "hi": "(A) गलत है, परंतु (R) सही है"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "Both are true and R explains A: descending air warms and dries, giving calm, dry weather. From these belts the trade winds blow towards the equatorial doldrums and the westerlies blow poleward; in the Southern Hemisphere the westerlies are called the Roaring Forties.",
+   "hi": "दोनों सही हैं और R, A की व्याख्या करता है: नीचे उतरती वायु गर्म और शुष्क हो जाती है, जिससे मौसम शांत और शुष्क रहता है। इन पेटियों से व्यापारिक पवनें विषुवतीय शांत पेटी (डोलड्रम) की ओर और पछुआ पवनें ध्रुवों की ओर चलती हैं; दक्षिणी गोलार्ध में पछुआ पवनों को गरजता चालीसा (रोअरिंग फोर्टीज़) कहते हैं।"
+  }
+ },
+ {
+  "topic": "GEO",
+  "subtopic": "Map scale conversion",
+  "format": "numeric",
+  "difficulty": 2,
+  "q": {
+   "en": "The scale of a map is stated as \"1 cm represents 5 km\". What is its representative fraction (RF)?",
+   "hi": "किसी मानचित्र की मापनी \"1 सेमी = 5 किमी\" के रूप में दी गई है। इसकी प्रदर्शक भिन्न (RF) क्या होगी?"
+  },
+  "options": [
+   {
+    "en": "1 : 5,000",
+    "hi": "1 : 5,000"
+   },
+   {
+    "en": "1 : 50,000",
+    "hi": "1 : 50,000"
+   },
+   {
+    "en": "1 : 5,00,000",
+    "hi": "1 : 5,00,000"
+   },
+   {
+    "en": "1 : 50,00,000",
+    "hi": "1 : 50,00,000"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "5 km = 5 × 1,00,000 cm = 5,00,000 cm, so 1 cm on the map stands for 5,00,000 cm on the ground and the RF is 1 : 5,00,000. An RF has no units because both terms are in the same unit.",
+   "hi": "5 किमी = 5 × 1,00,000 सेमी = 5,00,000 सेमी, अतः मानचित्र का 1 सेमी धरातल के 5,00,000 सेमी को दर्शाता है और RF 1 : 5,00,000 है। RF की कोई इकाई नहीं होती क्योंकि दोनों पद एक ही इकाई में होते हैं।"
+  }
+ }
+]

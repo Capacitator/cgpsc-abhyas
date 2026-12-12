@@ -1,0 +1,889 @@
+[
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 4,
+  "q": "Which type of force is used to reduce air pollution by extracting dust, soot and fly-ash particles from factory chimney emissions?",
+  "options": [
+   "Frictional force",
+   "Electrostatic force",
+   "Gravitational force",
+   "Magnetic force"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Electrostatic precipitator"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 19,
+  "q": "How do wide and broad bag straps improve comfort and ease while carrying a load?",
+  "options": [
+   "The pressure exerted by the bag increases",
+   "The force exerted by the bag increases",
+   "The pressure exerted by the bag decreases",
+   "The force exerted by the bag decreases"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Pressure and area"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 25,
+  "q": "The wave of expansion of an artery when blood is forced into it is called",
+  "options": [
+   "Heartbeat",
+   "Pulse",
+   "Flow",
+   "Ticking"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Pulse"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 27,
+  "q": "Which of the following elements is a metalloid?",
+  "options": [
+   "Silver",
+   "Silicon",
+   "Sulphur",
+   "Sodium"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Metalloids"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 49,
+  "q": "Sorter's disease is caused by",
+  "options": [
+   "Fungus",
+   "Protozoa",
+   "Bacteria",
+   "Virus"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Anthrax (sorter's disease)"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 2,
+  "q": "A group of individual organism with fundamental similarities is called as a",
+  "options": [
+   "Family",
+   "Species",
+   "Genus",
+   "Order"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Biological classification - species"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 5,
+  "q": "What is the scientific name of Leopard?",
+  "options": [
+   "Panthera leo",
+   "Panthera pardus",
+   "Panthera tigris",
+   "Panthera uncia"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Scientific name of leopard"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 10,
+  "q": "The dimension of dielectric constant is",
+  "options": [
+   "M0L0T0",
+   "ML0T0",
+   "MLT0",
+   "M0L0T"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Dimensional formula dielectric constant"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 14,
+  "q": "Which among the following pair is an example of paramagnetic and ferromagnetic substances?",
+  "options": [
+   "H2O and Fe",
+   "Cu2+ and Gd",
+   "Cr3+ and MnO",
+   "Fe and Cu2+"
+  ],
+  "format": "pair",
+  "topic": "SCI",
+  "subtopic": "Paramagnetic vs ferromagnetic"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 22,
+  "q": "Which of the following memory of the computer is used to speed up the computer processing?",
+  "options": [
+   "Cache memory",
+   "RAM",
+   "ROM",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Computer memory - cache"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 69,
+  "q": "Rice blast disease is a ______ disease.",
+  "options": [
+   "Fungal",
+   "Bacterial",
+   "Nutritional",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Rice blast pathogen type"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 9,
+  "q": "Which of the following statement is/are true about Chandrayaan-3 of ISRO? (1) Chandrayaan-3 is a follow-on mission to Chandrayaan-2 to demonstrate end-to-end capability in safe landing and roving on the lunar surface. (2) It was launched by Launch vehicle LVM3.",
+  "options": [
+   "Only (1)",
+   "Only (2)",
+   "Both (1) and (2)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "SCI",
+  "subtopic": "Chandrayaan-3"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 11,
+  "q": "Graphite and diamonds are basically made up of atoms of",
+  "options": [
+   "Silica",
+   "Carbon",
+   "Nitrogen",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Allotropes of carbon"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 12,
+  "q": "Consider the following statements and choose the right options given below. (1) Fuel obtained from plastic waste has low octane rating. (2) Lower the octane number, more is the ability of the fuel to withstand compression without detonating.",
+  "options": [
+   "Only the statement (1) is correct",
+   "Only the statement (2) is correct",
+   "Both the statements (1) and (2) are in-correct",
+   "Both the statements (1) and (2) are correct"
+  ],
+  "format": "statements",
+  "topic": "SCI",
+  "subtopic": "Octane rating, plastic fuel"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 14,
+  "q": "Consider the following statements about recently launched XPoSat (X-ray Polarimeter Satellite) by ISRO. (1) It is India's first dedicated polarimetry mission to study various dynamics of bright astronomical X-ray sources in extreme conditions. (2) The spacecraft will carry two scientific payloads in a low earth orbit. Which of the statement/s given above is/are true?",
+  "options": [
+   "(1) only",
+   "(2) only",
+   "Both (1) and (2)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "SCI",
+  "subtopic": "XPoSat"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 15,
+  "q": "Scurvy is a disease caused by the deficiency of",
+  "options": [
+   "Vitamin B2",
+   "Vitamin A",
+   "Vitamin C",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Vitamin deficiency diseases"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 36,
+  "q": "Which of the following metals are used as catalyst in the Catalytic converters to eliminate poisonous gases?",
+  "options": [
+   "Sodium",
+   "Thorium",
+   "Rhodium",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Catalytic converter metals"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 37,
+  "q": "Which of the following hormones has been misused for increasing milk production in animals and to increase the size of vegetables such as pumpkins, watermelons etc.?",
+  "options": [
+   "Humulin",
+   "Oxytocin",
+   "Thyroxine",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Oxytocin misuse"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 45,
+  "q": "What is the chemical name of Washing Soda?",
+  "options": [
+   "Sodium carbonate",
+   "Sodium bisulphite",
+   "Sodium bi carbonate",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Common chemical names"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 14,
+  "q": "What are true about plasma state? (i) Particles in this state are in ionic state. (ii) Light in the LED bulb is related to plasma state. (iii) Sunlight is also an example of plasma state.",
+  "options": [
+   "(i), (ii) and (iii)",
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "SCI",
+  "subtopic": "Plasma state of matter"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 15,
+  "q": "Correctly match the following: Elements (a) Silicon (b) Fluorine (c) Aluminium (d) Sulphur; Valency (i) 1 (ii) 2 (iii) 3 (iv) 4",
+  "options": [
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+   "(a)-(iv), (b)-(i), (c)-(iii), (d)-(ii)",
+   "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)"
+  ],
+  "format": "match",
+  "topic": "SCI",
+  "subtopic": "Valency of elements"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 16,
+  "q": "Which of the following statements are true? (i) Small pores in epidermis of leaf is called stomata. (ii) Guard cells present in the stomata are helpful in exchange of gases with atmosphere. (iii) Transpiration takes place through stomata.",
+  "options": [
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "(ii) and (iii)",
+   "(i), (ii) and (iii)"
+  ],
+  "format": "statements",
+  "topic": "SCI",
+  "subtopic": "Stomata and transpiration"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 17,
+  "q": "Arrange the following carbon compounds in the decreasing order of their melting points:",
+  "options": [
+   "Ethanol > Chloroform > Acetic acid > Methane",
+   "Chloroform > Acetic acid > Ethanol > Methane",
+   "Acetic acid > Chloroform > Methane > Ethanol",
+   "Acetic acid > Chloroform > Ethanol > Methane"
+  ],
+  "format": "chronology",
+  "topic": "SCI",
+  "subtopic": "Melting points of carbon compounds"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 18,
+  "q": "What is/are not true among the following? (i) Audible range of sound for human beings is approximately 20 Hz to 10 kHz. (ii) Sound waves with frequencies higher than 10 kHz are called ultrasound. (iii) In earthquake, ultrasounds are produced before main shock waves.",
+  "options": [
+   "(i) and (ii)",
+   "(i) and (iii)",
+   "(i), (ii) and (iii)",
+   "Only (iii)"
+  ],
+  "format": "negative",
+  "topic": "SCI",
+  "subtopic": "Sound audible range ultrasound"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 20,
+  "q": "Read the following statements and choose the correct option: (i) For passengers flying at very high altitudes, sky appears dark. (ii) Scattering is not prominent at such heights.",
+  "options": [
+   "(i) and (ii) both are true, and (ii) is correct reasoning of (i)",
+   "(i) and (ii) both are true, but (ii) is not correct reasoning of (i)",
+   "(i) is correct and (ii) is incorrect",
+   "(i) is incorrect and (ii) is correct"
+  ],
+  "format": "assertion_reason",
+  "topic": "SCI",
+  "subtopic": "Scattering of light sky colour"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 61,
+  "q": "Match the following provisions of the Information Technology Act, 2000 regarding e-governance: (a) Legal recognition of records (b) Legal recognition of electronic signatures (c) Use of electronic records and electronic signatures in government and its agencies (d) Publication of rules, regulations, etc. in the electronic gazette -- (i) Section 5 (ii) Section 4 (iii) Section 8 (iv) Section 6",
+  "options": [
+   "(a)(i) (b)(ii) (c)(iii) (d)(iv)",
+   "(a)(ii) (b)(i) (c)(iv) (d)(iii)",
+   "(a)(iii) (b)(iv) (c)(ii) (d)(i)",
+   "(a)(iv) (b)(iii) (c)(i) (d)(ii)"
+  ],
+  "format": "match",
+  "topic": "SCI",
+  "subtopic": "IT Act 2000 e-governance sections"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 62,
+  "q": "G2C in e-governance means:",
+  "options": [
+   "Government to consumer",
+   "Government to citizen",
+   "Government to customer",
+   "Government to corporate"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "e-governance models G2C"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 68,
+  "q": "What is not true about GNU operating system?",
+  "options": [
+   "Its full form is 'GNU's Not Unix'",
+   "It was started by Richard Stallman",
+   "It's an open source software",
+   "It is not compatible with Unix"
+  ],
+  "format": "negative",
+  "topic": "SCI",
+  "subtopic": "GNU operating system"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 69,
+  "q": "What is Distributed Denial of Service (DDoS) attack?",
+  "options": [
+   "A computer game",
+   "A cyber attack",
+   "A millitary attack system",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "DDoS cyber attack"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 70,
+  "q": "Full form of NavIC is:",
+  "options": [
+   "Navigation without International Control",
+   "Navigation with Indian Constellation",
+   "Navigation with Indian Coastal",
+   "Navigation with Indian Cooperation"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "NavIC navigation system"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 71,
+  "q": "What is not true about FM (Frequency Modulation) radio waves?",
+  "options": [
+   "Frequency range of Frequency Modulation is lower than that of Amplitude Modulation",
+   "Amplitude and phase do not change in it",
+   "It was invented by Edwin Armstrong",
+   "Its bandwidth is higher than that of Amplitude Modulation"
+  ],
+  "format": "negative",
+  "topic": "SCI",
+  "subtopic": "FM radio waves"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 72,
+  "q": "What is not true about Chandrayaan-2 Mission?",
+  "options": [
+   "It was approved by Prime Minister Manmohan Singh",
+   "Rover sent in this mission was named Pragyan",
+   "In this mission Lunar North Pole was targetted for exploration",
+   "Vikram Lander was used in this mission"
+  ],
+  "format": "negative",
+  "topic": "SCI",
+  "subtopic": "Chandrayaan-2 mission"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 73,
+  "q": "What is the volume of each dose of Covishield Vaccine given to adults?",
+  "options": [
+   "1ml",
+   "2ml",
+   "0.5ml",
+   "1.5ml"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Covishield vaccine dose volume"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 92,
+  "q": "What is not true about virus?",
+  "options": [
+   "Virus term was coined by Dutch microbiologist M. W. Beijerinck",
+   "Nucleic acid genome of virus can be DNA or RNA-based",
+   "DNA-based viruses are usually single-stranded",
+   "RNA-based viruses accumulate more genetic changes (mutations) as compared to DNA-based viruses"
+  ],
+  "format": "negative",
+  "topic": "SCI",
+  "subtopic": "Virus structure and genome"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 94,
+  "q": "In which of the following conditions distance between molecules of carbon dioxide filled in a container may increase?\n(i) On increasing the volume of container\n(ii) On leakage of some carbon dioxide gas from the container\n(iii) On increasing air pressure in the container\n(iv) On adding more carbon dioxide gas in container without changing its size",
+  "options": [
+   "(ii) and (iii)",
+   "(iii) and (iv)",
+   "(i) and (iii)",
+   "(i) and (ii)"
+  ],
+  "format": "statements",
+  "topic": "SCI",
+  "subtopic": "Gas molecules intermolecular distance"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 95,
+  "q": "A sound wave has frequency of 4 kHz and its wavelength is 35 cm, then how much time will it take to travel a distance of 3 km?",
+  "options": [
+   "21.4 sec",
+   "2.14 sec",
+   "12.4 sec",
+   "1.24 sec"
+  ],
+  "format": "numeric",
+  "topic": "SCI",
+  "subtopic": "Sound wave speed and time"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 96,
+  "q": "Which of the following statements is/are true in reference to break-down of glucose?\n(i) In cytoplasm, glucose breaks down into pyruvate which has four carbon molecules\n(ii) Due to lack of oxygen, pyruvate gets converted to lactic acid\n(iii) In absence of oxygen, pyruvate gets converted to carbon dioxide and ethanol",
+  "options": [
+   "(i), (ii) and (iii)",
+   "(i) and (iii)",
+   "(ii) and (iii)",
+   "Only (iii)"
+  ],
+  "format": "statements",
+  "topic": "SCI",
+  "subtopic": "Glucose breakdown and respiration"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 11,
+  "q": "How much percentage of silver is found in German Silver?",
+  "options": [
+   "20%",
+   "30%",
+   "60%",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Composition of German silver"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 12,
+  "q": "Which of the following statements is/are true in relation to sound waves?\nStatement I: Speed of sound decreases when we go from solid to gaseous state\nStatement II: In any medium as we decrease the temperature, the speed of sound increases\nStatement III: Speed of sound is less in aluminium medium than in glass medium",
+  "options": [
+   "Statement I, II and III all are true",
+   "Only Statement I and II are true",
+   "Only Statement I is true",
+   "Only Statement II and III are true"
+  ],
+  "format": "statements",
+  "topic": "SCI",
+  "subtopic": "Speed of sound in media"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 13,
+  "q": "Which of the following is macronutrient in relation to growth of plants?",
+  "options": [
+   "Potassium",
+   "Zinc",
+   "Boron",
+   "Chlorine"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Plant macronutrients"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 15,
+  "q": "What will be the nature of image formed by a convex mirror when the position of object is between infinity and pole P of the mirror?",
+  "options": [
+   "Virtual and erect",
+   "Real and erect",
+   "Real and inverted",
+   "Virtual and inverted"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Image by convex mirror"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 16,
+  "q": "In the process of Photosynthesis, how many molecules of A.T.P. are involved in the synthesis of each molecule of Glucose?",
+  "options": [
+   "16",
+   "18",
+   "20",
+   "24"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "ATP molecules in photosynthesis"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 5,
+  "q": "Which of the following is used as a bio-fertilizer?",
+  "options": [
+   "Rhizobium",
+   "Blue-green algae",
+   "Azolla",
+   "All of these"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Bio-fertilizers"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 6,
+  "q": "Newton's first law of motion is known as",
+  "options": [
+   "Gravitation",
+   "Law of inertia",
+   "Law of conservation of momentum",
+   "Vertical motion"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Newton's first law of motion"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 10,
+  "q": "In computers, a chip is made up of",
+  "options": [
+   "A thin layer of cobalt",
+   "A thin layer of silicon",
+   "A thin layer of silver",
+   "A thin layer of copper"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Computer chip material"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 11,
+  "q": "Which of the following performs modulation and demodulation?",
+  "options": [
+   "Coaxial cable",
+   "Fibre optic",
+   "Modem",
+   "Satellite"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Modem, modulation demodulation"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 12,
+  "q": "'Plaster of Paris' is made up of",
+  "options": [
+   "Marble",
+   "Cement",
+   "Gypsum",
+   "Limestone"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Plaster of Paris source"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 13,
+  "q": "The chromosome number in any species",
+  "options": [
+   "increases with age",
+   "decreases with age",
+   "remains constant",
+   "increases with weight"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Chromosome number constancy"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 26,
+  "q": "The Indian Institute of Remote Sensing is located at",
+  "options": [
+   "Bengaluru",
+   "Hyderabad",
+   "Ahmedabad",
+   "Dehradun"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "IIRS location"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 28,
+  "q": "Which of the following is a renewable source of energy?",
+  "options": [
+   "Coal",
+   "Petroleum",
+   "Biomass",
+   "Kerosene"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Renewable energy sources"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 44,
+  "q": "Which one of the following is a microbial insecticide?",
+  "options": [
+   "Bacillus thuringiensis",
+   "Bacillus subtilis",
+   "Bacillus polymyxa",
+   "Bacillus brevis"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Bt microbial insecticide"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 45,
+  "q": "Baking soda is :",
+  "options": [
+   "Na2CO3",
+   "NaHCO3.6H2O",
+   "NaHCO3",
+   "NaCO3.10H2O"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Chemical formula of baking soda"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 46,
+  "q": "A Geo Stationary satellite revolves at :",
+  "options": [
+   "Any height",
+   "At fixed height",
+   "Height above pole",
+   "Height which depends upon its mass"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Geostationary satellite orbit"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 47,
+  "q": "Name of the light combat aircraft developed by India :",
+  "options": [
+   "Brahmos",
+   "Astra",
+   "Chetak",
+   "Tejas"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Indian light combat aircraft"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 48,
+  "q": "When a ray of light travels from a denser medium to a rarer medium then -",
+  "options": [
+   "It speeds up and bends away from the normal.",
+   "It speeds up and bends towards the normal.",
+   "It slows down and bends away from the normal.",
+   "It slows down and bends towards the normal."
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Refraction dense to rare medium"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 49,
+  "q": "The basic difference between an AC generator and a DC generator is that",
+  "options": [
+   "AC generator has an electromagnet while a DC generator has permanent magnet.",
+   "AC generator has slip rings while the DC generator has a commutator.",
+   "DC generator will generate a higher voltage.",
+   "AC generator will generate a higher voltage."
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "AC versus DC generator"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 50,
+  "q": "Which of the following may be a possible pH value of an acidic solution?",
+  "options": [
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "pH of acidic solution"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 17,
+  "q": "Which of the following plant is not helpful in nitrogen fixation?",
+  "options": [
+   "Gram",
+   "Pea",
+   "Bean",
+   "Paddy",
+   "None of the above"
+  ],
+  "format": "negative",
+  "topic": "SCI",
+  "subtopic": "Nitrogen fixing plants"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 18,
+  "q": "In photosynthesis",
+  "options": [
+   "Solar energy converts into heat energy",
+   "Solar energy converts into kinetic energy",
+   "Solar energy converts into potential energy",
+   "Light energy converts into mechanical energy",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "SCI",
+  "subtopic": "Energy conversion in photosynthesis"
+ }
+]

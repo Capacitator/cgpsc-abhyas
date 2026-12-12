@@ -1,0 +1,504 @@
+[
+ {
+  "topic": "HIS",
+  "subtopic": "First Battle of Panipat and Baburnama",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about Babur:",
+   "hi": "बाबर के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "He defeated Ibrahim Lodi in the First Battle of Panipat in April 1526.",
+    "hi": "उसने अप्रैल 1526 में पानीपत के प्रथम युद्ध में इब्राहिम लोदी को पराजित किया।"
+   },
+   {
+    "en": "At Panipat he used the Tulughma tactic along with guns placed behind a line of carts in the Ottoman (Rumi) manner.",
+    "hi": "पानीपत में उसने तुलुगमा युद्ध-पद्धति के साथ उस्मानी (रूमी) ढंग से गाड़ियों की कतार के पीछे रखी तोपों का प्रयोग किया।"
+   },
+   {
+    "en": "He wrote his memoirs, the Tuzuk-i-Baburi, in Persian; Abdur Rahim Khan-i-Khana later translated them into Turki.",
+    "hi": "उसने अपनी आत्मकथा तुजुक-ए-बाबरी फ़ारसी में लिखी; बाद में अब्दुर्रहीम खान-ए-खाना ने इसका तुर्की में अनुवाद किया।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "Only 1 and 2",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "Only 2 and 3",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Statements 1 and 2 are correct. Babur wrote the Baburnama in his mother tongue Turki (Chagatai); it was Abdur Rahim Khan-i-Khana who translated it into Persian in Akbar's reign, so statement 3 reverses the languages.",
+   "hi": "कथन 1 और 2 सही हैं। बाबर ने बाबरनामा अपनी मातृभाषा तुर्की (चगताई) में लिखा था; अकबर के शासनकाल में अब्दुर्रहीम खान-ए-खाना ने इसका फ़ारसी में अनुवाद किया, अतः कथन 3 में भाषाएँ उलट दी गई हैं।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Mansabdari - zat and sawar",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "In Akbar's mansabdari system, what did the 'sawar' rank of a mansabdar indicate?",
+   "hi": "अकबर की मनसबदारी व्यवस्था में किसी मनसबदार का 'सवार' पद क्या दर्शाता था?"
+  },
+  "options": [
+   {
+    "en": "His personal rank and personal salary",
+    "hi": "उसका व्यक्तिगत पद और व्यक्तिगत वेतन"
+   },
+   {
+    "en": "The number of foot soldiers he had to keep",
+    "hi": "उसके द्वारा रखे जाने वाले पैदल सैनिकों की संख्या"
+   },
+   {
+    "en": "The area of the jagir assigned to him",
+    "hi": "उसे दी गई जागीर का क्षेत्रफल"
+   },
+   {
+    "en": "The number of cavalrymen (horsemen) he had to maintain",
+    "hi": "उसके द्वारा रखे जाने वाले घुड़सवारों की संख्या"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The sawar rank fixed the number of horsemen a mansabdar had to maintain, while the zat rank fixed his personal status and salary. Mansabdars were usually paid through jagirs (revenue assignments), not given land ownership.",
+   "hi": "सवार पद यह तय करता था कि मनसबदार को कितने घुड़सवार रखने हैं, जबकि ज़ात पद उसकी व्यक्तिगत हैसियत और वेतन तय करता था। मनसबदारों को सामान्यतः जागीर (राजस्व वसूली का अधिकार) के रूप में वेतन मिलता था, भूमि का स्वामित्व नहीं।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Ibadat Khana, Mahzar and Din-i-Ilahi",
+  "format": "negative",
+  "difficulty": 3,
+  "q": {
+   "en": "Which of the following statements about Akbar's religious policy is NOT correct?",
+   "hi": "अकबर की धार्मिक नीति के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"
+  },
+  "options": [
+   {
+    "en": "The Ibadat Khana (House of Worship) was built at Fatehpur Sikri in 1575.",
+    "hi": "इबादतखाना (उपासना गृह) का निर्माण 1575 में फ़तेहपुर सीकरी में किया गया।"
+   },
+   {
+    "en": "The Mahzar of 1579 gave Akbar, as Imam-i-Adil, the authority to choose among differing opinions of the ulema.",
+    "hi": "1579 के महज़र ने अकबर को इमाम-ए-आदिल के रूप में उलेमा के परस्पर भिन्न मतों में से किसी एक को चुनने का अधिकार दिया।"
+   },
+   {
+    "en": "From its very beginning the Ibadat Khana was open to scholars of all religions.",
+    "hi": "इबादतखाना अपनी स्थापना के समय से ही सभी धर्मों के विद्वानों के लिए खुला था।"
+   },
+   {
+    "en": "Akbar's Din-i-Ilahi (Tauhid-i-Ilahi) was promulgated in 1582.",
+    "hi": "अकबर का दीन-ए-इलाही (तौहीद-ए-इलाही) 1582 में प्रवर्तित किया गया।"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "At first the debates in the Ibadat Khana were limited to Sunni Muslim scholars; only from 1578 were Shias, Hindus, Jains, Zoroastrians and Christians admitted. The Mahzar was drafted by Shaikh Mubarak, father of Abul Fazl and Faizi.",
+   "hi": "आरंभ में इबादतखाने की बहसें केवल सुन्नी मुस्लिम विद्वानों तक सीमित थीं; 1578 से ही शिया, हिंदू, जैन, पारसी और ईसाई विद्वानों को प्रवेश मिला। महज़र का प्रारूप अबुल फ़ज़ल और फ़ैज़ी के पिता शेख मुबारक ने तैयार किया था।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Shivaji - Purandar and Raigad",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following pairs related to Shivaji is NOT correctly matched?",
+   "hi": "शिवाजी से संबंधित निम्नलिखित युग्मों में से कौन सा सुमेलित नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Treaty of Purandar (1665) – Mirza Raja Jai Singh",
+    "hi": "पुरंदर की संधि (1665) – मिर्ज़ा राजा जयसिंह"
+   },
+   {
+    "en": "Coronation of Shivaji (1674) – Raigad",
+    "hi": "शिवाजी का राज्याभिषेक (1674) – रायगढ़"
+   },
+   {
+    "en": "Priest who performed the coronation – Gaga Bhatt",
+    "hi": "राज्याभिषेक कराने वाले पुरोहित – गागा भट्ट"
+   },
+   {
+    "en": "Night attack on Shaista Khan (1663) – Pratapgarh",
+    "hi": "शाइस्ता खान पर रात्रि आक्रमण (1663) – प्रतापगढ़"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Shivaji surprised Shaista Khan in the Lal Mahal at Pune in 1663. Pratapgarh is linked with the killing of Afzal Khan in 1659. By the Treaty of Purandar Shivaji gave 23 forts to the Mughals.",
+   "hi": "शिवाजी ने 1663 में पुणे के लाल महल में शाइस्ता खान पर अचानक हमला किया था। प्रतापगढ़ का संबंध 1659 में अफ़ज़ल खान के वध से है। पुरंदर की संधि द्वारा शिवाजी ने 23 किले मुगलों को सौंपे।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "European East India Companies - chronology",
+  "format": "chronology",
+  "difficulty": 1,
+  "q": {
+   "en": "Arrange the following trading companies in the chronological order of their formation:",
+   "hi": "निम्नलिखित व्यापारिक कंपनियों को उनकी स्थापना के कालक्रम में व्यवस्थित कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "French East India Company",
+    "hi": "फ्रांसीसी ईस्ट इंडिया कंपनी"
+   },
+   {
+    "en": "English East India Company",
+    "hi": "अंग्रेज़ी ईस्ट इंडिया कंपनी"
+   },
+   {
+    "en": "Danish East India Company",
+    "hi": "डेनिश ईस्ट इंडिया कंपनी"
+   },
+   {
+    "en": "Dutch East India Company (VOC)",
+    "hi": "डच ईस्ट इंडिया कंपनी (वी.ओ.सी.)"
+   }
+  ],
+  "options": [
+   {
+    "en": "2, 4, 3, 1",
+    "hi": "2, 4, 3, 1"
+   },
+   {
+    "en": "4, 2, 3, 1",
+    "hi": "4, 2, 3, 1"
+   },
+   {
+    "en": "2, 4, 1, 3",
+    "hi": "2, 4, 1, 3"
+   },
+   {
+    "en": "4, 2, 1, 3",
+    "hi": "4, 2, 1, 3"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "English company 1600, Dutch VOC 1602, Danish 1616 and French 1664 (under Colbert). The Portuguese were the first Europeans to arrive, with Vasco da Gama reaching Calicut in 1498.",
+   "hi": "अंग्रेज़ी कंपनी 1600, डच वी.ओ.सी. 1602, डेनिश 1616 और फ्रांसीसी 1664 (कोलबर्ट के समय)। भारत आने वाले पहले यूरोपीय पुर्तगाली थे; वास्को-डि-गामा 1498 में कालीकट पहुँचा।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Surat factory and Sir Thomas Roe",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Sir Thomas Roe, who arrived in India in 1615 and secured trading privileges for the English from Jahangir, was the ambassador of which English monarch?",
+   "hi": "सर टॉमस रो, जो 1615 में भारत आया और जहाँगीर से अंग्रेज़ों के लिए व्यापारिक सुविधाएँ प्राप्त कीं, इंग्लैंड के किस शासक का राजदूत था?"
+  },
+  "options": [
+   {
+    "en": "Elizabeth I",
+    "hi": "एलिज़ाबेथ प्रथम"
+   },
+   {
+    "en": "Charles I",
+    "hi": "चार्ल्स प्रथम"
+   },
+   {
+    "en": "James I",
+    "hi": "जेम्स प्रथम"
+   },
+   {
+    "en": "Henry VIII",
+    "hi": "हेनरी अष्टम"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Roe came as the envoy of James I. Earlier, in 1613, Jahangir's farman had allowed the English to set up a permanent factory at Surat, after Captain Thomas Best defeated the Portuguese at Swally (1612).",
+   "hi": "रो जेम्स प्रथम का दूत बनकर आया था। इससे पहले, कैप्टन टॉमस बेस्ट द्वारा स्वाली (1612) में पुर्तगालियों को हराने के बाद, 1613 में जहाँगीर के फ़रमान से अंग्रेज़ों को सूरत में स्थायी कारखाना स्थापित करने की अनुमति मिली थी।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Battle of Buxar and Treaty of Allahabad",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "After the Battle of Buxar (1764), who granted the Diwani of Bengal, Bihar and Orissa to the East India Company by the Treaty of Allahabad (1765)?",
+   "hi": "बक्सर के युद्ध (1764) के बाद इलाहाबाद की संधि (1765) द्वारा बंगाल, बिहार और उड़ीसा की दीवानी ईस्ट इंडिया कंपनी को किसने प्रदान की?"
+  },
+  "options": [
+   {
+    "en": "Shah Alam II",
+    "hi": "शाह आलम द्वितीय"
+   },
+   {
+    "en": "Shuja-ud-Daula",
+    "hi": "शुजाउद्दौला"
+   },
+   {
+    "en": "Mir Qasim",
+    "hi": "मीर कासिम"
+   },
+   {
+    "en": "Najm-ud-Daula",
+    "hi": "नज्मुद्दौला"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The Mughal emperor Shah Alam II granted the Diwani to Robert Clive in return for an annual tribute and the districts of Kara and Allahabad. At Buxar Hector Munro defeated the combined forces of Mir Qasim, Shuja-ud-Daula of Awadh and Shah Alam II.",
+   "hi": "मुगल बादशाह शाह आलम द्वितीय ने वार्षिक नज़राने तथा कड़ा और इलाहाबाद के ज़िलों के बदले रॉबर्ट क्लाइव को दीवानी प्रदान की। बक्सर में हेक्टर मुनरो ने मीर कासिम, अवध के शुजाउद्दौला और शाह आलम द्वितीय की संयुक्त सेना को हराया था।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Anglo-Mysore wars",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about the Anglo-Mysore wars:",
+   "hi": "आंग्ल-मैसूर युद्धों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "The Third Anglo-Mysore War ended with the Treaty of Seringapatam in 1792.",
+    "hi": "तृतीय आंग्ल-मैसूर युद्ध 1792 में श्रीरंगपट्टनम की संधि के साथ समाप्त हुआ।"
+   },
+   {
+    "en": "Under this treaty Tipu Sultan had to cede about half of his territory and hand over two of his sons as hostages.",
+    "hi": "इस संधि के अंतर्गत टीपू सुल्तान को अपना लगभग आधा राज्य छोड़ना पड़ा और अपने दो पुत्रों को बंधक के रूप में सौंपना पड़ा।"
+   },
+   {
+    "en": "Tipu Sultan was killed defending Seringapatam in 1799, when Lord Cornwallis was the Governor-General.",
+    "hi": "टीपू सुल्तान 1799 में श्रीरंगपट्टनम की रक्षा करते हुए मारा गया, जब लॉर्ड कॉर्नवालिस गवर्नर-जनरल था।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "Only 1 and 2",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "Only 2 and 3",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Statements 1 and 2 are correct; Cornwallis led the Third war. Tipu died in May 1799 in the Fourth Anglo-Mysore War, fought under Lord Wellesley, after which the Wodeyars were restored to a reduced Mysore under a subsidiary alliance.",
+   "hi": "कथन 1 और 2 सही हैं; तृतीय युद्ध का नेतृत्व कॉर्नवालिस ने किया था। टीपू मई 1799 में चतुर्थ आंग्ल-मैसूर युद्ध में मारा गया, जो लॉर्ड वेलेज़्ली के समय लड़ा गया; इसके बाद छोटे किए गए मैसूर में सहायक संधि के अंतर्गत वोडेयार वंश को पुनः गद्दी दी गई।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Subsidiary Alliance and Doctrine of Lapse",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the States in Column – I with the events in Column – II.",
+   "hi": "कॉलम – I के राज्यों को कॉलम – II की घटनाओं से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Hyderabad",
+     "hi": "हैदराबाद"
+    },
+    {
+     "en": "Satara",
+     "hi": "सतारा"
+    },
+    {
+     "en": "Awadh",
+     "hi": "अवध"
+    },
+    {
+     "en": "Nagpur",
+     "hi": "नागपुर"
+    }
+   ],
+   "right": [
+    {
+     "en": "Annexed in 1856 on the charge of misgovernance",
+     "hi": "1856 में कुशासन के आरोप में विलय"
+    },
+    {
+     "en": "Bhonsle state annexed in 1854 under the Doctrine of Lapse",
+     "hi": "1854 में व्यपगत सिद्धांत के अंतर्गत विलय किया गया भोंसले राज्य"
+    },
+    {
+     "en": "First to accept Wellesley's Subsidiary Alliance (1798)",
+     "hi": "वेलेज़्ली की सहायक संधि स्वीकार करने वाला प्रथम राज्य (1798)"
+    },
+    {
+     "en": "First state annexed under the Doctrine of Lapse (1848)",
+     "hi": "व्यपगत सिद्धांत के अंतर्गत विलय किया गया प्रथम राज्य (1848)"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-d, 2-c, 3-a, 4-b",
+    "hi": "1-d, 2-c, 3-a, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   },
+   {
+    "en": "1-a, 2-d, 3-c, 4-b",
+    "hi": "1-a, 2-d, 3-c, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The Nizam of Hyderabad accepted the Subsidiary Alliance in 1798; Dalhousie annexed Satara (1848) and Nagpur (1854) by lapse and Awadh (1856) for misgovernance. With Nagpur's annexation, Chhattisgarh came under direct British rule in 1854.",
+   "hi": "हैदराबाद के निज़ाम ने 1798 में सहायक संधि स्वीकार की; डलहौज़ी ने व्यपगत सिद्धांत से सतारा (1848) और नागपुर (1854) का तथा कुशासन के आधार पर अवध (1856) का विलय किया। नागपुर के विलय के साथ 1854 में छत्तीसगढ़ प्रत्यक्ष ब्रिटिश शासन के अधीन आया।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Land revenue - Permanent, Ryotwari, Mahalwari",
+  "format": "direct",
+  "difficulty": 3,
+  "q": {
+   "en": "The Mahalwari system, in which land revenue was settled with the village community (mahal) as a whole, was first proposed in 1822 for the North-Western Provinces by whom?",
+   "hi": "महालवाड़ी व्यवस्था, जिसमें भू-राजस्व का बंदोबस्त समूचे ग्राम समुदाय (महाल) के साथ किया जाता था, 1822 में उत्तर-पश्चिमी प्रांतों के लिए सर्वप्रथम किसने प्रस्तावित की?"
+  },
+  "options": [
+   {
+    "en": "Holt Mackenzie",
+    "hi": "होल्ट मैकेंज़ी"
+   },
+   {
+    "en": "Thomas Munro",
+    "hi": "टॉमस मुनरो"
+   },
+   {
+    "en": "Alexander Read",
+    "hi": "अलेक्ज़ेंडर रीड"
+   },
+   {
+    "en": "Lord Cornwallis",
+    "hi": "लॉर्ड कॉर्नवालिस"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Holt Mackenzie proposed the Mahalwari settlement (Regulation VII of 1822). Cornwallis introduced the Permanent Settlement with zamindars in Bengal in 1793, while Alexander Read and Thomas Munro are linked with the Ryotwari system of Madras.",
+   "hi": "होल्ट मैकेंज़ी ने महालवाड़ी बंदोबस्त (1822 का रेग्युलेशन VII) प्रस्तावित किया। कॉर्नवालिस ने 1793 में बंगाल में ज़मींदारों के साथ स्थायी बंदोबस्त लागू किया, जबकि अलेक्ज़ेंडर रीड और टॉमस मुनरो मद्रास की रैयतवाड़ी व्यवस्था से जुड़े हैं।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Regulating Act 1773 and Pitt's India Act 1784",
+  "format": "assertion_reason",
+  "difficulty": 2,
+  "q": {
+   "en": "Read the following Assertion (A) and Reason (R) and choose the correct answer:",
+   "hi": "निम्नलिखित अभिकथन (A) और कारण (R) को पढ़िए और सही उत्तर चुनिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): Pitt's India Act, 1784 set up a Board of Control in Britain to supervise the civil, military and revenue affairs of the Company in India.",
+    "hi": "अभिकथन (A): पिट्स इंडिया एक्ट, 1784 ने भारत में कंपनी के नागरिक, सैन्य और राजस्व मामलों की देखरेख हेतु ब्रिटेन में एक नियंत्रण बोर्ड (बोर्ड ऑफ़ कंट्रोल) की स्थापना की।"
+   },
+   {
+    "en": "Reason (R): The Regulating Act, 1773 provided for a Supreme Court at Calcutta, which was established in 1774.",
+    "hi": "कारण (R): रेग्युलेटिंग एक्ट, 1773 ने कलकत्ता में एक सर्वोच्च न्यायालय का प्रावधान किया, जिसकी स्थापना 1774 में हुई।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"
+   },
+   {
+    "en": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+   },
+   {
+    "en": "(A) is true but (R) is false",
+    "hi": "(A) सही है, परंतु (R) गलत है"
+   },
+   {
+    "en": "(A) is false but (R) is true",
+    "hi": "(A) गलत है, परंतु (R) सही है"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Both statements are true but unrelated: the Board of Control created a system of double control over India by the Company and the British Government, while the Supreme Court came from the earlier Regulating Act, with Sir Elijah Impey as its first Chief Justice.",
+   "hi": "दोनों कथन सही हैं पर आपस में असंबद्ध हैं: नियंत्रण बोर्ड से भारत पर कंपनी और ब्रिटिश सरकार के दोहरे नियंत्रण की व्यवस्था बनी, जबकि सर्वोच्च न्यायालय पहले के रेग्युलेटिंग एक्ट की देन था, जिसके प्रथम मुख्य न्यायाधीश सर एलिजा इम्पे थे।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Charter Act 1833",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Which Act made the Governor-General of Bengal the Governor-General of India and ended the East India Company's monopoly of trade with China?",
+   "hi": "किस अधिनियम ने बंगाल के गवर्नर-जनरल को भारत का गवर्नर-जनरल बनाया और चीन के साथ व्यापार पर ईस्ट इंडिया कंपनी का एकाधिकार समाप्त किया?"
+  },
+  "options": [
+   {
+    "en": "Charter Act, 1813",
+    "hi": "चार्टर एक्ट, 1813"
+   },
+   {
+    "en": "Pitt's India Act, 1784",
+    "hi": "पिट्स इंडिया एक्ट, 1784"
+   },
+   {
+    "en": "Charter Act, 1833",
+    "hi": "चार्टर एक्ट, 1833"
+   },
+   {
+    "en": "Charter Act, 1853",
+    "hi": "चार्टर एक्ट, 1853"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "The Charter Act of 1833 made Lord William Bentinck the first Governor-General of India and turned the Company into a purely administrative body. The Charter Act of 1813 had ended its India trade monopoly but kept the tea and China trade.",
+   "hi": "1833 के चार्टर एक्ट से लॉर्ड विलियम बेंटिक भारत के प्रथम गवर्नर-जनरल बने और कंपनी पूर्णतः प्रशासनिक संस्था बन गई। 1813 के चार्टर एक्ट ने भारत से व्यापार का एकाधिकार समाप्त किया था, परंतु चाय और चीन का व्यापार कंपनी के पास रहने दिया था।"
+  }
+ }
+]

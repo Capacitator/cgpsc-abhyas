@@ -1,0 +1,656 @@
+[
+  {
+    "topic": "CG_IND",
+    "subtopic": "Coalfields and their districts",
+    "format": "pair",
+    "difficulty": 1,
+    "q": {
+      "en": "Which of the following pairs of coalfield and district of Chhattisgarh is NOT correctly matched?",
+      "hi": "छत्तीसगढ़ के कोयला क्षेत्र और जिले का निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Mand-Raigarh coalfield – Raigarh",
+        "hi": "मांड-रायगढ़ कोयला क्षेत्र – रायगढ़"
+      },
+      {
+        "en": "Korba coalfield – Korba",
+        "hi": "कोरबा कोयला क्षेत्र – कोरबा"
+      },
+      {
+        "en": "Hasdeo-Arand coalfield – Rajnandgaon",
+        "hi": "हसदेव-अरंड कोयला क्षेत्र – राजनांदगांव"
+      },
+      {
+        "en": "Sonhat coalfield – Koriya",
+        "hi": "सोनहत कोयला क्षेत्र – कोरिया"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Hasdeo-Arand lies in the northern Hasdeo basin (Surguja–Korba–Surajpur area), not in Rajnandgaon, which has no coalfield. All the state's coalfields lie in the north and north-east (Gondwana rocks); Chirimiri is another of them.",
+      "hi": "हसदेव-अरंड उत्तर के हसदेव बेसिन (सरगुजा–कोरबा–सूरजपुर क्षेत्र) में है, राजनांदगांव में नहीं, जहाँ कोई कोयला क्षेत्र नहीं है। राज्य के सभी कोयला क्षेत्र उत्तर व उत्तर-पूर्व की गोंडवाना चट्टानों में हैं; चिरमिरी भी इन्हीं में से एक है।"
+    }
+  },
+  {
+    "topic": "CG_IND",
+    "subtopic": "Gevra and Kusmunda mega-mines",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "In the list of the world's 10 largest coal mines released by WorldAtlas in July 2024, SECL's Gevra and Kusmunda mines of Korba were placed at which positions respectively?",
+      "hi": "जुलाई 2024 में WorldAtlas द्वारा जारी विश्व की 10 सबसे बड़ी कोयला खदानों की सूची में कोरबा स्थित एसईसीएल की गेवरा और कुसमुंडा खदानों को क्रमशः किस स्थान पर रखा गया?"
+    },
+    "options": [
+      {
+        "en": "2nd and 4th",
+        "hi": "दूसरा और चौथा"
+      },
+      {
+        "en": "1st and 3rd",
+        "hi": "पहला और तीसरा"
+      },
+      {
+        "en": "3rd and 5th",
+        "hi": "तीसरा और पाँचवाँ"
+      },
+      {
+        "en": "4th and 6th",
+        "hi": "चौथा और छठा"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "Gevra was ranked 2nd and Kusmunda 4th in the list. Both are opencast mines of South Eastern Coalfields Ltd (a Coal India subsidiary headquartered in Bilaspur); together they produce over 100 million tonnes a year.",
+      "hi": "सूची में गेवरा को दूसरा और कुसमुंडा को चौथा स्थान मिला। दोनों साउथ ईस्टर्न कोलफील्ड्स लिमिटेड (कोल इंडिया की सहायक कंपनी, मुख्यालय बिलासपुर) की खुली खदानें हैं; दोनों मिलकर प्रति वर्ष 10 करोड़ टन से अधिक कोयला उत्पादन करती हैं।"
+    },
+    "asOf": "December 2026",
+    "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2034007"
+  },
+  {
+    "topic": "CG_IND",
+    "subtopic": "Bailadila iron ore range",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {
+      "en": "Consider the following statements about the Bailadila iron ore range:",
+      "hi": "बैलाडीला लौह अयस्क श्रेणी के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "The Bailadila range lies in Dantewada district.",
+        "hi": "बैलाडीला श्रेणी दंतेवाड़ा जिले में स्थित है।"
+      },
+      {
+        "en": "NMDC operates mining complexes at Kirandul and Bacheli in this range.",
+        "hi": "एनएमडीसी इस श्रेणी में किरंदुल और बचेली में खनन परिसर संचालित करता है।"
+      },
+      {
+        "en": "The ore of Bailadila is mainly low-grade magnetite.",
+        "hi": "बैलाडीला का अयस्क मुख्यतः निम्न श्रेणी का मैग्नेटाइट है।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "1 and 2",
+        "hi": "1 और 2"
+      },
+      {
+        "en": "2 and 3",
+        "hi": "2 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "Statements 1 and 2 are correct. Bailadila ore is high-grade hematite, so statement 3 is wrong. The range is named after its hump-shaped hills (bail = ox, dila = hump).",
+      "hi": "कथन 1 और 2 सही हैं। बैलाडीला का अयस्क उच्च श्रेणी का हेमेटाइट है, अतः कथन 3 गलत है। इस श्रेणी का नाम बैल के कूबड़ जैसी पहाड़ियों के कारण पड़ा (बैला = बैल, डीला = कूबड़)।"
+    }
+  },
+  {
+    "topic": "CG_IND",
+    "subtopic": "Dalli-Rajhara and Rowghat iron ore",
+    "format": "assertion_reason",
+    "difficulty": 2,
+    "q": {
+      "en": "Consider the following Assertion (A) and Reason (R) and choose the correct answer using the code given below:",
+      "hi": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:"
+    },
+    "statements": [
+      {
+        "en": "Assertion (A): The Rowghat iron ore deposits are being developed to secure long-term ore supply for the Bhilai Steel Plant.",
+        "hi": "अभिकथन (A): भिलाई इस्पात संयंत्र को दीर्घकालीन अयस्क आपूर्ति सुनिश्चित करने के लिए रावघाट लौह अयस्क भंडार विकसित किए जा रहे हैं।"
+      },
+      {
+        "en": "Reason (R): The Dalli-Rajhara mines, the plant's main captive source for decades, are nearing depletion.",
+        "hi": "कारण (R): दशकों से संयंत्र का मुख्य कैप्टिव स्रोत रहीं दल्ली-राजहरा खदानें समाप्ति की ओर हैं।"
+      }
+    ],
+    "options": [
+      {
+        "en": "Both A and R are true, and R is the correct explanation of A.",
+        "hi": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है।"
+      },
+      {
+        "en": "Both A and R are true, but R is not the correct explanation of A.",
+        "hi": "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है।"
+      },
+      {
+        "en": "A is true, but R is false.",
+        "hi": "A सही है, परंतु R गलत है।"
+      },
+      {
+        "en": "A is false, but R is true.",
+        "hi": "A गलत है, परंतु R सही है।"
+      }
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "exp": {
+      "en": "Dalli-Rajhara (Balod district) has fed BSP since the 1960s and its reserves are running down, which is why Rowghat (Narayanpur–Kanker area) is being developed along with the Dalli-Rajhara–Rowghat–Jagdalpur rail line.",
+      "hi": "दल्ली-राजहरा (बालोद जिला) 1960 के दशक से बीएसपी को अयस्क दे रहा है और इसके भंडार घट रहे हैं, इसलिए दल्ली-राजहरा–रावघाट–जगदलपुर रेल लाइन के साथ रावघाट (नारायणपुर–कांकेर क्षेत्र) विकसित किया जा रहा है।"
+    }
+  },
+  {
+    "topic": "CG_IND",
+    "subtopic": "Bauxite deposits",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "The Bodai-Daldali bauxite deposits, where BALCO operates a bauxite mine, are located in which district?",
+      "hi": "बोदई-दलदली बॉक्साइट भंडार, जहाँ बालको की बॉक्साइट खदान संचालित है, किस जिले में स्थित हैं?"
+    },
+    "options": [
+      {
+        "en": "Surguja",
+        "hi": "सरगुजा"
+      },
+      {
+        "en": "Kabirdham",
+        "hi": "कबीरधाम"
+      },
+      {
+        "en": "Jashpur",
+        "hi": "जशपुर"
+      },
+      {
+        "en": "Balrampur",
+        "hi": "बलरामपुर"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "Bodai-Daldali lies on the Maikal hills in Kabirdham (Kawardha) district. The other major bauxite area of the state is the Mainpat plateau in Surguja.",
+      "hi": "बोदई-दलदली कबीरधाम (कवर्धा) जिले की मैकल पहाड़ियों में स्थित है। राज्य का दूसरा प्रमुख बॉक्साइट क्षेत्र सरगुजा का मैनपाट पठार है।"
+    }
+  },
+  {
+    "topic": "CG_IND",
+    "subtopic": "Cement-grade limestone belt",
+    "format": "negative",
+    "difficulty": 1,
+    "q": {
+      "en": "Which of the following districts is NOT a part of Chhattisgarh's main cement-grade limestone belt?",
+      "hi": "निम्नलिखित में से कौन सा जिला छत्तीसगढ़ की प्रमुख सीमेंट-श्रेणी चूना पत्थर पट्टी का भाग नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Baloda Bazar",
+        "hi": "बलौदाबाजार"
+      },
+      {
+        "en": "Durg",
+        "hi": "दुर्ग"
+      },
+      {
+        "en": "Janjgir-Champa",
+        "hi": "जांजगीर-चांपा"
+      },
+      {
+        "en": "Jashpur",
+        "hi": "जशपुर"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "The limestone belt lies in the Chhattisgarh basin (Raipur, Baloda Bazar, Durg, Janjgir-Champa), which is why most cement plants cluster there. Jashpur is on the crystalline northern plateau and has no such belt.",
+      "hi": "चूना पत्थर पट्टी छत्तीसगढ़ बेसिन (रायपुर, बलौदाबाजार, दुर्ग, जांजगीर-चांपा) में है, इसलिए अधिकतर सीमेंट संयंत्र यहीं हैं। जशपुर उत्तरी क्रिस्टलीय पठार पर है और यहाँ ऐसी पट्टी नहीं है।"
+    }
+  },
+  {
+    "topic": "CG_IND",
+    "subtopic": "Tin ore of Bastar-Sukma",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Govindpal and Tongpal in southern Bastar region are known for deposits of which mineral?",
+      "hi": "दक्षिण बस्तर क्षेत्र के गोविंदपाल और तोंगपाल किस खनिज के भंडार के लिए जाने जाते हैं?"
+    },
+    "options": [
+      {
+        "en": "Bauxite",
+        "hi": "बॉक्साइट"
+      },
+      {
+        "en": "Corundum",
+        "hi": "कोरंडम"
+      },
+      {
+        "en": "Gold",
+        "hi": "सोना"
+      },
+      {
+        "en": "Tin ore (cassiterite)",
+        "hi": "टिन अयस्क (कैसिटेराइट)"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Tin ore is found in the Bastar-Sukma area, and Chhattisgarh is India's only producer of tin concentrate. Tribal collectors sell the ore to CMDC; on 31 August 2026 the Chief Minister launched the CMDC-developed TIN portal, which pays them by DBT at prices linked to the London Metal Exchange.",
+      "hi": "टिन अयस्क बस्तर-सुकमा क्षेत्र में मिलता है और छत्तीसगढ़ देश का एकमात्र टिन सांद्र उत्पादक राज्य है। आदिवासी संग्राहक अयस्क सीएमडीसी को बेचते हैं; 31 अगस्त 2026 को मुख्यमंत्री ने सीएमडीसी द्वारा विकसित TIN पोर्टल शुरू किया, जिससे उन्हें लंदन मेटल एक्सचेंज से जुड़े मूल्य पर डीबीटी द्वारा भुगतान होता है।"
+    },
+    "asOf": "November 2026",
+    "src": "https://www.drishtiias.com/state-pcs-current-affairs/chhattisgarh-records-16738-crore-mineral-revenue-in-2025-26"
+  },
+  {
+    "topic": "CG_IND",
+    "subtopic": "Katghora lithium block",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "Which company was declared the preferred bidder in June 2024 for the Katghora lithium and rare earth elements block in Korba, India's first lithium block to be auctioned?",
+      "hi": "जून 2024 में कोरबा के कटघोरा लिथियम एवं दुर्लभ मृदा तत्व ब्लॉक, जो नीलाम होने वाला भारत का पहला लिथियम ब्लॉक है, के लिए किस कंपनी को पसंदीदा बोलीदाता घोषित किया गया?"
+    },
+    "options": [
+      {
+        "en": "NMDC Limited",
+        "hi": "एनएमडीसी लिमिटेड"
+      },
+      {
+        "en": "Coal India Limited",
+        "hi": "कोल इंडिया लिमिटेड"
+      },
+      {
+        "en": "Maiki South Mining Pvt. Ltd.",
+        "hi": "माइकी साउथ माइनिंग प्रा. लि."
+      },
+      {
+        "en": "Vedanta Limited",
+        "hi": "वेदांता लिमिटेड"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Maiki South Mining won the block with an auction premium of 76.05%. It was offered as a composite licence, so the winner must complete exploration before mining; the other lithium block offered (Salal-Haimna, J&K) got no bids.",
+      "hi": "माइकी साउथ माइनिंग ने 76.05% नीलामी प्रीमियम पर यह ब्लॉक जीता। यह कंपोजिट लाइसेंस के रूप में दिया गया, अतः खनन से पहले विजेता को अन्वेषण पूरा करना होगा; दूसरे लिथियम ब्लॉक (सलाल-हैमना, जम्मू-कश्मीर) को कोई बोली नहीं मिली।"
+    },
+    "asOf": "December 2026",
+    "src": "https://theprint.in/india/governance/kolkata-firm-wins-bid-for-lithium-block-in-chhattisgarhs-katghora-1st-in-india-to-be-auctioned/2145498"
+  },
+  {
+    "topic": "CG_IND",
+    "subtopic": "Precious mineral sites",
+    "format": "match",
+    "difficulty": 2,
+    "q": {
+      "en": "Match the locations in Column – I with the minerals found there in Column – II.",
+      "hi": "कॉलम – I के स्थानों को कॉलम – II में वहाँ पाए जाने वाले खनिजों से सुमेलित कीजिए।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "Senmuda",
+          "hi": "सेनमुड़ा"
+        },
+        {
+          "en": "Payalikhand",
+          "hi": "पायलीखंड"
+        },
+        {
+          "en": "Sonakhan",
+          "hi": "सोनाखान"
+        },
+        {
+          "en": "Mainpat",
+          "hi": "मैनपाट"
+        }
+      ],
+      "right": [
+        {
+          "en": "Gold",
+          "hi": "सोना"
+        },
+        {
+          "en": "Bauxite",
+          "hi": "बॉक्साइट"
+        },
+        {
+          "en": "Alexandrite",
+          "hi": "एलेक्जेंड्राइट"
+        },
+        {
+          "en": "Diamond",
+          "hi": "हीरा"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-d, 2-c, 3-a, 4-b",
+        "hi": "1-d, 2-c, 3-a, 4-b"
+      },
+      {
+        "en": "1-c, 2-d, 3-b, 4-a",
+        "hi": "1-c, 2-d, 3-b, 4-a"
+      },
+      {
+        "en": "1-a, 2-d, 3-c, 4-b",
+        "hi": "1-a, 2-d, 3-c, 4-b"
+      },
+      {
+        "en": "1-c, 2-d, 3-a, 4-b",
+        "hi": "1-c, 2-d, 3-a, 4-b"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Senmuda (Devbhog area) has alexandrite, Payalikhand (Mainpur area) has diamond-bearing kimberlite, Sonakhan has gold and Mainpat has bauxite. Senmuda and Payalikhand are both in Gariaband district, as is Behradih, another kimberlite site.",
+      "hi": "सेनमुड़ा (देवभोग क्षेत्र) में एलेक्जेंड्राइट, पायलीखंड (मैनपुर क्षेत्र) में हीरायुक्त किम्बरलाइट, सोनाखान में सोना और मैनपाट में बॉक्साइट है। सेनमुड़ा और पायलीखंड दोनों गरियाबंद जिले में हैं, जहाँ एक अन्य किम्बरलाइट स्थल बेहराडीह भी है।"
+    }
+  },
+  {
+    "topic": "CG_IND",
+    "subtopic": "Baghmara gold block",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "The Baghmara gold block, which in February 2016 became the first gold block in India to be auctioned, is located in which district of Chhattisgarh?",
+      "hi": "फरवरी 2016 में नीलाम होने वाला भारत का पहला स्वर्ण ब्लॉक, बाघमारा, छत्तीसगढ़ के किस जिले में स्थित है?"
+    },
+    "options": [
+      {
+        "en": "Jashpur",
+        "hi": "जशपुर"
+      },
+      {
+        "en": "Baloda Bazar-Bhatapara",
+        "hi": "बलौदाबाजार-भाटापारा"
+      },
+      {
+        "en": "Kanker",
+        "hi": "कांकेर"
+      },
+      {
+        "en": "Mahasamund",
+        "hi": "महासमुंद"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "Baghmara lies in the Sonakhan area of Kasdol tehsil, Baloda Bazar-Bhatapara district. Vedanta won it with a bid of 12.55%; the block was given as a composite licence (prospecting followed by mining).",
+      "hi": "बाघमारा बलौदाबाजार-भाटापारा जिले की कसडोल तहसील के सोनाखान क्षेत्र में है। वेदांता ने 12.55% की बोली से इसे जीता; यह ब्लॉक कंपोजिट लाइसेंस (पूर्वेक्षण के बाद खनन) के रूप में दिया गया।"
+    },
+    "asOf": "February 2016",
+    "src": "https://www.business-standard.com/article/companies/vedanta-bags-india-s-first-gold-mine-auction-116022700790_1.html"
+  },
+  {
+    "topic": "CG_IND",
+    "subtopic": "Corundum occurrences",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "Corundum, a gem and abrasive mineral, is mainly reported in Chhattisgarh from which district?",
+      "hi": "रत्न एवं अपघर्षक खनिज कोरंडम छत्तीसगढ़ में मुख्यतः किस जिले से प्राप्त होता है?"
+    },
+    "options": [
+      {
+        "en": "Korba",
+        "hi": "कोरबा"
+      },
+      {
+        "en": "Mungeli",
+        "hi": "मुंगेली"
+      },
+      {
+        "en": "Bijapur",
+        "hi": "बीजापुर"
+      },
+      {
+        "en": "Bemetara",
+        "hi": "बेमेतरा"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Corundum occurs in the Bhopalpatnam area of Bijapur in the far south. Older Indian Bureau of Mines reviews list it under Dantewada district, from which Bijapur was carved out in 2007.",
+      "hi": "कोरंडम सुदूर दक्षिण में बीजापुर के भोपालपटनम क्षेत्र में मिलता है। भारतीय खान ब्यूरो की पुरानी समीक्षाओं में इसे दंतेवाड़ा जिले के अंतर्गत दर्शाया गया है, जिससे 2007 में बीजापुर जिला अलग बनाया गया।"
+    },
+    "src": "https://www.ibm.gov.in/writereaddata/files/09232015122835Chhattisgarh.pdf"
+  },
+  {
+    "topic": "CG_IND",
+    "subtopic": "Captive mines of Bhilai Steel Plant",
+    "format": "match",
+    "difficulty": 2,
+    "q": {
+      "en": "Match the mines of Chhattisgarh in Column – I with the mineral mined in Column – II.",
+      "hi": "कॉलम – I की छत्तीसगढ़ की खदानों को कॉलम – II में खनित खनिज से सुमेलित कीजिए।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "Hirri",
+          "hi": "हिर्री"
+        },
+        {
+          "en": "Nandini",
+          "hi": "नंदिनी"
+        },
+        {
+          "en": "Dalli-Rajhara",
+          "hi": "दल्ली-राजहरा"
+        },
+        {
+          "en": "Gevra",
+          "hi": "गेवरा"
+        }
+      ],
+      "right": [
+        {
+          "en": "Limestone",
+          "hi": "चूना पत्थर"
+        },
+        {
+          "en": "Coal",
+          "hi": "कोयला"
+        },
+        {
+          "en": "Dolomite",
+          "hi": "डोलोमाइट"
+        },
+        {
+          "en": "Iron ore",
+          "hi": "लौह अयस्क"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-c, 2-a, 3-d, 4-b",
+        "hi": "1-c, 2-a, 3-d, 4-b"
+      },
+      {
+        "en": "1-a, 2-c, 3-d, 4-b",
+        "hi": "1-a, 2-c, 3-d, 4-b"
+      },
+      {
+        "en": "1-c, 2-a, 3-b, 4-d",
+        "hi": "1-c, 2-a, 3-b, 4-d"
+      },
+      {
+        "en": "1-d, 2-a, 3-c, 4-b",
+        "hi": "1-d, 2-a, 3-c, 4-b"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "Hirri (Bilaspur) supplies dolomite, Nandini (Durg) limestone and Dalli-Rajhara (Balod) iron ore to the Bhilai Steel Plant; Gevra (Korba) is an SECL coal mine. Dolomite is also found in Janjgir-Champa and Raigarh.",
+      "hi": "हिर्री (बिलासपुर) से डोलोमाइट, नंदिनी (दुर्ग) से चूना पत्थर और दल्ली-राजहरा (बालोद) से लौह अयस्क भिलाई इस्पात संयंत्र को जाता है; गेवरा (कोरबा) एसईसीएल की कोयला खदान है। डोलोमाइट जांजगीर-चांपा और रायगढ़ में भी मिलता है।"
+    }
+  },
+  {
+    "topic": "CG_IND",
+    "subtopic": "State's share in national mineral production",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {
+      "en": "Consider the following statements about Chhattisgarh's place in India's mineral production:",
+      "hi": "भारत के खनिज उत्पादन में छत्तीसगढ़ के स्थान के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Chhattisgarh is the only state in India that produces tin concentrate.",
+        "hi": "छत्तीसगढ़ भारत का एकमात्र राज्य है जो टिन सांद्र का उत्पादन करता है।"
+      },
+      {
+        "en": "In 2023-24, Chhattisgarh was the largest producer of iron ore in India, ahead of Odisha.",
+        "hi": "2023-24 में छत्तीसगढ़ ओडिशा से आगे रहकर भारत का सबसे बड़ा लौह अयस्क उत्पादक था।"
+      },
+      {
+        "en": "In 2023-24, Chhattisgarh produced more coal than Jharkhand.",
+        "hi": "2023-24 में छत्तीसगढ़ ने झारखंड से अधिक कोयला उत्पादन किया।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "2 and 3",
+        "hi": "2 और 3"
+      },
+      {
+        "en": "1 and 3",
+        "hi": "1 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {
+      "en": "In 2023-24 Odisha was the largest iron ore producer, with Chhattisgarh (about 46 million tonnes) behind it, so statement 2 is wrong. In coal, Chhattisgarh (about 207 million tonnes) stood second after Odisha and ahead of Jharkhand (about 191 million tonnes).",
+      "hi": "2023-24 में लौह अयस्क उत्पादन में ओडिशा प्रथम था और छत्तीसगढ़ (लगभग 4.6 करोड़ टन) उससे पीछे था, अतः कथन 2 गलत है। कोयले में छत्तीसगढ़ (लगभग 20.7 करोड़ टन) ओडिशा के बाद दूसरे स्थान पर और झारखंड (लगभग 19.1 करोड़ टन) से आगे था।"
+    },
+    "asOf": "December 2026",
+    "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2042652"
+  },
+  {
+    "topic": "CG_IND",
+    "subtopic": "State mineral revenue",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "According to the Directorate of Geology and Mining, how much mineral revenue did Chhattisgarh earn in the financial year 2025-26?",
+      "hi": "भौमिकी तथा खनिकर्म संचालनालय के अनुसार वित्तीय वर्ष 2025-26 में छत्तीसगढ़ को कितना खनिज राजस्व प्राप्त हुआ?"
+    },
+    "options": [
+      {
+        "en": "₹16,738 crore",
+        "hi": "₹16,738 करोड़"
+      },
+      {
+        "en": "₹11,581 crore",
+        "hi": "₹11,581 करोड़"
+      },
+      {
+        "en": "₹14,592 crore",
+        "hi": "₹14,592 करोड़"
+      },
+      {
+        "en": "₹20,215 crore",
+        "hi": "₹20,215 करोड़"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "The figure of ₹16,738 crore for 2025-26 was presented at a review meeting of Union Coal and Mines Minister G. Kishan Reddy with Chief Minister Vishnu Deo Sai in Raipur on 3 November 2026. Coal is the largest contributor to the state's mineral revenue.",
+      "hi": "2025-26 का ₹16,738 करोड़ का आँकड़ा 3 नवंबर 2026 को रायपुर में केंद्रीय कोयला एवं खान मंत्री जी. किशन रेड्डी और मुख्यमंत्री विष्णु देव साय की समीक्षा बैठक में प्रस्तुत किया गया। राज्य के खनिज राजस्व में सबसे बड़ा योगदान कोयले का है।"
+    },
+    "asOf": "November 2026",
+    "src": "https://www.drishtiias.com/state-pcs-current-affairs/chhattisgarh-records-16738-crore-mineral-revenue-in-2025-26"
+  },
+  {
+    "topic": "CG_IND",
+    "subtopic": "CMDC and DMF Trust Rules",
+    "format": "chronology",
+    "difficulty": 3,
+    "q": {
+      "en": "Arrange the following events related to the mineral sector of Chhattisgarh in chronological order:",
+      "hi": "छत्तीसगढ़ के खनिज क्षेत्र से संबंधित निम्नलिखित घटनाओं को कालानुक्रम में व्यवस्थित कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Declaration of the preferred bidder for the Katghora lithium block",
+        "hi": "कटघोरा लिथियम ब्लॉक के पसंदीदा बोलीदाता की घोषणा"
+      },
+      {
+        "en": "Auction of the Baghmara gold block",
+        "hi": "बाघमारा स्वर्ण ब्लॉक की नीलामी"
+      },
+      {
+        "en": "Incorporation of the Chhattisgarh Mineral Development Corporation (CMDC)",
+        "hi": "छत्तीसगढ़ खनिज विकास निगम (सीएमडीसी) का निगमन"
+      },
+      {
+        "en": "Notification of the Chhattisgarh District Mineral Foundation Trust Rules",
+        "hi": "छत्तीसगढ़ जिला खनिज संस्थान न्यास नियम की अधिसूचना"
+      }
+    ],
+    "options": [
+      {
+        "en": "3, 2, 4, 1",
+        "hi": "3, 2, 4, 1"
+      },
+      {
+        "en": "3, 4, 2, 1",
+        "hi": "3, 4, 2, 1"
+      },
+      {
+        "en": "4, 3, 2, 1",
+        "hi": "4, 3, 2, 1"
+      },
+      {
+        "en": "3, 4, 1, 2",
+        "hi": "3, 4, 1, 2"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "CMDC was incorporated in 2001; the DMF Trust Rules were notified on 22 December 2015 (trusts deemed to exist from 12 January 2015, when Section 9B of the MMDR Act took effect); Baghmara was auctioned in February 2016 and Katghora's bidder was declared in June 2024.",
+      "hi": "सीएमडीसी का निगमन 2001 में हुआ; डीएमएफ न्यास नियम 22 दिसंबर 2015 को अधिसूचित हुए (न्यास 12 जनवरी 2015 से अस्तित्व में माने गए, जब एमएमडीआर अधिनियम की धारा 9B लागू हुई); बाघमारा की नीलामी फरवरी 2016 में और कटघोरा के बोलीदाता की घोषणा जून 2024 में हुई।"
+    },
+    "src": "https://www.cseindia.org/district-mineral-foundation-rules-chhattisgarh-2015-8068",
+    "asOf": "December 2026"
+  }
+]

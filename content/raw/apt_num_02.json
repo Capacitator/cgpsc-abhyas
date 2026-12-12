@@ -1,0 +1,102 @@
+[
+{
+  "topic": "APT_NUM", "subtopic": "Time and work", "format": "numeric", "difficulty": 1,
+  "q": {"en": "A and B together can finish a piece of work in 18 days, while A alone can finish it in 30 days. In how many days can B alone finish the same work?", "hi": "A और B मिलकर किसी कार्य को 18 दिनों में पूरा कर सकते हैं, जबकि A अकेला उसे 30 दिनों में पूरा कर सकता है। B अकेला उसी कार्य को कितने दिनों में पूरा कर सकता है?"},
+  "options": [{"en": "40 days", "hi": "40 दिन"}, {"en": "45 days", "hi": "45 दिन"}, {"en": "48 days", "hi": "48 दिन"}, {"en": "12 days", "hi": "12 दिन"}],
+  "answer": 1,
+  "exp": {"en": "B's one-day work = 1/18 − 1/30 = (5 − 3)/90 = 1/45, so B alone takes 45 days. 12 days comes from wrongly subtracting the days (30 − 18) instead of the rates.", "hi": "B का एक दिन का कार्य = 1/18 − 1/30 = (5 − 3)/90 = 1/45, अतः B अकेला 45 दिन लेगा। 12 दिन का उत्तर दरों के स्थान पर दिनों (30 − 18) को घटाने की भूल से आता है।"}
+},
+{
+  "topic": "APT_NUM", "subtopic": "Pipes and cisterns with a leak", "format": "numeric", "difficulty": 2,
+  "q": {"en": "Two pipes A and B can fill an empty tank in 12 hours and 15 hours respectively, while an outlet pipe C can empty the full tank in 20 hours. If all three pipes are opened together when the tank is empty, in how much time will the tank be full?", "hi": "दो नल A और B किसी खाली टंकी को क्रमशः 12 घंटे और 15 घंटे में भर सकते हैं, जबकि निकास नल C भरी हुई टंकी को 20 घंटे में खाली कर सकता है। यदि खाली टंकी में तीनों नल एक साथ खोल दिए जाएँ, तो टंकी कितने समय में भर जाएगी?"},
+  "options": [{"en": "5 hours", "hi": "5 घंटे"}, {"en": "7.5 hours", "hi": "7.5 घंटे"}, {"en": "12 hours", "hi": "12 घंटे"}, {"en": "10 hours", "hi": "10 घंटे"}],
+  "answer": 3,
+  "exp": {"en": "Net filling per hour = 1/12 + 1/15 − 1/20 = (5 + 4 − 3)/60 = 6/60 = 1/10, so the tank fills in 10 hours. Adding C's rate instead of subtracting it gives the wrong answer of 5 hours.", "hi": "प्रति घंटे शुद्ध भराव = 1/12 + 1/15 − 1/20 = (5 + 4 − 3)/60 = 6/60 = 1/10, अतः टंकी 10 घंटे में भरेगी। C की दर को घटाने के स्थान पर जोड़ने से 5 घंटे का गलत उत्तर आता है।"}
+},
+{
+  "topic": "APT_NUM", "subtopic": "Relative speed of trains", "format": "numeric", "difficulty": 1,
+  "q": {"en": "A train 150 m long running at 54 km/h and another train 200 m long running at 72 km/h are moving on parallel tracks in opposite directions. In how much time will they completely cross each other?", "hi": "54 किमी/घंटा की चाल से चल रही 150 मीटर लंबी एक रेलगाड़ी और 72 किमी/घंटा की चाल से चल रही 200 मीटर लंबी दूसरी रेलगाड़ी समानांतर पटरियों पर विपरीत दिशाओं में चल रही हैं। वे एक-दूसरे को पूरी तरह कितने समय में पार करेंगी?"},
+  "options": [{"en": "10 seconds", "hi": "10 सेकंड"}, {"en": "14 seconds", "hi": "14 सेकंड"}, {"en": "35 seconds", "hi": "35 सेकंड"}, {"en": "70 seconds", "hi": "70 सेकंड"}],
+  "answer": 0,
+  "exp": {"en": "Relative speed = 54 + 72 = 126 km/h = 35 m/s; distance = 150 + 200 = 350 m; time = 350/35 = 10 s. Moving in the same direction the relative speed would be 18 km/h (5 m/s), giving 70 s.", "hi": "सापेक्ष चाल = 54 + 72 = 126 किमी/घंटा = 35 मी/से; दूरी = 150 + 200 = 350 मी; समय = 350/35 = 10 सेकंड। एक ही दिशा में चलने पर सापेक्ष चाल 18 किमी/घंटा (5 मी/से) होती और समय 70 सेकंड आता।"}
+},
+{
+  "topic": "APT_NUM", "subtopic": "Mensuration: rise of water level in a cylinder", "format": "numeric", "difficulty": 2,
+  "q": {"en": "A cylindrical tank of base radius 8 cm is partly filled with water. 16 spherical iron balls, each of radius 3 cm, are dropped into it and are fully submerged. By how much does the water level rise?", "hi": "8 सेमी आधार त्रिज्या वाली एक बेलनाकार टंकी आंशिक रूप से पानी से भरी है। इसमें 3 सेमी त्रिज्या वाली लोहे की 16 गोलाकार गेंदें डाली जाती हैं और वे पूरी तरह डूब जाती हैं। पानी का स्तर कितना ऊपर उठेगा?"},
+  "options": [{"en": "4.5 cm", "hi": "4.5 सेमी"}, {"en": "6 cm", "hi": "6 सेमी"}, {"en": "9 cm", "hi": "9 सेमी"}, {"en": "12 cm", "hi": "12 सेमी"}],
+  "answer": 2,
+  "exp": {"en": "Volume of balls = 16 × (4/3)π(3)³ = 16 × 36π = 576π cm³. Rise = 576π ÷ π(8)² = 576/64 = 9 cm. The volume of water displaced equals the volume of the submerged solid.", "hi": "गेंदों का आयतन = 16 × (4/3)π(3)³ = 16 × 36π = 576π घन सेमी। स्तर में वृद्धि = 576π ÷ π(8)² = 576/64 = 9 सेमी। विस्थापित पानी का आयतन डूबे हुए ठोस के आयतन के बराबर होता है।"}
+},
+{
+  "topic": "APT_NUM", "subtopic": "Mensuration: area of path around a garden", "format": "numeric", "difficulty": 1,
+  "q": {"en": "A rectangular garden is 40 m long and 30 m wide. A path 2.5 m wide runs all around it on the outside. What is the area of the path?", "hi": "एक आयताकार बगीचे की लंबाई 40 मीटर और चौड़ाई 30 मीटर है। इसके चारों ओर बाहर की तरफ 2.5 मीटर चौड़ा एक रास्ता बना है। रास्ते का क्षेत्रफल कितना है?"},
+  "options": [{"en": "325 m²", "hi": "325 वर्ग मीटर"}, {"en": "350 m²", "hi": "350 वर्ग मीटर"}, {"en": "400 m²", "hi": "400 वर्ग मीटर"}, {"en": "375 m²", "hi": "375 वर्ग मीटर"}],
+  "answer": 3,
+  "exp": {"en": "Outer rectangle = 45 m × 35 m = 1575 m²; garden = 40 × 30 = 1200 m²; path = 1575 − 1200 = 375 m². If the path were inside the garden its area would be 1200 − 35 × 25 = 325 m².", "hi": "बाहरी आयत = 45 मी × 35 मी = 1575 वर्ग मी; बगीचा = 40 × 30 = 1200 वर्ग मी; रास्ता = 1575 − 1200 = 375 वर्ग मी। यदि रास्ता बगीचे के भीतर होता तो उसका क्षेत्रफल 1200 − 35 × 25 = 325 वर्ग मी होता।"}
+},
+{
+  "topic": "APT_NUM", "subtopic": "Venn diagram with three sets", "format": "statements", "difficulty": 3,
+  "q": {"en": "In a survey of 100 people, 50 like tea, 40 like coffee and 30 like milk; 15 like both tea and coffee, 10 like both coffee and milk, 12 like both tea and milk, and 5 like all three. Consider the following statements:", "hi": "100 व्यक्तियों के एक सर्वेक्षण में 50 को चाय, 40 को कॉफी और 30 को दूध पसंद है; 15 को चाय और कॉफी दोनों, 10 को कॉफी और दूध दोनों, 12 को चाय और दूध दोनों तथा 5 को तीनों पसंद हैं। निम्नलिखित कथनों पर विचार कीजिए:"},
+  "statements": [
+    {"en": "61 people like exactly one of the three drinks.", "hi": "61 व्यक्तियों को तीनों पेयों में से ठीक एक पसंद है।"},
+    {"en": "32 people like exactly two of the three drinks.", "hi": "32 व्यक्तियों को तीनों पेयों में से ठीक दो पसंद हैं।"},
+    {"en": "12 people like none of the three drinks.", "hi": "12 व्यक्तियों को तीनों में से कोई भी पेय पसंद नहीं है।"}
+  ],
+  "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+  "options": [{"en": "1 and 2 only", "hi": "केवल 1 और 2"}, {"en": "1 and 3 only", "hi": "केवल 1 और 3"}, {"en": "2 and 3 only", "hi": "केवल 2 और 3"}, {"en": "1, 2 and 3", "hi": "1, 2 और 3"}],
+  "answer": 1, "shuffle": false,
+  "exp": {"en": "Only tea = 50 − 15 − 12 + 5 = 28, only coffee = 40 − 15 − 10 + 5 = 20, only milk = 30 − 10 − 12 + 5 = 13, total 61. Exactly two = 10 + 5 + 7 = 22, not 32. At least one = 50 + 40 + 30 − 15 − 10 − 12 + 5 = 88, so none = 12.", "hi": "केवल चाय = 50 − 15 − 12 + 5 = 28, केवल कॉफी = 40 − 15 − 10 + 5 = 20, केवल दूध = 30 − 10 − 12 + 5 = 13, कुल 61। ठीक दो = 10 + 5 + 7 = 22, 32 नहीं। कम से कम एक = 50 + 40 + 30 − 15 − 10 − 12 + 5 = 88, अतः कोई नहीं = 12।"}
+},
+{
+  "topic": "APT_NUM", "subtopic": "Arithmetic progression: nth term", "format": "match", "difficulty": 2,
+  "q": {"en": "For the arithmetic progression 7, 11, 15, 19, …, match Column – I with Column – II.", "hi": "समांतर श्रेढ़ी 7, 11, 15, 19, … के लिए कॉलम – I को कॉलम – II से सुमेलित कीजिए।"},
+  "match": {
+    "left": [{"en": "10th term", "hi": "10वाँ पद"}, {"en": "20th term", "hi": "20वाँ पद"}, {"en": "Term number of 135", "hi": "135 कौन सा पद है"}],
+    "right": [{"en": "83", "hi": "83"}, {"en": "33", "hi": "33"}, {"en": "43", "hi": "43"}, {"en": "32", "hi": "32"}]
+  },
+  "options": [{"en": "1-c, 2-a, 3-b", "hi": "1-c, 2-a, 3-b"}, {"en": "1-c, 2-a, 3-d", "hi": "1-c, 2-a, 3-d"}, {"en": "1-a, 2-c, 3-b", "hi": "1-a, 2-c, 3-b"}, {"en": "1-b, 2-a, 3-d", "hi": "1-b, 2-a, 3-d"}],
+  "answer": 0,
+  "exp": {"en": "a = 7, d = 4. T10 = 7 + 9 × 4 = 43; T20 = 7 + 19 × 4 = 83; 135 = 7 + (n − 1) × 4 gives n − 1 = 32, so n = 33. Forgetting the '− 1' leads to the wrong value 32.", "hi": "a = 7, d = 4। T10 = 7 + 9 × 4 = 43; T20 = 7 + 19 × 4 = 83; 135 = 7 + (n − 1) × 4 से n − 1 = 32, अतः n = 33। '− 1' भूल जाने पर गलत उत्तर 32 आता है।"}
+},
+{
+  "topic": "APT_NUM", "subtopic": "Statistics: median and mode", "format": "negative", "difficulty": 2,
+  "q": {"en": "For the data 8, 12, 7, 12, 15, 9, 12, 7, 10, 14, which of the following is NOT correct?", "hi": "आँकड़ों 8, 12, 7, 12, 15, 9, 12, 7, 10, 14 के लिए निम्नलिखित में से कौन सा सही नहीं है?"},
+  "options": [{"en": "The median is 11", "hi": "माध्यिका 11 है"}, {"en": "The mode is 12", "hi": "बहुलक 12 है"}, {"en": "The range is 9", "hi": "परिसर 9 है"}, {"en": "The mean is 10.6", "hi": "माध्य 10.6 है"}],
+  "answer": 2,
+  "exp": {"en": "Arranged: 7, 7, 8, 9, 10, 12, 12, 12, 14, 15. Median = (10 + 12)/2 = 11, mode = 12 (occurs 3 times), mean = 106/10 = 10.6, but range = 15 − 7 = 8, not 9.", "hi": "क्रम में: 7, 7, 8, 9, 10, 12, 12, 12, 14, 15। माध्यिका = (10 + 12)/2 = 11, बहुलक = 12 (3 बार), माध्य = 106/10 = 10.6, किंतु परिसर = 15 − 7 = 8 है, 9 नहीं।"}
+},
+{
+  "topic": "APT_NUM", "subtopic": "Pie chart DI: household budget", "format": "numeric", "difficulty": 2,
+  "q": {"en": "A pie chart shows the monthly expenditure of a family with a total of ₹48,000: Food 120°, Rent 72°, Education 54°, Transport 36°, Savings 48°, Others 30°. How much is spent on Education, and by how much does the expenditure on Food exceed that on Rent?", "hi": "एक पाई चार्ट में एक परिवार का कुल ₹48,000 का मासिक व्यय दर्शाया गया है: भोजन 120°, किराया 72°, शिक्षा 54°, परिवहन 36°, बचत 48°, अन्य 30°। शिक्षा पर कितना व्यय होता है, और भोजन पर व्यय किराये से कितना अधिक है?"},
+  "options": [{"en": "₹7,200; ₹6,400", "hi": "₹7,200; ₹6,400"}, {"en": "₹7,200; ₹4,800", "hi": "₹7,200; ₹4,800"}, {"en": "₹6,400; ₹7,200", "hi": "₹6,400; ₹7,200"}, {"en": "₹5,400; ₹6,400", "hi": "₹5,400; ₹6,400"}],
+  "answer": 0,
+  "exp": {"en": "Each degree = 48,000/360 = ₹133.33. Education = 54/360 × 48,000 = ₹7,200; Food − Rent = (120 − 72)/360 × 48,000 = 48/360 × 48,000 = ₹6,400.", "hi": "प्रत्येक अंश = 48,000/360 = ₹133.33। शिक्षा = 54/360 × 48,000 = ₹7,200; भोजन − किराया = (120 − 72)/360 × 48,000 = 48/360 × 48,000 = ₹6,400।"}
+},
+{
+  "topic": "APT_NUM", "subtopic": "Table DI: percentage growth in crop production", "format": "pair", "difficulty": 2,
+  "q": {"en": "Paddy production (thousand tonnes) of four districts P, Q, R and S in 2021, 2022 and 2023 is: P 240, 270, 300; Q 180, 198, 216; R 320, 336, 352; S 150, 165, 195. Which of the following pairs of district and its percentage growth from 2021 to 2023 is correctly matched?", "hi": "चार जिलों P, Q, R और S का वर्ष 2021, 2022 और 2023 में धान उत्पादन (हजार टन) इस प्रकार है: P 240, 270, 300; Q 180, 198, 216; R 320, 336, 352; S 150, 165, 195। जिले और 2021 से 2023 तक उसकी प्रतिशत वृद्धि का निम्नलिखित में से कौन सा युग्म सही सुमेलित है?"},
+  "options": [{"en": "Q – 25%", "hi": "Q – 25%"}, {"en": "P – 25%", "hi": "P – 25%"}, {"en": "R – 12%", "hi": "R – 12%"}, {"en": "S – 25%", "hi": "S – 25%"}],
+  "answer": 1,
+  "exp": {"en": "Growth 2021→2023: P = 60/240 = 25%, Q = 36/180 = 20%, R = 32/320 = 10%, S = 45/150 = 30%. So only P – 25% is correct; S shows the highest growth.", "hi": "2021→2023 वृद्धि: P = 60/240 = 25%, Q = 36/180 = 20%, R = 32/320 = 10%, S = 45/150 = 30%। अतः केवल P – 25% सही है; सर्वाधिक वृद्धि S में है।"}
+},
+{
+  "topic": "APT_NUM", "subtopic": "Bar chart DI: ratio and average", "format": "statements", "difficulty": 3,
+  "q": {"en": "A bar chart shows the sales (₹ lakh) of five branches of a company in 2024 and 2025: B1 45, 60; B2 70, 65; B3 55, 75; B4 80, 90; B5 50, 60. Consider the following statements:", "hi": "एक दंड आलेख में किसी कंपनी की पाँच शाखाओं की वर्ष 2024 और 2025 की बिक्री (₹ लाख) दर्शाई गई है: B1 45, 60; B2 70, 65; B3 55, 75; B4 80, 90; B5 50, 60। निम्नलिखित कथनों पर विचार कीजिए:"},
+  "statements": [
+    {"en": "The ratio of the total sales of B1 for both years to that of B4 for both years is 21 : 34.", "hi": "दोनों वर्षों में B1 की कुल बिक्री और दोनों वर्षों में B4 की कुल बिक्री का अनुपात 21 : 34 है।"},
+    {"en": "The average sales of B1, B3 and B5 in 2025 is ₹65 lakh.", "hi": "वर्ष 2025 में B1, B3 और B5 की औसत बिक्री ₹65 लाख है।"},
+    {"en": "The total sales of all branches in 2025 is 15% more than in 2024.", "hi": "वर्ष 2025 में सभी शाखाओं की कुल बिक्री वर्ष 2024 से 15% अधिक है।"}
+  ],
+  "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+  "options": [{"en": "Only 1", "hi": "केवल 1"}, {"en": "2 and 3 only", "hi": "केवल 2 और 3"}, {"en": "1 and 2 only", "hi": "केवल 1 और 2"}, {"en": "1, 2 and 3", "hi": "1, 2 और 3"}],
+  "answer": 2, "shuffle": false,
+  "exp": {"en": "B1 total = 105, B4 total = 170, ratio 105 : 170 = 21 : 34. Average for 2025 = (60 + 75 + 60)/3 = 65. Totals are 300 (2024) and 350 (2025), an increase of 50/300 = 16.67%, not 15%.", "hi": "B1 का योग = 105, B4 का योग = 170, अनुपात 105 : 170 = 21 : 34। 2025 का औसत = (60 + 75 + 60)/3 = 65। कुल बिक्री 300 (2024) और 350 (2025) है, वृद्धि 50/300 = 16.67%, 15% नहीं।"}
+},
+{
+  "topic": "APT_NUM", "subtopic": "Line graph DI: highest percentage increase", "format": "numeric", "difficulty": 1,
+  "q": {"en": "A line graph shows the annual profit (₹ crore) of a company: 2019 – 40, 2020 – 50, 2021 – 45, 2022 – 60, 2023 – 72, 2024 – 84. In which year was the percentage increase in profit over the previous year the highest?", "hi": "एक रेखा आलेख में किसी कंपनी का वार्षिक लाभ (₹ करोड़) दर्शाया गया है: 2019 – 40, 2020 – 50, 2021 – 45, 2022 – 60, 2023 – 72, 2024 – 84। किस वर्ष में पिछले वर्ष की तुलना में लाभ में प्रतिशत वृद्धि सर्वाधिक थी?"},
+  "options": [{"en": "2020", "hi": "2020"}, {"en": "2023", "hi": "2023"}, {"en": "2024", "hi": "2024"}, {"en": "2022", "hi": "2022"}],
+  "answer": 3,
+  "exp": {"en": "Increases: 2020 = 10/40 = 25%, 2021 = −10%, 2022 = 15/45 = 33.3%, 2023 = 12/60 = 20%, 2024 = 12/72 = 16.7%. The highest percentage increase is in 2022, because its base (45) was small.", "hi": "वृद्धि: 2020 = 10/40 = 25%, 2021 = −10%, 2022 = 15/45 = 33.3%, 2023 = 12/60 = 20%, 2024 = 12/72 = 16.7%। सर्वाधिक प्रतिशत वृद्धि 2022 में है, क्योंकि उसका आधार (45) छोटा था।"}
+}
+]

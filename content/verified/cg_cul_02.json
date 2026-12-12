@@ -1,0 +1,592 @@
+[
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Pandwani - Kapalik and Vedmati styles",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about the Pandwani singing of Chhattisgarh:",
+   "hi": "छत्तीसगढ़ के पंडवानी गायन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "In the Vedmati style the singer follows a written text, mainly the Mahabharata of Sabal Singh Chauhan.",
+    "hi": "वेदमती शैली में गायक लिखित पाठ, मुख्यतः सबल सिंह चौहान के महाभारत, का अनुसरण करता है।"
+   },
+   {
+    "en": "Teejan Bai is an exponent of the Kapalik style.",
+    "hi": "तीजन बाई कापालिक शैली की कलाकार हैं।"
+   },
+   {
+    "en": "Jhaduram Devangan is known as the leading exponent of the Kapalik style.",
+    "hi": "झाड़ूराम देवांगन कापालिक शैली के प्रमुख कलाकार के रूप में जाने जाते हैं।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Vedmati singers keep to the written text of Sabal Singh Chauhan's Mahabharata, while Kapalik singers narrate from memory and improvise. Teejan Bai sings in the Kapalik style; Jhaduram Devangan was the best-known Vedmati singer, so statement 3 is wrong.",
+   "hi": "वेदमती गायक सबल सिंह चौहान के महाभारत के लिखित पाठ पर चलते हैं, जबकि कापालिक गायक स्मृति से कथा कहते हैं और उसमें तात्कालिक विस्तार करते हैं। तीजन बाई कापालिक शैली में गाती हैं; झाड़ूराम देवांगन वेदमती शैली के सबसे प्रसिद्ध गायक थे, अतः कथन 3 गलत है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Teejan Bai - Padma awards",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "In which year was the Pandwani singer Teejan Bai conferred the Padma Vibhushan?",
+   "hi": "पंडवानी गायिका तीजन बाई को पद्म विभूषण किस वर्ष प्रदान किया गया?"
+  },
+  "options": [
+   {
+    "en": "2003",
+    "hi": "2003"
+   },
+   {
+    "en": "2016",
+    "hi": "2016"
+   },
+   {
+    "en": "2019",
+    "hi": "2019"
+   },
+   {
+    "en": "2022",
+    "hi": "2022"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Teejan Bai received the Padma Vibhushan in 2019. Earlier she had received the Padma Shri (1988) and the Padma Bhushan (2003); 2003 is therefore the year of her Padma Bhushan, not the Padma Vibhushan.",
+   "hi": "तीजन बाई को 2019 में पद्म विभूषण मिला। इससे पहले उन्हें पद्मश्री (1988) और पद्म भूषण (2003) मिल चुके थे; अतः 2003 उनके पद्म भूषण का वर्ष है, पद्म विभूषण का नहीं।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Panthi dance - Satnami community",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Panthi dance, performed in praise of Guru Ghasidas, is mainly associated with which community of Chhattisgarh?",
+   "hi": "गुरु घासीदास की स्तुति में किया जाने वाला पंथी नृत्य मुख्यतः छत्तीसगढ़ के किस समुदाय से संबंधित है?"
+  },
+  "options": [
+   {
+    "en": "Satnami",
+    "hi": "सतनामी"
+   },
+   {
+    "en": "Raut (Yadav)",
+    "hi": "राउत (यादव)"
+   },
+   {
+    "en": "Muria",
+    "hi": "मुरिया"
+   },
+   {
+    "en": "Baiga",
+    "hi": "बैगा"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Panthi is the devotional dance of the Satnami community, performed to the beat of mandar and jhanjh, especially around Guru Ghasidas Jayanti (18 December). Devdas Banjare took it to national and international stages.",
+   "hi": "पंथी सतनामी समुदाय का भक्तिपरक नृत्य है, जो मांदर और झांझ की थाप पर विशेषकर गुरु घासीदास जयंती (18 दिसंबर) के आसपास किया जाता है। देवदास बंजारे ने इसे राष्ट्रीय और अंतरराष्ट्रीय मंचों तक पहुँचाया।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Karma dance sub-types",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following is NOT a sub-type of the Karma dance of Chhattisgarh?",
+   "hi": "निम्नलिखित में से कौन सा छत्तीसगढ़ के करमा नृत्य का एक प्रकार नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Jhumar",
+    "hi": "झूमर"
+   },
+   {
+    "en": "Langda",
+    "hi": "लंगड़ा"
+   },
+   {
+    "en": "Thadha",
+    "hi": "ठाढ़ा"
+   },
+   {
+    "en": "Gendi",
+    "hi": "गेंड़ी"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Jhumar, Langda and Thadha are forms of Karma, the dance linked with worship of the Karam tree (Karma festival in the month of Bhado). Gendi is a separate stilt dance of Muria youth in Bastar.",
+   "hi": "झूमर, लंगड़ा और ठाढ़ा करमा के प्रकार हैं, जो करम वृक्ष की पूजा (भादो माह के करमा पर्व) से जुड़ा नृत्य है। गेंड़ी बस्तर के मुरिया युवाओं का अलग बाँस की गेंड़ी पर होने वाला नृत्य है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Sua geet and nritya",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Which of the following correctly describes the Sua nritya of Chhattisgarh?",
+   "hi": "निम्नलिखित में से कौन सा छत्तीसगढ़ के सुआ नृत्य का सही वर्णन करता है?"
+  },
+  "options": [
+   {
+    "en": "Performed by men of the Yadav community on Deothan Ekadashi",
+    "hi": "यादव समुदाय के पुरुषों द्वारा देवउठनी एकादशी पर किया जाता है"
+   },
+   {
+    "en": "Performed by women around Diwali, singing in a circle around a clay parrot",
+    "hi": "दीपावली के आसपास महिलाओं द्वारा मिट्टी के तोते के चारों ओर घेरा बनाकर गाते हुए किया जाता है"
+   },
+   {
+    "en": "Performed by Muria youth of the ghotul on bamboo stilts",
+    "hi": "घोटुल के मुरिया युवाओं द्वारा बाँस की गेंड़ी पर किया जाता है"
+   },
+   {
+    "en": "Performed by Satnami men in praise of Guru Ghasidas",
+    "hi": "सतनामी पुरुषों द्वारा गुरु घासीदास की स्तुति में किया जाता है"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Sua (parrot) songs are sung by women who clap in a circle around a clay or wooden parrot placed in a basket, in the weeks around Diwali; the parrot is treated as a messenger of the women's feelings. It culminates in the Gaura-Gauri celebration.",
+   "hi": "सुआ (तोता) गीत महिलाएँ टोकरी में रखे मिट्टी या लकड़ी के तोते के चारों ओर ताली बजाते हुए दीपावली के आसपास के दिनों में गाती हैं; तोते को उनके मन की बात पहुँचाने वाला दूत माना जाता है। इसका समापन गौरा-गौरी उत्सव से होता है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Raut Nacha",
+  "format": "assertion_reason",
+  "difficulty": 2,
+  "q": {
+   "en": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R).",
+   "hi": "नीचे दो कथन दिए गए हैं, एक को अभिकथन (A) और दूसरे को कारण (R) कहा गया है।"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): Raut Nacha begins around Deothan (Dev Uthani) Ekadashi, and the dancers recite dohas while dancing.",
+    "hi": "अभिकथन (A): राउत नाचा देवउठनी एकादशी के आसपास आरंभ होता है और नर्तक नाचते समय दोहे बोलते हैं।"
+   },
+   {
+    "en": "Reason (R): Raut Nacha is the traditional dance of the Gond tribe of Bastar.",
+    "hi": "कारण (R): राउत नाचा बस्तर की गोंड जनजाति का पारंपरिक नृत्य है।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"
+   },
+   {
+    "en": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+   },
+   {
+    "en": "(A) is true but (R) is false",
+    "hi": "(A) सही है परंतु (R) गलत है"
+   },
+   {
+    "en": "(A) is false but (R) is true",
+    "hi": "(A) गलत है परंतु (R) सही है"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Raut Nacha is the dance of the Yadav (Raut) cattle-herding community, beginning around Deothan Ekadashi; dancers in colourful attire with sticks recite dohas. It is not a Gond dance, so (R) is false. A Raut Nacha Mahotsav has been held at Bilaspur since 1978.",
+   "hi": "राउत नाचा यादव (राउत) पशुपालक समुदाय का नृत्य है, जो देवउठनी एकादशी के आसपास आरंभ होता है; रंगीन वेशभूषा में लाठी लिए नर्तक दोहे बोलते हैं। यह गोंड नृत्य नहीं है, अतः (R) गलत है। बिलासपुर में 1978 से राउत नाचा महोत्सव आयोजित होता है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Gendi dance",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "The Gendi dance, performed on bamboo stilts by the youth of the ghotul, belongs to which tribe?",
+   "hi": "घोटुल के युवाओं द्वारा बाँस की गेंड़ी पर किया जाने वाला गेंड़ी नृत्य किस जनजाति से संबंधित है?"
+  },
+  "options": [
+   {
+    "en": "Baiga",
+    "hi": "बैगा"
+   },
+   {
+    "en": "Oraon",
+    "hi": "उरांव"
+   },
+   {
+    "en": "Muria",
+    "hi": "मुरिया"
+   },
+   {
+    "en": "Kamar",
+    "hi": "कमार"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Gendi is a dance of Muria boys of Bastar, linked with the ghotul (youth dormitory); it needs balance and speed on stilts. The Baiga are known for Karma and Pardhoni, the Oraon of the north for Sarhul.",
+   "hi": "गेंड़ी बस्तर के मुरिया युवकों का नृत्य है, जो घोटुल (युवा गृह) से जुड़ा है; इसमें गेंड़ी पर संतुलन और गति की आवश्यकता होती है। बैगा करमा व परधौनी के लिए और उत्तर के उरांव सरहुल के लिए जाने जाते हैं।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Habib Tanvir and Naya Theatre",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following pairs is NOT correctly matched?",
+   "hi": "निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Ghasiram Kotwal – Habib Tanvir",
+    "hi": "घासीराम कोतवाल – हबीब तनवीर"
+   },
+   {
+    "en": "Charandas Chor – Habib Tanvir",
+    "hi": "चरणदास चोर – हबीब तनवीर"
+   },
+   {
+    "en": "Naya Theatre – Habib Tanvir",
+    "hi": "नया थियेटर – हबीब तनवीर"
+   },
+   {
+    "en": "Agra Bazar – Habib Tanvir",
+    "hi": "आगरा बाज़ार – हबीब तनवीर"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Ghasiram Kotwal is a Marathi play by Vijay Tendulkar. Habib Tanvir wrote and first staged Agra Bazar in Delhi in 1954, founded Naya Theatre in 1959 and, with Chhattisgarhi Nacha artists, produced Charandas Chor (1975).",
+   "hi": "घासीराम कोतवाल विजय तेंदुलकर का मराठी नाटक है। हबीब तनवीर ने आगरा बाज़ार लिखा और 1954 में दिल्ली में पहली बार मंचित किया, 1959 में नया थियेटर की स्थापना की और छत्तीसगढ़ी नाचा कलाकारों के साथ चरणदास चोर (1975) प्रस्तुत किया।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Chandaini gatha",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The Chandaini gatha of Chhattisgarh is a folk ballad of the love story of",
+   "hi": "छत्तीसगढ़ की चंदैनी गाथा किसकी प्रेम कथा पर आधारित लोकगाथा है?"
+  },
+  "options": [
+   {
+    "en": "Dhola and Maru",
+    "hi": "ढोला और मारू"
+   },
+   {
+    "en": "Lorik and Chanda",
+    "hi": "लोरिक और चंदा"
+   },
+   {
+    "en": "Heer and Ranjha",
+    "hi": "हीर और रांझा"
+   },
+   {
+    "en": "Nal and Damayanti",
+    "hi": "नल और दमयंती"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Chandaini (Lorik-Chanda) narrates the romance of the hero Lorik and Chanda; it is sung mainly by the Raut community to the accompaniment of timki and dholak. Arang in Raipur district is linked with this folklore.",
+   "hi": "चंदैनी (लोरिक-चंदा) नायक लोरिक और चंदा के प्रेम की गाथा है; इसे मुख्यतः राउत समुदाय टिमकी और ढोलक की संगत में गाता है। रायपुर जिले का आरंग इस लोककथा से जुड़ा माना जाता है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Bharthari gayan",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about Bharthari gayan of Chhattisgarh:",
+   "hi": "छत्तीसगढ़ के भरथरी गायन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "It tells the story of King Bhartrihari of Ujjain, who gave up his throne and became an ascetic.",
+    "hi": "इसमें उज्जैन के राजा भर्तृहरि की कथा है, जिन्होंने राजपाट छोड़कर वैराग्य ले लिया।"
+   },
+   {
+    "en": "It has traditionally been sung by jogis of the Nath tradition, the disciples of Guru Gorakhnath.",
+    "hi": "इसे परंपरागत रूप से गुरु गोरखनाथ के अनुयायी नाथ परंपरा के जोगी गाते रहे हैं।"
+   },
+   {
+    "en": "Surujbai Khande is a well-known singer of Bharthari.",
+    "hi": "सुरुजबाई खांडे भरथरी की प्रसिद्ध गायिका हैं।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "All three are correct. Bharthari is a vairagya (renunciation) ballad of King Bhartrihari, who became a disciple of Gorakhnath; Nath jogis sang it while seeking alms, often with a sarangi. Surujbai Khande made it famous on stage and radio.",
+   "hi": "तीनों कथन सही हैं। भरथरी राजा भर्तृहरि की वैराग्य गाथा है, जो गोरखनाथ के शिष्य बने; नाथ जोगी भिक्षा माँगते हुए प्रायः सारंगी के साथ इसे गाते थे। सुरुजबाई खांडे ने इसे मंच और रेडियो पर प्रसिद्ध किया।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Classification of folk instruments",
+  "format": "match",
+  "difficulty": 3,
+  "q": {
+   "en": "Match the folk instruments of Chhattisgarh in Column – I with their class in Column – II.",
+   "hi": "कॉलम – I के छत्तीसगढ़ के लोक वाद्यों को कॉलम – II में उनके वर्ग से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Chikara",
+     "hi": "चिकारा"
+    },
+    {
+     "en": "Mandar",
+     "hi": "मांदर"
+    },
+    {
+     "en": "Manjira",
+     "hi": "मंजीरा"
+    },
+    {
+     "en": "Mohri",
+     "hi": "मोहरी"
+    }
+   ],
+   "right": [
+    {
+     "en": "Vitat (Avanaddh) – membrane",
+     "hi": "वितत (अवनद्ध) – चर्म"
+    },
+    {
+     "en": "Sushir – wind",
+     "hi": "सुषिर – फूँक"
+    },
+    {
+     "en": "Tat – string",
+     "hi": "तत – तार"
+    },
+    {
+     "en": "Ghan – solid (struck)",
+     "hi": "घन – ठोस (आघात)"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-a, 3-d, 4-b",
+    "hi": "1-c, 2-a, 3-d, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   },
+   {
+    "en": "1-b, 2-a, 3-d, 4-c",
+    "hi": "1-b, 2-a, 3-d, 4-c"
+   },
+   {
+    "en": "1-a, 2-c, 3-b, 4-d",
+    "hi": "1-a, 2-c, 3-b, 4-d"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Chikara is a bowed string instrument (Tat), the mandar is a skin-covered drum (Vitat/Avanaddh), manjira are small metal cymbals (Ghan) and the mohri is a shehnai-like wind instrument (Sushir) played in Gadwa Baja.",
+   "hi": "चिकारा गज से बजने वाला तार वाद्य (तत) है, मांदर चमड़े से मढ़ा ढोल (वितत/अवनद्ध) है, मंजीरा धातु की छोटी झांझ (घन) है और मोहरी शहनाई जैसा फूँक वाद्य (सुषिर) है जो गड़वा बाजा में बजता है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Indira Kala Sangeet Vishwavidyalaya, Khairagarh",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Indira Kala Sangeet Vishwavidyalaya, Khairagarh, regarded as Asia's first university devoted to music and fine arts, was established in which year?",
+   "hi": "संगीत और ललित कलाओं के लिए एशिया का पहला विश्वविद्यालय माना जाने वाला इंदिरा कला संगीत विश्वविद्यालय, खैरागढ़ किस वर्ष स्थापित हुआ?"
+  },
+  "options": [
+   {
+    "en": "1949",
+    "hi": "1949"
+   },
+   {
+    "en": "1961",
+    "hi": "1961"
+   },
+   {
+    "en": "1972",
+    "hi": "1972"
+   },
+   {
+    "en": "1956",
+    "hi": "1956"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "It was inaugurated on 14 October 1956. Raja Birendra Bahadur Singh and Rani Padmavati Devi of Khairagarh donated their palace for it, and it was named after their daughter, Princess Indira.",
+   "hi": "इसका उद्घाटन 14 अक्टूबर 1956 को हुआ। खैरागढ़ के राजा बीरेंद्र बहादुर सिंह और रानी पद्मावती देवी ने इसके लिए अपना महल दान किया और इसका नाम उनकी पुत्री राजकुमारी इंदिरा के नाम पर रखा गया।"
+  },
+  "src": "https://www.iksv.ac.in/about-us"
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Raigarh gharana - Raja Chakradhar Singh",
+  "format": "direct",
+  "difficulty": 3,
+  "q": {
+   "en": "Which of the following treatises on dance was written by Raja Chakradhar Singh, patron of the Raigarh Kathak gharana?",
+   "hi": "रायगढ़ कथक घराने के संरक्षक राजा चक्रधर सिंह द्वारा नृत्य पर लिखा गया ग्रंथ निम्नलिखित में से कौन सा है?"
+  },
+  "options": [
+   {
+    "en": "Abhinaya Darpana",
+    "hi": "अभिनय दर्पण"
+   },
+   {
+    "en": "Nartan Sarvasva",
+    "hi": "नर्तन सर्वस्व"
+   },
+   {
+    "en": "Sangeet Ratnakar",
+    "hi": "संगीत रत्नाकर"
+   },
+   {
+    "en": "Natya Shastra",
+    "hi": "नाट्यशास्त्र"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Raja Chakradhar Singh of Raigarh wrote Nartan Sarvasva and Tal Toyanidhi among other works and gathered Kathak masters at his court, giving rise to the Raigarh gharana. Abhinaya Darpana is by Nandikeshvara, Sangeet Ratnakar by Sharngadeva and the Natya Shastra by Bharata.",
+   "hi": "रायगढ़ के राजा चक्रधर सिंह ने नर्तन सर्वस्व और ताल तोयनिधि आदि ग्रंथ लिखे और अपने दरबार में कथक गुरुओं को एकत्र किया, जिससे रायगढ़ घराना बना। अभिनय दर्पण नंदिकेश्वर का, संगीत रत्नाकर शार्ङ्गदेव का और नाट्यशास्त्र भरत का ग्रंथ है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Cultural festivals and places",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the cultural festivals in Column – I with the districts where they are held in Column – II.",
+   "hi": "कॉलम – I के सांस्कृतिक उत्सवों को कॉलम – II में उनके आयोजन वाले जिलों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Rajim Kumbh",
+     "hi": "राजिम कुंभ"
+    },
+    {
+     "en": "Bhoramdeo Mahotsav",
+     "hi": "भोरमदेव महोत्सव"
+    },
+    {
+     "en": "Sirpur Mahotsav",
+     "hi": "सिरपुर महोत्सव"
+    },
+    {
+     "en": "Bastar Pandum (Jagdalpur)",
+     "hi": "बस्तर पंडुम (जगदलपुर)"
+    }
+   ],
+   "right": [
+    {
+     "en": "Kabirdham",
+     "hi": "कबीरधाम"
+    },
+    {
+     "en": "Bastar",
+     "hi": "बस्तर"
+    },
+    {
+     "en": "Gariaband",
+     "hi": "गरियाबंद"
+    },
+    {
+     "en": "Mahasamund",
+     "hi": "महासमुंद"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-d, 2-a, 3-c, 4-b",
+    "hi": "1-d, 2-a, 3-c, 4-b"
+   },
+   {
+    "en": "1-c, 2-b, 3-d, 4-a",
+    "hi": "1-c, 2-b, 3-d, 4-a"
+   },
+   {
+    "en": "1-c, 2-a, 3-d, 4-b",
+    "hi": "1-c, 2-a, 3-d, 4-b"
+   },
+   {
+    "en": "1-a, 2-c, 3-d, 4-b",
+    "hi": "1-a, 2-c, 3-d, 4-b"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Rajim (Gariaband) hosts the Kumbh at the Mahanadi-Pairi-Sondhur confluence from Maghi Purnima to Mahashivratri; Bhoramdeo Mahotsav is held near Kawardha (Kabirdham); Sirpur is in Mahasamund district. Bastar Pandum 2026 was inaugurated by President Droupadi Murmu at Jagdalpur on 7 February 2026.",
+   "hi": "राजिम (गरियाबंद) में महानदी-पैरी-सोंढूर संगम पर माघ पूर्णिमा से महाशिवरात्रि तक कुंभ होता है; भोरमदेव महोत्सव कवर्धा (कबीरधाम) के पास होता है; सिरपुर महासमुंद जिले में है। बस्तर पंडुम 2026 का उद्घाटन राष्ट्रपति द्रौपदी मुर्मु ने 7 फरवरी 2026 को जगदलपुर में किया।"
+  },
+  "asOf": "February 2026",
+  "src": "https://www.presidentofindia.gov.in/press_releases/president-india-inaugurates-bastar-pandum-2026-jagdalpur"
+ }
+]

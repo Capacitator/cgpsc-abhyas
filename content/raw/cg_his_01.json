@@ -1,0 +1,292 @@
+[
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Singhanpur and Kabra Pahad rock paintings",
+  "format": "negative",
+  "difficulty": 1,
+  "q": {"en": "Which of the following prehistoric rock painting sites is NOT located in Raigarh district?", "hi": "निम्नलिखित में से कौन सा प्रागैतिहासिक शैलचित्र स्थल रायगढ़ जिले में स्थित नहीं है?"},
+  "options": [
+   {"en": "Singhanpur", "hi": "सिंघनपुर"},
+   {"en": "Kabra Pahad", "hi": "कबरा पहाड़"},
+   {"en": "Jogimara", "hi": "जोगीमारा"},
+   {"en": "Ongna", "hi": "ओंगना"}
+  ],
+  "answer": 2,
+  "exp": {"en": "Singhanpur, Kabra Pahad and Ongna are rock-shelter painting sites of Raigarh district; the red-ochre figures of animals and hunting scenes at Singhanpur are counted among the oldest rock art in India. Jogimara cave, with its paintings and Brahmi inscription, lies in the Ramgarh hills of Surguja.", "hi": "सिंघनपुर, कबरा पहाड़ और ओंगना रायगढ़ जिले के शैलाश्रय चित्र स्थल हैं; सिंघनपुर के गेरुए रंग के पशु एवं आखेट दृश्य भारत की प्राचीनतम शैलकला में गिने जाते हैं। जोगीमारा गुफा, जिसमें चित्र और ब्राह्मी अभिलेख हैं, सरगुजा की रामगढ़ पहाड़ी में स्थित है।"}
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Jogimara and Sitabengra caves, Ramgarh",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {"en": "Consider the following statements about the caves of the Ramgarh hills:", "hi": "रामगढ़ पहाड़ी की गुफाओं के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+  "statements": [
+   {"en": "The inscription of Jogimara cave is written in the Brahmi script.", "hi": "जोगीमारा गुफा का अभिलेख ब्राह्मी लिपि में लिखा गया है।"},
+   {"en": "The Jogimara inscription mentions Sutanuka, a devadasi, and Devadatta, a rupadaksha.", "hi": "जोगीमारा अभिलेख में देवदासी सुतनुका तथा रूपदक्ष देवदत्त का उल्लेख है।"},
+   {"en": "Sitabengra cave is regarded as one of the oldest theatres (natyashala) of India.", "hi": "सीताबेंगरा गुफा को भारत की प्राचीनतम नाट्यशालाओं में से एक माना जाता है।"},
+   {"en": "The Ramgarh hills are situated in Bastar district.", "hi": "रामगढ़ पहाड़ी बस्तर जिले में स्थित है।"}
+  ],
+  "tail": {"en": "Which of the statements given above are correct?", "hi": "उपर्युक्त कथनों में से कौन से सही हैं?"},
+  "options": [
+   {"en": "1 and 2 only", "hi": "केवल 1 और 2"},
+   {"en": "1, 2 and 3 only", "hi": "केवल 1, 2 और 3"},
+   {"en": "2, 3 and 4 only", "hi": "केवल 2, 3 और 4"},
+   {"en": "1, 2, 3 and 4", "hi": "1, 2, 3 और 4"}
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {"en": "The Brahmi inscription of Jogimara records Sutanuka the devadasi and Devadatta the rupadaksha (skilled in forms); the neighbouring Sitabengra cave, with its rock-cut seating, is described as one of the earliest theatres. The Ramgarh hills are in Surguja district, not Bastar.", "hi": "जोगीमारा के ब्राह्मी अभिलेख में देवदासी सुतनुका और रूपदक्ष देवदत्त का उल्लेख है; पास की सीताबेंगरा गुफा, जिसमें चट्टान काटकर बैठने का स्थान बना है, प्राचीनतम नाट्यशालाओं में गिनी जाती है। रामगढ़ पहाड़ी सरगुजा जिले में है, बस्तर में नहीं।"}
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Kirari pillar inscription",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {"en": "The Kirari inscription of Chhattisgarh, found in 1921 and listing a number of royal officials, is unusual because it is engraved on which material?", "hi": "छत्तीसगढ़ का किरारी अभिलेख, जो 1921 में मिला और जिसमें अनेक राजकीय अधिकारियों के नाम हैं, किस सामग्री पर उत्कीर्ण होने के कारण विशिष्ट है?"},
+  "options": [
+   {"en": "Stone slab", "hi": "पत्थर की शिला"},
+   {"en": "Copper plate", "hi": "ताम्रपत्र"},
+   {"en": "Terracotta seal", "hi": "मृण्मय मुद्रा"},
+   {"en": "Wooden pillar", "hi": "काष्ठ स्तंभ"}
+  ],
+  "answer": 3,
+  "exp": {"en": "The Kirari record is a Brahmi inscription on a wooden pillar recovered from a village tank; much of the writing flaked off as the wood dried after it was pulled out. On palaeographic grounds it is generally placed around the 2nd century CE, the Satavahana period.", "hi": "किरारी अभिलेख एक काष्ठ स्तंभ पर ब्राह्मी में लिखा गया है, जो गाँव के तालाब से निकाला गया था; लकड़ी सूखने पर इसका बहुत सा लेख झड़ गया। लिपि के आधार पर इसे सामान्यतः लगभग दूसरी शताब्दी ई., अर्थात सातवाहन काल का माना जाता है।"}
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Prayag Prashasti and Mahakantara",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {"en": "According to the Prayag Prashasti of Samudragupta, who was the ruler of Mahakantara, a forest region usually identified with parts of present-day Chhattisgarh?", "hi": "समुद्रगुप्त की प्रयाग प्रशस्ति के अनुसार महाकांतार, जिसे सामान्यतः वर्तमान छत्तीसगढ़ के कुछ भागों से पहचाना जाता है, का शासक कौन था?"},
+  "options": [
+   {"en": "Vyaghraraja", "hi": "व्याघ्रराज"},
+   {"en": "Mahendra", "hi": "महेन्द्र"},
+   {"en": "Mantaraja", "hi": "मण्टराज"},
+   {"en": "Swamidatta", "hi": "स्वामिदत्त"}
+  ],
+  "answer": 0,
+  "exp": {"en": "The Prayag (Allahabad) Pillar inscription names Vyaghraraja of Mahakantara among the southern kings defeated by Samudragupta. Mahendra, also in the list, was the king of Kosala, while Mantaraja ruled Kaurala and Swamidatta Pishtapura.", "hi": "प्रयाग (इलाहाबाद) स्तंभ लेख में समुद्रगुप्त द्वारा पराजित दक्षिणी राजाओं में महाकांतार के व्याघ्रराज का नाम है। इसी सूची के महेन्द्र कोसल के राजा थे, जबकि मण्टराज कौराल के और स्वामिदत्त पिष्टपुर के शासक थे।"}
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Rajarshitulya kula, Arang copper plate",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {"en": "The Arang copper plate of Bhimasena II, which gives the genealogy of the Rajarshitulya kula, is dated in which era?", "hi": "भीमसेन द्वितीय का आरंग ताम्रपत्र, जिसमें राजर्षितुल्य कुल की वंशावली दी गई है, किस संवत में तिथिबद्ध है?"},
+  "options": [
+   {"en": "Kalachuri Samvat", "hi": "कलचुरि संवत"},
+   {"en": "Shaka Samvat", "hi": "शक संवत"},
+   {"en": "Gupta Samvat", "hi": "गुप्त संवत"},
+   {"en": "Vikram Samvat", "hi": "विक्रम संवत"}
+  ],
+  "answer": 2,
+  "exp": {"en": "The Arang plate is dated in the Gupta era, which suggests that the Rajarshitulya kula acknowledged Gupta overlordship. It traces the line from its founder Shura down to Bhimasena II.", "hi": "आरंग ताम्रपत्र गुप्त संवत में तिथिबद्ध है, जिससे ज्ञात होता है कि राजर्षितुल्य कुल गुप्तों की अधीनता स्वीकार करता था। इसमें संस्थापक शूर से लेकर भीमसेन द्वितीय तक की वंशावली है।"}
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Nala dynasty, Podagarh inscription",
+  "format": "direct",
+  "difficulty": 3,
+  "q": {"en": "The Podagarh stone inscription, which records that the deserted Nala capital Pushkari was re-peopled, belongs to which ruler?", "hi": "पोड़ागढ़ शिलालेख, जिसमें उजड़ी हुई नल राजधानी पुष्करी को पुनः बसाने का उल्लेख है, किस शासक का है?"},
+  "options": [
+   {"en": "Bhavadatta Varman", "hi": "भवदत्त वर्मन"},
+   {"en": "Skandavarman", "hi": "स्कंदवर्मन"},
+   {"en": "Arthapati", "hi": "अर्थपति"},
+   {"en": "Vilasatunga", "hi": "विलासतुंग"}
+  ],
+  "answer": 1,
+  "exp": {"en": "Skandavarman, son of Bhavadatta, recovered his family's lost fortune and resettled Pushkari, probably after a Vakataka attack. Bhavadatta Varman is known from the Rithapur copper plate, and Vilasatunga from the Rajim inscription.", "hi": "भवदत्त के पुत्र स्कंदवर्मन ने अपने वंश की खोई हुई राजलक्ष्मी पुनः प्राप्त की और संभवतः वाकाटक आक्रमण के बाद पुष्करी को फिर से बसाया। भवदत्त वर्मन ऋद्धपुर (रिथपुर) ताम्रपत्र से तथा विलासतुंग राजिम अभिलेख से ज्ञात हैं।"},
+  "src": "https://en.wikipedia.org/wiki/Nala_dynasty"
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Sharabhpuriya dynasty",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {"en": "Consider the following statements about the Sharabhpuriya dynasty of Dakshin Kosal:", "hi": "दक्षिण कोसल के शरभपुरीय वंश के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+  "statements": [
+   {"en": "The dynasty is also referred to as the Amararya kula, and its founder is taken to be Sharabha.", "hi": "इस वंश को अमरार्यकुल भी कहा जाता है तथा इसका संस्थापक शरभ को माना जाता है।"},
+   {"en": "Prasannamatra issued gold coins bearing the figure of Garuda.", "hi": "प्रसन्नमात्र ने गरुड़ आकृति वाले स्वर्ण सिक्के जारी किए।"},
+   {"en": "The rulers of this dynasty were followers of Buddhism and called themselves 'Parama Saugata'.", "hi": "इस वंश के शासक बौद्ध धर्म के अनुयायी थे और स्वयं को 'परम सौगत' कहते थे।"}
+  ],
+  "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+  "options": [
+   {"en": "1 and 2 only", "hi": "केवल 1 और 2"},
+   {"en": "2 only", "hi": "केवल 2"},
+   {"en": "1 and 3 only", "hi": "केवल 1 और 3"},
+   {"en": "1, 2 and 3", "hi": "1, 2 और 3"}
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {"en": "The Sharabhpuriyas (Amararya kula) were founded by Sharabha, and Prasannamatra struck Garuda-type gold coins, the Garuda being the emblem of Vishnu. They were Vaishnavas who called themselves 'Parama Bhagavata', so statement 3 is wrong.", "hi": "शरभपुरीय (अमरार्यकुल) वंश की स्थापना शरभ ने की तथा प्रसन्नमात्र ने गरुड़ प्रकार के स्वर्ण सिक्के चलाए; गरुड़ विष्णु का प्रतीक है। ये शासक वैष्णव थे और स्वयं को 'परम भागवत' कहते थे, अतः कथन 3 गलत है।"}
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Panduvanshi Tivardeva",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {"en": "Which Panduvanshi ruler of Dakshin Kosal, known from the Rajim and Baloda copper plates, assumed the title 'Sakalakosaladhipati'?", "hi": "राजिम और बलौदा ताम्रपत्रों से ज्ञात दक्षिण कोसल के किस पांडुवंशी शासक ने 'सकलकोसलाधिपति' की उपाधि धारण की?"},
+  "options": [
+   {"en": "Harshagupta", "hi": "हर्षगुप्त"},
+   {"en": "Mahashivagupta Balarjuna", "hi": "महाशिवगुप्त बालार्जुन"},
+   {"en": "Nannaraja", "hi": "नन्नराज"},
+   {"en": "Tivardeva", "hi": "तीवरदेव"}
+  ],
+  "answer": 3,
+  "exp": {"en": "Tivardeva extended Panduvanshi power over the whole of Kosala and took the title 'Sakalakosaladhipati' (lord of all Kosala), as recorded in his Rajim and Baloda copper plates. Later rulers of the dynasty included Harshagupta and Mahashivagupta Balarjuna.", "hi": "तीवरदेव ने समस्त कोसल पर पांडुवंशी सत्ता का विस्तार कर 'सकलकोसलाधिपति' उपाधि धारण की, जिसका उल्लेख उसके राजिम और बलौदा ताम्रपत्रों में है। इस वंश के परवर्ती शासकों में हर्षगुप्त और महाशिवगुप्त बालार्जुन शामिल थे।"}
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Laxman temple, Sirpur",
+  "format": "assertion_reason",
+  "difficulty": 2,
+  "q": {"en": "Consider the following Assertion (A) and Reason (R):", "hi": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:"},
+  "statements": [
+   {"en": "Assertion (A): The Laxman temple of Sirpur is regarded as one of the finest brick temples of early medieval India.", "hi": "अभिकथन (A): सिरपुर का लक्ष्मण मंदिर प्रारंभिक मध्यकालीन भारत के सर्वश्रेष्ठ ईंट-निर्मित मंदिरों में से एक माना जाता है।"},
+   {"en": "Reason (R): The temple was built by Queen Vasata in memory of her husband Harshagupta.", "hi": "कारण (R): इस मंदिर का निर्माण रानी वासटा ने अपने पति हर्षगुप्त की स्मृति में करवाया था।"}
+  ],
+  "options": [
+   {"en": "Both (A) and (R) are true and (R) is the correct explanation of (A).", "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।"},
+   {"en": "Both (A) and (R) are true but (R) is not the correct explanation of (A).", "hi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है।"},
+   {"en": "(A) is true but (R) is false.", "hi": "(A) सही है परंतु (R) गलत है।"},
+   {"en": "(A) is false but (R) is true.", "hi": "(A) गलत है परंतु (R) सही है।"}
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {"en": "Both statements are true, but who built the temple does not explain its standing as a brick monument; that rests on its finely carved brick facade and shikhara. The temple is dedicated to Vishnu, and Vasata was the mother of Mahashivagupta Balarjuna.", "hi": "दोनों कथन सही हैं, परंतु निर्माता का नाम ईंट-स्थापत्य में इसकी श्रेष्ठता की व्याख्या नहीं करता; वह इसकी सूक्ष्म नक्काशीदार ईंटों की बाहरी दीवार और शिखर पर आधारित है। यह मंदिर विष्णु को समर्पित है तथा वासटा महाशिवगुप्त बालार्जुन की माता थीं।"}
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Hiuen Tsang and Sirpur viharas",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {"en": "The Anand Prabhu Kuti Vihara of Sirpur, a Buddhist monastery built by the monk Anandaprabha, dates from the reign of which ruler?", "hi": "भिक्षु आनंदप्रभ द्वारा निर्मित सिरपुर का बौद्ध मठ आनंद प्रभु कुटी विहार किस शासक के शासनकाल का है?"},
+  "options": [
+   {"en": "Tivardeva", "hi": "तीवरदेव"},
+   {"en": "Prasannamatra", "hi": "प्रसन्नमात्र"},
+   {"en": "Mahashivagupta Balarjuna", "hi": "महाशिवगुप्त बालार्जुन"},
+   {"en": "Jajalladeva I", "hi": "जाजल्लदेव प्रथम"}
+  ],
+  "answer": 2,
+  "exp": {"en": "The vihara was built in the time of Mahashivagupta Balarjuna, a Shaiva king who also patronised Buddhist institutions. The Chinese pilgrim Hiuen Tsang visited Kosala around 639 CE and described numerous Buddhist monasteries there.", "hi": "यह विहार महाशिवगुप्त बालार्जुन के समय बना, जो स्वयं शैव होते हुए भी बौद्ध संस्थाओं के संरक्षक थे। चीनी यात्री ह्वेनसांग लगभग 639 ई. में कोसल आया था और उसने यहाँ अनेक बौद्ध विहारों का वर्णन किया।"}
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Kalingaraja and Tummana",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {"en": "Which Kalachuri ruler, coming from the Tripuri branch, made Tummana his capital and thus began Kalachuri rule in Chhattisgarh?", "hi": "त्रिपुरी शाखा से आए किस कलचुरि शासक ने तुम्मान को अपनी राजधानी बनाकर छत्तीसगढ़ में कलचुरि शासन की शुरुआत की?"},
+  "options": [
+   {"en": "Kalingaraja", "hi": "कलिंगराज"},
+   {"en": "Kamalaraja", "hi": "कमलराज"},
+   {"en": "Prithvideva I", "hi": "पृथ्वीदेव प्रथम"},
+   {"en": "Ratnadeva II", "hi": "रत्नदेव द्वितीय"}
+  ],
+  "answer": 0,
+  "exp": {"en": "Kalingaraja established himself at Tummana (Tuman, in present Korba district) around 1000 CE. His successor Kamalaraja ruled from there, and Ratnadeva I later shifted the capital to Ratanpur.", "hi": "कलिंगराज ने लगभग 1000 ई. में तुम्मान (वर्तमान कोरबा जिले का तुमान) में अपनी सत्ता स्थापित की। उसके उत्तराधिकारी कमलराज ने वहीं से शासन किया तथा बाद में रत्नदेव प्रथम ने राजधानी रतनपुर स्थानांतरित की।"}
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Ratnadeva I and Ratanpur",
+  "format": "chronology",
+  "difficulty": 2,
+  "q": {"en": "Arrange the following Kalachuri rulers of Chhattisgarh in chronological order:", "hi": "छत्तीसगढ़ के निम्नलिखित कलचुरि शासकों को कालक्रमानुसार व्यवस्थित कीजिए:"},
+  "statements": [
+   {"en": "Prithvideva I", "hi": "पृथ्वीदेव प्रथम"},
+   {"en": "Kalingaraja", "hi": "कलिंगराज"},
+   {"en": "Ratnadeva I", "hi": "रत्नदेव प्रथम"},
+   {"en": "Kamalaraja", "hi": "कमलराज"}
+  ],
+  "options": [
+   {"en": "2, 3, 4, 1", "hi": "2, 3, 4, 1"},
+   {"en": "4, 2, 3, 1", "hi": "4, 2, 3, 1"},
+   {"en": "2, 4, 1, 3", "hi": "2, 4, 1, 3"},
+   {"en": "2, 4, 3, 1", "hi": "2, 4, 3, 1"}
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {"en": "The sequence is Kalingaraja, Kamalaraja, Ratnadeva I and Prithvideva I. Ratnadeva I founded Ratanpur and moved the capital there from Tummana; Prithvideva I was his son.", "hi": "क्रम है: कलिंगराज, कमलराज, रत्नदेव प्रथम और पृथ्वीदेव प्रथम। रत्नदेव प्रथम ने रतनपुर बसाकर राजधानी तुम्मान से वहाँ स्थानांतरित की; पृथ्वीदेव प्रथम उसका पुत्र था।"}
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Jajalladeva I",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {"en": "Consider the following statements about the Kalachuri ruler Jajalladeva I:", "hi": "कलचुरि शासक जाजल्लदेव प्रथम के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+  "statements": [
+   {"en": "He founded the town of Jajallapur, identified with present-day Janjgir.", "hi": "उसने जाजल्लपुर नगर बसाया, जिसकी पहचान वर्तमान जांजगीर से की जाती है।"},
+   {"en": "He defeated and captured Bhujabala, the Somavanshi ruler of Suvarnapura.", "hi": "उसने सुवर्णपुर के सोमवंशी शासक भुजबल को पराजित कर बंदी बनाया।"},
+   {"en": "He stopped paying tribute to the Kalachuris of Tripuri and ruled independently.", "hi": "उसने त्रिपुरी के कलचुरियों को कर देना बंद कर स्वतंत्र रूप से शासन किया।"},
+   {"en": "He shifted the Kalachuri capital from Ratanpur to Raipur.", "hi": "उसने कलचुरि राजधानी रतनपुर से रायपुर स्थानांतरित की।"}
+  ],
+  "tail": {"en": "Which of the statements given above are correct?", "hi": "उपर्युक्त कथनों में से कौन से सही हैं?"},
+  "options": [
+   {"en": "1 and 4 only", "hi": "केवल 1 और 4"},
+   {"en": "2 and 3 only", "hi": "केवल 2 और 3"},
+   {"en": "1, 2 and 3 only", "hi": "केवल 1, 2 और 3"},
+   {"en": "1, 2, 3 and 4", "hi": "1, 2, 3 और 4"}
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {"en": "Jajalladeva I founded Jajallapur (Janjgir), captured Bhujabala of Suvarnapura and threw off the overlordship of Tripuri. Ratanpur remained the capital in his time; the separate Raipur branch arose much later, in the 14th century.", "hi": "जाजल्लदेव प्रथम ने जाजल्लपुर (जांजगीर) बसाया, सुवर्णपुर के भुजबल को बंदी बनाया और त्रिपुरी की अधीनता त्याग दी। उसके समय राजधानी रतनपुर ही रही; रायपुर शाखा का उदय बहुत बाद, 14वीं शताब्दी में हुआ।"}
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Kalachuri garh division",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {"en": "In the later Kalachuri period, the 36 garhs of Chhattisgarh were divided equally between the Ratanpur and Raipur branches. Which river is traditionally regarded as the dividing line between the 18 garhs of each branch?", "hi": "उत्तर कलचुरि काल में छत्तीसगढ़ के 36 गढ़ रतनपुर और रायपुर शाखाओं में बराबर बंटे थे। परंपरागत रूप से किस नदी को दोनों शाखाओं के 18-18 गढ़ों की विभाजक रेखा माना जाता है?"},
+  "options": [
+   {"en": "Shivnath", "hi": "शिवनाथ"},
+   {"en": "Mahanadi", "hi": "महानदी"},
+   {"en": "Arpa", "hi": "अरपा"},
+   {"en": "Hasdeo", "hi": "हसदेव"}
+  ],
+  "answer": 0,
+  "exp": {"en": "The 18 garhs north of the Shivnath belonged to Ratanpur and the 18 south of it to Raipur. Each garh was in turn divided into barhons (groups of villages), with the village as the smallest unit.", "hi": "शिवनाथ के उत्तर के 18 गढ़ रतनपुर के और दक्षिण के 18 गढ़ रायपुर के अधीन थे। प्रत्येक गढ़ आगे बरहों (गाँवों के समूह) में बंटा था तथा गाँव सबसे छोटी इकाई था।"}
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Phani Nagavanshi, Bhoramdeo and Madwa Mahal",
+  "format": "match",
+  "difficulty": 3,
+  "q": {"en": "Match the monuments in Column – I with the persons associated with their construction in Column – II.", "hi": "कॉलम – I के स्मारकों को कॉलम – II में उनके निर्माण से संबंधित व्यक्तियों से सुमेलित कीजिए।"},
+  "match": {
+   "left": [
+    {"en": "Bhoramdeo temple", "hi": "भोरमदेव मंदिर"},
+    {"en": "Madwa Mahal", "hi": "मड़वा महल"},
+    {"en": "Laxman temple, Sirpur", "hi": "लक्ष्मण मंदिर, सिरपुर"},
+    {"en": "Anand Prabhu Kuti Vihara", "hi": "आनंद प्रभु कुटी विहार"}
+   ],
+   "right": [
+    {"en": "Queen Vasata", "hi": "रानी वासटा"},
+    {"en": "Monk Anandaprabha", "hi": "भिक्षु आनंदप्रभ"},
+    {"en": "Ramachandradeva", "hi": "रामचंद्रदेव"},
+    {"en": "Gopaldeva", "hi": "गोपालदेव"}
+   ]
+  },
+  "options": [
+   {"en": "1-c, 2-d, 3-a, 4-b", "hi": "1-c, 2-d, 3-a, 4-b"},
+   {"en": "1-d, 2-c, 3-b, 4-a", "hi": "1-d, 2-c, 3-b, 4-a"},
+   {"en": "1-a, 2-c, 3-d, 4-b", "hi": "1-a, 2-c, 3-d, 4-b"},
+   {"en": "1-d, 2-c, 3-a, 4-b", "hi": "1-d, 2-c, 3-a, 4-b"}
+  ],
+  "answer": 3,
+  "exp": {"en": "The Bhoramdeo temple near Kawardha is attributed to the Phani Nagavanshi king Gopaldeva (late 11th century), and the Madwa Mahal was built by Ramachandradeva in 1349 to mark his marriage with the Haihaya princess Ambika Devi. The Laxman temple was built by Queen Vasata and the vihara by the monk Anandaprabha.", "hi": "कवर्धा के निकट भोरमदेव मंदिर फणि नागवंशी राजा गोपालदेव (11वीं शताब्दी का उत्तरार्ध) से जोड़ा जाता है तथा मड़वा महल रामचंद्रदेव ने 1349 में हैहय राजकुमारी अंबिका देवी से अपने विवाह की स्मृति में बनवाया। लक्ष्मण मंदिर रानी वासटा ने और विहार भिक्षु आनंदप्रभ ने बनवाया।"}
+ },
+ {
+  "topic": "CG_HIS",
+  "subtopic": "Chhindak Nagavanshi of Bastar",
+  "format": "pair",
+  "difficulty": 1,
+  "q": {"en": "Which of the following pairs (dynasty – capital) is correctly matched?", "hi": "निम्नलिखित में से कौन सा युग्म (राजवंश – राजधानी) सही सुमेलित है?"},
+  "options": [
+   {"en": "Panduvanshi – Tummana", "hi": "पांडुवंशी – तुम्मान"},
+   {"en": "Chhindak Nagavanshi – Barsur", "hi": "छिंदक नागवंशी – बारसूर"},
+   {"en": "Nala – Sharabhpur", "hi": "नल – शरभपुर"},
+   {"en": "Kalachuri (early) – Sirpur", "hi": "कलचुरि (प्रारंभिक) – सिरपुर"}
+  ],
+  "answer": 1,
+  "exp": {"en": "The Chhindak Nagavanshis ruled the Chakrakota region of Bastar from Barsur; Someshvaradeva was their most powerful king. The Panduvanshis ruled from Sirpur (Shripur), the Nalas from Pushkari, and the early Kalachuris from Tummana.", "hi": "छिंदक नागवंशियों ने बारसूर से बस्तर के चक्रकोट क्षेत्र पर शासन किया; सोमेश्वरदेव इनका सबसे शक्तिशाली राजा था। पांडुवंशियों की राजधानी सिरपुर (श्रीपुर), नलों की पुष्करी तथा प्रारंभिक कलचुरियों की तुम्मान थी।"}
+ }
+]

@@ -1,0 +1,501 @@
+[
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Origin and enactment of the Panchayat Raj Adhiniyam 1993",
+  "format": "assertion_reason",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following two statements about the Chhattisgarh Panchayat Raj Adhiniyam, 1993:",
+   "hi": "छत्तीसगढ़ पंचायत राज अधिनियम, 1993 के संबंध में निम्नलिखित दो कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): Although its title carries the year 1993, the Adhiniyam is numbered as Act No. 1 of 1994.",
+    "hi": "अभिकथन (A): यद्यपि इसके नाम में वर्ष 1993 है, फिर भी यह अधिनियम क्रमांक 1 सन् 1994 के रूप में दर्ज है।"
+   },
+   {
+    "en": "Reason (R): The Bill passed by the Madhya Pradesh Legislature received the Governor's assent on 24 January 1994.",
+    "hi": "कारण (R): मध्यप्रदेश विधानमंडल द्वारा पारित इस विधेयक को 24 जनवरी 1994 को राज्यपाल की अनुमति प्राप्त हुई।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।"
+   },
+   {
+    "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+    "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है।"
+   },
+   {
+    "en": "(A) is true, but (R) is false.",
+    "hi": "(A) सही है, परंतु (R) गलत है।"
+   },
+   {
+    "en": "(A) is false, but (R) is true.",
+    "hi": "(A) गलत है, परंतु (R) सही है।"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "The law was passed by the Madhya Pradesh Legislature in 1993 but got the Governor's assent on 24 January 1994 and was published in the MP Gazette on 25 January 1994, so it became Act No. 1 of 1994. After Chhattisgarh was formed on 1 November 2000, the State adopted it as the Chhattisgarh Panchayat Raj Adhiniyam, 1993.",
+   "hi": "यह कानून 1993 में मध्यप्रदेश विधानमंडल ने पारित किया, पर राज्यपाल की अनुमति 24 जनवरी 1994 को मिली और 25 जनवरी 1994 के मध्यप्रदेश राजपत्र में प्रकाशित हुआ, इसलिए यह अधिनियम क्रमांक 1 सन् 1994 बना। 1 नवंबर 2000 को छत्तीसगढ़ बनने के बाद राज्य ने इसे छत्तीसगढ़ पंचायत राज अधिनियम, 1993 के रूप में अपनाया।"
+  },
+  "src": "https://prsindia.org/files/bills_acts/acts_states/madhya-pradesh/1994/1994MP1.pdf"
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Gram Sabha quorum",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Under the Chhattisgarh Panchayat Raj Adhiniyam, 1993, what is the quorum for a meeting of the Gram Sabha?",
+   "hi": "छत्तीसगढ़ पंचायत राज अधिनियम, 1993 के अंतर्गत ग्राम सभा की बैठक के लिए गणपूर्ति (कोरम) क्या है?"
+  },
+  "options": [
+   {
+    "en": "One-third of the total members",
+    "hi": "कुल सदस्यों का एक-तिहाई"
+   },
+   {
+    "en": "One-half of the total members, of whom at least half are women",
+    "hi": "कुल सदस्यों का आधा, जिनमें कम से कम आधी महिलाएँ हों"
+   },
+   {
+    "en": "One-tenth of the total members, of whom at least one-third are women",
+    "hi": "कुल सदस्यों का दसवाँ भाग, जिनमें कम से कम एक-तिहाई महिलाएँ हों"
+   },
+   {
+    "en": "One-fifth of the total members, with no separate condition for women",
+    "hi": "कुल सदस्यों का पाँचवाँ भाग, महिलाओं के लिए कोई पृथक शर्त नहीं"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Section 6 fixes the Gram Sabha quorum at one-tenth of its members, at least one-third of them women. The Gram Sabha is made up of all persons on the village voter list and must meet at least once every three months; the Sarpanch presides, and the Up-Sarpanch in his absence.",
+   "hi": "धारा 6 के अनुसार ग्राम सभा की गणपूर्ति कुल सदस्यों का दसवाँ भाग है, जिनमें कम से कम एक-तिहाई महिलाएँ हों। ग्राम सभा में गाँव की मतदाता सूची के सभी व्यक्ति सदस्य होते हैं और इसकी बैठक कम से कम हर तीन माह में एक बार होनी चाहिए; अध्यक्षता सरपंच और उसकी अनुपस्थिति में उपसरपंच करता है।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Wards of a Gram Panchayat",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Under the Chhattisgarh Panchayat Raj Adhiniyam, 1993, a Gram Panchayat area is divided into not less than how many wards?",
+   "hi": "छत्तीसगढ़ पंचायत राज अधिनियम, 1993 के अंतर्गत किसी ग्राम पंचायत क्षेत्र को कम से कम कितने वार्डों में विभाजित किया जाता है?"
+  },
+  "options": [
+   {
+    "en": "Five",
+    "hi": "पाँच"
+   },
+   {
+    "en": "Ten",
+    "hi": "दस"
+   },
+   {
+    "en": "Fifteen",
+    "hi": "पंद्रह"
+   },
+   {
+    "en": "Twenty",
+    "hi": "बीस"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Section 12 says a Gram Panchayat area shall be divided into not less than ten single-member wards, as determined by the Collector; where the population is above one thousand the wards may not exceed twenty. Each ward elects one Panch.",
+   "hi": "धारा 12 के अनुसार ग्राम पंचायत क्षेत्र को कलेक्टर द्वारा निर्धारित कम से कम दस एकल-सदस्यीय वार्डों में बाँटा जाता है; एक हजार से अधिक जनसंख्या होने पर भी वार्डों की संख्या बीस से अधिक नहीं हो सकती। प्रत्येक वार्ड से एक पंच चुना जाता है।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Election of Sarpanch and Up-Sarpanch",
+  "format": "pair",
+  "difficulty": 1,
+  "q": {
+   "en": "Under the Chhattisgarh Panchayat Raj Adhiniyam, 1993, which of the following pairs (office – ordinary mode of selection) is correctly matched?",
+   "hi": "छत्तीसगढ़ पंचायत राज अधिनियम, 1993 के अंतर्गत निम्नलिखित में से कौन सा युग्म (पद – चयन की सामान्य पद्धति) सही सुमेलित है?"
+  },
+  "options": [
+   {
+    "en": "Sarpanch – Elected by the Panchas from among themselves",
+    "hi": "सरपंच – पंचों द्वारा अपने में से निर्वाचित"
+   },
+   {
+    "en": "Panch – Nominated by the Collector",
+    "hi": "पंच – कलेक्टर द्वारा मनोनीत"
+   },
+   {
+    "en": "Sarpanch – Nominated by the Janpad Panchayat",
+    "hi": "सरपंच – जनपद पंचायत द्वारा मनोनीत"
+   },
+   {
+    "en": "Up-Sarpanch – Elected by the Panchas from among themselves",
+    "hi": "उपसरपंच – पंचों द्वारा अपने में से निर्वाचित"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Under Section 17 the Sarpanch is elected directly by the voters of the Gram Panchayat area, while the Up-Sarpanch is elected by the Panchas from among themselves. Only when a Sarpanch election is pending does Section 13 let the Panchas elect a Sarpanch from among themselves for the time being.",
+   "hi": "धारा 17 के अनुसार सरपंच का चुनाव ग्राम पंचायत क्षेत्र के मतदाता सीधे करते हैं, जबकि उपसरपंच को पंच अपने में से चुनते हैं। केवल सरपंच का निर्वाचन लंबित रहने पर धारा 13 पंचों को अस्थायी रूप से अपने में से सरपंच चुनने की अनुमति देती है।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Janpad Panchayat composition and President",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about the Janpad Panchayat in Chhattisgarh:",
+   "hi": "छत्तीसगढ़ में जनपद पंचायत के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Members of the Lok Sabha whose constituencies cover the block are ex officio members of the Janpad Panchayat.",
+    "hi": "जिन लोकसभा सदस्यों का निर्वाचन क्षेत्र विकासखंड को समाविष्ट करता है, वे जनपद पंचायत के पदेन सदस्य होते हैं।"
+   },
+   {
+    "en": "One-fifth of the Sarpanchas of the block sit in the Janpad Panchayat by rotation for one year, chosen by drawing lots.",
+    "hi": "विकासखंड के एक-पंचमांश सरपंच लॉटरी द्वारा चक्रानुक्रम से एक वर्ष के लिए जनपद पंचायत के सदस्य होते हैं।"
+   },
+   {
+    "en": "The President of the Janpad Panchayat is elected by and from among its elected members.",
+    "hi": "जनपद पंचायत के अध्यक्ष का निर्वाचन उसके निर्वाचित सदस्यों द्वारा अपने में से किया जाता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "Only 2",
+    "hi": "केवल 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "A Janpad Panchayat (Section 22) has members elected from its constituencies, the MLAs whose constituencies wholly or partly fall in the block, and one-fifth of the Sarpanchas by yearly rotation. Lok Sabha members sit in the Zila Panchayat, not the Janpad. The President and Vice-President are elected indirectly, by and from among the elected members.",
+   "hi": "जनपद पंचायत (धारा 22) में निर्वाचन क्षेत्रों से चुने सदस्य, विकासखंड में पूर्णतः या अंशतः आने वाले क्षेत्रों के विधायक और चक्रानुक्रम से एक वर्ष के लिए एक-पंचमांश सरपंच होते हैं। लोकसभा सदस्य जिला पंचायत के सदस्य होते हैं, जनपद के नहीं। अध्यक्ष और उपाध्यक्ष अप्रत्यक्ष रूप से निर्वाचित सदस्यों द्वारा अपने में से चुने जाते हैं।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Zila Panchayat composition and election of President",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "A Zila Panchayat in Chhattisgarh also includes MPs, MLAs and the Presidents of Janpad Panchayats of the district. By whom is the President of the Zila Panchayat elected?",
+   "hi": "छत्तीसगढ़ में जिला पंचायत में सांसद, विधायक और जिले की जनपद पंचायतों के अध्यक्ष भी सदस्य होते हैं। जिला पंचायत के अध्यक्ष का निर्वाचन किसके द्वारा किया जाता है?"
+  },
+  "options": [
+   {
+    "en": "By all members of the Zila Panchayat, including the MPs and MLAs",
+    "hi": "सांसदों और विधायकों सहित जिला पंचायत के सभी सदस्यों द्वारा"
+   },
+   {
+    "en": "By the elected members of the Zila Panchayat from among themselves",
+    "hi": "जिला पंचायत के निर्वाचित सदस्यों द्वारा अपने में से"
+   },
+   {
+    "en": "Directly by the voters of the whole district",
+    "hi": "पूरे जिले के मतदाताओं द्वारा प्रत्यक्ष रूप से"
+   },
+   {
+    "en": "By the Presidents of the Janpad Panchayats of the district",
+    "hi": "जिले की जनपद पंचायतों के अध्यक्षों द्वारा"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "The President and Vice-President of a Zila Panchayat are elected by and from among its elected members; ex officio members such as MPs, MLAs and Janpad Presidents do not take part in this election. MPs and MLAs whose constituencies lie wholly in an urban area are not members of the Zila Panchayat.",
+   "hi": "जिला पंचायत के अध्यक्ष और उपाध्यक्ष उसके निर्वाचित सदस्यों द्वारा अपने में से चुने जाते हैं; सांसद, विधायक और जनपद अध्यक्ष जैसे पदेन सदस्य इस निर्वाचन में भाग नहीं लेते। जिन सांसदों और विधायकों का निर्वाचन क्षेत्र पूर्णतः नगरीय क्षेत्र में है, वे जिला पंचायत के सदस्य नहीं होते।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Reservation in Panchayats",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about reservation in the Panchayats of Chhattisgarh:",
+   "hi": "छत्तीसगढ़ की पंचायतों में आरक्षण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Seats for Scheduled Castes and Scheduled Tribes are reserved in proportion to their share of the population of the Panchayat area.",
+    "hi": "अनुसूचित जातियों और अनुसूचित जनजातियों के लिए स्थान पंचायत क्षेत्र की जनसंख्या में उनके अनुपात में आरक्षित होते हैं।"
+   },
+   {
+    "en": "Since the 2008 amendment, not less than half of the seats and offices are reserved for women.",
+    "hi": "2008 के संशोधन के बाद से कम से कम आधे स्थान और पद महिलाओं के लिए आरक्षित हैं।"
+   },
+   {
+    "en": "Under the change approved by the State Cabinet in October 2024, OBC reservation applies even in Panchayats where SC and ST reservation together already reaches 50 percent.",
+    "hi": "अक्टूबर 2024 में राज्य मंत्रिमंडल द्वारा स्वीकृत परिवर्तन के अंतर्गत अन्य पिछड़ा वर्ग का आरक्षण उन पंचायतों में भी लागू होता है जहाँ अनुसूचित जाति और जनजाति का संयुक्त आरक्षण पहले ही 50 प्रतिशत तक पहुँच चुका है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "SC/ST seats follow their population share, and the Chhattisgarh Panchayat Raj (Amendment) Act, 2008 raised women's reservation from one-third to half. The October 2024 change replaced the fixed 25 percent OBC quota with up to 50 percent total reservation in line with the OBC population, but gave no OBC reservation where SC and ST reservation is already 50 percent or more.",
+   "hi": "अनुसूचित जाति/जनजाति के स्थान उनकी जनसंख्या के अनुपात में होते हैं, और छत्तीसगढ़ पंचायत राज (संशोधन) अधिनियम, 2008 ने महिला आरक्षण एक-तिहाई से बढ़ाकर आधा किया। अक्टूबर 2024 के परिवर्तन ने अन्य पिछड़ा वर्ग का निश्चित 25 प्रतिशत आरक्षण हटाकर उनकी जनसंख्या के अनुसार कुल 50 प्रतिशत तक आरक्षण का प्रावधान किया, परंतु जहाँ अनुसूचित जाति और जनजाति का आरक्षण पहले से 50 प्रतिशत या अधिक है वहाँ अन्य पिछड़ा वर्ग को आरक्षण नहीं मिलता।"
+  },
+  "asOf": "October 2024",
+  "src": "https://www.drishtiias.com/state-pcs-current-affairs/cabinet-doubles-obc-reservation-in-local-bodies"
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Standing committees of Panchayats",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "en": "Section 47 of the Chhattisgarh Panchayat Raj Adhiniyam, 1993 requires every Janpad and Zila Panchayat to form five standing committees. Which of the following is NOT one of them?",
+   "hi": "छत्तीसगढ़ पंचायत राज अधिनियम, 1993 की धारा 47 के अनुसार प्रत्येक जनपद और जिला पंचायत को पाँच स्थायी समितियाँ गठित करनी होती हैं। निम्नलिखित में से कौन सी उनमें से एक नहीं है?"
+  },
+  "options": [
+   {
+    "en": "General Administration Committee",
+    "hi": "सामान्य प्रशासन समिति"
+   },
+   {
+    "en": "Agriculture Committee",
+    "hi": "कृषि समिति"
+   },
+   {
+    "en": "Co-operation and Industries Committee",
+    "hi": "सहकारिता एवं उद्योग समिति"
+   },
+   {
+    "en": "Construction and Development Committee",
+    "hi": "निर्माण एवं विकास समिति"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The five committees are General Administration, Agriculture, Education, Communication and Works, and Co-operation and Industries, formed from the elected members. Construction and Development is one of the three standing committees of a Gram Panchayat, along with General Administration and Education, Health and Social Welfare.",
+   "hi": "पाँच समितियाँ हैं: सामान्य प्रशासन, कृषि, शिक्षा, संचार एवं संकर्म तथा सहकारिता एवं उद्योग, जो निर्वाचित सदस्यों में से गठित होती हैं। निर्माण एवं विकास समिति ग्राम पंचायत की तीन स्थायी समितियों में से एक है; अन्य दो हैं सामान्य प्रशासन तथा शिक्षा, स्वास्थ्य एवं समाज कल्याण समिति।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Term of a reconstituted Panchayat",
+  "format": "numeric",
+  "difficulty": 2,
+  "q": {
+   "en": "A Gram Panchayat in Chhattisgarh held its first meeting on 10 February 2020. It was dissolved on 5 August 2022, and the newly elected Gram Panchayat held its first meeting on 20 December 2022. Up to when can the new Gram Panchayat continue?",
+   "hi": "छत्तीसगढ़ की एक ग्राम पंचायत की प्रथम बैठक 10 फरवरी 2020 को हुई। इसे 5 अगस्त 2022 को विघटित कर दिया गया तथा नवनिर्वाचित ग्राम पंचायत की प्रथम बैठक 20 दिसंबर 2022 को हुई। नई ग्राम पंचायत कब तक बनी रह सकती है?"
+  },
+  "options": [
+   {
+    "en": "Till February 2025",
+    "hi": "फरवरी 2025 तक"
+   },
+   {
+    "en": "Till December 2027",
+    "hi": "दिसंबर 2027 तक"
+   },
+   {
+    "en": "Till August 2027",
+    "hi": "अगस्त 2027 तक"
+   },
+   {
+    "en": "Till June 2023",
+    "hi": "जून 2023 तक"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "A Panchayat's term is five years from its first meeting, here running to February 2025. Under Article 243E(4), a Panchayat formed after early dissolution continues only for the rest of that period, not for a fresh five years.",
+   "hi": "पंचायत का कार्यकाल प्रथम बैठक की तिथि से पाँच वर्ष होता है, जो यहाँ फरवरी 2025 तक है। अनुच्छेद 243ङ(4) के अनुसार समय से पूर्व विघटन के बाद गठित पंचायत केवल शेष अवधि तक बनी रहती है, नए पाँच वर्ष के लिए नहीं।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "No-confidence motion against Sarpanch",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Under Section 21 of the Chhattisgarh Panchayat Raj Adhiniyam, 1993, if a no-confidence motion against a Sarpanch is rejected, a fresh motion against him cannot be brought for how long from the date of rejection?",
+   "hi": "छत्तीसगढ़ पंचायत राज अधिनियम, 1993 की धारा 21 के अंतर्गत यदि सरपंच के विरुद्ध अविश्वास प्रस्ताव अस्वीकृत हो जाए, तो अस्वीकृति की तिथि से कितनी अवधि तक उसके विरुद्ध नया प्रस्ताव नहीं लाया जा सकता?"
+  },
+  "options": [
+   {
+    "en": "Six months",
+    "hi": "छह माह"
+   },
+   {
+    "en": "Two and a half years",
+    "hi": "ढाई वर्ष"
+   },
+   {
+    "en": "One year",
+    "hi": "एक वर्ष"
+   },
+   {
+    "en": "Two years",
+    "hi": "दो वर्ष"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "No motion lies within one year of a rejected motion, within one year of the Sarpanch or Up-Sarpanch taking office, or in the last six months of the term. To pass, it needs at least three-fourths of the Panchas present and voting, and that majority must exceed two-thirds of all Panchas.",
+   "hi": "अस्वीकृत प्रस्ताव के एक वर्ष के भीतर, सरपंच या उपसरपंच के पद ग्रहण से एक वर्ष के भीतर और कार्यकाल के अंतिम छह माह में अविश्वास प्रस्ताव नहीं लाया जा सकता। प्रस्ताव पारित होने के लिए उपस्थित और मत देने वाले पंचों का कम से कम तीन-चौथाई बहुमत आवश्यक है, जो कुल पंचों के दो-तिहाई से अधिक हो।"
+  },
+  "asOf": "October 2026",
+  "src": "https://www.caseon.in/case/smt-manisha-raj-chouhan-vs-state-of-chhattisgarh"
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Removal and suspension of office-bearers",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about the removal and suspension of Panchayat office-bearers in Chhattisgarh:",
+   "hi": "छत्तीसगढ़ में पंचायत पदाधिकारियों को पद से हटाने और निलंबन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Under Section 40, the State Government or the prescribed authority may remove an office-bearer guilty of misconduct, but only after giving him an opportunity to show cause.",
+    "hi": "धारा 40 के अंतर्गत राज्य शासन या विहित प्राधिकारी कदाचार के दोषी पदाधिकारी को पद से हटा सकता है, परंतु उसे कारण बताने का अवसर देने के बाद ही।"
+   },
+   {
+    "en": "A suspension order must be reported to the State Government within ten days, and it lapses if not confirmed within 90 days.",
+    "hi": "निलंबन आदेश की सूचना दस दिन के भीतर राज्य शासन को देनी होती है और 90 दिन के भीतर पुष्टि न होने पर वह समाप्त हो जाता है।"
+   },
+   {
+    "en": "When a Zila Panchayat President is suspended, the Vice-President automatically becomes the President for the rest of the term.",
+    "hi": "जिला पंचायत अध्यक्ष के निलंबित होने पर उपाध्यक्ष शेष कार्यकाल के लिए स्वतः अध्यक्ष बन जाता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "Only 3",
+    "hi": "केवल 3"
+   },
+   {
+    "en": "2 and 3 only",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1 and 2 only",
+    "hi": "केवल 1 और 2"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "Statements 1 and 2 follow Sections 40 and 39. Statement 3 is wrong: suspension does not create a vacancy, and under Section 39(3) a special meeting is called within fifteen days at which the members elect an officiating President for the period of suspension.",
+   "hi": "कथन 1 और 2 धारा 40 और 39 के अनुरूप हैं। कथन 3 गलत है: निलंबन से पद रिक्त नहीं होता, और धारा 39(3) के अनुसार पंद्रह दिन के भीतर विशेष बैठक बुलाई जाती है जिसमें सदस्य निलंबन की अवधि के लिए कार्यवाहक अध्यक्ष चुनते हैं।"
+  }
+ },
+ {
+  "topic": "CG_ADM",
+  "subtopic": "Panchayat finance and audit",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the constitutional provisions in Column – I with the Panchayat finance subjects they deal with in Column – II.",
+   "hi": "कॉलम – I के संवैधानिक प्रावधानों को कॉलम – II में उनसे संबंधित पंचायत वित्त के विषयों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Article 243H",
+     "hi": "अनुच्छेद 243ज"
+    },
+    {
+     "en": "Article 243I",
+     "hi": "अनुच्छेद 243झ"
+    },
+    {
+     "en": "Article 243J",
+     "hi": "अनुच्छेद 243ञ"
+    }
+   ],
+   "right": [
+    {
+     "en": "Maintenance and audit of Panchayat accounts",
+     "hi": "पंचायतों के लेखाओं का रखरखाव और संपरीक्षा"
+    },
+    {
+     "en": "Power of Panchayats to impose taxes and their funds",
+     "hi": "पंचायतों की कर अधिरोपित करने की शक्तियाँ और उनकी निधियाँ"
+    },
+    {
+     "en": "Finance Commission to review the financial position of Panchayats",
+     "hi": "पंचायतों की वित्तीय स्थिति के पुनर्विलोकन के लिए वित्त आयोग"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-b, 2-c, 3-a",
+    "hi": "1-b, 2-c, 3-a"
+   },
+   {
+    "en": "1-a, 2-b, 3-c",
+    "hi": "1-a, 2-b, 3-c"
+   },
+   {
+    "en": "1-c, 2-a, 3-b",
+    "hi": "1-c, 2-a, 3-b"
+   },
+   {
+    "en": "1-b, 2-a, 3-c",
+    "hi": "1-b, 2-a, 3-c"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Article 243H lets the State law empower Panchayats to levy taxes, duties, tolls and fees; 243I provides the State Finance Commission; 243J covers accounts and audit. In Chhattisgarh every Panchayat keeps a Panchayat Fund into which all its receipts go, and its accounts are audited by a separate audit organisation under the State Government.",
+   "hi": "अनुच्छेद 243ज राज्य विधि द्वारा पंचायतों को कर, शुल्क, पथकर और फीस लगाने की शक्ति देने से संबंधित है; 243झ राज्य वित्त आयोग का और 243ञ लेखा व संपरीक्षा का प्रावधान करता है। छत्तीसगढ़ में प्रत्येक पंचायत एक पंचायत निधि रखती है जिसमें उसकी सभी प्राप्तियाँ जमा होती हैं, और उसके लेखाओं की संपरीक्षा राज्य शासन के अधीन एक पृथक संपरीक्षा संगठन करता है।"
+  }
+ }
+]

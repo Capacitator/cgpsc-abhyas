@@ -1,0 +1,1501 @@
+[
+{
+"year": 2021,
+"paper": 1,
+"n": 1,
+"q": "Which tribe is related to Lal Bangla?",
+"options": [
+"Kamar",
+"Baiga",
+"Bhunjia",
+"Pando"
+],
+"format": "direct",
+"topic": "CG_TRB",
+"subtopic": "Lal Bangla tribe association"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 2,
+"q": "Shrine of Chang Devi is situated in which district?",
+"options": [
+"Surguja",
+"Koriya",
+"Surajpur",
+"Balrampur"
+],
+"format": "direct",
+"topic": "CG_GEO",
+"subtopic": "Chang Devi temple location"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 3,
+"q": "On which of the following days the State Government declared public holiday for the preservation of rural culture?",
+"options": [
+"Hareli, Teej",
+"Karma Jayanti",
+"Vishwa Adivasi Diwas",
+"All of the above"
+],
+"format": "direct",
+"topic": "CG_TRB",
+"subtopic": "State public holidays for rural culture"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 4,
+"q": "When for the first time 'Rashtriya Adiwasi Nritya Mahotsava' was organized in Chhattisgarh?",
+"options": [
+"27 to 29 October, 2019",
+"29 to 30 November, 2019",
+"27 to 29 December, 2019",
+"25 to 28 October, 2020"
+],
+"format": "direct",
+"topic": "CG_CUL",
+"subtopic": "National Tribal Dance Festival Raipur"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 5,
+"q": "For which reason 'Chendru Mandavi' of village Garhbengal is known?",
+"options": [
+"Artist of Wood-craft",
+"Artist of Mural Art",
+"The First hero of Hollywood from Bastar region",
+"Artist of folk dance"
+],
+"format": "direct",
+"topic": "CG_CUL",
+"subtopic": "Chendru Mandavi of Garhbengal"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 6,
+"q": "Read the following sentences and choose the correct option:\n(i) Rajmata Fulwa Devi Kange is related to famous tribal personality Kangla Manjhi.\n(ii) The real name of Sant Gahira Guru was Maheshwar.",
+"options": [
+"Both are correct",
+"Both are incorrect",
+"Only (i) is correct",
+"Only (ii) is correct"
+],
+"format": "statements",
+"topic": "CG_HIS",
+"subtopic": "Fulwa Devi Kange, Gahira Guru"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 7,
+"q": "Properly match the following:\nFestival - Month\n(a) Aamus - (i) Chait\n(b) Sarhul - (ii) Kwar\n(c) Navakhai - (iii) Sawan\n(d) Dussehra - (iv) Bhadon",
+"options": [
+"(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+"(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+"(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+"(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)"
+],
+"format": "match",
+"topic": "CG_TRB",
+"subtopic": "Tribal festivals and their months"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 8,
+"q": "Match the following Tribes according to their Main Area of Residence (District):\nTribes - Main Area of Residence (District)\n(a) Hill Korwa - (i) Balodabazar-Bhatapara\n(b) Bhunjia - (ii) Jashpur\n(c) Binjhwar - (iii) Gariyaband\n(d) Abujhmaria - (iv) Narayanpur",
+"options": [
+"(a)-(i), (b)-(iii), (c)-(iv), (d)-(ii)",
+"(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+"(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+"(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)"
+],
+"format": "match",
+"topic": "CG_TRB",
+"subtopic": "Tribes and districts of residence"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 9,
+"q": "Match correctly the names of the following Rulers with their Dynasties:\nRuler - Dynasty\n(a) Kanhardeva - (i) Nal Vansh\n(b) Skandvarman - (ii) Sharabhpuriya Vansh\n(c) Durgraj - (iii) Pandu Vansh\n(d) Harshgupta - (iv) Chhindak Nag Vansh",
+"options": [
+"(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+"(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+"(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+"(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)"
+],
+"format": "match",
+"topic": "CG_HIS",
+"subtopic": "Rulers and early dynasties of Chhattisgarh"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 10,
+"q": "Arrange in chronological order the names of Maratha Subedars:\n(i) Keshav Govind\n(ii) Yadurao (Yadavrao) Divakar\n(iii) Vithal Dinkar\n(iv) Bhika Gopal",
+"options": [
+"(iv), (iii), (i), (ii)",
+"(iii), (ii), (iv), (i)",
+"(iii), (i), (iv), (ii)",
+"(ii), (i), (iii), (iv)"
+],
+"format": "chronology",
+"topic": "CG_HIS",
+"subtopic": "Maratha Subedars of Chhattisgarh"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 11,
+"q": "Name of the Principal of Rajkumar College who invited Gandhiji to deliver a speech in 1933 is:",
+"options": [
+"Smith Piers",
+"T. A. Scott",
+"H. M. Larri",
+"L. S. Carry"
+],
+"format": "direct",
+"topic": "CG_HIS",
+"subtopic": "Gandhi's 1933 Raipur visit"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 12,
+"q": "Match correctly the following Newspapers of Chhattisgarh with their Editors:\nNewspaper - Editor\n(a) Suryoday - (i) Uday Prasad\n(b) Alok - (ii) Yadunandan Prasad\n(c) Prakash - (iii) Kanhaiyalal Verma\n(d) Haihaivansh - (iv) Keshav Prasad Verma",
+"options": [
+"(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+"(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)",
+"(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+"(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)"
+],
+"format": "match",
+"topic": "CG_HIS",
+"subtopic": "Early Chhattisgarh newspapers and editors"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 13,
+"q": "Match correctly the leaders who were arrested during the Quit India Movement on 9th August, 1942 with their places:\nLeaders - Place\n(a) Yakub Ali - (i) Durg\n(b) Harnarayan Bajpai - (ii) Raipur\n(c) Laxmansingh Deshmukh - (iii) Bemetara\n(d) V. Y. Tamaskar - (iv) Bilaspur",
+"options": [
+"(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",
+"(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+"(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+"(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)"
+],
+"format": "match",
+"topic": "CG_HIS",
+"subtopic": "Quit India arrests in Chhattisgarh",
+"note": "Hindi version prints (ii) twice for Bemetara; English version prints (iii) for Bemetara."
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 14,
+"q": "\"Due to geographical situation, social system, arrangement of land, the existence of Zamindars in Chhattisgarh remained natural and inevitable.\" Whose statement is this?",
+"options": [
+"Mr. Jenkins",
+"Richard Temple",
+"Mr. Chishom",
+"Mr. Agnew"
+],
+"format": "direct",
+"topic": "CG_HIS",
+"subtopic": "Zamindari system in Chhattisgarh"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 15,
+"q": "When was Dr. Radhabai arrested while leading procession in the Second Civil Disobedience Movement?",
+"options": [
+"12 February, 1932",
+"16 March, 1932",
+"19 April, 1932",
+"13 June, 1932"
+],
+"format": "direct",
+"topic": "CG_HIS",
+"subtopic": "Dr. Radhabai civil disobedience arrest"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 16,
+"q": "Who among the following is not associated with the establishment of National Vidyalaya of Rajnandgaon?",
+"options": [
+"Rajulal Sharma",
+"Padumlal Punnalal Bakhshi",
+"Thakur Pyarelal Singh",
+"Baldev Prasad Mishra"
+],
+"format": "negative",
+"topic": "CG_HIS",
+"subtopic": "National Vidyalaya of Rajnandgaon"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 17,
+"q": "The GDP of Chhattisgarh estimated in the Economic Survey, 2020-2021 of Chhattisgarh is:\nArea - Growth Rate\n(a) Agriculture - (i) 0.75%\n(b) Service - (ii) 4.61%\n(c) Industry - (iii) -5.28%\nMatch correctly-",
+"options": [
+"(a)-(i), (b)-(ii), (c)-(iii)",
+"(a)-(i), (b)-(iii), (c)-(ii)",
+"(a)-(ii), (b)-(iii), (c)-(i)",
+"(a)-(iii), (b)-(ii), (c)-(i)"
+],
+"format": "match",
+"topic": "CG_ECO",
+"subtopic": "GDP growth by sector 2020-21"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 18,
+"q": "Read the following statements related to 'Banas river' flowing in Chhattisgarh and choose the correct option:\n(i) It originates from mountains of Manjhatoli\n(ii) Kotari waterfall is situated on this river\n(iii) It joins Son river near village Dembha\nWhich of the above statements are true?",
+"options": [
+"(i) and (ii)",
+"(ii) and (iii)",
+"(i) and (iii)",
+"(i), (ii) and (iii)"
+],
+"format": "statements",
+"topic": "CG_GEO",
+"subtopic": "Banas river origin and course"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 19,
+"q": "Match correctly the famous places in the state:\n(a) Tomato Capital - (i) Rajnandgaon\n(b) Rice Research Institute - (ii) Ludeng\n(c) Kisan Shopping Mall - (iii) Bastar\n(d) Kosa Research Center - (iv) Labhandi",
+"options": [
+"(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+"(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+"(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+"(a)-(ii), (b)-(v), (c)-(iii), (d)-(iv)"
+],
+"format": "match",
+"topic": "CG_ECO",
+"subtopic": "Famous agricultural and research places",
+"note": "Option (d) prints (v) although the list has only (i)-(iv); transcribed as printed. Left column labelled (a)-(d) and right (i)-(iv) as in the scan."
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 20,
+"q": "Statement (A): Very little agricultural growth (-10.90%) was recorded in the year 2017-18.\nCause (R): Many Districts were facing the problem of drought in 2017-18.",
+"options": [
+"Statement (A) and Cause (R) both are true. Statement (A) explains the Cause (R)",
+"Statement (A) and Cause (R) both are true. Statement (A) does not explain the Cause (R)",
+"Statement (A) and Cause (R) both are not true",
+"None of the above"
+],
+"format": "assertion_reason",
+"topic": "CG_ECO",
+"subtopic": "Agricultural growth drought 2017-18"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 21,
+"q": "In which district respectively the maximum and minimum paddy was procured in the marketing year 2019-2020 (according to Agriculture Department)?",
+"options": [
+"Janjgir-Champa, Dantewad",
+"Bilaspur, Dantewada",
+"Janjgir-Champa, Narayanpur",
+"Dhamtari, Narayanpur"
+],
+"format": "direct",
+"topic": "CG_ECO",
+"subtopic": "Paddy procurement by district 2019-20"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 22,
+"q": "Which of the following statements is not true about Matasi soil?",
+"options": [
+"This soil is usually found at altitude higher than that of Bhata soil and lower than that of Kanhar soil",
+"This soil is less fertile than Kanhar soil",
+"Iron content is high in this soil",
+"Sand content is high in this soils"
+],
+"format": "negative",
+"topic": "CG_ECO",
+"subtopic": "Matasi soil characteristics"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 23,
+"q": "Read the following statements carefully and choose the correct answer:\n(i) There are about 37.46 lakh farming families in the Chhattisgarh State.\n(ii) Agriculture sector has the highest contribution in GSDP of the Chhattisgarh State.\n(iii) Agriculture is kept in primary sector in the Chhattisgarh State\nWhich of the statements is / are true?",
+"options": [
+"Only (i) and (ii)",
+"Only (ii) and (iii)",
+"Only (i) and (iii)",
+"Only (i)"
+],
+"format": "statements",
+"topic": "CG_ECO",
+"subtopic": "Agriculture sector of Chhattisgarh",
+"note": "English option (b) prints 'Only (ii) and (ii)', evidently a typo for (ii) and (iii); Hindi version confirms (ii) and (iii)."
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 24,
+"q": "Which of the following statements is/are true?\n(i) After weakening of power of Satavahana dynasty, Vakataka dynasty established its kingdom\n(ii) First king of Vakataka dynasty was Pravar Sen (First)\n(iii) Vindhya Shakti was son of Pravar Sen\nChoose the correct option",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (ii)",
+"Only (i)",
+"None of the above"
+],
+"format": "statements",
+"topic": "CG_HIS",
+"subtopic": "Vakataka dynasty and Pravarsena",
+"note": "Statement (ii)/(iii) as printed (Pravarsena I; Vindhyashakti was his father historically); English option (c) prints 'Only (1)'."
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 25,
+"q": "Which variety of paddy of Chhattisgarh has been granted the Geographical Index Tag (G.I. Tag)?",
+"options": [
+"Badshah Bhog",
+"Dubraj",
+"Jeeraphool",
+"Tarun Bhog"
+],
+"format": "direct",
+"topic": "CG_ECO",
+"subtopic": "GI tag paddy variety"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 26,
+"q": "The State Government controls over urban local bodies:\n(a) in legislative matters\n(b) in financial matters\n(c) in personnel matters\n(d) in respect of citizens' grievances\nSelect the correct answer from the codes given below-",
+"options": [
+"(a) and (b)",
+"(b) and (c)",
+"(b), (c) and (d)",
+"(a), (b) and (c)"
+],
+"format": "statements",
+"topic": "CG_ADM",
+"subtopic": "State control over urban local bodies"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 27,
+"q": "In the following questions, there are two statements. One is labelled as Assertion (A) and other is labelled as Reason (R):\nAssertion (A): Municipal corporations are formed in big cities having a definite area and population.\nReason (R): Urban administrations of big cities are very complex in nature.\nIn the context of the above two statements which of the following is correct?",
+"options": [
+"Both Assertion (A) and Reason (R) are true and Reason (R) is correct explanation of Assertion (A)",
+"Both Assertion (A) and Reason (R) are true but Reason (R) is not correct explanation of Assertion (A)",
+"Assertion (A) is true but Reason (R) is false",
+"Assertion (A) is false but Reason (R) is true"
+],
+"format": "assertion_reason",
+"topic": "CG_ADM",
+"subtopic": "Municipal corporations formation"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 28,
+"q": "Which of the following has been provided in the 74th Amendment Act, 1992 of the Constitution?\n(i) Municipal Committees\n(ii) Ward Committees\n(iii) Metropolitan Planning Committee\n(iv) District Planning Committee\nSelect the correct answer from the codes given below-",
+"options": [
+"(i) and (iv)",
+"(i), (ii), (iii) and (iv)",
+"(i), (ii) and (iv)",
+"(ii), (iii) and (iv)"
+],
+"format": "statements",
+"topic": "CG_ADM",
+"subtopic": "74th Amendment urban local bodies"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 29,
+"q": "Match the articles related to State legislature:\n(a) Constitution of legislature in States - (i) Article 178\n(b) The Speaker and Deputy Speaker of the Legislative Assembly - (ii) Article 199\n(c) Salaries and allowances of members - (iii) Article 168\n(d) Definition of 'Money Bills' - (iv) Article 195",
+"options": [],
+"format": "match",
+"topic": "CG_ADM",
+"subtopic": "Articles on State legislature",
+"note": "The scan has NO answer options (code lines) printed for Q29 in either language; the printed paper omitted them."
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 30,
+"q": "Which of the following pairs is/are correctly matched?\n(a) Rationalisation of Panchayat Statistics - V. R. Rao\n(b) Panchayat Raj Training - A. S. Trivedi\n(c) Working Group on Panchayats and Co-operative - S. D. Mishra\n(d) Administrative Arrangement for Rural Development and Poverty Alleviation Programmes - G.K. V. Rao\nCode:",
+"options": [
+"(a), (c) and (d)",
+"Only (b)",
+"(a), (b) and (c)",
+"(a) and (b)"
+],
+"format": "pair",
+"topic": "CG_ADM",
+"subtopic": "Panchayati raj committees and chairmen"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 31,
+"q": "In the following questions, there are two statements. One is labelled as Assertion (A) and other is labelled as Reason (R):\nAssertion (A): The District Judge is the highest judicial authority in the district.\nReason (R): The District Judge has both judicial and administrative powers. He has also supervisory powers over all the subordinate courts in the district.\nIn the context of the above two statements which of the following is correct?",
+"options": [
+"Both Assertion (A) and Reason (R) are true and Reason (R) is correct explanation of Assertion (A)",
+"Both Assertion (A) and Reason (R) are true but Reason (R) is not correct explanation of Assertion (A)",
+"Assertion (A) is true but Reason (R) is false",
+"Assertion (A) is false but Reason (R) is true"
+],
+"format": "assertion_reason",
+"topic": "CG_ADM",
+"subtopic": "District Judge powers"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 32,
+"q": "The main force forming the principles of the procedure for the work of State Government is:",
+"options": [
+"Planning Commission",
+"Minister",
+"Chief Minister",
+"Secretariat"
+],
+"format": "direct",
+"topic": "CG_ADM",
+"subtopic": "State government work procedure"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 33,
+"q": "In the following questions, there are two statements. One is labelled as Assertion (A) and other is labelled as Reason (R):\nAssertion (A): The courts are barred from enquiring into the advice rendered by the ministers to the Governor.\nReason (R): There is no provision in the Indian Constitution for the system of legal responsibility of the ministers in the States.\nIn the context of the above two statements which of the following is correct?",
+"options": [
+"Both Assertion (A) and Reason (R) are true and Reason (R) is correct explanation of Assertion (A)",
+"Both Assertion (A) and Reason (R) are true but Reason (R) is not correct explanation of Assertion (A)",
+"Assertion (A) is true but Reason (R) is false",
+"Assertion (A) is false but Reason (R) is true"
+],
+"format": "assertion_reason",
+"topic": "CG_ADM",
+"subtopic": "Ministers' advice and legal responsibility"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 34,
+"q": "In which district, the major portion of the Chhuri hills is distributed?",
+"options": [
+"Korba",
+"Mungeli",
+"Bilaspur",
+"Kabirdham"
+],
+"format": "direct",
+"topic": "CG_GEO",
+"subtopic": "Chhuri hills location"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 35,
+"q": "What is total fertility rate (TFR) in Chhattisgarh as per Fifth National Family Health Survey, 2019-21?",
+"options": [
+"1.8",
+"2.0",
+"2.2",
+"2.4"
+],
+"format": "direct",
+"topic": "CG_GEO",
+"subtopic": "Total fertility rate NFHS-5"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 36,
+"q": "Which of the following archaeological sites is located on the bank of river Mahanadi and has temples/monuments of Buddhism, Hinduism and Jainism?",
+"options": [
+"Shivrinarayan",
+"Rajim",
+"Sirpur",
+"Champaranya"
+],
+"format": "direct",
+"topic": "CG_GEO",
+"subtopic": "Sirpur archaeological site Mahanadi",
+"note": "Option order taken from the Hindi column; the English column prints Sirpur and Rajim in swapped positions."
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 37,
+"q": "Where is origin place of Malger river?",
+"options": [
+"Bailadila hills",
+"Abujhmar hills",
+"Keshkal valley",
+"Jhiram valley"
+],
+"format": "direct",
+"topic": "CG_GEO",
+"subtopic": "Malger river origin"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 38,
+"q": "The following cement factories are situated in which Tahsil of State? Correctly match:\n(a) Shree Cement - (i) Ahiwara\n(b) Ultratech - (ii) Tilda\n(c) J. K. Laxmi - (iii) Simga\n(d) Century Cement - (iv) Balodabazar",
+"options": [
+"(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+"(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+"(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+"(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+],
+"format": "match",
+"topic": "CG_IND",
+"subtopic": "Cement factories by tahsil"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 39,
+"q": "Match the mineral deposits and areas found in Chhattisgarh:\nMineral Deposit - Area\n(a) Diamond - (i) Latapara\n(b) Limestone - (ii) Jangda\n(c) Manganese - (iii) Jhipan\n(d) Garnet - (iv) Parsoli",
+"options": [
+"(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+"(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+"(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+"(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+],
+"format": "match",
+"topic": "CG_IND",
+"subtopic": "Mineral deposits and locations"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 40,
+"q": "Match the following river given List-I with the place of origin given in List-II:\nList-I (River) - List-II (Place of Origin)\n(a) Mand - (i) Ludeng hills\n(b) Banas - (ii) Sonbera plateau\n(c) Jonk - (iii) Devgarh hills\n(d) Kelo - (iv) Mainpat",
+"options": [
+"(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+"(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+"(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+"(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)"
+],
+"format": "match",
+"topic": "CG_GEO",
+"subtopic": "Rivers and places of origin"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 41,
+"q": "Answer the following 'Janaula' (Chhattisgarhi riddle):\n\"बिना पंख के सुवना, उड़ि चलत अकासे।\nरूप रंग इनकें नहीं, मरै न भूख पियासे।।\"\n(Parrot without wings flies in the sky; it has no form or colour, and does not die of hunger or thirst.)",
+"options": [
+"Kite",
+"Air",
+"Soul/Spirit",
+"Sun"
+],
+"format": "direct",
+"topic": "CG_CUL",
+"subtopic": "Chhattisgarhi riddle Janaula"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 42,
+"q": "In what sense is the presented 'Hana' (Chhattisgarhi idiom/phrase) spoken? Write the correct answer:\n\"तीन तिखार महा विचार\"",
+"options": [
+"To ask three people",
+"To defer judgement",
+"Final decision",
+"To agree"
+],
+"format": "direct",
+"topic": "CG_CUL",
+"subtopic": "Chhattisgarhi hana (idiom) meaning"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 43,
+"q": "What does the presented 'Hana' signify? Write the correct answer:\n\"फुटहा करम के फुटहा दोना,\nपेज गँवागे चारों कोना।\"",
+"options": [
+"To be powerless",
+"a hapless not getting any help",
+"To be careless",
+"To be blind"
+],
+"format": "direct",
+"topic": "CG_CUL",
+"subtopic": "Chhattisgarhi hana (idiom) meaning"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 44,
+"q": "What may be? Understand this 'Janaula' and mark the correct answer:\n\"एक हड़िया, जे मा दु रंग के पानी\"",
+"options": [
+"Coconut",
+"Wood-apple",
+"Egg",
+"None of the above"
+],
+"format": "direct",
+"topic": "CG_CUL",
+"subtopic": "Chhattisgarhi riddle Janaula"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 45,
+"q": "From which story is the following poem quoted?\n\"बड़ सइताधारी लक्षमन जती जोगी\nबारा बरस जोग करे रे भाई\nसात दोहर के भोजन पका के\nबिन जोते के जमीन के चाउर\nहरी मुंगन के दार पकाई\nबिगन सिकुन के पतरी बना के...\"",
+"options": [
+"Kanvala Rani",
+"Ahiman Kaina",
+"Phool Kunwar",
+"Phool Baman"
+],
+"format": "direct",
+"topic": "CG_CUL",
+"subtopic": "Chhattisgarhi folk tale (gatha) identification",
+"note": "Question text says 'story'; Hindi says 'gatha'."
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 46,
+"q": "Whose composition is the following?\n\"चारो डहर सवाल उगे हे,\nमूड़ उचाए करगा कस।\nये ला लू के सफल किसनहा,\nहर जुबान सिरजा लेथे।।\"",
+"options": [
+"Rameshwar Vaishnav",
+"Mukund Kaushal",
+"Sushil Bhatt",
+"Dr. Dadulal Joshi"
+],
+"format": "direct",
+"topic": "CG_CUL",
+"subtopic": "Chhattisgarhi poets and compositions"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 47,
+"q": "What is/are true about 'Mukhyamantri Vriksharopan Protsahan Yojana'?\n(i) This scheme was started on 1st July, 2021\n(ii) Principal Chief Conservator of Forests is the Chairman of State Level Monitoring Committee formed for the implementation of this scheme\n(iii) Under this scheme, for installation of High tech Nursery for tree plantation, CAMPA fund can be utilized",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (ii)",
+"(i) and (iii)",
+"Only (iii)"
+],
+"format": "statements",
+"topic": "CG_CA",
+"subtopic": "Mukhyamantri Vriksharopan Protsahan Yojana"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 48,
+"q": "Match the following in reference to Rajya Alankaran Purashkar, 2021:\n(a) Gundadhur Samman - (i) Kumari Rohani Sahu\n(b) Dr. Khubchand Baghel Samman - (ii) Mukesh Chaudhury\n(c) Saheed Veer Narayan Singh Award - (iii) Janki Prasad Pulast\n(d) Minimata Award - (iv) Dr. Kalpana Deshmukh",
+"options": [
+"(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+"(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+"(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+"(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)"
+],
+"format": "match",
+"topic": "CG_CA",
+"subtopic": "Rajya Alankaran Puraskar 2021"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 49,
+"q": "Which of the following pairs is not matched correctly?\nImportant Scheme - Related Department\n(i) Sanskar Abhiyan - Health Department\n(ii) Mukhyamantri Swavalamban Yojana - Panchayat and Rural Development Department\n(iii) Mukhyamantri Suposhan Abhiyan - Women and Child Development Department\n(iv) Tirath Barat Yojana - Urban Administration Department\n(v) Samarthya Vikas Yojana - Agriculture Department",
+"options": [
+"(i), (ii), (iii), (iv)",
+"(iv), (v), (i), (ii)",
+"(ii), (iii), (iv), (v)",
+"(iii), (iv), (v), (i)"
+],
+"format": "pair",
+"topic": "CG_CA",
+"subtopic": "State schemes and departments",
+"note": "Options as printed are four-number sequences (a)-(d) unusual for a 'not matched' stem; the printed paper lists them as (a) (i)(ii)(iii)(iv), (b) (iv)(v)(i)(ii), (c) (ii)(iii)(iv)(v), (d) (iii)(iv)(v)(i)."
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 50,
+"q": "As per Chhattisgarh Economic Survey, 2020-21, arrange the following districts in decreasing order of Literacy Ratio of female:",
+"options": [
+"Korba > Rajnandgaon > Mahasamund > Narayanpur",
+"Rajnandgaon > Korba > Mahasamund > Narayanpur",
+"Korba > Rajnandgaon > Narayanpur > Mahasamund",
+"Rajnandgaon > Korba > Narayanpur > Mahasamund"
+],
+"format": "chronology",
+"topic": "CG_GEO",
+"subtopic": "Female literacy rate by district"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 51,
+"q": "Choose the correct option after reading following statements:\nStatement-I: In 1907, Congress's Annual Session was presided by Rash Behari Ghosh\nStatement-II: In this session, Congress got divided into two groups (Moderates and Extremists)\nStatement-III: In Congress's Annual Session of 1916, two groups (Moderates and Extremists) got united. This session was presided by S. P. Sinha",
+"options": [
+"Statement-I, II and III all are true",
+"Statement-I, II and III all are false",
+"Statement-I, II are true but Statement-III is false",
+"Statement-I II are false but Statement-III is true"
+],
+"format": "statements",
+"topic": "HIS",
+"subtopic": "Surat split and Lucknow session"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 52,
+"q": "Read the following statements and choose the correct option:\nStatement-I: First All India Census was attempted in 1871\nStatement-II: From 1881 onwards decennial censuses became a regular feature\nStatement-III: In forty years from 1900 to 1940, urban population increased from 10% of total population to 18%",
+"options": [
+"Statement-I, II, III all are true",
+"Only Statement-I is true",
+"Only Statement-II is true",
+"Only Statement-III is true"
+],
+"format": "statements",
+"topic": "GEO",
+"subtopic": "Census history of India"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 53,
+"q": "Read the following statements with reference to State Reorganization Commission, 1953 and choose the correct option:\nStatement-I: Justice Fazl Ali, K. M. Panikkar and Hridaynath Kunzru were its member\nStatement-II: Commission supported the splitting of Bombay and Punjab\nStatement-III: As per State Reorganization Act, 1956 passed by Parliament, 14 States and 6 centrally administered States were made\nFrom the statements given above, which is/are true?",
+"options": [
+"I, II and III",
+"I and II",
+"Only I",
+"I and III"
+],
+"format": "statements",
+"topic": "POL",
+"subtopic": "States Reorganisation Commission 1953"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 54,
+"q": "Which of the following statements is/are true about previous Chief Justice of India, Yashwant Vishnu Chandrachud?\nStatement-I: He was 16th Chief Justice of India\nStatement-II: Till date, he is the longest serving Chief Justice of India\nStatement-III: He was appointed by Neelam Sanjiva Reddy\nFrom the statements given above, which is/are true?",
+"options": [
+"I, II and III",
+"I and II",
+"I and III",
+"Only II"
+],
+"format": "statements",
+"topic": "POL",
+"subtopic": "Y. V. Chandrachud Chief Justice"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 55,
+"q": "Who was the Chief Justice of India for the shortest duration?",
+"options": [
+"Rajendra Mal Lodha",
+"S. Rajendra Babu",
+"Gopal Ballav Pattanaik",
+"Kamal Narain Singh"
+],
+"format": "direct",
+"topic": "POL",
+"subtopic": "Shortest-serving Chief Justice of India"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 56,
+"q": "What is not true about the 44th Constitutional Amendment?",
+"options": [
+"This amendment was brought in by Janata Government (1977-79)",
+"With this constitutional amendment, changes in 42nd Constitutional Amendment was made",
+"Through this amendment first time it was made clear in Constitution that President cannot act against the advice of Council of Ministers",
+"As per this amendment President can return the advice of Council of Ministers for reconsideration as many times as he want till he is satisfied"
+],
+"format": "negative",
+"topic": "POL",
+"subtopic": "44th Constitutional Amendment"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 57,
+"q": "If Vice-President of India has to discharge the duties of President of India in his absence due to some reasons, then what is / are true for such duration?\n(i) In this duration, Vice-President holds the post of Chairman of Council of States\n(ii) In this duration, Vice-President will get the emolument of President\n(iii) If in this duration, Vice-President resigns, then Chief Justice of India will perform the duties of President of India",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (ii)",
+"(ii) and (iii)",
+"Only (i)"
+],
+"format": "statements",
+"topic": "POL",
+"subtopic": "Vice-President acting as President"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 58,
+"q": "Which of the following statements is/are true in reference to the joint sitting of Parliament for passage of bill?\n(i) Provision for joint sitting is applicable for ordinary bills, financial bills and constitutional amendment bills.\n(ii) In no situation, Deputy Chairman of Rajya Sabha can preside over the joint sitting\n(iii) Quorum of 1/6th the total number of members of both Houses to be maintained for joint sitting",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (ii)",
+"(i) and (iii)",
+"None of these"
+],
+"format": "statements",
+"topic": "POL",
+"subtopic": "Joint sitting of Parliament"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 59,
+"q": "From which of the following States, maximum number of seats are reserved for Scheduled Tribes in Lok Sabha?",
+"options": [
+"Uttar Pradesh",
+"Odisha",
+"Jharkhand",
+"Madhya Pradesh"
+],
+"format": "direct",
+"topic": "POL",
+"subtopic": "ST reserved Lok Sabha seats by state"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 60,
+"q": "Which of the following Committees does not come under the jurisdiction of Lok Sabha?",
+"options": [
+"Committee on Social Justice and Empowerment",
+"Committee on Urban Development",
+"Committee on Labour",
+"Committee on Health and Family Welfare"
+],
+"format": "negative",
+"topic": "POL",
+"subtopic": "Parliamentary standing committees"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 61,
+"q": "In reference to Indian Parliamentary Group, which of the following statements is/are true?\n(i) It is not an autonomous body\n(ii) Former Members of Parliament can become its member\n(iii) Deputy Speaker of Lok Sabha and Deputy Chairman of Rajya Sabha are its ex-officio Vice-Presidents",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (ii)",
+"Only (i)",
+"Only (iii)"
+],
+"format": "statements",
+"topic": "POL",
+"subtopic": "Indian Parliamentary Group"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 62,
+"q": "Match the following Union Territori with their years of creation:\nUnion Territories - Years of Creation\n(a) Lakshadweep - (i) 1961\n(b) Daman and Diu - (ii) 1966\n(c) Chandigarh - (iii) 1962\n(d) Dadra and Nagar Haveli - (iv) 1956",
+"options": [],
+"format": "match",
+"topic": "POL",
+"subtopic": "Union Territories year of creation",
+"note": "The scan has NO answer options (code lines) printed for Q62 in either language; the printed paper omitted them."
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 63,
+"q": "What is/are true in relation to Autonomous Districts?\n(i) Each Autonomous District Council has 30 members\n(ii) 24 members of Autonomous District Council are elected via voting and rest 6 are nominated by Governor\n(iii) Rights to direct the Acts passed by Parliament of India in Autonomous Districts of Assam lies with Governor",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (iii)",
+"(i) and (ii)",
+"Only (i)"
+],
+"format": "statements",
+"topic": "POL",
+"subtopic": "Autonomous District Councils"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 64,
+"q": "What is/are true in reference to the Finance Commission?\n(i) There are total 5 members in Commission\n(ii) At least one member of Commission must be Judge of High Court or Supreme Court\n(iii) The Chairman of Commission cannot be reappointed\n(iv) First Chairman of Commission was K. Santhanam",
+"options": [
+"(i), (ii) and (iv)",
+"(i), (ii) and (iii)",
+"(i) and (iii)",
+"Only (i)"
+],
+"format": "statements",
+"topic": "POL",
+"subtopic": "Finance Commission composition"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 65,
+"q": "Which of the following is not the correct match?",
+"options": [
+"Central Railway - Mumbai",
+"Western Railway - Churchgate",
+"North Frontier Railway - Prayagraj",
+"South Eastern Railway - Garden Reach, Kolkata"
+],
+"format": "negative",
+"topic": "GEO",
+"subtopic": "Indian Railway zone headquarters"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 66,
+"q": "In relation to Olympics-2020, what is/are correct?\n(i) From India 121 players participated in Olympics-2020\n(ii) From India number of female players qualified in wrestling was more than male players\n(iii) India participated in total 18 sports",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (iii)",
+"(i) and (ii)",
+"Only (i)"
+],
+"format": "statements",
+"topic": "CA",
+"subtopic": "India at Tokyo Olympics 2020"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 67,
+"q": "Arrange the following Tennis Tournaments in chronological order of their starting years (one which started earliest, will come first):",
+"options": [
+"French Open, Wimbledon, US Open, Australian Open",
+"Wimbledon, French Open, US Open, Australian Open",
+"Wimbledon, US Open, French Open, Australian Opener",
+"Australian Open, French Open, Wimbledon, US Open"
+],
+"format": "chronology",
+"topic": "CA",
+"subtopic": "Grand Slam tennis tournaments origin"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 68,
+"q": "What is not true about GNU operating system?",
+"options": [
+"Its full form is 'GNU's Not Unix'",
+"It was started by Richard Stallman",
+"It's an open source software",
+"It is not compatible with Unix"
+],
+"format": "negative",
+"topic": "SCI",
+"subtopic": "GNU operating system"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 69,
+"q": "What is Distributed Denial of Service (DDoS) attack?",
+"options": [
+"A computer game",
+"A cyber attack",
+"A millitary attack system",
+"None of these"
+],
+"format": "direct",
+"topic": "SCI",
+"subtopic": "DDoS cyber attack"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 70,
+"q": "Full form of NavIC is:",
+"options": [
+"Navigation without International Control",
+"Navigation with Indian Constellation",
+"Navigation with Indian Coastal",
+"Navigation with Indian Cooperation"
+],
+"format": "direct",
+"topic": "SCI",
+"subtopic": "NavIC navigation system"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 71,
+"q": "What is not true about FM (Frequency Modulation) radio waves?",
+"options": [
+"Frequency range of Frequency Modulation is lower than that of Amplitude Modulation",
+"Amplitude and phase do not change in it",
+"It was invented by Edwin Armstrong",
+"Its bandwidth is higher than that of Amplitude Modulation"
+],
+"format": "negative",
+"topic": "SCI",
+"subtopic": "FM radio waves"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 72,
+"q": "What is not true about Chandrayaan-2 Mission?",
+"options": [
+"It was approved by Prime Minister Manmohan Singh",
+"Rover sent in this mission was named Pragyan",
+"In this mission Lunar North Pole was targetted for exploration",
+"Vikram Lander was used in this mission"
+],
+"format": "negative",
+"topic": "SCI",
+"subtopic": "Chandrayaan-2 mission"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 73,
+"q": "What is the volume of each dose of Covishield Vaccine given to adults?",
+"options": [
+"1ml",
+"2ml",
+"0.5ml",
+"1.5ml"
+],
+"format": "direct",
+"topic": "SCI",
+"subtopic": "Covishield vaccine dose volume"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 74,
+"q": "What is/are correct among the following?\n(i) Galwan river was named after Ghulam Rassul Galwan\n(ii) Ghulam Rassul Galwan was a Laddakhi explorer\n(iii) He wrote a book in English named 'Servants of Sahibs'",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (ii)",
+"(i) and (iii)",
+"Only (i)"
+],
+"format": "statements",
+"topic": "CA",
+"subtopic": "Galwan river and Ghulam Rassul Galwan"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 75,
+"q": "Governments of India and Portugal have signed a memorandum of understanding to develop a National Maritime Heritage Complex in India. This will be developed where?",
+"options": [
+"Chennai, Tamil Nadu",
+"Kannur, Kerala.",
+"Palghar, Maharashtra",
+"Lothal, Gujarat"
+],
+"format": "direct",
+"topic": "CA",
+"subtopic": "National Maritime Heritage Complex"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 76,
+"q": "What is not true in reference to Chief of Defence Staff?",
+"options": [
+"Maximum age limit for this post is 65 years",
+"He is permanent Chairman of Chief of Staff Committee",
+"He is Chairman of Defence Acquisition Council",
+"He is member of Defence Planning Committee"
+],
+"format": "negative",
+"topic": "CA",
+"subtopic": "Chief of Defence Staff"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 77,
+"q": "Read the following statements and choose the correct option:\n(i) Ganjam Revolt occurred during AD 1800 to 1805\n(ii) Ganjam Revolt was led by Dhananjaya\n(iii) Revolt of Gumsur was led by Shrikar Bhanja\n(iv) Dhananjay was father of Shrikar Bhanja\nWhich of the above statements is/are true?",
+"options": [
+"(i), (ii) and (iii)",
+"(i), (ii) and (iv)",
+"(i) and (ii)",
+"Only (i)"
+],
+"format": "statements",
+"topic": "HIS",
+"subtopic": "Ganjam and Gumsur revolts"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 78,
+"q": "Read the following statements with reference to the Indian Councils Act (1861) and choose the correct option:\n(i) As a result of this Act, total members of Executive Council of Governor General became 7\n(ii) For legislative work, number of additional members could be minimum of 6 and maximum of 12\n(iii) No differentiation was made between State and Central subjects\nWhich of the above statements is/are true?",
+"options": [
+"(i), (ii) and (iii)",
+"(ii) and (iii)",
+"(i) and (iii)",
+"Only (i)"
+],
+"format": "statements",
+"topic": "HIS",
+"subtopic": "Indian Councils Act 1861"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 79,
+"q": "Read the following statements with respect to the Indian Councils Act, 1892 and choose the correct option:\n(i) It was implemented on 20th June, 1892\n(ii) Out of total 24 members, 5 were non-government members\n(iii) Members were given rights to ask supplementary questions\nWhich of the above statements is/are true?",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (ii)",
+"(i) and (iii)",
+"Only (ii)"
+],
+"format": "statements",
+"topic": "HIS",
+"subtopic": "Indian Councils Act 1892"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 80,
+"q": "Read the following statements and choose the correct option:\nStatement-I: J. D. Dana prepared a special Geological Time Scale to indicate the geological history of Indian subcontinent rocks\nStatement-II: As per Geological Time Scale, Indian rocks are subdivided into Archean Puranic, Dravidian and Aryan period",
+"options": [
+"Statement-I and Statement-II both are true",
+"Statement-I and Statement-II both are false",
+"Statement-I is true but Statement-II is false",
+"Statement-I is false but Statement-II is true"
+],
+"format": "statements",
+"topic": "GEO",
+"subtopic": "Geological time scale of India"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 81,
+"q": "Choose the correct chronological order of given Epochs, oldest one will come first:",
+"options": [
+"Holocene > Pleistocene > Pliocene > Miocene > Eocene",
+"Eocene > Miocene > Pliocene > Pleistocene > Holocene",
+"Eocene > Miocene > Pleistocene > Pliocene > Holocene",
+"Holocene > Pliocene > Pleistocene > Miocene > Eocene"
+],
+"format": "chronology",
+"topic": "GEO",
+"subtopic": "Geological epochs order"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 82,
+"q": "Match the following geological heritage sites with their locations:\nGeological Heritage Sites - Locations\n(a) National Fossil Wood Park - (i) Buldhana\n(b) Shivalik Park - (ii) Chittaurgarh\n(c) Stromatolite Park - (iii) Tiruchirappalli\n(d) Lonar Lake - (iv) Sirmaur",
+"options": [
+"(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+"(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+"(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)",
+"(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)"
+],
+"format": "match",
+"topic": "GEO",
+"subtopic": "Geological heritage sites of India"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 83,
+"q": "Based on following statements choose the correct option:\nStatement-I: Theory of Plate Tectonics was given by H. H. Hess in 1967\nStatement-II: Theory of Plate Tectonics is based on Theory of Seafloor Spreading",
+"options": [
+"Statement-I and Statement-II both are true",
+"Statement-I and Statement-II both are false",
+"Statement-I is true but Statement-II is false",
+"Statement-I is false but Statement-II is true"
+],
+"format": "statements",
+"topic": "GEO",
+"subtopic": "Plate tectonics theory"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 84,
+"q": "Arrange the following glaciers in decreasing order of their lengths:",
+"options": [
+"Biafo > Hispar > Sonapani > Bara Shigri > Drang Drung",
+"Hispar > Drang Drung > Biafo > Sonapani > Bara Shigri",
+"Hispar > Biafo > Drang Drung > Sonapani > Bara Shigri",
+"Biafo > Hispar > Bara Shigri > Sonapani > Drang Drung"
+],
+"format": "chronology",
+"topic": "GEO",
+"subtopic": "Himalayan glaciers lengths"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 85,
+"q": "Arrange the following States in descending order with respect to number of large dams constructed there:",
+"options": [
+"Madhya Pradesh > Gujarat > Rajasthan > Telangana > Andhra Pradesh",
+"Gujarat > Madhya Pradesh > Rajasthan > Andhra Pradesh > Telangana",
+"Gujarat > Madhya Pradesh > Rajasthan > Telangana > Andhra Pradesh",
+"Madhya Pradesh > Gujarat > Telangana > Rajasthan > Andhra Pradesh"
+],
+"format": "chronology",
+"topic": "GEO",
+"subtopic": "Large dams by state"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 86,
+"q": "What is not true about commitment made by India at UNFCC COP26 Conference?",
+"options": [
+"By 2030, India will reduce its carbon emission by one billion tons",
+"By 2030, India will meet 60% of its total energy requirement by renewable energy",
+"By 2030, India will increase its non-fossil energy capacity to 500 gigawatts",
+"None of the above"
+],
+"format": "negative",
+"topic": "ENV",
+"subtopic": "India's COP26 commitments"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 87,
+"q": "Match the following personalities with their fields in which they have been awarded Padma Shri-2021:\nList-I - List-II\n(a) Sujit Chattopadhyay - (i) Art\n(b) Tsultrim Chonjor - (ii) Public Affairs\n(c) Purnamasi Jani - (iii) Literature and Education\n(d) Bijoya Chakravarty - (iv) Social Work",
+"options": [
+"(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+"(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+"(a)-(i), (b)-(iii), (c)-(iv), (d)-(ii)",
+"(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)"
+],
+"format": "match",
+"topic": "CA",
+"subtopic": "Padma Shri 2021 awardees"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 88,
+"q": "'Fair and Remunerative Price' is related to which of the following crops?",
+"options": [
+"Sugarcane",
+"Paddy",
+"Oilseeds",
+"Wheat sop"
+],
+"format": "direct",
+"topic": "ECO",
+"subtopic": "Fair and Remunerative Price sugarcane"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 89,
+"q": "What is the weightage (in percent) of manufactured products in calculation of Wholesale Price Index (WPI)?",
+"options": [
+"62.43%",
+"64.23%",
+"63.43%",
+"60.23%"
+],
+"format": "direct",
+"topic": "ECO",
+"subtopic": "Wholesale Price Index weights"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 90,
+"q": "What are the special drawing rights percentage and vote percentage respectively of India in International Monetary Fund (IMF)?",
+"options": [
+"2.75%, 2.63%",
+"2.63%, 2.75%",
+"2.36%, 2.75%",
+"2.36%, 2.57%"
+],
+"format": "direct",
+"topic": "ECO",
+"subtopic": "India's SDR quota and vote in IMF"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 91,
+"q": "As per Economic Survey 2020-21, arrange the following States in decreasing order of milk production:",
+"options": [
+"Gujarat > Madhya Pradesh > Punjab > Haryana",
+"Madhya Pradesh > Gujarat > Punjab > Haryana",
+"Gujarat > Punjab > Madhya Pradesh > Haryana",
+"Madhya Pradesh > Gujarat > Haryana > Punjab"
+],
+"format": "chronology",
+"topic": "ECO",
+"subtopic": "State-wise milk production ranking"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 92,
+"q": "What is not true about virus?",
+"options": [
+"Virus term was coined by Dutch microbiologist M. W. Beijerinck",
+"Nucleic acid genome of virus can be DNA or RNA-based",
+"DNA-based viruses are usually single-stranded",
+"RNA-based viruses accumulate more genetic changes (mutations) as compared to DNA-based viruses"
+],
+"format": "negative",
+"topic": "SCI",
+"subtopic": "Virus structure and genome"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 93,
+"q": "What is/are true in reference to Agriculture Census (2015-16)?\n(i) Small and marginal farmers are 86.2% of total farmers whereas they hold only 47.3% of farm land (out of total farm land)\n(ii) Statewise, based on total number of farmers, Maharashtra is at third position\n(iii) Statewise, based on total farmed land area, Rajasthan at first position",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (iii)",
+"(i) and (ii)",
+"Only (i)"
+],
+"format": "statements",
+"topic": "ECO",
+"subtopic": "Agriculture Census 2015-16"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 94,
+"q": "In which of the following conditions distance between molecules of carbon dioxide filled in a container may increase?\n(i) On increasing the volume of container\n(ii) On leakage of some carbon dioxide gas from the container\n(iii) On increasing air pressure in the container\n(iv) On adding more carbon dioxide gas in container without changing its size",
+"options": [
+"(ii) and (iii)",
+"(iii) and (iv)",
+"(i) and (iii)",
+"(i) and (ii)"
+],
+"format": "statements",
+"topic": "SCI",
+"subtopic": "Gas molecules intermolecular distance"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 95,
+"q": "A sound wave has frequency of 4 kHz and its wavelength is 35 cm, then how much time will it take to travel a distance of 3 km?",
+"options": [
+"21.4 sec",
+"2.14 sec",
+"12.4 sec",
+"1.24 sec"
+],
+"format": "numeric",
+"topic": "SCI",
+"subtopic": "Sound wave speed and time"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 96,
+"q": "Which of the following statements is/are true in reference to break-down of glucose?\n(i) In cytoplasm, glucose breaks down into pyruvate which has four carbon molecules\n(ii) Due to lack of oxygen, pyruvate gets converted to lactic acid\n(iii) In absence of oxygen, pyruvate gets converted to carbon dioxide and ethanol",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (iii)",
+"(ii) and (iii)",
+"Only (iii)"
+],
+"format": "statements",
+"topic": "SCI",
+"subtopic": "Glucose breakdown and respiration"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 97,
+"q": "What is/are correct in reference to Udayagiri and Khandagiri caves?\n(i) It has both natural and artificial caves\n(ii) Udayagiri has 18 and Khandagiri has 15 caves\n(iii) Khandagiri caves are famous for Hathigumpha inscription",
+"options": [
+"(i), (ii) and (iii)",
+"(i) and (iii)",
+"(i) and (ii)",
+"Only (i)"
+],
+"format": "statements",
+"topic": "CUL",
+"subtopic": "Udayagiri and Khandagiri caves"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 98,
+"q": "Who is the author of 'Visuddhimagga'?",
+"options": [
+"Nagarjuna",
+"Padmasambhav",
+"Vasubandhu",
+"Buddhaghosha"
+],
+"format": "direct",
+"topic": "CUL",
+"subtopic": "Visuddhimagga Buddhist text author"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 99,
+"q": "What is true about gallantry award 'Param Vir Chakra'?",
+"options": [
+"This award can be given to an individual only once in his/her lifetime",
+"On its medal, four replicas of 'Indra Vajra' are embossed",
+"Till 31st December, 2021, 25 people have been awarded with Param Vir Chakra",
+"This award was instituted on 26th January, 1952"
+],
+"format": "direct",
+"topic": "CA",
+"subtopic": "Param Vir Chakra award facts"
+},
+{
+"year": 2021,
+"paper": 1,
+"n": 100,
+"q": "Match the following embroidery arts with their related States:\nEmbroidery Arts - States\n(a) Phulkari - (i) Karnataka\n(b) Dharaniya - (ii) Punjab\n(c) Kasuti - (iii) Rajasthan\n(d) Karchobi - (iv) Gujarat",
+"options": [
+"(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+"(a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)",
+"(a)-(i), (b)-(iii), (c)-(ii), (d)-(iv)",
+"(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)"
+],
+"format": "match",
+"topic": "CUL",
+"subtopic": "Indian embroidery arts by state"
+}
+]

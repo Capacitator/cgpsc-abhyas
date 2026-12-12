@@ -1,0 +1,508 @@
+[
+  {
+    "topic": "SCI",
+    "subtopic": "Total internal reflection - critical angle and optical fibres",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {
+      "en": "Consider the following statements about total internal reflection of light:",
+      "hi": "प्रकाश के पूर्ण आंतरिक परावर्तन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "It can occur only when light travels from an optically denser medium to an optically rarer medium.",
+        "hi": "यह केवल तभी हो सकता है जब प्रकाश प्रकाशतः सघन माध्यम से प्रकाशतः विरल माध्यम में जाता है।"
+      },
+      {
+        "en": "For it to occur, the angle of incidence must be greater than the critical angle.",
+        "hi": "इसके होने के लिए आपतन कोण का मान क्रांतिक कोण से अधिक होना चाहिए।"
+      },
+      {
+        "en": "In an optical fibre, the core has a lower refractive index than the cladding around it.",
+        "hi": "प्रकाशिक तंतु (ऑप्टिकल फाइबर) में क्रोड (कोर) का अपवर्तनांक उसके चारों ओर के आवरण (क्लैडिंग) से कम होता है।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "1 and 2",
+        "hi": "1 और 2"
+      },
+      {
+        "en": "2 and 3",
+        "hi": "2 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "Total internal reflection needs light going from denser to rarer medium at an angle of incidence above the critical angle. In an optical fibre the core has a higher refractive index than the cladding, so light keeps reflecting inside the core; statement 3 is wrong.",
+      "hi": "पूर्ण आंतरिक परावर्तन के लिए प्रकाश का सघन से विरल माध्यम में जाना और आपतन कोण का क्रांतिक कोण से अधिक होना आवश्यक है। ऑप्टिकल फाइबर में क्रोड का अपवर्तनांक क्लैडिंग से अधिक होता है, इसलिए प्रकाश क्रोड के भीतर बार-बार परावर्तित होता रहता है; कथन 3 गलत है।"
+    }
+  },
+  {
+    "topic": "SCI",
+    "subtopic": "Power of a lens - concave lens for myopia",
+    "format": "numeric",
+    "difficulty": 2,
+    "q": {
+      "en": "A myopic person cannot see objects clearly beyond 50 cm. What is the power of the lens needed to correct this defect?",
+      "hi": "एक निकट दृष्टि दोष (मायोपिया) से ग्रस्त व्यक्ति 50 सेमी से अधिक दूरी की वस्तुएँ स्पष्ट नहीं देख पाता। इस दोष को दूर करने के लिए आवश्यक लेंस की क्षमता कितनी होगी?"
+    },
+    "options": [
+      {
+        "en": "+2 dioptre",
+        "hi": "+2 डायोप्टर"
+      },
+      {
+        "en": "+0.5 dioptre",
+        "hi": "+0.5 डायोप्टर"
+      },
+      {
+        "en": "-2 dioptre",
+        "hi": "-2 डायोप्टर"
+      },
+      {
+        "en": "-0.5 dioptre",
+        "hi": "-0.5 डायोप्टर"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Myopia is corrected by a concave lens whose focal length equals the distance of the far point: f = -50 cm = -0.5 m, so P = 1/f = -2 D. Forgetting to convert centimetres to metres, or forgetting the reciprocal, gives a wrong value; a convex lens (positive power) is used for hypermetropia.",
+      "hi": "निकट दृष्टि दोष अवतल लेंस से दूर होता है जिसकी फोकस दूरी दूर-बिंदु की दूरी के बराबर होती है: f = -50 सेमी = -0.5 मी, अतः P = 1/f = -2 D। सेमी को मीटर में न बदलने या व्युत्क्रम न लेने पर गलत मान मिलता है; उत्तल लेंस (धनात्मक क्षमता) दूर दृष्टि दोष के लिए प्रयुक्त होता है।"
+    }
+  },
+  {
+    "topic": "SCI",
+    "subtopic": "Doppler effect - apparent change in pitch",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "A train sounding its whistle approaches a person standing on a platform and then moves away. What does the person hear?",
+      "hi": "सीटी बजाती हुई एक रेलगाड़ी प्लेटफॉर्म पर खड़े व्यक्ति की ओर आती है और फिर दूर चली जाती है। वह व्यक्ति क्या सुनता है?"
+    },
+    "options": [
+      {
+        "en": "The same pitch throughout, only the loudness changes",
+        "hi": "पूरे समय समान तारत्व, केवल प्रबलता बदलती है"
+      },
+      {
+        "en": "A lower pitch while approaching and a higher pitch while moving away",
+        "hi": "पास आते समय कम तारत्व और दूर जाते समय अधिक तारत्व"
+      },
+      {
+        "en": "A higher pitch both while approaching and while moving away",
+        "hi": "पास आते और दूर जाते दोनों समय अधिक तारत्व"
+      },
+      {
+        "en": "A higher pitch while approaching and a lower pitch while moving away",
+        "hi": "पास आते समय अधिक तारत्व और दूर जाते समय कम तारत्व"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "This is the Doppler effect: when the source approaches, more waves reach the listener per second, so the apparent frequency (pitch) rises; when it recedes, it falls. The actual frequency of the whistle does not change.",
+      "hi": "यह डॉप्लर प्रभाव है: स्रोत के पास आने पर प्रति सेकंड अधिक तरंगें श्रोता तक पहुँचती हैं, इसलिए आभासी आवृत्ति (तारत्व) बढ़ती है; दूर जाने पर घटती है। सीटी की वास्तविक आवृत्ति नहीं बदलती।"
+    }
+  },
+  {
+    "topic": "SCI",
+    "subtopic": "Resistors in series and parallel - equivalent resistance",
+    "format": "numeric",
+    "difficulty": 2,
+    "q": {
+      "en": "Resistors of 3 Ω and 6 Ω are connected in parallel, and this combination is connected in series with a 4 Ω resistor. What is the equivalent resistance of the circuit?",
+      "hi": "3 Ω और 6 Ω के प्रतिरोधों को समांतर क्रम में जोड़ा गया है और इस संयोजन को 4 Ω के प्रतिरोध के साथ श्रेणी क्रम में जोड़ा गया है। परिपथ का तुल्य प्रतिरोध कितना है?"
+    },
+    "options": [
+      {
+        "en": "6 Ω",
+        "hi": "6 Ω"
+      },
+      {
+        "en": "13 Ω",
+        "hi": "13 Ω"
+      },
+      {
+        "en": "2 Ω",
+        "hi": "2 Ω"
+      },
+      {
+        "en": "1.33 Ω",
+        "hi": "1.33 Ω"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "In parallel: 1/R = 1/3 + 1/6 = 1/2, so R = 2 Ω. Adding 4 Ω in series gives 6 Ω. 13 Ω would be all three in series; in parallel the equivalent is always less than the smallest resistance.",
+      "hi": "समांतर क्रम में: 1/R = 1/3 + 1/6 = 1/2, अतः R = 2 Ω। इसके साथ 4 Ω श्रेणी क्रम में जोड़ने पर 6 Ω। तीनों को श्रेणी क्रम में जोड़ने पर 13 Ω होता; समांतर क्रम में तुल्य प्रतिरोध सबसे छोटे प्रतिरोध से भी कम होता है।"
+    }
+  },
+  {
+    "topic": "SCI",
+    "subtopic": "Electromagnetic spectrum - order by wavelength",
+    "format": "chronology",
+    "difficulty": 2,
+    "q": {
+      "en": "Arrange the following electromagnetic radiations in increasing order of their wavelength:",
+      "hi": "निम्नलिखित विद्युतचुंबकीय विकिरणों को उनकी तरंगदैर्ध्य के बढ़ते क्रम में व्यवस्थित कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Radio waves",
+        "hi": "रेडियो तरंगें"
+      },
+      {
+        "en": "X-rays",
+        "hi": "एक्स-किरणें"
+      },
+      {
+        "en": "Visible light",
+        "hi": "दृश्य प्रकाश"
+      },
+      {
+        "en": "Microwaves",
+        "hi": "सूक्ष्म तरंगें (माइक्रोवेव)"
+      }
+    ],
+    "options": [
+      {
+        "en": "1, 4, 3, 2",
+        "hi": "1, 4, 3, 2"
+      },
+      {
+        "en": "2, 4, 3, 1",
+        "hi": "2, 4, 3, 1"
+      },
+      {
+        "en": "2, 3, 4, 1",
+        "hi": "2, 3, 4, 1"
+      },
+      {
+        "en": "3, 2, 4, 1",
+        "hi": "3, 2, 4, 1"
+      }
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {
+      "en": "Wavelength increases as: X-rays < visible light < microwaves < radio waves. Frequency and photon energy follow the reverse order, which is why X-rays are the most penetrating of these four.",
+      "hi": "तरंगदैर्ध्य का क्रम: एक्स-किरणें < दृश्य प्रकाश < सूक्ष्म तरंगें < रेडियो तरंगें। आवृत्ति और फोटॉन ऊर्जा इसके उलटे क्रम में होती हैं, इसीलिए इन चारों में एक्स-किरणें सबसे अधिक भेदन क्षमता वाली हैं।"
+    }
+  },
+  {
+    "topic": "SCI",
+    "subtopic": "SI units - pascal, tesla, weber, henry",
+    "format": "match",
+    "difficulty": 3,
+    "q": {
+      "en": "Match the physical quantities in Column – I with their SI units in Column – II.",
+      "hi": "कॉलम – I की भौतिक राशियों को कॉलम – II की उनकी SI इकाइयों से सुमेलित कीजिए।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "Magnetic flux",
+          "hi": "चुंबकीय फ्लक्स"
+        },
+        {
+          "en": "Inductance",
+          "hi": "प्रेरकत्व"
+        },
+        {
+          "en": "Pressure",
+          "hi": "दाब"
+        },
+        {
+          "en": "Magnetic flux density (magnetic field)",
+          "hi": "चुंबकीय फ्लक्स घनत्व (चुंबकीय क्षेत्र)"
+        }
+      ],
+      "right": [
+        {
+          "en": "Pascal",
+          "hi": "पास्कल"
+        },
+        {
+          "en": "Tesla",
+          "hi": "टेस्ला"
+        },
+        {
+          "en": "Weber",
+          "hi": "वेबर"
+        },
+        {
+          "en": "Henry",
+          "hi": "हेनरी"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-b, 2-d, 3-a, 4-c",
+        "hi": "1-b, 2-d, 3-a, 4-c"
+      },
+      {
+        "en": "1-c, 2-a, 3-d, 4-b",
+        "hi": "1-c, 2-a, 3-d, 4-b"
+      },
+      {
+        "en": "1-d, 2-c, 3-a, 4-b",
+        "hi": "1-d, 2-c, 3-a, 4-b"
+      },
+      {
+        "en": "1-c, 2-d, 3-a, 4-b",
+        "hi": "1-c, 2-d, 3-a, 4-b"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Magnetic flux – weber, inductance – henry, pressure – pascal (N/m²), magnetic flux density – tesla. One tesla equals one weber per square metre, which is why flux and flux density are easily confused.",
+      "hi": "चुंबकीय फ्लक्स – वेबर, प्रेरकत्व – हेनरी, दाब – पास्कल (N/m²), चुंबकीय फ्लक्स घनत्व – टेस्ला। एक टेस्ला एक वेबर प्रति वर्ग मीटर के बराबर होता है, इसीलिए फ्लक्स और फ्लक्स घनत्व में भ्रम होता है।"
+    }
+  },
+  {
+    "topic": "SCI",
+    "subtopic": "Newton's third law - rocket propulsion",
+    "format": "assertion_reason",
+    "difficulty": 2,
+    "q": {
+      "en": "Read the following statements and choose the correct option:",
+      "hi": "निम्नलिखित कथनों को पढ़िए और सही विकल्प चुनिए:"
+    },
+    "statements": [
+      {
+        "en": "Assertion (A): A rocket can accelerate in outer space even though there is no air for it to push against.",
+        "hi": "अभिकथन (A): बाह्य अंतरिक्ष में धक्का देने के लिए वायु न होने पर भी रॉकेट त्वरित हो सकता है।"
+      },
+      {
+        "en": "Reason (R): The gases thrown backward by the rocket exert an equal and opposite force on the rocket, pushing it forward.",
+        "hi": "कारण (R): रॉकेट द्वारा पीछे की ओर निकाली गई गैसें रॉकेट पर समान और विपरीत बल लगाती हैं, जो उसे आगे धकेलता है।"
+      }
+    ],
+    "options": [
+      {
+        "en": "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"
+      },
+      {
+        "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+      },
+      {
+        "en": "(A) is true, but (R) is false",
+        "hi": "(A) सही है, परंतु (R) गलत है"
+      },
+      {
+        "en": "(A) is false, but (R) is true",
+        "hi": "(A) गलत है, परंतु (R) सही है"
+      }
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "exp": {
+      "en": "By Newton's third law, the rocket pushes exhaust gases backward and the gases push the rocket forward; no outside air is needed. The recoil of a gun when a bullet is fired is the same principle (also explained by conservation of momentum).",
+      "hi": "न्यूटन के तीसरे नियम के अनुसार रॉकेट गैसों को पीछे धकेलता है और गैसें रॉकेट को आगे धकेलती हैं; इसके लिए बाहरी वायु की आवश्यकता नहीं। गोली चलाने पर बंदूक का पीछे हटना (प्रतिक्षेप) भी इसी सिद्धांत (और संवेग संरक्षण) पर आधारित है।"
+    }
+  },
+  {
+    "topic": "SCI",
+    "subtopic": "Nuclear fission vs fusion - Sun's energy",
+    "format": "negative",
+    "difficulty": 1,
+    "q": {
+      "en": "Which of the following statements about nuclear fusion is NOT correct?",
+      "hi": "नाभिकीय संलयन के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"
+    },
+    "options": [
+      {
+        "en": "The energy of the Sun comes from the fusion of hydrogen nuclei into helium.",
+        "hi": "सूर्य की ऊर्जा हाइड्रोजन नाभिकों के संलयन से हीलियम बनने से प्राप्त होती है।"
+      },
+      {
+        "en": "India's operating nuclear power plants generate electricity by nuclear fusion.",
+        "hi": "भारत के कार्यरत परमाणु विद्युत संयंत्र नाभिकीय संलयन द्वारा बिजली उत्पन्न करते हैं।"
+      },
+      {
+        "en": "Fusion requires extremely high temperature and pressure.",
+        "hi": "संलयन के लिए अत्यधिक उच्च ताप और दाब की आवश्यकता होती है।"
+      },
+      {
+        "en": "The hydrogen bomb is based on nuclear fusion.",
+        "hi": "हाइड्रोजन बम नाभिकीय संलयन पर आधारित है।"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "All commercial nuclear power plants, in India and elsewhere, run on controlled fission of heavy nuclei such as uranium-235; controlled fusion for power is still experimental (for example the ITER project). The atom bomb uses fission, the hydrogen bomb fusion.",
+      "hi": "भारत सहित सभी व्यावसायिक परमाणु विद्युत संयंत्र यूरेनियम-235 जैसे भारी नाभिकों के नियंत्रित विखंडन पर चलते हैं; बिजली के लिए नियंत्रित संलयन अभी प्रायोगिक अवस्था में है (जैसे ITER परियोजना)। परमाणु बम विखंडन पर और हाइड्रोजन बम संलयन पर आधारित है।"
+    }
+  },
+  {
+    "topic": "SCI",
+    "subtopic": "Common names and formulae of compounds",
+    "format": "pair",
+    "difficulty": 2,
+    "q": {
+      "en": "Which of the following pairs of common name and chemical formula is NOT correctly matched?",
+      "hi": "सामान्य नाम और रासायनिक सूत्र का निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Bleaching powder – CaOCl₂",
+        "hi": "विरंजक चूर्ण (ब्लीचिंग पाउडर) – CaOCl₂"
+      },
+      {
+        "en": "Gypsum – CaSO₄·2H₂O",
+        "hi": "जिप्सम – CaSO₄·2H₂O"
+      },
+      {
+        "en": "Quicklime – Ca(OH)₂",
+        "hi": "बिना बुझा चूना – Ca(OH)₂"
+      },
+      {
+        "en": "Caustic soda – NaOH",
+        "hi": "कास्टिक सोडा – NaOH"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Quicklime is calcium oxide, CaO. Ca(OH)₂ is slaked lime, formed when quicklime reacts with water. Heating gypsum to about 373 K gives plaster of Paris, CaSO₄·½H₂O.",
+      "hi": "बिना बुझा चूना कैल्शियम ऑक्साइड, CaO है। Ca(OH)₂ बुझा हुआ चूना है, जो बिना बुझे चूने और जल की अभिक्रिया से बनता है। जिप्सम को लगभग 373 K पर गर्म करने से प्लास्टर ऑफ पेरिस, CaSO₄·½H₂O बनता है।"
+    }
+  },
+  {
+    "topic": "SCI",
+    "subtopic": "Alloys and their constituents",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Solder, used for joining electrical wires, is an alloy of",
+      "hi": "विद्युत तारों को जोड़ने में प्रयुक्त सोल्डर किसकी मिश्रधातु है?"
+    },
+    "options": [
+      {
+        "en": "Copper and zinc",
+        "hi": "ताँबा और जस्ता"
+      },
+      {
+        "en": "Copper and tin",
+        "hi": "ताँबा और टिन"
+      },
+      {
+        "en": "Iron, chromium and nickel",
+        "hi": "लोहा, क्रोमियम और निकेल"
+      },
+      {
+        "en": "Lead and tin",
+        "hi": "सीसा और टिन"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Solder is mainly lead and tin, chosen for its low melting point. Copper–zinc is brass, copper–tin is bronze, and iron with chromium and nickel makes stainless steel.",
+      "hi": "सोल्डर मुख्यतः सीसा और टिन की मिश्रधातु है, जिसका गलनांक कम होता है। ताँबा–जस्ता से पीतल, ताँबा–टिन से कांसा तथा लोहा, क्रोमियम और निकेल से स्टेनलेस स्टील बनता है।"
+    }
+  },
+  {
+    "topic": "SCI",
+    "subtopic": "Naturally occurring acids",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Which acid gives tamarind its sour taste?",
+      "hi": "इमली का खट्टा स्वाद किस अम्ल के कारण होता है?"
+    },
+    "options": [
+      {
+        "en": "Tartaric acid",
+        "hi": "टार्टरिक अम्ल"
+      },
+      {
+        "en": "Citric acid",
+        "hi": "सिट्रिक अम्ल"
+      },
+      {
+        "en": "Lactic acid",
+        "hi": "लैक्टिक अम्ल"
+      },
+      {
+        "en": "Methanoic (formic) acid",
+        "hi": "मेथेनोइक (फॉर्मिक) अम्ल"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "Tamarind contains tartaric acid. Lemon and orange contain citric acid, curd contains lactic acid, and an ant sting injects methanoic (formic) acid, which is why a mild base like baking soda gives relief.",
+      "hi": "इमली में टार्टरिक अम्ल होता है। नींबू व संतरे में सिट्रिक अम्ल, दही में लैक्टिक अम्ल और चींटी के डंक में मेथेनोइक (फॉर्मिक) अम्ल होता है, इसीलिए बेकिंग सोडा जैसा दुर्बल क्षार लगाने से राहत मिलती है।"
+    }
+  },
+  {
+    "topic": "SCI",
+    "subtopic": "Hardness of water - temporary vs permanent",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {
+      "en": "Consider the following statements about hardness of water:",
+      "hi": "जल की कठोरता के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Temporary hardness is caused by the bicarbonates of calcium and magnesium.",
+        "hi": "अस्थायी कठोरता कैल्शियम और मैग्नीशियम के बाइकार्बोनेटों के कारण होती है।"
+      },
+      {
+        "en": "Temporary hardness can be removed by boiling the water.",
+        "hi": "अस्थायी कठोरता जल को उबालकर दूर की जा सकती है।"
+      },
+      {
+        "en": "Permanent hardness, caused by chlorides and sulphates of calcium and magnesium, can be removed by boiling.",
+        "hi": "कैल्शियम और मैग्नीशियम के क्लोराइडों और सल्फेटों के कारण होने वाली स्थायी कठोरता उबालकर दूर की जा सकती है।"
+      },
+      {
+        "en": "Permanent hardness can be removed by treating the water with washing soda.",
+        "hi": "स्थायी कठोरता जल को धावन सोडा से उपचारित करके दूर की जा सकती है।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन से सही हैं?"
+    },
+    "options": [
+      {
+        "en": "1 and 2 only",
+        "hi": "केवल 1 और 2"
+      },
+      {
+        "en": "1, 2 and 4",
+        "hi": "1, 2 और 4"
+      },
+      {
+        "en": "2, 3 and 4",
+        "hi": "2, 3 और 4"
+      },
+      {
+        "en": "1, 2, 3 and 4",
+        "hi": "1, 2, 3 और 4"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "Boiling turns soluble bicarbonates into insoluble carbonates, removing temporary hardness (Clark's method uses slaked lime for the same purpose). Chlorides and sulphates do not decompose on boiling, so permanent hardness needs washing soda (Na₂CO₃), ion-exchange (permutit) or Calgon.",
+      "hi": "उबालने पर घुलनशील बाइकार्बोनेट अघुलनशील कार्बोनेट में बदल जाते हैं, जिससे अस्थायी कठोरता दूर होती है (क्लार्क विधि में इसी के लिए बुझा चूना मिलाया जाता है)। क्लोराइड और सल्फेट उबालने पर विघटित नहीं होते, इसलिए स्थायी कठोरता के लिए धावन सोडा (Na₂CO₃), आयन-विनिमय (परम्यूटिट) या कैलगॉन विधि चाहिए।"
+    }
+  }
+]

@@ -1,0 +1,752 @@
+[
+{
+"year": 2023,
+"paper": 1,
+"n": 1,
+"q": "Consider the following statements about The Rowlatt Satyagraha. (1) The Rowlatt Satyagraha turned out to be the first all-India struggle against the British government although it was largely restricted to cities. (2) The Rowlatt Act curbed fundamental rights such as the freedom of expression and strengthened police powers. Choose the right option given below.",
+"options": [
+"Both the statements (1) and (2) are correct",
+"Only the statement (1) is correct",
+"Only the statement (2) is correct",
+"None of the above"
+],
+"format": "statements",
+"topic": "HIS",
+"subtopic": "Rowlatt Satyagraha"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 2,
+"q": "Which of the following Articles of the Indian Constitution deals with the Annual Financial Statement?",
+"options": [
+"Article 72",
+"Article 88",
+"Article 112",
+"None of the above"
+],
+"format": "direct",
+"topic": "POL",
+"subtopic": "Annual Financial Statement article"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 3,
+"q": "Which of the following is the Nastika school of thought?",
+"options": [
+"Sankhya",
+"Yoga",
+"Nyaya",
+"Bauddha"
+],
+"format": "direct",
+"topic": "CUL",
+"subtopic": "Nastika schools of philosophy"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 4,
+"q": "Consider the following statements about Vice-President of India. (1) He is an ex-officio Chairman of the Rajya Sabha. (2) He is elected by members of an electoral college consisting of members of both Houses of Parliament. Which of the statement/s given above is/are correct?",
+"options": [
+"(1) only",
+"(2) only",
+"Both (1) and (2)",
+"None of the above"
+],
+"format": "statements",
+"topic": "POL",
+"subtopic": "Vice-President"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 5,
+"q": "The thickness of the ozone in a column of air from the ground to the top of the atmosphere is measured in terms of",
+"options": [
+"Ozone unit",
+"Thomson unit",
+"Dobson units",
+"None of the above"
+],
+"format": "direct",
+"topic": "ENV",
+"subtopic": "Ozone measurement unit"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 6,
+"q": "What was the period of India's 12th Five Year Plan?",
+"options": [
+"2001-2006",
+"2007-2012",
+"2012-2017",
+"None of the above"
+],
+"format": "direct",
+"topic": "ECO",
+"subtopic": "Five Year Plans"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 7,
+"q": "Majuli, is the largest inhabited riverine island in the World is formed by",
+"options": [
+"Ganga river",
+"Narmada river",
+"Brahmaputra river",
+"None of the above"
+],
+"format": "direct",
+"topic": "GEO",
+"subtopic": "Majuli river island"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 8,
+"q": "In context of medieval India, the term \"SARAIS\" refers to",
+"options": [
+"A land given to religious places which was tax free",
+"Type of tax imposed on peasants",
+"A place meant to provide temporary accommodation to Indian and Foreign travellers, pilgrims, merchants, traders, etc.",
+"None of the above"
+],
+"format": "direct",
+"topic": "HIS",
+"subtopic": "Medieval terms: sarais"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 9,
+"q": "Which of the following statement is/are true about Chandrayaan-3 of ISRO? (1) Chandrayaan-3 is a follow-on mission to Chandrayaan-2 to demonstrate end-to-end capability in safe landing and roving on the lunar surface. (2) It was launched by Launch vehicle LVM3.",
+"options": [
+"Only (1)",
+"Only (2)",
+"Both (1) and (2)",
+"None of the above"
+],
+"format": "statements",
+"topic": "SCI",
+"subtopic": "Chandrayaan-3"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 10,
+"q": "Which one of the following indicates the correct chronological order of the events in modern Indian history?",
+"options": [
+"Morley-Minto Reforms, Gandhi-Irwin Pact, August Offer, Jallianwala Bagh Tragedy",
+"August Offer, Morley-Minto Reforms, Jallianwala Bagh Tragedy, Gandhi-Irwin Pact",
+"Morley-Minto Reforms, Jallianwala Bagh Tragedy, Gandhi-Irwin Pact, August Offer",
+"Jallianwala Bagh Tragedy, Gandhi-Irwin Pact, August Offer, Morley-Minto Reforms"
+],
+"format": "chronology",
+"topic": "HIS",
+"subtopic": "Modern India events order"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 11,
+"q": "Graphite and diamonds are basically made up of atoms of",
+"options": [
+"Silica",
+"Carbon",
+"Nitrogen",
+"None of the above"
+],
+"format": "direct",
+"topic": "SCI",
+"subtopic": "Allotropes of carbon"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 12,
+"q": "Consider the following statements and choose the right options given below. (1) Fuel obtained from plastic waste has low octane rating. (2) Lower the octane number, more is the ability of the fuel to withstand compression without detonating.",
+"options": [
+"Only the statement (1) is correct",
+"Only the statement (2) is correct",
+"Both the statements (1) and (2) are in-correct",
+"Both the statements (1) and (2) are correct"
+],
+"format": "statements",
+"topic": "SCI",
+"subtopic": "Octane rating, plastic fuel"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 13,
+"q": "The outer-most range of the Himalayas is called as",
+"options": [
+"Shiwaliks",
+"Kumaon Himalayas",
+"Kashmir Himalayas",
+"None of the above"
+],
+"format": "direct",
+"topic": "GEO",
+"subtopic": "Himalayan ranges"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 14,
+"q": "Consider the following statements about recently launched XPoSat (X-ray Polarimeter Satellite) by ISRO. (1) It is India's first dedicated polarimetry mission to study various dynamics of bright astronomical X-ray sources in extreme conditions. (2) The spacecraft will carry two scientific payloads in a low earth orbit. Which of the statement/s given above is/are true?",
+"options": [
+"(1) only",
+"(2) only",
+"Both (1) and (2)",
+"None of the above"
+],
+"format": "statements",
+"topic": "SCI",
+"subtopic": "XPoSat"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 15,
+"q": "Scurvy is a disease caused by the deficiency of",
+"options": [
+"Vitamin B2",
+"Vitamin A",
+"Vitamin C",
+"None of the above"
+],
+"format": "direct",
+"topic": "SCI",
+"subtopic": "Vitamin deficiency diseases"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 16,
+"q": "Which of the following statements about the founding of the Indian National Congress (INC) is/are correct? (1) The Indian National Congress (INC) was formed in 1885. (2) The first president of the Indian National Congress (INC) was Womesh Chandra Banerjee. Select the correct answer using the options given below:",
+"options": [
+"(1) only",
+"(2) only",
+"Both (1) and (2)",
+"Neither (1) nor (2)"
+],
+"format": "statements",
+"topic": "HIS",
+"subtopic": "INC founding"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 17,
+"q": "Fathima Beevi, who recently passes away, she is the India's first",
+"options": [
+"Woman to climb Mount Everest",
+"Woman Judge of Supreme Court",
+"Woman Chief Minister",
+"None of the above"
+],
+"format": "direct",
+"topic": "CA",
+"subtopic": "Obituary: Fathima Beevi"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 18,
+"q": "National Income (NI) is",
+"options": [
+"NI = NNP at Basic price - (Indirect taxes - Subsidies)",
+"NI = NNP at Market price - (Indirect taxes - Subsidies)",
+"NI = NNP at Market price - (Direct taxes - Subsidies)",
+"None of the above"
+],
+"format": "direct",
+"topic": "ECO",
+"subtopic": "National income concepts"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 19,
+"q": "Which Badminton Player has clinched the Japan Open 2023 singles men's title?",
+"options": [
+"Kenta Nishimoto",
+"Jonatan Christie",
+"Viktor Axelsen",
+"None of the above"
+],
+"format": "direct",
+"topic": "CA",
+"subtopic": "Sports: Japan Open badminton 2023"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 20,
+"q": "Quit India Movement was launched in the year",
+"options": [
+"1942",
+"1940",
+"1944",
+"None of the above"
+],
+"format": "direct",
+"topic": "HIS",
+"subtopic": "Quit India Movement"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 21,
+"q": "Consider the following statements about Jaina Philosophy. (1) The Jaina philosophy revolves around two main doctrines, i.e., Anekantavada and Syadvada. (2) According to anekantavada, every being has numerous properties. The permanent property that constitutes the nature of a thing is called attribute (guna). Which of the statement/s given above is/are correct?",
+"options": [
+"(1) only",
+"(2) only",
+"Both (1) and (2)",
+"None of the above"
+],
+"format": "statements",
+"topic": "CUL",
+"subtopic": "Jaina philosophy"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 22,
+"q": "Consider the following statements and choose the right options given below. (1) Earth's surface re-emits heat in the form of Ultra-violet radiation. (2) Clouds and gases reflect about one fourth of the incoming solar radiation.",
+"options": [
+"Only the statement (1) is correct",
+"Only the statement (2) is correct",
+"Both the statements (1) and (2) are in-correct",
+"Both the statements (1) and (2) are correct"
+],
+"format": "statements",
+"topic": "GEO",
+"subtopic": "Insolation and heat budget"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 23,
+"q": "Who is the government's chief legal advisor and its primary lawyer in the Supreme Court of India?",
+"options": [
+"The Solicitor General of India",
+"Chief Justice of India",
+"Comptroller and Auditor General of India",
+"None of the above"
+],
+"format": "direct",
+"topic": "POL",
+"subtopic": "Law officers (Attorney General)"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 24,
+"q": "Consider the following statements and choose the right options given below. (1) Presence of large amounts of nutrients in water also causes excessive growth of planktonic (free-floating) algae, called an algal bloom. (2) Algal bloom causes deterioration of water quality and fish mortality.",
+"options": [
+"Only the statement (1) is correct",
+"Only the statement (2) is correct",
+"Both the statements (1) and (2) are in-correct",
+"Both the statements (1) and (2) are correct"
+],
+"format": "statements",
+"topic": "ENV",
+"subtopic": "Algal bloom / eutrophication"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 25,
+"q": "The Ruling Dynasties Sangama, Saluva, Tuluva were associated with",
+"options": [
+"Warangal",
+"Kashmir",
+"Vijayanagara",
+"None of the above"
+],
+"format": "direct",
+"topic": "HIS",
+"subtopic": "Vijayanagara dynasties"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 26,
+"q": "2023 Nobel Prize in Physics awarded for",
+"options": [
+"Experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter",
+"Experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science",
+"Physical modelling of Earth's climate, quantifying variability and reliably predicting global warming",
+"None of the above"
+],
+"format": "direct",
+"topic": "CA",
+"subtopic": "Nobel Prize Physics 2023"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 27,
+"q": "Who is the first Woman Officer to be appointed as Director General of the Central Industrial Security Force (CISF)?",
+"options": [
+"Nina Singh",
+"Fatima Wasim",
+"Shiva Chouhan",
+"None of the above"
+],
+"format": "direct",
+"topic": "CA",
+"subtopic": "Appointments: CISF DG"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 28,
+"q": "Which one of the following statements about the Indian desert is/are correct?",
+"options": [
+"The Indian desert lies towards the western margins of the Aravali Hills",
+"This region receives very low rainfall below 150 mm per year",
+"Luni is the only large river in this region",
+"All the above"
+],
+"format": "direct",
+"topic": "GEO",
+"subtopic": "Thar desert"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 29,
+"q": "Which of the following temple are an example for Vesara style of architecture?",
+"options": [
+"Hoysaleshwara Temple",
+"Kandariya Mahadeva Temple",
+"Sri Rama Temple Ayodhya",
+"None of the above"
+],
+"format": "direct",
+"topic": "CUL",
+"subtopic": "Temple architecture styles"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 30,
+"q": "Slash and burn agriculture, commonly called as Jhum cultivation practiced in the",
+"options": [
+"North eastern States of India",
+"North western States of India",
+"Western coast of India",
+"None of the above"
+],
+"format": "direct",
+"topic": "GEO",
+"subtopic": "Jhum cultivation"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 31,
+"q": "Consider the following statements about Peninsular plateau. (1) Rising from the height of 150 m above the river plains up to an elevation of 600-900 m is the irregular triangle known as the Peninsular plateau. (2) Delhi ridge in the northwest, the Rajmahal hills in the east, Gir range in the west and the Cardamom hills in the south constitute the outer extent of the Peninsular plateau. Which of the statements given above is/are correct?",
+"options": [
+"(1) only",
+"(2) only",
+"Both (1) and (2)",
+"Neither (1) nor (2)"
+],
+"format": "statements",
+"topic": "GEO",
+"subtopic": "Peninsular plateau"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 32,
+"q": "What is the name of the Air India's a Generative AI virtual agent powered by Microsoft's Azure OpenAI service?",
+"options": [
+"Maharaja",
+"Vistara",
+"Siri",
+"None of the above"
+],
+"format": "direct",
+"topic": "CA",
+"subtopic": "Air India AI agent"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 33,
+"q": "Consider the following statements about Union and its Territory. (1) India comprises 28 States and 8 Union Territories. (2) India, a Union of States, is a Sovereign Socialist Secular Democratic Republic with a parliamentary system of Government. Which of the statement/s given above is/are correct?",
+"options": [
+"(1) only",
+"(2) only",
+"Both (1) and (2)",
+"None of the above"
+],
+"format": "statements",
+"topic": "POL",
+"subtopic": "Union and its territory"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 34,
+"q": "Which Indian city has been added to the 'UNESCO Creative Cities Network', in Music category?",
+"options": [
+"Kozhikode",
+"Udupi",
+"Gwalior",
+"None of the above"
+],
+"format": "direct",
+"topic": "CA",
+"subtopic": "UNESCO Creative Cities 2023"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 35,
+"q": "Consider the following statements about the Cabinet Secretariat. (1) The Cabinet Secretariat functions directly under the Vice-President of India. (2) The administrative head of the Secretariat is the Cabinet Secretary who is also the ex-officio Chairman of the Civil Services Board. Which of the statement/s given above is/are correct?",
+"options": [
+"(1) only",
+"(2) only",
+"Both (1) and (2)",
+"None of the above"
+],
+"format": "statements",
+"topic": "POL",
+"subtopic": "Cabinet Secretariat"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 36,
+"q": "Which of the following metals are used as catalyst in the Catalytic converters to eliminate poisonous gases?",
+"options": [
+"Sodium",
+"Thorium",
+"Rhodium",
+"None of the above"
+],
+"format": "direct",
+"topic": "SCI",
+"subtopic": "Catalytic converter metals"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 37,
+"q": "Which of the following hormones has been misused for increasing milk production in animals and to increase the size of vegetables such as pumpkins, watermelons etc.?",
+"options": [
+"Humulin",
+"Oxytocin",
+"Thyroxine",
+"None of the above"
+],
+"format": "direct",
+"topic": "SCI",
+"subtopic": "Oxytocin misuse"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 38,
+"q": "Which one of the following is the first multipurpose river valley project of independent India?",
+"options": [
+"Bhakra-Nangal Project",
+"Damodar Valley Project",
+"Hirakud Multipurpose Project",
+"None of the above"
+],
+"format": "direct",
+"topic": "GEO",
+"subtopic": "Multipurpose river valley projects"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 39,
+"q": "Who was awarded 2023 Sveriges Riksbank Prize (Nobel prize) in Economic Sciences?",
+"options": [
+"Abhijit Banerjee",
+"Claudia Goldin",
+"Esther Duflo",
+"None of the above"
+],
+"format": "direct",
+"topic": "CA",
+"subtopic": "Nobel Prize Economics 2023"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 40,
+"q": "Consider the following statements about Lakshadweep islands. (1) This group of islands is composed of small coral islands. (2) Earlier they were known as Laccadive, Minicoy and Amindive. (3) Islands group lying close to the Coramandal Coast of Tamil Nadu. Which of the statements given above is/are correct?",
+"options": [
+"Only (1)",
+"Only (1) and (2)",
+"Only (3)",
+"None of the above"
+],
+"format": "statements",
+"topic": "GEO",
+"subtopic": "Lakshadweep islands"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 41,
+"q": "Consider the following about the features of Buddhist philosophy. (1) The seed of Buddhist philosophy is traced in the teachings of Gautama Buddha itself. (2) Buddha always emphasised on leading a moral life for the emancipation of human sufferings rather than indulging into philosophical problems. Which of the statement/s given above is/are correct?",
+"options": [
+"(1) only",
+"(2) only",
+"Both (1) and (2)",
+"None of the above"
+],
+"format": "statements",
+"topic": "CUL",
+"subtopic": "Buddhist philosophy"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 42,
+"q": "Nominal (GDP) is",
+"options": [
+"GDP evaluated at exchange rate",
+"GDP evaluated at current market prices",
+"GDP evaluated at constant market prices",
+"None of the above"
+],
+"format": "direct",
+"topic": "ECO",
+"subtopic": "Nominal vs real GDP"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 43,
+"q": "Who among the following said, \"India for the Indians\"?",
+"options": [
+"Sardar Vallabhbhai Patel",
+"Swami Vivekananda",
+"Dayananda Saraswati",
+"None of the above"
+],
+"format": "direct",
+"topic": "HIS",
+"subtopic": "Slogans of reformers"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 44,
+"q": "Garba dance was included in the list of UNESCO's 'Intangible Cultural Heritage of Humanity', it belongs to which State?",
+"options": [
+"Karnataka",
+"Punjab",
+"Gujarat",
+"None of the above"
+],
+"format": "direct",
+"topic": "CA",
+"subtopic": "UNESCO ICH: Garba"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 45,
+"q": "What is the chemical name of Washing Soda?",
+"options": [
+"Sodium carbonate",
+"Sodium bisulphite",
+"Sodium bi carbonate",
+"None of the above"
+],
+"format": "direct",
+"topic": "SCI",
+"subtopic": "Common chemical names"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 46,
+"q": "Constitution of India came into force on",
+"options": [
+"November 26, 1949",
+"January 26, 1950",
+"August 15, 1950",
+"None of the above"
+],
+"format": "direct",
+"topic": "POL",
+"subtopic": "Commencement of Constitution"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 47,
+"q": "The Third Battle of Panipat took place on",
+"options": [
+"1765",
+"1789",
+"1761",
+"None of the above"
+],
+"format": "direct",
+"topic": "HIS",
+"subtopic": "Third Battle of Panipat"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 48,
+"q": "Devprayag is situated at the confluence of rivers Alaknanda and",
+"options": [
+"Bhagirathi",
+"Mandakini",
+"Nandakini",
+"None of the above"
+],
+"format": "direct",
+"topic": "GEO",
+"subtopic": "Himalayan river confluences"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 49,
+"q": "Consider the following statements about Minars (Tower) of middle India. (1) The Qutub Minar, built in the Thirteenth century, is a 180-feet-high tapering tower divided into five storeys. (2) Chand Minar, built in the fifteenth century, is a 210-feet-high tapering tower divided into four storeys. Which of the statement/s given above is/are correct?",
+"options": [
+"(1) only",
+"(2) only",
+"Both (1) and (2)",
+"None of the above"
+],
+"format": "statements",
+"topic": "CUL",
+"subtopic": "Medieval minars"
+},
+{
+"year": 2023,
+"paper": 1,
+"n": 50,
+"q": "Personal Disposable Income (PDI) is",
+"options": [
+"PDI = Personal income - Personal tax payments",
+"PDI = Personal income - Personal tax payments - Non-tax payments",
+"PDI = Personal income - Non-tax payments",
+"None of the above"
+],
+"format": "direct",
+"topic": "ECO",
+"subtopic": "Personal disposable income"
+}
+]

@@ -1,0 +1,140 @@
+[
+{
+"topic": "SCI", "subtopic": "ISRO launch vehicles - PSLV, GSLV, LVM3 and cryogenic stage", "format": "statements", "difficulty": 2,
+"q": {"en": "Consider the following statements about ISRO's launch vehicles:", "hi": "इसरो के प्रक्षेपण यानों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+"statements": [
+{"en": "The upper stage of GSLV is an indigenous cryogenic stage that burns liquid hydrogen with liquid oxygen.", "hi": "जीएसएलवी का ऊपरी चरण एक स्वदेशी क्रायोजेनिक चरण है जिसमें द्रव हाइड्रोजन को द्रव ऑक्सीजन के साथ जलाया जाता है।"},
+{"en": "Chandrayaan-3 was launched by LVM3, earlier known as GSLV Mk III.", "hi": "चंद्रयान-3 को एलवीएम3 द्वारा प्रक्षेपित किया गया था, जिसे पहले जीएसएलवी मार्क III कहा जाता था।"},
+{"en": "The fourth stage of PSLV is a cryogenic stage.", "hi": "पीएसएलवी का चौथा चरण एक क्रायोजेनिक चरण है।"}
+],
+"tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+"options": [{"en": "Only 1", "hi": "केवल 1"}, {"en": "1 and 2", "hi": "1 और 2"}, {"en": "2 and 3", "hi": "2 और 3"}, {"en": "1, 2 and 3", "hi": "1, 2 और 3"}],
+"answer": 1, "shuffle": false,
+"exp": {"en": "GSLV and LVM3 both use cryogenic upper stages (liquid hydrogen and liquid oxygen), and LVM3 launched Chandrayaan-3 in July 2023. PSLV has no cryogenic stage: its fourth stage (PS4) uses earth-storable liquid propellants.", "hi": "जीएसएलवी और एलवीएम3 दोनों में क्रायोजेनिक ऊपरी चरण (द्रव हाइड्रोजन और द्रव ऑक्सीजन) होता है, और एलवीएम3 ने जुलाई 2023 में चंद्रयान-3 प्रक्षेपित किया। पीएसएलवी में कोई क्रायोजेनिक चरण नहीं है: इसका चौथा चरण (PS4) भू-भंडारणीय द्रव प्रणोदक का उपयोग करता है।"}
+},
+{
+"topic": "SCI", "subtopic": "NISAR mission - NASA-ISRO, GSLV-F16", "format": "direct", "difficulty": 2,
+"q": {"en": "NISAR, the joint NASA-ISRO Earth observation satellite launched on 30 July 2025, was placed in orbit by which launch vehicle?", "hi": "30 जुलाई 2025 को प्रक्षेपित नासा-इसरो के संयुक्त पृथ्वी अवलोकन उपग्रह निसार (NISAR) को किस प्रक्षेपण यान द्वारा कक्षा में स्थापित किया गया?"},
+"options": [{"en": "PSLV-C61", "hi": "पीएसएलवी-सी61"}, {"en": "LVM3-M5", "hi": "एलवीएम3-एम5"}, {"en": "GSLV-F16", "hi": "जीएसएलवी-एफ16"}, {"en": "SSLV-D3", "hi": "एसएसएलवी-डी3"}],
+"answer": 2,
+"exp": {"en": "NISAR was launched on GSLV-F16 from Sriharikota on 30 July 2025; it was the first time a GSLV placed a satellite in a sun-synchronous orbit. NISAR carries an L-band radar from NASA and an S-band radar from ISRO.", "hi": "निसार को 30 जुलाई 2025 को श्रीहरिकोटा से जीएसएलवी-एफ16 द्वारा प्रक्षेपित किया गया; पहली बार किसी जीएसएलवी ने उपग्रह को सूर्य-तुल्यकाली कक्षा में स्थापित किया। निसार में नासा का एल-बैंड और इसरो का एस-बैंड रडार है।"},
+"asOf": "July 2025", "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2150367"
+},
+{
+"topic": "SCI", "subtopic": "Gaganyaan - uncrewed G1 flight with Vyommitra", "format": "statements", "difficulty": 3,
+"q": {"en": "Consider the following statements about India's Gaganyaan programme as of November 2026:", "hi": "नवंबर 2026 की स्थिति के अनुसार भारत के गगनयान कार्यक्रम के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+"statements": [
+{"en": "The first flight, G1, is an uncrewed mission that is to carry the humanoid robot Vyommitra.", "hi": "पहली उड़ान G1 एक मानवरहित मिशन है जिसमें मानवाभ रोबोट व्योममित्र को भेजा जाना है।"},
+{"en": "The G1 mission had been launched successfully by November 2026.", "hi": "नवंबर 2026 तक G1 मिशन का सफल प्रक्षेपण हो चुका था।"},
+{"en": "The crewed Gaganyaan mission aims to carry astronauts to a low Earth orbit of about 400 km.", "hi": "मानवयुक्त गगनयान मिशन का लक्ष्य अंतरिक्ष यात्रियों को लगभग 400 किमी की निम्न भू-कक्षा में ले जाना है।"}
+],
+"tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+"options": [{"en": "Only 1", "hi": "केवल 1"}, {"en": "1 and 2", "hi": "1 और 2"}, {"en": "1 and 3", "hi": "1 और 3"}, {"en": "2 and 3", "hi": "2 और 3"}],
+"answer": 2, "shuffle": false,
+"exp": {"en": "G1 is the first uncrewed Gaganyaan flight and will carry Vyommitra. It was targeted for December 2026, but a report of 23 November 2026 said it would now fly no earlier than February 2027, so statement 2 is wrong. The crewed mission plans a stay in a roughly 400 km low Earth orbit.", "hi": "G1 गगनयान की पहली मानवरहित उड़ान है जिसमें व्योममित्र जाएगी। इसका लक्ष्य दिसंबर 2026 था, पर 23 नवंबर 2026 की एक रिपोर्ट के अनुसार अब यह फरवरी 2027 से पहले नहीं होगी, अतः कथन 2 गलत है। मानवयुक्त मिशन लगभग 400 किमी की निम्न भू-कक्षा के लिए नियोजित है।"},
+"asOf": "November 2026", "src": "https://www.businesstoday.in/science/story/when-will-indians-fly-to-space-isros-gaganyaan-mission-may-face-another-launch-delay-568958-2026-11-23"
+},
+{
+"topic": "SCI", "subtopic": "Aditya-L1 - halo orbit around L1", "format": "direct", "difficulty": 1,
+"q": {"en": "India's solar observatory Aditya-L1 has been placed in which of the following?", "hi": "भारत की सौर वेधशाला आदित्य-एल1 को निम्नलिखित में से किसमें स्थापित किया गया है?"},
+"options": [{"en": "A geostationary orbit around the Earth", "hi": "पृथ्वी के चारों ओर भूस्थिर कक्षा"}, {"en": "A halo orbit around the Sun-Earth Lagrange point L1", "hi": "सूर्य-पृथ्वी लैग्रेंज बिंदु L1 के चारों ओर हेलो कक्षा"}, {"en": "A polar orbit around the Moon", "hi": "चंद्रमा के चारों ओर ध्रुवीय कक्षा"}, {"en": "A sun-synchronous orbit around the Earth", "hi": "पृथ्वी के चारों ओर सूर्य-तुल्यकाली कक्षा"}],
+"answer": 1,
+"exp": {"en": "Aditya-L1 (launched on PSLV-C57 in September 2023) entered a halo orbit around L1 in January 2024. L1 lies about 1.5 million km from the Earth towards the Sun, so the craft can watch the Sun without eclipses.", "hi": "आदित्य-एल1 (सितंबर 2023 में पीएसएलवी-सी57 से प्रक्षेपित) जनवरी 2024 में L1 के चारों ओर हेलो कक्षा में पहुँचा। L1 पृथ्वी से सूर्य की ओर लगभग 15 लाख किमी दूर है, जिससे यान बिना ग्रहण के सूर्य को लगातार देख सकता है।"}
+},
+{
+"topic": "SCI", "subtopic": "Indian space milestones - chronology", "format": "chronology", "difficulty": 1,
+"q": {"en": "Arrange the following Indian space missions in chronological order of their launch:", "hi": "निम्नलिखित भारतीय अंतरिक्ष मिशनों को उनके प्रक्षेपण के कालानुक्रम में व्यवस्थित कीजिए:"},
+"statements": [
+{"en": "Chandrayaan-1", "hi": "चंद्रयान-1"},
+{"en": "Aryabhata", "hi": "आर्यभट"},
+{"en": "Chandrayaan-3", "hi": "चंद्रयान-3"},
+{"en": "Mangalyaan (Mars Orbiter Mission)", "hi": "मंगलयान (मार्स ऑर्बिटर मिशन)"}
+],
+"options": [{"en": "2, 1, 4, 3", "hi": "2, 1, 4, 3"}, {"en": "1, 2, 4, 3", "hi": "1, 2, 4, 3"}, {"en": "2, 4, 1, 3", "hi": "2, 4, 1, 3"}, {"en": "2, 1, 3, 4", "hi": "2, 1, 3, 4"}],
+"answer": 0, "shuffle": false,
+"exp": {"en": "Aryabhata (1975, India's first satellite), Chandrayaan-1 (2008), Mangalyaan (2013) and Chandrayaan-3 (2023, landed near the lunar south pole on 23 August 2023).", "hi": "आर्यभट (1975, भारत का पहला उपग्रह), चंद्रयान-1 (2008), मंगलयान (2013) और चंद्रयान-3 (2023, 23 अगस्त 2023 को चंद्र दक्षिणी ध्रुव के निकट उतरा)।"}
+},
+{
+"topic": "SCI", "subtopic": "Primary memory - RAM volatile, ROM non-volatile", "format": "assertion_reason", "difficulty": 2,
+"q": {"en": "Read the following two statements and choose the correct answer:", "hi": "निम्नलिखित दो कथनों को पढ़िए और सही उत्तर चुनिए:"},
+"statements": [
+{"en": "Assertion (A): The start-up instructions (firmware) of a computer are stored in ROM.", "hi": "अभिकथन (A): कंप्यूटर के आरंभिक निर्देश (फर्मवेयर) ROM में संग्रहित किए जाते हैं।"},
+{"en": "Reason (R): ROM is non-volatile memory, so its contents remain even when the power is switched off.", "hi": "कारण (R): ROM अवाष्पशील (नॉन-वोलेटाइल) स्मृति है, इसलिए बिजली बंद होने पर भी इसकी सामग्री बनी रहती है।"}
+],
+"options": [
+{"en": "Both (A) and (R) are true and (R) is the correct explanation of (A)", "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"},
+{"en": "Both (A) and (R) are true but (R) is not the correct explanation of (A)", "hi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"},
+{"en": "(A) is true but (R) is false", "hi": "(A) सही है परंतु (R) गलत है"},
+{"en": "(A) is false but (R) is true", "hi": "(A) गलत है परंतु (R) सही है"}
+],
+"answer": 0, "shuffle": false,
+"exp": {"en": "Start-up code must be available the moment the machine is switched on, so it is kept in non-volatile ROM. RAM, by contrast, is volatile: its contents are lost when power goes off.", "hi": "आरंभिक कोड मशीन चालू होते ही उपलब्ध होना चाहिए, इसलिए इसे अवाष्पशील ROM में रखा जाता है। इसके विपरीत RAM वाष्पशील है: बिजली जाने पर इसकी सामग्री मिट जाती है।"}
+},
+{
+"topic": "SCI", "subtopic": "Binary number system - decimal to binary", "format": "numeric", "difficulty": 1,
+"q": {"en": "What is the binary equivalent of the decimal number 45?", "hi": "दशमलव संख्या 45 का द्विआधारी (बाइनरी) तुल्य क्या है?"},
+"options": [{"en": "110101", "hi": "110101"}, {"en": "101011", "hi": "101011"}, {"en": "100111", "hi": "100111"}, {"en": "101101", "hi": "101101"}],
+"answer": 3,
+"exp": {"en": "45 = 32 + 8 + 4 + 1, so the binary form is 101101. Check: 110101 = 53, 101011 = 43 and 100111 = 39.", "hi": "45 = 32 + 8 + 4 + 1, अतः बाइनरी रूप 101101 है। जाँच: 110101 = 53, 101011 = 43 और 100111 = 39।"}
+},
+{
+"topic": "SCI", "subtopic": "Cyber threats - phishing, ransomware, trojan, worm", "format": "match", "difficulty": 2,
+"q": {"en": "Match the cyber threats in Column – I with their descriptions in Column – II.", "hi": "कॉलम – I के साइबर खतरों को कॉलम – II में दिए उनके विवरण से सुमेलित कीजिए।"},
+"match": {
+"left": [{"en": "Phishing", "hi": "फिशिंग"}, {"en": "Ransomware", "hi": "रैनसमवेयर"}, {"en": "Trojan", "hi": "ट्रोजन"}, {"en": "Worm", "hi": "वर्म"}],
+"right": [
+{"en": "Copies itself across a network without needing a host file", "hi": "बिना किसी होस्ट फाइल के नेटवर्क में स्वयं की प्रतियाँ फैलाता है"},
+{"en": "Fake messages that trick users into revealing passwords or bank details", "hi": "नकली संदेश जो उपयोगकर्ताओं को धोखे से पासवर्ड या बैंक विवरण बताने के लिए फँसाते हैं"},
+{"en": "Encrypts the victim's files and demands payment to unlock them", "hi": "पीड़ित की फाइलों को कूटबद्ध कर देता है और खोलने के लिए भुगतान माँगता है"},
+{"en": "Harmful program disguised as useful software", "hi": "उपयोगी सॉफ्टवेयर के वेश में हानिकारक प्रोग्राम"}
+]
+},
+"options": [{"en": "1-b, 2-d, 3-c, 4-a", "hi": "1-b, 2-d, 3-c, 4-a"}, {"en": "1-a, 2-c, 3-d, 4-b", "hi": "1-a, 2-c, 3-d, 4-b"}, {"en": "1-d, 2-c, 3-b, 4-a", "hi": "1-d, 2-c, 3-b, 4-a"}, {"en": "1-b, 2-c, 3-d, 4-a", "hi": "1-b, 2-c, 3-d, 4-a"}],
+"answer": 3,
+"exp": {"en": "Phishing is social-engineering fraud by fake e-mails or messages; ransomware locks files for a ransom; a trojan hides inside apparently genuine software; a worm spreads on its own across networks, unlike a virus which needs a host file.", "hi": "फिशिंग नकली ई-मेल या संदेशों द्वारा की गई धोखाधड़ी है; रैनसमवेयर फिरौती के लिए फाइलें बंद कर देता है; ट्रोजन असली दिखने वाले सॉफ्टवेयर में छिपा रहता है; वर्म स्वयं नेटवर्क में फैलता है, जबकि वायरस को होस्ट फाइल चाहिए।"}
+},
+{
+"topic": "SCI", "subtopic": "Internet terms - HTTP, URL, IP address, DNS", "format": "negative", "difficulty": 2,
+"q": {"en": "Which of the following statements about Internet terms is NOT correct?", "hi": "इंटरनेट से संबंधित शब्दों के बारे में निम्नलिखित में से कौन सा कथन सही नहीं है?"},
+"options": [
+{"en": "DNS translates domain names into IP addresses.", "hi": "DNS डोमेन नामों को IP पतों में बदलता है।"},
+{"en": "A URL gives the address of a resource on the World Wide Web.", "hi": "URL वर्ल्ड वाइड वेब पर किसी संसाधन का पता बताता है।"},
+{"en": "An IP address is a hardware address permanently fixed in the network card by its manufacturer.", "hi": "IP पता नेटवर्क कार्ड में निर्माता द्वारा स्थायी रूप से निर्धारित हार्डवेयर पता है।"},
+{"en": "HTTP is the protocol used to transfer web pages between a server and a browser.", "hi": "HTTP वह प्रोटोकॉल है जिससे सर्वर और ब्राउज़र के बीच वेब पेज स्थानांतरित होते हैं।"}
+],
+"answer": 2,
+"exp": {"en": "The fixed hardware address burnt into a network card is the MAC address. An IP address is a logical address given to a device on a network and can change. DNS works like the Internet's phone book, linking names such as cgpsc.gov.in to IP addresses.", "hi": "नेटवर्क कार्ड में स्थायी रूप से अंकित हार्डवेयर पता MAC पता होता है। IP पता नेटवर्क पर किसी उपकरण को दिया गया तार्किक पता है और बदल सकता है। DNS इंटरनेट की टेलीफोन डायरेक्टरी की तरह cgpsc.gov.in जैसे नामों को IP पतों से जोड़ता है।"}
+},
+{
+"topic": "SCI", "subtopic": "DRDO missiles and their types", "format": "pair", "difficulty": 1,
+"q": {"en": "Which of the following pairs of missile and its type is NOT correctly matched?", "hi": "प्रक्षेपास्त्र और उसके प्रकार का निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"},
+"options": [{"en": "Akash – Anti-tank guided missile", "hi": "आकाश – टैंक-रोधी निर्देशित प्रक्षेपास्त्र"}, {"en": "Agni – Surface-to-surface ballistic missile", "hi": "अग्नि – सतह से सतह पर मार करने वाला बैलिस्टिक प्रक्षेपास्त्र"}, {"en": "Nag – Anti-tank guided missile", "hi": "नाग – टैंक-रोधी निर्देशित प्रक्षेपास्त्र"}, {"en": "BrahMos – Supersonic cruise missile", "hi": "ब्रह्मोस – सुपरसोनिक क्रूज प्रक्षेपास्त्र"}],
+"answer": 0,
+"exp": {"en": "Akash is a surface-to-air missile for air defence; Nag is the anti-tank missile. Prithvi, like Agni, is a surface-to-surface ballistic missile, while BrahMos is an India-Russia joint venture cruise missile.", "hi": "आकाश वायु रक्षा के लिए सतह से हवा में मार करने वाला प्रक्षेपास्त्र है; टैंक-रोधी प्रक्षेपास्त्र नाग है। अग्नि की तरह पृथ्वी भी सतह से सतह पर मार करने वाला बैलिस्टिक प्रक्षेपास्त्र है, जबकि ब्रह्मोस भारत-रूस संयुक्त उद्यम का क्रूज प्रक्षेपास्त्र है।"}
+},
+{
+"topic": "SCI", "subtopic": "SHANTI Act 2025 - private civil nuclear power", "format": "direct", "difficulty": 2,
+"q": {"en": "The SHANTI Act, 2025, which opened India's civil nuclear power sector to private operators, repealed which two earlier laws?", "hi": "भारत के असैन्य परमाणु ऊर्जा क्षेत्र को निजी संचालकों के लिए खोलने वाले शांति (SHANTI) अधिनियम, 2025 ने किन दो पूर्ववर्ती कानूनों को निरस्त किया?"},
+"options": [
+{"en": "Atomic Energy Act, 1962 and Electricity Act, 2003", "hi": "परमाणु ऊर्जा अधिनियम, 1962 और विद्युत अधिनियम, 2003"},
+{"en": "Civil Liability for Nuclear Damage Act, 2010 and Environment (Protection) Act, 1986", "hi": "परमाणु क्षति के लिए सिविल दायित्व अधिनियम, 2010 और पर्यावरण (संरक्षण) अधिनियम, 1986"},
+{"en": "Electricity Act, 2003 and Energy Conservation Act, 2001", "hi": "विद्युत अधिनियम, 2003 और ऊर्जा संरक्षण अधिनियम, 2001"},
+{"en": "Atomic Energy Act, 1962 and Civil Liability for Nuclear Damage Act, 2010", "hi": "परमाणु ऊर्जा अधिनियम, 1962 और परमाणु क्षति के लिए सिविल दायित्व अधिनियम, 2010"}
+],
+"answer": 3,
+"exp": {"en": "SHANTI (Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India) was passed by Parliament in December 2025 and received the President's assent the same month. It replaces the Atomic Energy Act, 1962 and the CLND Act, 2010 with a single law and lets licensed private companies build and run nuclear power plants.", "hi": "शांति (Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India) को संसद ने दिसंबर 2025 में पारित किया और उसी माह राष्ट्रपति की स्वीकृति मिली। यह परमाणु ऊर्जा अधिनियम, 1962 और CLND अधिनियम, 2010 के स्थान पर एक ही कानून लाता है तथा लाइसेंसधारी निजी कंपनियों को परमाणु बिजलीघर बनाने और चलाने की अनुमति देता है।"},
+"asOf": "December 2025", "src": "https://wnn.world-nuclear.org/articles/indias-shanti-bill-completes-legislative-process"
+},
+{
+"topic": "SCI", "subtopic": "CRISPR-Cas9 gene editing and DNA fingerprinting", "format": "direct", "difficulty": 3,
+"q": {"en": "In the CRISPR-Cas9 gene-editing technique, what is the role of the Cas9 protein?", "hi": "CRISPR-Cas9 जीन संपादन तकनीक में Cas9 प्रोटीन की भूमिका क्या है?"},
+"options": [
+{"en": "It pairs with the target DNA sequence to locate it", "hi": "यह लक्ष्य DNA अनुक्रम से युग्मित होकर उसे खोजता है"},
+{"en": "It cuts both strands of DNA at the site chosen by the guide RNA", "hi": "यह गाइड RNA द्वारा चुने गए स्थान पर DNA के दोनों रज्जुकों को काटता है"},
+{"en": "It joins Okazaki fragments during DNA replication", "hi": "यह DNA प्रतिकृतीयन के दौरान ओकाज़ाकी खंडों को जोड़ता है"},
+{"en": "It makes millions of copies of a DNA segment", "hi": "यह किसी DNA खंड की लाखों प्रतियाँ बनाता है"}
+],
+"answer": 1,
+"exp": {"en": "Cas9 is a nuclease, 'molecular scissors', that cuts DNA where the guide RNA directs it; finding the target by base-pairing is the job of the guide RNA, joining fragments is done by DNA ligase and copying by PCR. A related tool, DNA fingerprinting, was developed by Alec Jeffreys and is used in forensics and paternity tests.", "hi": "Cas9 एक न्यूक्लिएज़ अर्थात 'आणविक कैंची' है जो गाइड RNA द्वारा बताए स्थान पर DNA काटता है; क्षार-युग्मन से लक्ष्य खोजना गाइड RNA का काम है, खंड जोड़ना DNA लाइगेज़ और प्रतियाँ बनाना PCR का। इससे जुड़ी DNA फिंगरप्रिंटिंग तकनीक एलेक जेफ्रीज़ ने विकसित की, जो फोरेंसिक और पितृत्व जाँच में प्रयुक्त होती है।"}
+}
+]

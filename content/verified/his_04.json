@@ -1,0 +1,671 @@
+[
+ {
+  "topic": "HIS",
+  "subtopic": "Revolt of 1857 centres and leaders",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the centres of the Revolt of 1857 in Column – I with the leaders who led the revolt there in Column – II.",
+   "hi": "कॉलम – I के 1857 की क्रांति के केंद्रों को कॉलम – II के उन नेताओं से सुमेलित कीजिए जिन्होंने वहाँ विद्रोह का नेतृत्व किया।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Kanpur",
+     "hi": "कानपुर"
+    },
+    {
+     "en": "Lucknow",
+     "hi": "लखनऊ"
+    },
+    {
+     "en": "Bareilly",
+     "hi": "बरेली"
+    },
+    {
+     "en": "Arrah (Jagdishpur)",
+     "hi": "आरा (जगदीशपुर)"
+    }
+   ],
+   "right": [
+    {
+     "en": "Khan Bahadur Khan",
+     "hi": "खान बहादुर खान"
+    },
+    {
+     "en": "Kunwar Singh",
+     "hi": "कुँवर सिंह"
+    },
+    {
+     "en": "Nana Saheb",
+     "hi": "नाना साहब"
+    },
+    {
+     "en": "Begum Hazrat Mahal",
+     "hi": "बेगम हज़रत महल"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-a, 3-d, 4-b",
+    "hi": "1-c, 2-a, 3-d, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   },
+   {
+    "en": "1-d, 2-c, 3-a, 4-b",
+    "hi": "1-d, 2-c, 3-a, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Nana Saheb led the revolt at Kanpur, Begum Hazrat Mahal at Lucknow, Khan Bahadur Khan at Bareilly and the aged zamindar Kunwar Singh of Jagdishpur in the Arrah region of Bihar. At Jhansi the revolt was led by Rani Lakshmibai.",
+   "hi": "कानपुर में नाना साहब, लखनऊ में बेगम हज़रत महल, बरेली में खान बहादुर खान और बिहार के आरा क्षेत्र में जगदीशपुर के वृद्ध जमींदार कुँवर सिंह ने विद्रोह का नेतृत्व किया। झाँसी में विद्रोह का नेतृत्व रानी लक्ष्मीबाई ने किया।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Sati abolition regulation 1829",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about the abolition of Sati:",
+   "hi": "सती प्रथा के उन्मूलन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Regulation XVII of 1829 declared the practice of Sati illegal and punishable in the Bengal Presidency.",
+    "hi": "1829 के विनियम XVII द्वारा बंगाल प्रेसीडेंसी में सती प्रथा को अवैध और दंडनीय घोषित किया गया।"
+   },
+   {
+    "en": "The regulation was passed when Lord William Bentinck was the Governor-General.",
+    "hi": "यह विनियम उस समय पारित हुआ जब लॉर्ड विलियम बेंटिंक गवर्नर-जनरल थे।"
+   },
+   {
+    "en": "The regulation was first enforced in the Bombay Presidency and only later extended to Bengal.",
+    "hi": "यह विनियम पहले बंबई प्रेसीडेंसी में लागू किया गया और बाद में बंगाल तक विस्तारित किया गया।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   },
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "2 and 3",
+    "hi": "2 और 3"
+   },
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "Bentinck's Bengal Sati Regulation (Regulation XVII) of December 1829 applied first to the Bengal Presidency and was extended to Madras and Bombay in 1830, so statement 3 is wrong. Raja Rammohan Roy had campaigned against Sati for over a decade before the law.",
+   "hi": "बेंटिंक का बंगाल सती विनियम (विनियम XVII), दिसंबर 1829, पहले बंगाल प्रेसीडेंसी में लागू हुआ और 1830 में मद्रास व बंबई तक बढ़ाया गया, अतः कथन 3 गलत है। राजा राममोहन राय ने इस कानून से पहले एक दशक से अधिक समय तक सती के विरुद्ध अभियान चलाया था।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Arya Samaj founding",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "In which city did Swami Dayanand Saraswati found the Arya Samaj in 1875?",
+   "hi": "स्वामी दयानंद सरस्वती ने 1875 में आर्य समाज की स्थापना किस नगर में की?"
+  },
+  "options": [
+   {
+    "en": "Lahore",
+    "hi": "लाहौर"
+   },
+   {
+    "en": "Ajmer",
+    "hi": "अजमेर"
+   },
+   {
+    "en": "Bombay",
+    "hi": "बंबई"
+   },
+   {
+    "en": "Calcutta",
+    "hi": "कलकत्ता"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "The Arya Samaj was founded at Bombay in 1875, the same year Dayanand's Satyarth Prakash was first published. Lahore later became its main centre, and Dayanand died at Ajmer in 1883.",
+   "hi": "आर्य समाज की स्थापना 1875 में बंबई में हुई, उसी वर्ष दयानंद का 'सत्यार्थ प्रकाश' पहली बार प्रकाशित हुआ। बाद में लाहौर इसका प्रमुख केंद्र बना और 1883 में अजमेर में दयानंद का निधन हुआ।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Nationalist newspapers and founders",
+  "format": "pair",
+  "difficulty": 1,
+  "q": {
+   "en": "Which of the following pairs of newspaper and the person associated with it is NOT correctly matched?",
+   "hi": "समाचार-पत्र और उससे संबद्ध व्यक्ति का निम्नलिखित में से कौन सा युग्म सुमेलित नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Al-Hilal – Mohammad Ali",
+    "hi": "अल-हिलाल – मोहम्मद अली"
+   },
+   {
+    "en": "Kesari – Bal Gangadhar Tilak",
+    "hi": "केसरी – बाल गंगाधर तिलक"
+   },
+   {
+    "en": "The Bengalee – Surendranath Banerjee",
+    "hi": "द बंगाली – सुरेंद्रनाथ बनर्जी"
+   },
+   {
+    "en": "Young India – Mahatma Gandhi",
+    "hi": "यंग इंडिया – महात्मा गांधी"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "Al-Hilal (1912) was the Urdu weekly of Maulana Abul Kalam Azad; Mohammad Ali brought out The Comrade. Kesari was Tilak's Marathi paper, The Bengalee was Surendranath Banerjee's and Gandhi edited Young India from 1919.",
+   "hi": "अल-हिलाल (1912) मौलाना अबुल कलाम आज़ाद का उर्दू साप्ताहिक था; मोहम्मद अली 'कॉमरेड' निकालते थे। केसरी तिलक का मराठी पत्र था, 'द बंगाली' सुरेंद्रनाथ बनर्जी का था और गांधीजी ने 1919 से 'यंग इंडिया' का संपादन किया।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "INC sessions and presidents",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about sessions of the Indian National Congress:",
+   "hi": "भारतीय राष्ट्रीय कांग्रेस के अधिवेशनों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "The Belgaum session of 1924 was the only Congress session presided over by Mahatma Gandhi.",
+    "hi": "1924 का बेलगाम अधिवेशन एकमात्र कांग्रेस अधिवेशन था जिसकी अध्यक्षता महात्मा गांधी ने की।"
+   },
+   {
+    "en": "Sarojini Naidu presided over the Kanpur session of 1925.",
+    "hi": "सरोजिनी नायडू ने 1925 के कानपुर अधिवेशन की अध्यक्षता की।"
+   },
+   {
+    "en": "The Karachi session of 1931, which adopted the resolution on Fundamental Rights, was presided over by Jawaharlal Nehru.",
+    "hi": "मौलिक अधिकारों पर प्रस्ताव पारित करने वाले 1931 के कराची अधिवेशन की अध्यक्षता जवाहरलाल नेहरू ने की।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "2 and 3",
+    "hi": "2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Gandhi presided only at Belgaum (1924) and Sarojini Naidu, the first Indian woman Congress president, at Kanpur (1925). The Karachi session of 1931 that passed the Fundamental Rights and Economic Programme resolution was presided over by Vallabhbhai Patel.",
+   "hi": "गांधीजी ने केवल बेलगाम (1924) अधिवेशन की और पहली भारतीय महिला कांग्रेस अध्यक्ष सरोजिनी नायडू ने कानपुर (1925) अधिवेशन की अध्यक्षता की। मौलिक अधिकार एवं आर्थिक कार्यक्रम प्रस्ताव वाले 1931 के कराची अधिवेशन की अध्यक्षता वल्लभभाई पटेल ने की थी।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Partition of Bengal and Swadeshi",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "The resolution to boycott British goods, which formally launched the Swadeshi movement against the Partition of Bengal, was passed at the Calcutta Town Hall on which date?",
+   "hi": "बंगाल विभाजन के विरुद्ध स्वदेशी आंदोलन की औपचारिक शुरुआत करने वाला ब्रिटिश वस्तुओं के बहिष्कार का प्रस्ताव कलकत्ता टाउन हॉल में किस तिथि को पारित हुआ?"
+  },
+  "options": [
+   {
+    "en": "16 October 1905",
+    "hi": "16 अक्टूबर 1905"
+   },
+   {
+    "en": "19 July 1905",
+    "hi": "19 जुलाई 1905"
+   },
+   {
+    "en": "12 December 1911",
+    "hi": "12 दिसंबर 1911"
+   },
+   {
+    "en": "7 August 1905",
+    "hi": "7 अगस्त 1905"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The Boycott resolution was adopted at the Calcutta Town Hall on 7 August 1905. The partition announced by Curzon's government in July 1905 took effect on 16 October 1905, observed as a day of mourning, and was annulled at the Delhi Durbar in December 1911.",
+   "hi": "बहिष्कार प्रस्ताव 7 अगस्त 1905 को कलकत्ता टाउन हॉल में पारित हुआ। कर्ज़न सरकार द्वारा जुलाई 1905 में घोषित विभाजन 16 अक्टूबर 1905 को लागू हुआ, जिसे शोक दिवस के रूप में मनाया गया, और दिसंबर 1911 के दिल्ली दरबार में इसे रद्द किया गया।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Ghadar Party and Komagata Maru",
+  "format": "assertion_reason",
+  "difficulty": 2,
+  "q": {
+   "en": "Read the following Assertion (A) and Reason (R) and choose the correct option.",
+   "hi": "निम्नलिखित अभिकथन (A) और कारण (R) को पढ़िए और सही विकल्प चुनिए।"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): In 1914 most passengers of the ship Komagata Maru were not allowed to land at Vancouver in Canada.",
+    "hi": "अभिकथन (A): 1914 में कामागाटा मारू जहाज़ के अधिकांश यात्रियों को कनाडा के वैंकूवर में उतरने नहीं दिया गया।"
+   },
+   {
+    "en": "Reason (R): Canadian rules required immigrants to arrive by a continuous journey from their country of birth or citizenship, which the ship from Hong Kong did not satisfy.",
+    "hi": "कारण (R): कनाडा के नियमों के अनुसार प्रवासियों को अपने जन्म या नागरिकता के देश से निरंतर यात्रा द्वारा आना आवश्यक था, जिसे हांगकांग से आया यह जहाज़ पूरा नहीं करता था।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।"
+   },
+   {
+    "en": "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+    "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है।"
+   },
+   {
+    "en": "(A) is true but (R) is false.",
+    "hi": "(A) सही है, परंतु (R) गलत है।"
+   },
+   {
+    "en": "(A) is false but (R) is true.",
+    "hi": "(A) गलत है, परंतु (R) सही है।"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "Gurdit Singh's chartered ship was turned back under Canada's continuous-journey regulation of 1908 and, on return, passengers were fired upon at Budge Budge near Calcutta in September 1914. The episode fuelled the Ghadar Party, founded in 1913 on the Pacific coast of the USA with Sohan Singh Bhakna and Lala Har Dayal among its leaders.",
+   "hi": "गुरदित सिंह द्वारा किराए पर लिए गए जहाज़ को कनाडा के 1908 के निरंतर-यात्रा नियम के तहत लौटा दिया गया और सितंबर 1914 में कलकत्ता के पास बज बज में लौटे यात्रियों पर गोली चलाई गई। इस घटना ने 1913 में अमेरिका के प्रशांत तट पर स्थापित ग़दर पार्टी को बल दिया, जिसके नेताओं में सोहन सिंह भकना और लाला हरदयाल थे।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Gandhi's early satyagrahas chronology",
+  "format": "chronology",
+  "difficulty": 3,
+  "q": {
+   "en": "Arrange the following movements led by Mahatma Gandhi in chronological order:",
+   "hi": "महात्मा गांधी के नेतृत्व वाले निम्नलिखित आंदोलनों को कालक्रमानुसार व्यवस्थित कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Kheda Satyagraha",
+    "hi": "खेड़ा सत्याग्रह"
+   },
+   {
+    "en": "Rowlatt Satyagraha",
+    "hi": "रौलट सत्याग्रह"
+   },
+   {
+    "en": "Champaran Satyagraha",
+    "hi": "चंपारण सत्याग्रह"
+   },
+   {
+    "en": "Ahmedabad mill workers' strike",
+    "hi": "अहमदाबाद मिल मज़दूर हड़ताल"
+   }
+  ],
+  "options": [
+   {
+    "en": "3, 1, 4, 2",
+    "hi": "3, 1, 4, 2"
+   },
+   {
+    "en": "4, 3, 1, 2",
+    "hi": "4, 3, 1, 2"
+   },
+   {
+    "en": "3, 4, 1, 2",
+    "hi": "3, 4, 1, 2"
+   },
+   {
+    "en": "3, 4, 2, 1",
+    "hi": "3, 4, 2, 1"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Champaran (Bihar, 1917) came first; the Ahmedabad mill strike, in which Gandhi first used a hunger strike, ended in March 1918; the Kheda no-revenue satyagraha was launched later in March 1918; the Rowlatt Satyagraha followed in April 1919.",
+   "hi": "पहले चंपारण (बिहार, 1917) हुआ; अहमदाबाद मिल हड़ताल, जिसमें गांधीजी ने पहली बार भूख हड़ताल का प्रयोग किया, मार्च 1918 में समाप्त हुई; खेड़ा का लगानबंदी सत्याग्रह मार्च 1918 में बाद में शुरू हुआ; रौलट सत्याग्रह अप्रैल 1919 में हुआ।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Non-Cooperation Movement and Chauri Chaura",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following statements about the Non-Cooperation Movement is NOT correct?",
+   "hi": "असहयोग आंदोलन के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"
+  },
+  "options": [
+   {
+    "en": "The programme was approved at a special session of the Congress at Calcutta in September 1920.",
+    "hi": "इस कार्यक्रम को सितंबर 1920 में कलकत्ता के विशेष कांग्रेस अधिवेशन में स्वीकृति मिली।"
+   },
+   {
+    "en": "The Nagpur session of December 1920 endorsed the programme.",
+    "hi": "दिसंबर 1920 के नागपुर अधिवेशन ने इस कार्यक्रम का अनुमोदन किया।"
+   },
+   {
+    "en": "The Chauri Chaura incident took place in Gorakhpur district in February 1922.",
+    "hi": "चौरी चौरा की घटना फरवरी 1922 में गोरखपुर जिले में हुई।"
+   },
+   {
+    "en": "The movement was called off by a resolution of the Lahore session of the Congress.",
+    "hi": "आंदोलन को कांग्रेस के लाहौर अधिवेशन के प्रस्ताव द्वारा वापस लिया गया।"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "After a mob burnt the Chauri Chaura police station on 4 February 1922, the movement was suspended by the Congress Working Committee meeting at Bardoli on 12 February 1922, not at any Lahore session.",
+   "hi": "4 फरवरी 1922 को भीड़ द्वारा चौरी चौरा थाना जलाए जाने के बाद 12 फरवरी 1922 को बारदोली में कांग्रेस कार्यसमिति की बैठक में आंदोलन स्थगित किया गया, किसी लाहौर अधिवेशन में नहीं।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Central Legislative Assembly bomb 1929",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Who threw bombs in the Central Legislative Assembly at Delhi on 8 April 1929 along with Bhagat Singh?",
+   "hi": "8 अप्रैल 1929 को भगत सिंह के साथ दिल्ली की केंद्रीय विधानसभा में बम किसने फेंके?"
+  },
+  "options": [
+   {
+    "en": "Sukhdev",
+    "hi": "सुखदेव"
+   },
+   {
+    "en": "Batukeshwar Dutt",
+    "hi": "बटुकेश्वर दत्त"
+   },
+   {
+    "en": "Rajguru",
+    "hi": "राजगुरु"
+   },
+   {
+    "en": "Chandrashekhar Azad",
+    "hi": "चंद्रशेखर आज़ाद"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Bhagat Singh and Batukeshwar Dutt threw harmless bombs in the Assembly to protest against the Public Safety and Trade Disputes Bills and courted arrest. Their organisation grew out of the HRA of the Kakori train action (1925), renamed HSRA in 1928.",
+   "hi": "भगत सिंह और बटुकेश्वर दत्त ने पब्लिक सेफ्टी और ट्रेड डिस्प्यूट्स बिलों के विरोध में विधानसभा में हानिरहित बम फेंके और गिरफ्तारी दी। उनका संगठन काकोरी कांड (1925) वाले एच.आर.ए. से बना था, जिसका नाम 1928 में एच.एस.आर.ए. रखा गया।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Simon Commission and Nehru Report",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "The Nehru Report of 1928, prepared in response to the challenge posed after the appointment of the Simon Commission, demanded which status for India?",
+   "hi": "साइमन कमीशन की नियुक्ति के बाद दी गई चुनौती के उत्तर में तैयार की गई 1928 की नेहरू रिपोर्ट ने भारत के लिए किस दर्जे की माँग की?"
+  },
+  "options": [
+   {
+    "en": "Complete independence",
+    "hi": "पूर्ण स्वतंत्रता"
+   },
+   {
+    "en": "Provincial autonomy only",
+    "hi": "केवल प्रांतीय स्वायत्तता"
+   },
+   {
+    "en": "Dominion status",
+    "hi": "औपनिवेशिक स्वराज्य (डोमिनियन स्टेटस)"
+   },
+   {
+    "en": "Dyarchy at the Centre",
+    "hi": "केंद्र में द्वैध शासन"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "The committee headed by Motilal Nehru asked for Dominion status, joint electorates and a list of fundamental rights. Younger leaders such as Jawaharlal Nehru and Subhas Bose wanted complete independence, which the Congress adopted at Lahore in 1929.",
+   "hi": "मोतीलाल नेहरू की अध्यक्षता वाली समिति ने डोमिनियन स्टेटस, संयुक्त निर्वाचन और मौलिक अधिकारों की सूची की माँग की। जवाहरलाल नेहरू और सुभाष बोस जैसे युवा नेता पूर्ण स्वतंत्रता चाहते थे, जिसे कांग्रेस ने 1929 में लाहौर में अपनाया।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Lahore 1929 Purna Swaraj",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Following the Purna Swaraj resolution of the Lahore Congress (1929), which date was observed across the country as the first Independence Day?",
+   "hi": "लाहौर कांग्रेस (1929) के पूर्ण स्वराज प्रस्ताव के बाद देश भर में कौन सी तिथि पहले स्वतंत्रता दिवस के रूप में मनाई गई?"
+  },
+  "options": [
+   {
+    "en": "26 January 1930",
+    "hi": "26 जनवरी 1930"
+   },
+   {
+    "en": "31 December 1929",
+    "hi": "31 दिसंबर 1929"
+   },
+   {
+    "en": "12 March 1930",
+    "hi": "12 मार्च 1930"
+   },
+   {
+    "en": "6 April 1930",
+    "hi": "6 अप्रैल 1930"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Jawaharlal Nehru, president of the Lahore session, hoisted the tricolour on the bank of the Ravi on 31 December 1929, and 26 January 1930 was celebrated as Independence Day. Gandhi set out on the Dandi March on 12 March 1930 and broke the salt law on 6 April 1930.",
+   "hi": "लाहौर अधिवेशन के अध्यक्ष जवाहरलाल नेहरू ने 31 दिसंबर 1929 को रावी तट पर तिरंगा फहराया और 26 जनवरी 1930 को स्वतंत्रता दिवस मनाया गया। गांधीजी ने 12 मार्च 1930 को दांडी यात्रा आरंभ की और 6 अप्रैल 1930 को नमक कानून तोड़ा।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Round Table Conferences",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following leaders took part in all three Round Table Conferences held in London (1930–32)?",
+   "hi": "लंदन में हुए तीनों गोलमेज सम्मेलनों (1930–32) में निम्नलिखित में से किस नेता ने भाग लिया?"
+  },
+  "options": [
+   {
+    "en": "Mahatma Gandhi",
+    "hi": "महात्मा गांधी"
+   },
+   {
+    "en": "Madan Mohan Malaviya",
+    "hi": "मदन मोहन मालवीय"
+   },
+   {
+    "en": "Sarojini Naidu",
+    "hi": "सरोजिनी नायडू"
+   },
+   {
+    "en": "B. R. Ambedkar",
+    "hi": "भीमराव आंबेडकर"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Dr. B. R. Ambedkar attended all three conferences. Gandhi, the sole Congress representative, attended only the second (1931) after the Gandhi–Irwin Pact; Malaviya and Sarojini Naidu also attended the second. The Congress boycotted the first and third.",
+   "hi": "डॉ. भीमराव आंबेडकर ने तीनों सम्मेलनों में भाग लिया। कांग्रेस के एकमात्र प्रतिनिधि गांधीजी गांधी–इरविन समझौते के बाद केवल दूसरे (1931) में गए; मालवीय और सरोजिनी नायडू भी दूसरे में गए थे। कांग्रेस ने पहले और तीसरे सम्मेलन का बहिष्कार किया।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Government of India Act 1935",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following provisions of the Government of India Act, 1935 never came into operation?",
+   "hi": "भारत शासन अधिनियम, 1935 का निम्नलिखित में से कौन सा प्रावधान कभी लागू नहीं हुआ?"
+  },
+  "options": [
+   {
+    "en": "Provincial autonomy",
+    "hi": "प्रांतीय स्वायत्तता"
+   },
+   {
+    "en": "Federal Court",
+    "hi": "संघीय न्यायालय"
+   },
+   {
+    "en": "All-India Federation",
+    "hi": "अखिल भारतीय संघ"
+   },
+   {
+    "en": "Separation of Burma from India",
+    "hi": "भारत से बर्मा का पृथक्करण"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "The proposed All-India Federation of British provinces and princely states never came into being because the required number of princely states did not join. Provincial autonomy took effect in 1937, when elected ministries took office, and the Federal Court began functioning the same year.",
+   "hi": "ब्रिटिश प्रांतों और देशी रियासतों का प्रस्तावित अखिल भारतीय संघ कभी अस्तित्व में नहीं आया क्योंकि आवश्यक संख्या में रियासतें इसमें शामिल नहीं हुईं। प्रांतीय स्वायत्तता 1937 में लागू हुई जब निर्वाचित मंत्रिमंडल बने, और उसी वर्ष संघीय न्यायालय ने कार्य शुरू किया।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Quit India parallel governments",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "During the Quit India Movement, the parallel government known as 'Prati Sarkar' functioned in which area?",
+   "hi": "भारत छोड़ो आंदोलन के दौरान 'प्रति सरकार' नामक समानांतर सरकार किस क्षेत्र में कार्यरत रही?"
+  },
+  "options": [
+   {
+    "en": "Satara",
+    "hi": "सतारा"
+   },
+   {
+    "en": "Ballia",
+    "hi": "बलिया"
+   },
+   {
+    "en": "Tamluk",
+    "hi": "तामलुक"
+   },
+   {
+    "en": "Bardoli",
+    "hi": "बारदोली"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The Prati Sarkar of Satara in Maharashtra, associated with Nana Patil, lasted the longest. Ballia in eastern UP had a short-lived government under Chittu Pande in August 1942, and Tamluk in Midnapore had the Tamralipta Jatiya Sarkar.",
+   "hi": "महाराष्ट्र के सतारा की प्रति सरकार, जो नाना पाटिल से जुड़ी थी, सबसे लंबे समय तक चली। पूर्वी उत्तर प्रदेश के बलिया में अगस्त 1942 में चित्तू पांडे के नेतृत्व में अल्पकालिक सरकार बनी और मिदनापुर के तामलुक में ताम्रलिप्त जातीय सरकार बनी।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Azad Hind provisional government 1943",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Where did Subhas Chandra Bose proclaim the Provisional Government of Free India (Azad Hind) in October 1943?",
+   "hi": "सुभाष चंद्र बोस ने अक्टूबर 1943 में आज़ाद हिंद की अस्थायी सरकार की घोषणा कहाँ की?"
+  },
+  "options": [
+   {
+    "en": "Tokyo",
+    "hi": "टोक्यो"
+   },
+   {
+    "en": "Singapore",
+    "hi": "सिंगापुर"
+   },
+   {
+    "en": "Rangoon",
+    "hi": "रंगून"
+   },
+   {
+    "en": "Berlin",
+    "hi": "बर्लिन"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Bose proclaimed the Azad Hind government at Singapore on 21 October 1943. The INA had first been organised in 1942 under Captain Mohan Singh, and its women's wing, the Rani of Jhansi Regiment, was led by Lakshmi Swaminathan.",
+   "hi": "बोस ने 21 अक्टूबर 1943 को सिंगापुर में आज़ाद हिंद सरकार की घोषणा की। आज़ाद हिंद फ़ौज पहली बार 1942 में कैप्टन मोहन सिंह के नेतृत्व में गठित हुई थी और इसकी महिला शाखा रानी झाँसी रेजिमेंट का नेतृत्व लक्ष्मी स्वामीनाथन ने किया।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Cabinet Mission 1946",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following groups correctly gives the members of the Cabinet Mission that came to India in 1946?",
+   "hi": "1946 में भारत आए कैबिनेट मिशन के सदस्यों को निम्नलिखित में से कौन सा समूह सही दर्शाता है?"
+  },
+  "options": [
+   {
+    "en": "Stafford Cripps, John Simon and A. V. Alexander",
+    "hi": "स्टैफ़र्ड क्रिप्स, जॉन साइमन और ए. वी. अलेक्ज़ेंडर"
+   },
+   {
+    "en": "Pethick-Lawrence, Lord Wavell and Stafford Cripps",
+    "hi": "पेथिक-लॉरेंस, लॉर्ड वेवेल और स्टैफ़र्ड क्रिप्स"
+   },
+   {
+    "en": "Clement Attlee, Stafford Cripps and A. V. Alexander",
+    "hi": "क्लीमेंट एटली, स्टैफ़र्ड क्रिप्स और ए. वी. अलेक्ज़ेंडर"
+   },
+   {
+    "en": "Pethick-Lawrence, Stafford Cripps and A. V. Alexander",
+    "hi": "पेथिक-लॉरेंस, स्टैफ़र्ड क्रिप्स और ए. वी. अलेक्ज़ेंडर"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The Cabinet Mission consisted of Lord Pethick-Lawrence (Secretary of State for India), Sir Stafford Cripps and A. V. Alexander. Its plan of a Constituent Assembly was followed by the Mountbatten Plan of 3 June 1947, on which the Indian Independence Act of July 1947 was based.",
+   "hi": "कैबिनेट मिशन में लॉर्ड पेथिक-लॉरेंस (भारत सचिव), सर स्टैफ़र्ड क्रिप्स और ए. वी. अलेक्ज़ेंडर थे। संविधान सभा की इसकी योजना के बाद 3 जून 1947 की माउंटबेटन योजना आई, जिस पर जुलाई 1947 का भारतीय स्वतंत्रता अधिनियम आधारित था।"
+  }
+ }
+]

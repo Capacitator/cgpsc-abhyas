@@ -1,0 +1,517 @@
+[
+  {
+    "topic": "CG_CA",
+    "subtopic": "Cabinet expansion August 2025",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {
+      "en": "Consider the following statements about the expansion of the Chhattisgarh Council of Ministers on 20 August 2025:",
+      "hi": "20 अगस्त 2025 को छत्तीसगढ़ मंत्रिपरिषद के विस्तार के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Gajendra Yadav, Rajesh Agrawal and Guru Khushwant Saheb were administered the oath by Governor Ramen Deka.",
+        "hi": "गजेन्द्र यादव, राजेश अग्रवाल और गुरु खुशवंत साहेब को राज्यपाल रामेन डेका ने शपथ दिलाई।"
+      },
+      {
+        "en": "After the expansion, the strength of the Council of Ministers, including the Chief Minister, became 14.",
+        "hi": "विस्तार के बाद मुख्यमंत्री सहित मंत्रिपरिषद की सदस्य संख्या 14 हो गई।"
+      },
+      {
+        "en": "Rajesh Agrawal was given the School Education department.",
+        "hi": "राजेश अग्रवाल को स्कूल शिक्षा विभाग सौंपा गया।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "Only 2",
+        "hi": "केवल 2"
+      },
+      {
+        "en": "1 and 2",
+        "hi": "1 और 2"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {
+      "en": "The three new ministers took oath before Governor Ramen Deka, raising the ministry from 11 to 14 including the CM. School Education went to Gajendra Yadav; Rajesh Agrawal got Tourism, Culture and Religious Trusts.",
+      "hi": "तीनों नए मंत्रियों ने राज्यपाल रामेन डेका के समक्ष शपथ ली, जिससे मुख्यमंत्री सहित मंत्रिपरिषद 11 से बढ़कर 14 की हो गई। स्कूल शिक्षा गजेन्द्र यादव को मिला; राजेश अग्रवाल को पर्यटन, संस्कृति एवं धार्मिक न्यास विभाग मिले।"
+    },
+    "asOf": "August 2025",
+    "src": "https://www.newsonair.gov.in/chhattisgarh-cabinet-expanded-gajendra-yadav-rajesh-agrawal-and-guru-khushwant-saheb-sworn-in-as-ministers"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Urban body elections February 2025",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "In the urban body elections of Chhattisgarh held in February 2025, how many of the 10 municipal corporation mayor posts were won by the BJP?",
+      "hi": "फरवरी 2025 में हुए छत्तीसगढ़ के नगरीय निकाय चुनावों में 10 नगर निगमों के महापौर पदों में से कितने भाजपा ने जीते?"
+    },
+    "options": [
+      {
+        "en": "7",
+        "hi": "7"
+      },
+      {
+        "en": "8",
+        "hi": "8"
+      },
+      {
+        "en": "9",
+        "hi": "9"
+      },
+      {
+        "en": "10",
+        "hi": "10"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "The BJP won all 10 mayor posts; mayors were directly elected by voters in these polls (results 15 February 2025).",
+      "hi": "भाजपा ने सभी 10 महापौर पद जीते; इन चुनावों में महापौरों का चुनाव सीधे मतदाताओं द्वारा हुआ (परिणाम 15 फरवरी 2025)।"
+    },
+    "asOf": "February 2025",
+    "src": "https://www.newsonair.gov.in/chhattisgarh-urban-body-elections-bjp-wins-126-congress-wins-39"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Office-holders 2025-26",
+    "format": "pair",
+    "difficulty": 2,
+    "q": {
+      "en": "As of September 2026, which of the following pairs of office and office-holder in Chhattisgarh is NOT correctly matched?",
+      "hi": "सितंबर 2026 की स्थिति में, छत्तीसगढ़ के पद और पदधारी का निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Leader of Opposition – Raman Singh",
+        "hi": "नेता प्रतिपक्ष – रमन सिंह"
+      },
+      {
+        "en": "Chief Secretary – Vikas Sheel",
+        "hi": "मुख्य सचिव – विकास शील"
+      },
+      {
+        "en": "Director General of Police – Arun Dev Gautam",
+        "hi": "पुलिस महानिदेशक – अरुण देव गौतम"
+      },
+      {
+        "en": "Chief Justice, High Court – Krushna Ram Mohapatra",
+        "hi": "मुख्य न्यायाधीश, उच्च न्यायालय – कृष्ण राम महापात्रा"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "Raman Singh is the Speaker of the Vidhan Sabha; the Leader of Opposition is Charandas Mahant (Congress). Justice Krushna Ram Mohapatra, who came from the Orissa High Court, took oath as the 16th Chief Justice on 7 September 2026.",
+      "hi": "रमन सिंह विधानसभा अध्यक्ष हैं; नेता प्रतिपक्ष चरणदास महंत (कांग्रेस) हैं। उड़ीसा उच्च न्यायालय से आए न्यायमूर्ति कृष्ण राम महापात्रा ने 7 सितंबर 2026 को 16वें मुख्य न्यायाधीश के रूप में शपथ ली।"
+    },
+    "asOf": "September 2026",
+    "src": "https://www.uniindia.com/north-india/law-chhattisgarh-justice-krushna-ram-mohapatra/171932"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "New Vidhan Sabha building Nava Raipur",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "While inaugurating the new Vidhan Sabha building at Nava Raipur on 1 November 2025, the Prime Minister unveiled the statue of whom at the Assembly complex?",
+      "hi": "1 नवंबर 2025 को नवा रायपुर में नए विधानसभा भवन का लोकार्पण करते समय प्रधानमंत्री ने विधानसभा परिसर में किसकी प्रतिमा का अनावरण किया?"
+    },
+    "options": [
+      {
+        "en": "Dr. B. R. Ambedkar",
+        "hi": "डॉ. बी. आर. आंबेडकर"
+      },
+      {
+        "en": "Atal Bihari Vajpayee",
+        "hi": "अटल बिहारी वाजपेयी"
+      },
+      {
+        "en": "Pt. Ravishankar Shukla",
+        "hi": "पं. रविशंकर शुक्ल"
+      },
+      {
+        "en": "Sardar Vallabhbhai Patel",
+        "hi": "सरदार वल्लभभाई पटेल"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "PM Modi unveiled a statue of former Prime Minister Atal Bihari Vajpayee, during whose tenure Chhattisgarh was created on 1 November 2000. The new building was inaugurated on the 25th anniversary of the state's formation.",
+      "hi": "प्रधानमंत्री मोदी ने पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की प्रतिमा का अनावरण किया, जिनके कार्यकाल में 1 नवंबर 2000 को छत्तीसगढ़ राज्य बना। नए भवन का लोकार्पण राज्य गठन की 25वीं वर्षगाँठ पर हुआ।"
+    },
+    "asOf": "November 2025",
+    "src": "https://www.newsonair.gov.in/pm-modi-inaugurates-new-chhattisgarh-assembly-building-unveils-atal-bihari-vajpayee-statue-in-nava-raipur"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Tribal Freedom Fighters Museum",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "The Shaheed Veer Narayan Singh Memorial and Tribal Freedom Fighters Museum, described as India's first digital museum of tribal freedom fighters, inaugurated on 1 November 2025, is located at:",
+      "hi": "1 नवंबर 2025 को लोकार्पित शहीद वीर नारायण सिंह स्मारक एवं आदिवासी स्वतंत्रता संग्राम सेनानी संग्रहालय, जिसे जनजातीय स्वतंत्रता सेनानियों का भारत का पहला डिजिटल संग्रहालय बताया गया, कहाँ स्थित है?"
+    },
+    "options": [
+      {
+        "en": "Nava Raipur",
+        "hi": "नवा रायपुर"
+      },
+      {
+        "en": "Jagdalpur",
+        "hi": "जगदलपुर"
+      },
+      {
+        "en": "Bilaspur",
+        "hi": "बिलासपुर"
+      },
+      {
+        "en": "Ambikapur",
+        "hi": "अंबिकापुर"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "PM Modi inaugurated the museum at Nava Raipur on the state's 25th foundation day and also unveiled a horse-mounted statue of Shaheed Veer Narayan Singh.",
+      "hi": "प्रधानमंत्री मोदी ने राज्य के 25वें स्थापना दिवस पर नवा रायपुर में इस संग्रहालय का लोकार्पण किया और शहीद वीर नारायण सिंह की अश्वारोही प्रतिमा का भी अनावरण किया।"
+    },
+    "asOf": "November 2025",
+    "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=2185350"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Rajyotsav 2025 and other events - dignitaries",
+    "format": "match",
+    "difficulty": 2,
+    "q": {
+      "en": "Match the events in Column – I with the dignitaries associated with them in Column – II.",
+      "hi": "कॉलम – I के आयोजनों को कॉलम – II में उनसे संबद्ध गणमान्य व्यक्तियों से सुमेलित कीजिए।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "Presentation of state awards at Rajyotsav 2025 (Rajat Mahotsav)",
+          "hi": "राज्योत्सव 2025 (रजत महोत्सव) में राज्य अलंकरण प्रदान करना"
+        },
+        {
+          "en": "Rajya Alankaran ceremony at Rajyotsav 2026",
+          "hi": "राज्योत्सव 2026 का राज्य अलंकरण समारोह"
+        },
+        {
+          "en": "Inauguration of Bastar Pandum 2026",
+          "hi": "बस्तर पंडुम 2026 का उद्घाटन"
+        },
+        {
+          "en": "Inauguration of the new Vidhan Sabha building",
+          "hi": "नए विधानसभा भवन का लोकार्पण"
+        }
+      ],
+      "right": [
+        {
+          "en": "Amit Shah",
+          "hi": "अमित शाह"
+        },
+        {
+          "en": "Droupadi Murmu",
+          "hi": "द्रौपदी मुर्मु"
+        },
+        {
+          "en": "Narendra Modi",
+          "hi": "नरेन्द्र मोदी"
+        },
+        {
+          "en": "C. P. Radhakrishnan",
+          "hi": "सी. पी. राधाकृष्णन"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-a, 2-d, 3-b, 4-c",
+        "hi": "1-a, 2-d, 3-b, 4-c"
+      },
+      {
+        "en": "1-d, 2-a, 3-c, 4-b",
+        "hi": "1-d, 2-a, 3-c, 4-b"
+      },
+      {
+        "en": "1-c, 2-a, 3-b, 4-d",
+        "hi": "1-c, 2-a, 3-b, 4-d"
+      },
+      {
+        "en": "1-d, 2-a, 3-b, 4-c",
+        "hi": "1-d, 2-a, 3-b, 4-c"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Vice President C. P. Radhakrishnan gave the state awards at Rajyotsav 2025 (held 1–5 November 2025); Amit Shah was chief guest at the Rajya Alankaran ceremony of Rajyotsav 2026 (3 November 2026); President Murmu opened Bastar Pandum 2026 at Jagdalpur; PM Modi inaugurated the new Assembly building on 1 November 2025.",
+      "hi": "उपराष्ट्रपति सी. पी. राधाकृष्णन ने राज्योत्सव 2025 (1–5 नवंबर 2025) में राज्य अलंकरण प्रदान किए; अमित शाह राज्योत्सव 2026 के राज्य अलंकरण समारोह (3 नवंबर 2026) के मुख्य अतिथि थे; राष्ट्रपति मुर्मु ने जगदलपुर में बस्तर पंडुम 2026 का उद्घाटन किया; प्रधानमंत्री मोदी ने 1 नवंबर 2025 को नए विधानसभा भवन का लोकार्पण किया।"
+    },
+    "asOf": "November 2026",
+    "src": "https://newsable.asianetnews.com/india/amit-shah-highlights-chhattisgarh-progress-at-rajyotsav-2026-event-articleshow-pn6i40o"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Anti-Naxal milestones chronology",
+    "format": "chronology",
+    "difficulty": 3,
+    "q": {
+      "en": "Arrange the following events related to the campaign against Left Wing Extremism in chronological order:",
+      "hi": "वामपंथी उग्रवाद के विरुद्ध अभियान से संबंधित निम्नलिखित घटनाओं को कालानुक्रम में व्यवस्थित कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Top Maoist commander Madvi Hidma killed in an encounter",
+        "hi": "शीर्ष माओवादी कमांडर माड़वी हिड़मा मुठभेड़ में मारा गया"
+      },
+      {
+        "en": "Chhattisgarh declared free of Left Wing Extremism by the Chief Minister",
+        "hi": "मुख्यमंत्री द्वारा छत्तीसगढ़ को वामपंथी उग्रवाद मुक्त घोषित किया गया"
+      },
+      {
+        "en": "CPI (Maoist) general secretary Basavaraju killed in Abujhmad",
+        "hi": "भाकपा (माओवादी) महासचिव बसवराजू अबूझमाड़ में मारा गया"
+      },
+      {
+        "en": "Abujhmad and North Bastar declared Maoist-free by the Union Home Minister",
+        "hi": "केंद्रीय गृह मंत्री द्वारा अबूझमाड़ और उत्तर बस्तर को माओवादी मुक्त घोषित किया गया"
+      }
+    ],
+    "options": [
+      {
+        "en": "3, 1, 4, 2",
+        "hi": "3, 1, 4, 2"
+      },
+      {
+        "en": "3, 4, 1, 2",
+        "hi": "3, 4, 1, 2"
+      },
+      {
+        "en": "4, 3, 1, 2",
+        "hi": "4, 3, 1, 2"
+      },
+      {
+        "en": "3, 4, 2, 1",
+        "hi": "3, 4, 2, 1"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "Basavaraju was killed on 21 May 2025, Amit Shah declared Abujhmad and North Bastar Maoist-free on 16 October 2025, Hidma was killed on 18 November 2025 (in Andhra Pradesh) and Chief Minister Vishnu Deo Sai declared the state LWE-free on 31 March 2026, the Centre's deadline.",
+      "hi": "बसवराजू 21 मई 2025 को मारा गया, अमित शाह ने 16 अक्टूबर 2025 को अबूझमाड़ और उत्तर बस्तर को माओवादी मुक्त घोषित किया, हिड़मा 18 नवंबर 2025 को (आंध्र प्रदेश में) मारा गया और मुख्यमंत्री विष्णु देव साय ने केंद्र की समय-सीमा 31 मार्च 2026 को राज्य को वामपंथी उग्रवाद मुक्त घोषित किया।"
+    },
+    "asOf": "March 2026",
+    "src": "https://www.deccanchronicle.com/nation/cgarh-chhattisgarh-naxal-free-march-31-historic-day-for-state-says-sai-1947702"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Vinod Kumar Shukla Jnanpith",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "Vinod Kumar Shukla, the first writer from Chhattisgarh to be selected for the Jnanpith Award (announced in March 2025), received which edition of the award?",
+      "hi": "छत्तीसगढ़ से ज्ञानपीठ पुरस्कार के लिए चुने जाने वाले पहले साहित्यकार विनोद कुमार शुक्ल (घोषणा मार्च 2025) को कौन सा ज्ञानपीठ पुरस्कार मिला?"
+    },
+    "options": [
+      {
+        "en": "57th",
+        "hi": "57वाँ"
+      },
+      {
+        "en": "58th",
+        "hi": "58वाँ"
+      },
+      {
+        "en": "59th",
+        "hi": "59वाँ"
+      },
+      {
+        "en": "60th",
+        "hi": "60वाँ"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "He was selected for the 59th Jnanpith (for 2024) on 22 March 2025. The 60th Jnanpith (for 2025) went to Tamil poet R. Vairamuthu.",
+      "hi": "22 मार्च 2025 को उन्हें 59वें ज्ञानपीठ (वर्ष 2024 हेतु) के लिए चुना गया। 60वाँ ज्ञानपीठ (वर्ष 2025 हेतु) तमिल कवि आर. वैरमुत्तु को मिला।"
+    },
+    "asOf": "March 2025",
+    "src": "https://www.deccanherald.com/india/hindi-writer-vinod-kumar-shukla-selected-for-59th-jnanpith-award-3458153"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Padma Shri 2026 from Chhattisgarh",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {
+      "en": "Consider the following statements about the Padma awards 2026:",
+      "hi": "पद्म पुरस्कार 2026 के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Budhri Tati of Chhattisgarh was selected for the Padma Shri.",
+        "hi": "छत्तीसगढ़ की बुधरी ताती को पद्मश्री के लिए चुना गया।"
+      },
+      {
+        "en": "Dr. Ramchandra Godbole and Sunita Godbole were selected for the Padma Shri for their tribal health work in Bastar.",
+        "hi": "डॉ. रामचंद्र गोडबोले और सुनीता गोडबोले को बस्तर में जनजातीय स्वास्थ्य कार्य के लिए पद्मश्री हेतु चुना गया।"
+      },
+      {
+        "en": "The awards were announced on the eve of Independence Day 2025.",
+        "hi": "इन पुरस्कारों की घोषणा स्वतंत्रता दिवस 2025 की पूर्व संध्या पर की गई।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "1 and 2",
+        "hi": "1 और 2"
+      },
+      {
+        "en": "2 and 3",
+        "hi": "2 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "Budhri Tati and the Godbole couple were among the 113 Padma Shri awardees of 2026. Padma awards are announced on the eve of Republic Day; the 2026 list came on 25 January 2026.",
+      "hi": "बुधरी ताती और गोडबोले दंपती 2026 के 113 पद्मश्री प्राप्तकर्ताओं में शामिल थे। पद्म पुरस्कारों की घोषणा गणतंत्र दिवस की पूर्व संध्या पर होती है; 2026 की सूची 25 जनवरी 2026 को आई।"
+    },
+    "asOf": "January 2026",
+    "src": "https://organiser.org/2026/01/25/336868/bharat/padma-awards-2026-113-padma-shri-awards-recognise-unsung-heroes-of-bharat/"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Bastar Pandum 2026",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "President Droupadi Murmu inaugurated Bastar Pandum 2026 on 7 February 2026 at:",
+      "hi": "राष्ट्रपति द्रौपदी मुर्मु ने 7 फरवरी 2026 को बस्तर पंडुम 2026 का उद्घाटन कहाँ किया?"
+    },
+    "options": [
+      {
+        "en": "Raipur",
+        "hi": "रायपुर"
+      },
+      {
+        "en": "Dantewada",
+        "hi": "दंतेवाड़ा"
+      },
+      {
+        "en": "Kondagaon",
+        "hi": "कोंडागांव"
+      },
+      {
+        "en": "Jagdalpur",
+        "hi": "जगदलपुर"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Bastar Pandum 2026, a festival of Bastar's tribal culture, was held at Jagdalpur from 7 to 9 February 2026 and was expanded to twelve competitive categories.",
+      "hi": "बस्तर की जनजातीय संस्कृति का उत्सव बस्तर पंडुम 2026, 7 से 9 फरवरी 2026 तक जगदलपुर में आयोजित हुआ और इसे बारह प्रतियोगी श्रेणियों तक विस्तारित किया गया।"
+    },
+    "asOf": "February 2026",
+    "src": "https://www.presidentofindia.gov.in/press_releases/president-india-inaugurates-bastar-pandum-2026-jagdalpur"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Sports achievements 2025-26",
+    "format": "negative",
+    "difficulty": 3,
+    "q": {
+      "en": "Which of the following statements about sports achievements of Chhattisgarh in 2025-26 is NOT correct?",
+      "hi": "2025-26 में छत्तीसगढ़ की खेल उपलब्धियों के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Sanju Devi was named Player of the Championship at the Women's Kabaddi World Cup held in Dhaka.",
+        "hi": "ढाका में आयोजित महिला कबड्डी विश्व कप में संजू देवी को प्लेयर ऑफ द चैंपियनशिप चुना गया।"
+      },
+      {
+        "en": "India won the Women's Kabaddi World Cup held in Dhaka.",
+        "hi": "ढाका में आयोजित महिला कबड्डी विश्व कप भारत ने जीता।"
+      },
+      {
+        "en": "Chhattisgarh's women's football team defeated Odisha in the final of the Khelo India Tribal Games 2026.",
+        "hi": "खेलो इंडिया ट्राइबल गेम्स 2026 के फाइनल में छत्तीसगढ़ की महिला फुटबॉल टीम ने ओडिशा को हराया।"
+      },
+      {
+        "en": "Chhattisgarh was the host state of the Khelo India Tribal Games 2026.",
+        "hi": "खेलो इंडिया ट्राइबल गेम्स 2026 का मेजबान राज्य छत्तीसगढ़ था।"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Hosts Chhattisgarh won the women's football gold by beating Jharkhand (not Odisha) 1-0 in the final at Raipur, captain Kiran Pisda scoring. In the Women's Kabaddi World Cup final at Dhaka (November 2025) India beat Chinese Taipei 35-28, and Sanju Devi of Chhattisgarh was Player of the Championship.",
+      "hi": "मेजबान छत्तीसगढ़ की महिला टीम ने रायपुर में हुए फाइनल में झारखंड (ओडिशा नहीं) को 1-0 से हराकर फुटबॉल स्वर्ण जीता; गोल कप्तान किरण पिस्दा ने किया। ढाका में महिला कबड्डी विश्व कप के फाइनल (नवंबर 2025) में भारत ने चीनी ताइपे को 35-28 से हराया और छत्तीसगढ़ की संजू देवी प्लेयर ऑफ द चैंपियनशिप रहीं।"
+    },
+    "asOf": "April 2026",
+    "src": "https://ianslive.in/kitg-2026-day-9-chhattisgarh-clinch-womens-football-gold-soren-reethushree-nagini-claim-double-in-athletics--20260402204920"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Kopra Reservoir Ramsar site",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Kopra Reservoir, which became Chhattisgarh's first Ramsar site in December 2025, is located in which district?",
+      "hi": "दिसंबर 2025 में छत्तीसगढ़ का पहला रामसर स्थल बना कोपरा जलाशय किस जिले में स्थित है?"
+    },
+    "options": [
+      {
+        "en": "Bilaspur",
+        "hi": "बिलासपुर"
+      },
+      {
+        "en": "Korba",
+        "hi": "कोरबा"
+      },
+      {
+        "en": "Mungeli",
+        "hi": "मुंगेली"
+      },
+      {
+        "en": "Janjgir-Champa",
+        "hi": "जांजगीर-चांपा"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "Kopra Reservoir in Bilaspur district was listed as Ramsar Site no. 2583 in December 2025, along with Siliserh Lake of Rajasthan.",
+      "hi": "बिलासपुर जिले का कोपरा जलाशय दिसंबर 2025 में रामसर स्थल क्रमांक 2583 के रूप में सूचीबद्ध हुआ; उसी समय राजस्थान की सिलीसेढ़ झील भी जोड़ी गई।"
+    },
+    "asOf": "December 2025",
+    "src": "https://www.deccanchronicle.com/nation/kopra-reservoir-becomes-chhattisgarhs-first-ramsar-site-sai-hails-global-recognition-of-water-body-1923756"
+  }
+]

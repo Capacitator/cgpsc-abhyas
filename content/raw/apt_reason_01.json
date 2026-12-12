@@ -1,0 +1,167 @@
+[
+  {
+    "topic": "APT_REASON", "subtopic": "Letter-shift coding", "format": "direct", "difficulty": 2,
+    "q": {"en": "In a certain code MOTHER is written as NNUGFQ. How is FOREST written in that code?", "hi": "किसी निश्चित कूट भाषा में MOTHER को NNUGFQ लिखा जाता है। उसी कूट भाषा में FOREST को कैसे लिखा जाएगा?"},
+    "options": [
+      {"en": "GPSFTU", "hi": "GPSFTU"},
+      {"en": "GNSDTS", "hi": "GNSDTS"},
+      {"en": "EPQFRU", "hi": "EPQFRU"},
+      {"en": "GNSFTS", "hi": "GNSFTS"}
+    ],
+    "answer": 1,
+    "exp": {"en": "The letters are shifted +1, -1, +1, -1, +1, -1 in turn (M→N, O→N, T→U, H→G, E→F, R→Q). So F→G, O→N, R→S, E→D, S→T, T→S gives GNSDTS. GPSFTU wrongly shifts every letter by +1.", "hi": "अक्षरों को क्रमशः +1, -1, +1, -1, +1, -1 खिसकाया गया है (M→N, O→N, T→U, H→G, E→F, R→Q)। अतः F→G, O→N, R→S, E→D, S→T, T→S से GNSDTS प्राप्त होता है। GPSFTU में भूलवश हर अक्षर को +1 खिसकाया गया है।"}
+  },
+  {
+    "topic": "APT_REASON", "subtopic": "Letter-to-digit coding", "format": "match", "difficulty": 2,
+    "q": {"en": "In a coded language MANGO is written as 41936 and TIGER as 57328. Using the same code, match the words in Column – I with their codes in Column – II.", "hi": "किसी कूट भाषा में MANGO को 41936 तथा TIGER को 57328 लिखा जाता है। इसी कूट के आधार पर कॉलम – I के शब्दों को कॉलम – II के कूटों से सुमेलित कीजिए।"},
+    "match": {
+      "left": [{"en": "RAGE", "hi": "RAGE"}, {"en": "NOTE", "hi": "NOTE"}, {"en": "GIANT", "hi": "GIANT"}, {"en": "MOAN", "hi": "MOAN"}],
+      "right": [{"en": "37195", "hi": "37195"}, {"en": "4619", "hi": "4619"}, {"en": "9652", "hi": "9652"}, {"en": "8132", "hi": "8132"}]
+    },
+    "options": [
+      {"en": "1-d, 2-a, 3-c, 4-b", "hi": "1-d, 2-a, 3-c, 4-b"},
+      {"en": "1-c, 2-d, 3-a, 4-b", "hi": "1-c, 2-d, 3-a, 4-b"},
+      {"en": "1-d, 2-c, 3-a, 4-b", "hi": "1-d, 2-c, 3-a, 4-b"},
+      {"en": "1-b, 2-c, 3-a, 4-d", "hi": "1-b, 2-c, 3-a, 4-d"}
+    ],
+    "answer": 2,
+    "exp": {"en": "Each letter has a fixed digit: M=4, A=1, N=9, G=3, O=6, T=5, I=7, E=2, R=8. So RAGE = 8132, NOTE = 9652, GIANT = 37195 and MOAN = 4619.", "hi": "प्रत्येक अक्षर का एक निश्चित अंक है: M=4, A=1, N=9, G=3, O=6, T=5, I=7, E=2, R=8। अतः RAGE = 8132, NOTE = 9652, GIANT = 37195 तथा MOAN = 4619।"}
+  },
+  {
+    "topic": "APT_REASON", "subtopic": "Sentence coding", "format": "statements", "difficulty": 3,
+    "q": {"en": "In a coded language 'lo mi ra' means 'eat fresh fruit', 'ra pu ne' means 'fruit is sweet' and 'ne mi ka' means 'sweet fresh mango'. Consider the following statements:", "hi": "किसी कूट भाषा में 'lo mi ra' का अर्थ 'ताज़ा फल खाओ', 'ra pu ne' का अर्थ 'फल मीठा है' तथा 'ne mi ka' का अर्थ 'मीठा ताज़ा आम' है। निम्नलिखित कथनों पर विचार कीजिए:"},
+    "statements": [
+      {"en": "'mi' means 'fresh'.", "hi": "'mi' का अर्थ 'ताज़ा' है।"},
+      {"en": "'ka' means 'mango'.", "hi": "'ka' का अर्थ 'आम' है।"},
+      {"en": "'pu' means 'sweet'.", "hi": "'pu' का अर्थ 'मीठा' है।"}
+    ],
+    "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+    "options": [
+      {"en": "Only 1", "hi": "केवल 1"},
+      {"en": "1 and 2", "hi": "1 और 2"},
+      {"en": "2 and 3", "hi": "2 और 3"},
+      {"en": "1, 2 and 3", "hi": "1, 2 और 3"}
+    ],
+    "answer": 1, "shuffle": false,
+    "exp": {"en": "'fruit' is common to sentences 1 and 2, so ra = fruit; 'sweet' is common to 2 and 3, so ne = sweet; 'fresh' is common to 1 and 3, so mi = fresh. The leftover words give ka = mango, lo = eat and pu = is, so statement 3 is wrong.", "hi": "'फल' वाक्य 1 और 2 में उभयनिष्ठ है, अतः ra = फल; 'मीठा' वाक्य 2 और 3 में उभयनिष्ठ है, अतः ne = मीठा; 'ताज़ा' वाक्य 1 और 3 में उभयनिष्ठ है, अतः mi = ताज़ा। शेष शब्दों से ka = आम, lo = खाओ तथा pu = है, इसलिए कथन 3 गलत है।"}
+  },
+  {
+    "topic": "APT_REASON", "subtopic": "Word substitution coding", "format": "direct", "difficulty": 1,
+    "q": {"en": "If 'cloud' is called 'river', 'river' is called 'road', 'road' is called 'train', 'train' is called 'tree' and 'tree' is called 'house', then where do fish live?", "hi": "यदि 'बादल' को 'नदी', 'नदी' को 'सड़क', 'सड़क' को 'रेलगाड़ी', 'रेलगाड़ी' को 'पेड़' तथा 'पेड़' को 'घर' कहा जाता है, तो मछलियाँ कहाँ रहती हैं?"},
+    "options": [
+      {"en": "River", "hi": "नदी"},
+      {"en": "Train", "hi": "रेलगाड़ी"},
+      {"en": "Cloud", "hi": "बादल"},
+      {"en": "Road", "hi": "सड़क"}
+    ],
+    "answer": 3,
+    "exp": {"en": "Fish actually live in a river, and in this code 'river' is called 'road'. 'River' is the tempting trap: it is the real object, not its coded name.", "hi": "मछलियाँ वास्तव में नदी में रहती हैं और इस कूट में 'नदी' को 'सड़क' कहा जाता है। 'नदी' आकर्षक जाल है: वह वास्तविक वस्तु है, उसका कूट नाम नहीं।"}
+  },
+  {
+    "topic": "APT_REASON", "subtopic": "Wrong number in series", "format": "numeric", "difficulty": 2,
+    "q": {"en": "Find the wrong number in the series: 4, 8, 11, 22, 26, 50, 53", "hi": "श्रेणी में गलत संख्या ज्ञात कीजिए: 4, 8, 11, 22, 26, 50, 53"},
+    "options": [
+      {"en": "8", "hi": "8"},
+      {"en": "22", "hi": "22"},
+      {"en": "26", "hi": "26"},
+      {"en": "50", "hi": "50"}
+    ],
+    "answer": 2,
+    "exp": {"en": "The steps alternate ×2 and +3: 4×2 = 8, 8+3 = 11, 11×2 = 22, 22+3 = 25, 25×2 = 50, 50+3 = 53. So 26 should be 25; the following 50 confirms it.", "hi": "क्रमशः ×2 और +3 का नियम है: 4×2 = 8, 8+3 = 11, 11×2 = 22, 22+3 = 25, 25×2 = 50, 50+3 = 53। अतः 26 के स्थान पर 25 होना चाहिए; अगला पद 50 इसकी पुष्टि करता है।"}
+  },
+  {
+    "topic": "APT_REASON", "subtopic": "Interleaved letter series", "format": "direct", "difficulty": 1,
+    "q": {"en": "Which letter pair will replace the question mark in the series? BD, YW, FH, US, JL, ?", "hi": "श्रेणी में प्रश्नचिह्न के स्थान पर कौन सा अक्षर-युग्म आएगा? BD, YW, FH, US, JL, ?"},
+    "options": [
+      {"en": "QO", "hi": "QO"},
+      {"en": "RP", "hi": "RP"},
+      {"en": "PN", "hi": "PN"},
+      {"en": "OQ", "hi": "OQ"}
+    ],
+    "answer": 0,
+    "exp": {"en": "Two series are interleaved. Odd terms BD, FH, JL move 4 letters forward; even terms YW, US move 4 letters back, so the next is U−4 = Q and S−4 = O, i.e. QO.", "hi": "इसमें दो श्रेणियाँ एक के बाद एक चल रही हैं। विषम पद BD, FH, JL में 4 अक्षर आगे बढ़ते हैं; सम पद YW, US में 4 अक्षर पीछे जाते हैं, अतः अगला पद U−4 = Q और S−4 = O, अर्थात QO है।"}
+  },
+  {
+    "topic": "APT_REASON", "subtopic": "Letter-cluster analogy", "format": "direct", "difficulty": 3,
+    "q": {"en": "BAYZ is related to DCWX in a certain way. In the same way HGST is related to which of the following?", "hi": "BAYZ का DCWX से एक निश्चित संबंध है। उसी प्रकार HGST का संबंध निम्नलिखित में से किससे है?"},
+    "options": [
+      {"en": "JIRQ", "hi": "JIRQ"},
+      {"en": "IJQR", "hi": "IJQR"},
+      {"en": "KJPQ", "hi": "KJPQ"},
+      {"en": "JIQR", "hi": "JIQR"}
+    ],
+    "answer": 3,
+    "exp": {"en": "The first two letters move 2 forward (B→D, A→C) and the last two move 2 back (Y→W, Z→X). So H→J, G→I, S→Q, T→R gives JIQR. Note the last two letters are the opposites of the first two (position sum 27), and JIQR keeps this too.", "hi": "पहले दो अक्षर 2 आगे बढ़ते हैं (B→D, A→C) और अंतिम दो 2 पीछे जाते हैं (Y→W, Z→X)। अतः H→J, G→I, S→Q, T→R से JIQR मिलता है। ध्यान दें कि अंतिम दो अक्षर पहले दो के विपरीत अक्षर हैं (स्थानों का योग 27), और JIQR में भी यह बना रहता है।"}
+  },
+  {
+    "topic": "APT_REASON", "subtopic": "Number set analogy", "format": "direct", "difficulty": 1,
+    "q": {"en": "Select the set from the options which follows the same rule as the set (7, 28, 56).", "hi": "विकल्पों में से वह समुच्चय चुनिए जो समुच्चय (7, 28, 56) के समान नियम का पालन करता है।"},
+    "options": [
+      {"en": "(6, 24, 30)", "hi": "(6, 24, 30)"},
+      {"en": "(5, 20, 40)", "hi": "(5, 20, 40)"},
+      {"en": "(8, 16, 64)", "hi": "(8, 16, 64)"},
+      {"en": "(9, 36, 81)", "hi": "(9, 36, 81)"}
+    ],
+    "answer": 1,
+    "exp": {"en": "7 × 4 = 28 and 28 × 2 = 56. Likewise 5 × 4 = 20 and 20 × 2 = 40. (8, 16, 64) uses ×2 then ×4, the reverse order.", "hi": "7 × 4 = 28 तथा 28 × 2 = 56। इसी प्रकार 5 × 4 = 20 तथा 20 × 2 = 40। (8, 16, 64) में पहले ×2 फिर ×4 है, अर्थात उल्टा क्रम।"}
+  },
+  {
+    "topic": "APT_REASON", "subtopic": "Word analogy: instrument and function", "format": "pair", "difficulty": 2,
+    "q": {"en": "Thermometer : Temperature. Which of the following pairs shows the same relationship?", "hi": "थर्मामीटर : तापमान। निम्नलिखित में से कौन सा युग्म समान संबंध दर्शाता है?"},
+    "options": [
+      {"en": "Odometer : Speed", "hi": "ओडोमीटर : चाल"},
+      {"en": "Hygrometer : Rainfall", "hi": "हाइग्रोमीटर : वर्षा"},
+      {"en": "Barometer : Atmospheric pressure", "hi": "बैरोमीटर : वायुमंडलीय दाब"},
+      {"en": "Ammeter : Voltage", "hi": "अमीटर : वोल्टेज"}
+    ],
+    "answer": 2,
+    "exp": {"en": "A thermometer measures temperature and a barometer measures atmospheric pressure. An odometer measures distance travelled (speed is shown by a speedometer), a hygrometer measures humidity and an ammeter measures current.", "hi": "थर्मामीटर तापमान मापता है और बैरोमीटर वायुमंडलीय दाब। ओडोमीटर तय की गई दूरी मापता है (चाल स्पीडोमीटर बताता है), हाइग्रोमीटर आर्द्रता तथा अमीटर विद्युत धारा मापता है।"}
+  },
+  {
+    "topic": "APT_REASON", "subtopic": "Odd number out", "format": "assertion_reason", "difficulty": 2,
+    "q": {"en": "Read the following Assertion and Reason about the numbers 153, 279, 423 and 517, and choose the correct option.", "hi": "संख्याओं 153, 279, 423 और 517 के संबंध में निम्नलिखित अभिकथन और कारण को पढ़िए तथा सही विकल्प चुनिए।"},
+    "statements": [
+      {"en": "Assertion (A): 517 is the odd one out among these numbers.", "hi": "अभिकथन (A): इन संख्याओं में 517 भिन्न (बेमेल) है।"},
+      {"en": "Reason (R): A number is divisible by 9 if the sum of its digits is divisible by 9.", "hi": "कारण (R): कोई संख्या 9 से विभाज्य होती है यदि उसके अंकों का योग 9 से विभाज्य हो।"}
+    ],
+    "options": [
+      {"en": "Both (A) and (R) are true and (R) is the correct explanation of (A).", "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है।"},
+      {"en": "Both (A) and (R) are true but (R) is not the correct explanation of (A).", "hi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है।"},
+      {"en": "(A) is true but (R) is false.", "hi": "(A) सही है परंतु (R) गलत है।"},
+      {"en": "(A) is false but (R) is true.", "hi": "(A) गलत है परंतु (R) सही है।"}
+    ],
+    "answer": 0, "shuffle": false,
+    "exp": {"en": "Digit sums are 153 → 9, 279 → 18, 423 → 9, but 517 → 13. So 153 (9×17), 279 (9×31) and 423 (9×47) are multiples of 9 while 517 (11×47) is not; the divisibility rule in R is exactly what singles it out.", "hi": "अंकों का योग: 153 → 9, 279 → 18, 423 → 9, परंतु 517 → 13। अतः 153 (9×17), 279 (9×31) और 423 (9×47) 9 के गुणज हैं जबकि 517 (11×47) नहीं; R का विभाज्यता नियम ही इसे भिन्न सिद्ध करता है।"}
+  },
+  {
+    "topic": "APT_REASON", "subtopic": "Odd pair out", "format": "negative", "difficulty": 1,
+    "q": {"en": "In which of the following pairs is the relationship NOT the same as in the other three?", "hi": "निम्नलिखित में से किस युग्म में संबंध अन्य तीन के समान नहीं है?"},
+    "options": [
+      {"en": "Horse – Foal", "hi": "घोड़ा – बछेड़ा"},
+      {"en": "Sheep – Lamb", "hi": "भेड़ – मेमना"},
+      {"en": "Goat – Kid", "hi": "बकरी – किड (बकरी का बच्चा)"},
+      {"en": "Duck – Drake", "hi": "बत्तख – नर बत्तख (ड्रेक)"}
+    ],
+    "answer": 3,
+    "exp": {"en": "Foal, lamb and kid are the young of horse, sheep and goat. A drake is an adult male duck; the young of a duck is a duckling.", "hi": "बछेड़ा, मेमना और किड क्रमशः घोड़े, भेड़ और बकरी के बच्चे हैं। ड्रेक वयस्क नर बत्तख है; बत्तख के बच्चे को डकलिंग (बत्तख का चूज़ा) कहते हैं।"}
+  },
+  {
+    "topic": "APT_REASON", "subtopic": "Dictionary order", "format": "chronology", "difficulty": 2,
+    "q": {"en": "Arrange the following words in the order in which they appear in an English dictionary.", "hi": "निम्नलिखित शब्दों को अंग्रेज़ी शब्दकोश में आने वाले क्रम में व्यवस्थित कीजिए।"},
+    "statements": [
+      {"en": "Compute", "hi": "Compute"},
+      {"en": "Compass", "hi": "Compass"},
+      {"en": "Compete", "hi": "Compete"},
+      {"en": "Complain", "hi": "Complain"},
+      {"en": "Compact", "hi": "Compact"}
+    ],
+    "options": [
+      {"en": "5, 2, 3, 4, 1", "hi": "5, 2, 3, 4, 1"},
+      {"en": "2, 5, 3, 4, 1", "hi": "2, 5, 3, 4, 1"},
+      {"en": "5, 2, 4, 3, 1", "hi": "5, 2, 4, 3, 1"},
+      {"en": "5, 3, 2, 4, 1", "hi": "5, 3, 2, 4, 1"}
+    ],
+    "answer": 0, "shuffle": false,
+    "exp": {"en": "All begin with COMP, so compare the 5th letter: a, e, l, u. The two 'compa' words split at the 6th letter (c before s): Compact, Compass, Compete, Complain, Compute.", "hi": "सभी शब्द COMP से शुरू होते हैं, अतः पाँचवाँ अक्षर देखें: a, e, l, u। 'compa' वाले दो शब्दों में छठा अक्षर निर्णय करता है (c पहले, s बाद में): Compact, Compass, Compete, Complain, Compute।"}
+  }
+]

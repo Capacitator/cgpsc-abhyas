@@ -1,0 +1,902 @@
+[
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 1,
+  "q": "From the given options below which one word is according to its alphabetical vowels order?",
+  "options": [
+   "DILATE",
+   "FACILE",
+   "REPAIR",
+   "MEDICO"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Vowels in alphabetical order"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 3,
+  "q": "Below the given statement four logic options are given. Choose the most suitable logic option. Statement: White clothes are most likely worn in summer season because:",
+  "options": [
+   "they are thin and cold",
+   "they are easily available in summer season",
+   "they are non-absorbent of heat",
+   "they are easily washed"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Statement and reason"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 6,
+  "q": "If 'Water' is called 'Food', 'Food' is called 'Tree', 'Tree' is called 'Sky', 'Sky' is called 'Well', 'Well' is called 'Pond', then what will bear 'Fruit'?",
+  "options": [
+   "Sky",
+   "Tree",
+   "Food",
+   "Well"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Word substitution coding"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 7,
+  "q": "In a certain code SERIAL is written as OBPODL. How is ENTICE written in that code?",
+  "options": [
+   "SMDFDJ",
+   "QBKHLF",
+   "QKBHFL",
+   "RKBHFL"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Letter coding-decoding"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 8,
+  "q": "Two statements are given below followed by four inferences. Choose the most suitable option. Statements: 1. All men are women. 2. All women are eccentric. Inferences: I. All men are eccentric. II. All eccentric are men. III. Some eccentric are men. IV. Some eccentric are women.",
+  "options": [
+   "No inference follows",
+   "All inferences follow",
+   "Only inferences I, III and IV follow",
+   "Only inferences II and III follow"
+  ],
+  "format": "statements",
+  "topic": "APT_REASON",
+  "subtopic": "Syllogism"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 9,
+  "q": "Which one of the options given is the meaningful descending order of the following words? 1. Major 2. Captain 3. Colonel 4. Brigadier 5. Lieutenant General",
+  "options": [
+   "3, 4, 2, 5, 1",
+   "5, 4, 3, 1, 2",
+   "5, 1, 4, 2, 3",
+   "4, 5, 1, 3, 2"
+  ],
+  "format": "chronology",
+  "topic": "APT_REASON",
+  "subtopic": "Meaningful order of army ranks"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 12,
+  "q": "The rule which has been followed in the set (15, 30, 90), select that set from the options which follows this same rule.",
+  "options": [
+   "(12, 24, 26)",
+   "(20, 30, 40)",
+   "(12, 24, 72)",
+   "(6, 18, 54)"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Number set analogy"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 14,
+  "q": "Choose the related word from the options. Writer : Pen :: Artist : ?",
+  "options": [
+   "Painting Brush",
+   "Canvas",
+   "Tailor",
+   "Class"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Word analogy"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 17,
+  "q": "As 'Earth' is related to 'Sun' in the same way 'Moon' is related to which one of the following?",
+  "options": [
+   "Circumambulation path",
+   "Globe",
+   "Star",
+   "Earth"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Word analogy"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 19,
+  "q": "Find out wrong number in the series. 6, 9, 15, 22, 51, 99",
+  "options": [
+   "9",
+   "22",
+   "51",
+   "99"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Wrong number in series"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 23,
+  "q": "Find out the missing value from given options. [Circle divided in four quadrants: ?, 9 (top); 33, 17 (bottom)]",
+  "options": [
+   "55",
+   "61",
+   "65",
+   "69"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Missing number in figure"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 25,
+  "q": "The equations given in options, replacing '÷ and +' and '12 and 18' with each other, which one will become correct?",
+  "options": [
+   "(18 ÷ 6) ÷ 12 = 2",
+   "(72 [? ] 18) [?] 18 = 72 [operators obscured by handwriting]",
+   "(90 × 18) ÷ 18 = 60",
+   "(12 + 6) × 18 = 36"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Symbol and number interchange"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 27,
+  "q": "Which one of the diagrams given in options represents the relationship among Sun, Moon and Star? [(A) two circles inside a large circle; (B) three separate circles; (C) two overlapping circles with a separate circle; (D) circle within circle plus separate circle]",
+  "options": [
+   "Diagram A",
+   "Diagram B",
+   "Diagram C",
+   "Diagram D"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Venn diagram relationship"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 34,
+  "q": "Which option is different from others?",
+  "options": [
+   "Window",
+   "Land",
+   "Roof",
+   "Wall"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Odd one out"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 36,
+  "q": "Arrange the words given below according to the sequence of words written in a dictionary. 1. Noble 2. Nobilitary 3. Noblesse 4. Nobility 5. Nobble",
+  "options": [
+   "3, 4, 1, 2, 5",
+   "5, 2, 4, 1, 3",
+   "2, 4, 3, 5, 1",
+   "1, 4, 3, 2, 5"
+  ],
+  "format": "chronology",
+  "topic": "APT_REASON",
+  "subtopic": "Dictionary order"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 39,
+  "q": "A person on a moped goes towards south from a place and goes 4 km, then turns left and goes 2 km, then turns right and goes 4 km. In which direction is he now?",
+  "options": [
+   "East",
+   "West",
+   "North",
+   "South"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Direction sense"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 43,
+  "q": "Five boys P, Q, R, S and T are sitting in a park in circular way. P is facing South-West direction, S is facing South-East direction. Q and T are in order exactly in front of P and S and R, S and Q are equidistant from each other. In which direction is R facing?",
+  "options": [
+   "East",
+   "West",
+   "North",
+   "South"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Direction and seating"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 47,
+  "q": "Choose the odd one out.",
+  "options": [
+   "201",
+   "156",
+   "273",
+   "345"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Odd number out"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 55,
+  "q": "Sunil was born on October 4, 1999. Shammi was born 6 days before Sunil. That year Independence Day in India was celebrated on Sunday. On which day Shammi was born?",
+  "options": [
+   "Sunday",
+   "Monday",
+   "Tuesday",
+   "Wednesday"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "calendar day"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 57,
+  "q": "I walked 5 km towards North from my house. Then I turned right and walked 3 km. Again, I turned right and walked 1 km. Now how far am I from my house?",
+  "options": [
+   "5 km",
+   "4 km",
+   "3 km",
+   "2 km"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "direction and distance"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 60,
+  "q": "In a coded language CALCUTTA is written as 82589668 and DELHI as 73541. How can CALICUT be written in that coded language?",
+  "options": [
+   "8543691",
+   "5978013",
+   "8251896",
+   "5279431"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "coding-decoding"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 62,
+  "q": "Choose the correct missing number from the given options in the following: Row 1: 2 cm, 7 cm, 9 cm, 18 cm, 36 cm, 72 cm; Row 2: 157, 150, 141, 123, 87, ?",
+  "options": [
+   "69",
+   "51",
+   "36",
+   "15"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "missing number table"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 63,
+  "q": "In a coded language '526' means 'Sky is blue', '24' means 'Blue colour' and '436' means 'Colour is fun'. Then which number has been used for 'Fun'?",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "6"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "coding-decoding"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 66,
+  "q": "At what time between 6 and 7, hour and minute hands of a clock will be together?",
+  "options": [
+   "32 8/11 minutes past 6",
+   "30 8/11 minutes past 6",
+   "32 5/7 minutes past 6",
+   "34 8/11 minutes past 6"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "clock hands"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 70,
+  "q": "Choose that word from the options which cannot be formed from the letters of the word \"REFORMATION\".",
+  "options": [
+   "MOTION",
+   "FORMAT",
+   "REFRAIN",
+   "REFRACT"
+  ],
+  "format": "negative",
+  "topic": "APT_REASON",
+  "subtopic": "word formation"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 71,
+  "q": "Choose the odd one out.",
+  "options": [
+   "Cow - Calf",
+   "Lioness - Cub",
+   "Daughter - Sister",
+   "Bitch - Puppy"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "odd one out pairs"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 72,
+  "q": "Four inferences are given on the basis of two statements below. Choose the most suitable option. Statement: 1. India is becoming an industrialist nation. 2. Pollution is connected problem with industrialization. Inference: I. All industrialist centres are polluted. II. India is polluted. III. Polluted nation is industrialized. IV. India may be polluted.",
+  "options": [
+   "Only II",
+   "Only IV",
+   "Only I and III",
+   "None"
+  ],
+  "format": "statements",
+  "topic": "APT_REASON",
+  "subtopic": "statement and inference"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 74,
+  "q": "Among her children Ram and Rekha are very dear to Ganga. Rekha is mother of Sharat who is very dear to his maternal uncle Mithun. The head of the family is Ram Lal whose successors are his sons Gopal and Mohan. Gopal and Ganga are married for the last 35 years and have three children. What is the relationship of Mohan with Mithun?",
+  "options": [
+   "Uncle",
+   "Son",
+   "Brother",
+   "No relationship"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "blood relations"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 75,
+  "q": "In a line of girls, Nirmala is 9th from left and Kiran is 16th from right. If their places are exchanged, then Nirmala becomes 25th from left. How many total girls are in the line?",
+  "options": [
+   "43",
+   "41",
+   "40",
+   "38"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "ranking order"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 77,
+  "q": "Some equations have been solved on the basis of a special method. On the basis of that answer the unanswered equation. If 8*6 = 28, 11*8 = 57, 12*9 = 63, then 19*12 = ?",
+  "options": [
+   "151",
+   "189",
+   "217",
+   "242"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "symbol operations"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 78,
+  "q": "Sequencing again the letters of a given unarranged word \"MUSPOPAPOTIH\" a meaningful word can be formed. Find out that word from options.",
+  "options": [
+   "PHILANTHROPIST",
+   "METAMORPHIC",
+   "HIPPOPOTAMUS",
+   "HIPPOCAMPUS"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "jumbled word"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 79,
+  "q": "Republic day was celebrated in India on Friday in the year 1996. On which day Independence day was celebrated in India in the year 2000?",
+  "options": [
+   "Saturday",
+   "Friday",
+   "Wednesday",
+   "Tuesday"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "calendar day"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 1,
+  "q": "A man proceeding to the North turns to the right. After some time, he takes a turn to the left and again to the left. Then he goes to his right and after some distance again turns towards his right. The direction in which he is now moving is",
+  "options": [
+   "East",
+   "West",
+   "South",
+   "North"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Direction sense - turns"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 2,
+  "q": "If in a certain code, CHILDREN is written as BGHKESFO, how is GEOMETRY written in that code?",
+  "options": [
+   "FDNMFUSX",
+   "FDNLFUSZ",
+   "HDMNFUTZ",
+   "HDNMFUTY"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Coding-decoding letters"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 5,
+  "q": "Towards which directions is Q from R if Q is exactly to the east of M and M is exactly to the South of R?",
+  "options": [
+   "North - East",
+   "North - West",
+   "South - East",
+   "South - West"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Direction sense - relative position"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 6,
+  "q": "Puzzle: 13 flats on floors II, III, IV; 5 unoccupied; 3 managers, 2 teachers, 2 lawyers, 1 doctor occupy the rest; 3-6 flats per floor; no two of same profession on a floor; on II floor (4 flats) one occupant is a lawyer with only one neighbour; one lawyer lives one floor below the other; doctor not neighbour of any lawyer; no flat unoccupied on III floor. How many flats are occupied on the IV floor?",
+  "options": [
+   "Two",
+   "Three",
+   "Four",
+   "Data inadequate"
+  ],
+  "format": "passage",
+  "topic": "APT_REASON",
+  "subtopic": "Floor/flat arrangement puzzle"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 7,
+  "q": "Puzzle: 13 flats on floors II, III, IV; 5 unoccupied; 3 managers, 2 teachers, 2 lawyers, 1 doctor occupy the rest; 3-6 flats per floor; no two of same profession on a floor; on II floor (4 flats) one occupant is a lawyer with only one neighbour; one lawyer lives one floor below the other; doctor not neighbour of any lawyer; no flat unoccupied on III floor. How many flats are there on the III floor?",
+  "options": [
+   "Three",
+   "Four",
+   "Five",
+   "None of the above"
+  ],
+  "format": "passage",
+  "topic": "APT_REASON",
+  "subtopic": "Floor/flat arrangement puzzle"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 10,
+  "q": "In a class of 45 students, Aditya's rank is twelve from top. What is his rank from bottom?",
+  "options": [
+   "33",
+   "34",
+   "35",
+   "Cannot be determined"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "Ranking"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 14,
+  "q": "Complete the following analogy. President : Country :: ? : State",
+  "options": [
+   "Chief Minister",
+   "State Minister",
+   "Governor",
+   "Speaker"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Analogy"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 22,
+  "q": "Choose a similar word. Sitar : Guitar : Tanpura",
+  "options": [
+   "Trumpet",
+   "Violin",
+   "Harmonium",
+   "Mridanga"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Classification / similar word"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 23,
+  "q": "On which day of week did Mohan visit Bangalore? I. Mohan took leave on Wednesday. II. Mohan visited his brother on Friday, the previous day of his visit to Bangalore.",
+  "options": [
+   "Sunday",
+   "Thursday",
+   "Saturday",
+   "Tuesday"
+  ],
+  "format": "statements",
+  "topic": "APT_REASON",
+  "subtopic": "Day/calendar reasoning"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 24,
+  "q": "Read both the statements and choose the most appropriate option. In which month of the year did Rahul go abroad for a vacation? I. Rahul correctly remembers that he went for a vacation in the first half of the year. II. Rahul's son correctly remembers that he went after 31st March but before 1st May.",
+  "options": [
+   "The data either in I alone or II alone are sufficient",
+   "The data in both statements I and II are necessary",
+   "The data in Statement I alone is sufficient",
+   "The data in Statement II alone is sufficient"
+  ],
+  "format": "statements",
+  "topic": "APT_REASON",
+  "subtopic": "Data sufficiency"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 25,
+  "q": "If the first and third letters in the word NECESSARY were interchanged, also the fourth and the sixth letters and the seventh and the ninth letters, which of the following would be the seventh letter from the left?",
+  "options": [
+   "Y",
+   "A",
+   "R",
+   "E"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Letter rearrangement"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 28,
+  "q": "Choose the odd one out.",
+  "options": [
+   "Carrot",
+   "Potato",
+   "Beetroot",
+   "Cucumber"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Odd one out"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 29,
+  "q": "A is richer than B, C is richer than A, D is richer than C and E is richest of all. If they are made to sit in above degree of richness, who will be in the middle?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Ordering / ranking"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 30,
+  "q": "Family: Sweety, Ramesh and Shivender are children of Mr. and Mrs. Agnihothri; Rima, Raju and Sunil are children of Mr. and Mrs. Karkera; Sunil and Sweety are married with children Amar and Sonu; Geethika and Rahul are children of Mr. and Mrs. Amin; Geethika is married to Shivender with children Prathul, Pratheeksha and Prathik. How is Ramesh related to Pratheek?",
+  "options": [
+   "Cousin",
+   "Uncle",
+   "Brother",
+   "Nephew"
+  ],
+  "format": "passage",
+  "topic": "APT_REASON",
+  "subtopic": "Blood relations"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 31,
+  "q": "Family: Sweety, Ramesh and Shivender are children of Mr. and Mrs. Agnihothri; Rima, Raju and Sunil are children of Mr. and Mrs. Karkera; Sunil and Sweety are married with children Amar and Sonu; Geethika and Rahul are children of Mr. and Mrs. Amin; Geethika is married to Shivender with children Prathul, Pratheeksha and Prathik. How is Rahul related to Shivender?",
+  "options": [
+   "Cousin",
+   "Uncle",
+   "Brother",
+   "Brother-in-law"
+  ],
+  "format": "passage",
+  "topic": "APT_REASON",
+  "subtopic": "Blood relations"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 32,
+  "q": "A man steadily goes 8 m due east and 6 m due north. What is the distance between initial and final point?",
+  "options": [
+   "9 m",
+   "48 m",
+   "2 m",
+   "10 m"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "Direction sense - distance"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 36,
+  "q": "If 25th of August in a year is Thursday, then number of Mondays in that month is",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "format": "numeric",
+  "topic": "APT_REASON",
+  "subtopic": "Calendar"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 38,
+  "q": "Choose the odd pair of words.",
+  "options": [
+   "China : Beijing",
+   "Russia : Moscow",
+   "Spain : Madrid",
+   "Australia : Sydney"
+  ],
+  "format": "pair",
+  "topic": "APT_REASON",
+  "subtopic": "Odd pair - country capital"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 39,
+  "q": "Seating: 8 friends P, Q, R, S, T, V, W, Y around a square table, four at corners facing centre, four at middle of sides facing outside; P (faces centre) sits third to the right of V; T (faces centre) is not an immediate neighbour of V; only one person sits between V and W; S sits second to the right of Q; Q faces the centre; R is not an immediate neighbour of P. Who is second to the left of Q?",
+  "options": [
+   "P",
+   "V",
+   "T",
+   "Y"
+  ],
+  "format": "passage",
+  "topic": "APT_REASON",
+  "subtopic": "Square table seating arrangement"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 40,
+  "q": "Seating: 8 friends P, Q, R, S, T, V, W, Y around a square table, four at corners facing centre, four at middle of sides facing outside; P (faces centre) sits third to the right of V; T (faces centre) is not an immediate neighbour of V; only one person sits between V and W; S sits second to the right of Q; Q faces the centre; R is not an immediate neighbour of P. Which of the following is true regarding R?",
+  "options": [
+   "R faces the centre",
+   "R is an immediate neighbor of V",
+   "R sits exactly between T and S",
+   "Q sits third to left of R"
+  ],
+  "format": "passage",
+  "topic": "APT_REASON",
+  "subtopic": "Square table seating arrangement"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 41,
+  "q": "Seating: 8 friends P, Q, R, S, T, V, W, Y around a square table, four at corners facing centre, four at middle of sides facing outside; P (faces centre) sits third to the right of V; T (faces centre) is not an immediate neighbour of V; only one person sits between V and W; S sits second to the right of Q; Q faces the centre; R is not an immediate neighbour of P. What is the position of T with respect to V?",
+  "options": [
+   "2nd to the left",
+   "4th to the left",
+   "3rd to the left",
+   "3rd to the right"
+  ],
+  "format": "passage",
+  "topic": "APT_REASON",
+  "subtopic": "Square table seating arrangement"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 45,
+  "q": "Choose the odd one out.",
+  "options": [
+   "7324",
+   "9611",
+   "2690",
+   "1754"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "Odd number out"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 47,
+  "q": "Statement: The best evidence of India's glorious past is the growing popularity of Ayurvedic medicines in the west. Conclusions: I. Ayurvedic medicines are not popular in India. II. Allopathic medicines are more popular in India.",
+  "options": [
+   "Only conclusion II follows",
+   "Only conclusion I follows",
+   "Either I or II follows",
+   "Neither I nor II follows"
+  ],
+  "format": "statements",
+  "topic": "APT_REASON",
+  "subtopic": "Statement and conclusions"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 51,
+  "q": "If the letters of the word \"NUTAN\" are arranged alphabetically from left to right, how many will remain in same position?",
+  "options": [
+   "None",
+   "One",
+   "Two",
+   "Three"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "letter rearrangement"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 56,
+  "q": "In the below arrangement, which is the 7th digit to the right of 25th digit from right end? 7, 2, 6, 3, 7, 5, 6, 4, 2, 9, 6, 1, 3, 4, 1, 6, 3, 9, 1, 5, 6, 9, 2, 3, 1, 6, 5, 4, 3, 2, 1, 9, 6, 7, 1, 6, 3",
+  "options": [
+   "5",
+   "1",
+   "6",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "number series position"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 60,
+  "q": "Complete the following analogy. BAYZ : CDXW :: FEUV : ?",
+  "options": [
+   "HGST",
+   "GHTS",
+   "EFYU",
+   "BAYZ"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "letter analogy"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 62,
+  "q": "What should come in the place of question mark? ANZBOYCPXD?W",
+  "options": [
+   "Q",
+   "R",
+   "S",
+   "T"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "letter series"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 66,
+  "q": "Rajesh walked 25 m towards South, then he turned to his left and walked 20 m. He then turned to his left and walked 25 m. He again turned to his right and walked 15 m. At what distance is he from the starting point and in which direction?",
+  "options": [
+   "60 m East",
+   "35 m East",
+   "40 m East",
+   "35 m North"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "direction sense"
+ }
+]

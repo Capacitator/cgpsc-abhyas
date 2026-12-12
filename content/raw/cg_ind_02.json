@@ -1,0 +1,247 @@
+[
+{
+  "topic": "CG_IND", "subtopic": "Bhilai Steel Plant and other industrial milestones", "format": "chronology", "difficulty": 2,
+  "q": {"en": "Arrange the following industrial events of Chhattisgarh in chronological order:", "hi": "छत्तीसगढ़ की निम्नलिखित औद्योगिक घटनाओं को कालक्रमानुसार व्यवस्थित कीजिए:"},
+  "statements": [
+    {"en": "NMDC's integrated steel plant at Nagarnar dedicated to the nation", "hi": "नगरनार स्थित एनएमडीसी का एकीकृत इस्पात संयंत्र राष्ट्र को समर्पित"},
+    {"en": "First blast furnace of Bhilai Steel Plant, built with Soviet collaboration, commissioned", "hi": "सोवियत सहयोग से निर्मित भिलाई इस्पात संयंत्र की पहली धमन भट्ठी (ब्लास्ट फर्नेस) चालू"},
+    {"en": "Government of India sells 51% stake of BALCO to Sterlite Industries", "hi": "भारत सरकार द्वारा बाल्को की 51% हिस्सेदारी स्टरलाइट इंडस्ट्रीज को बेची गई"},
+    {"en": "Bharat Aluminium Company (BALCO) incorporated as a public sector company", "hi": "भारत एल्यूमिनियम कंपनी (बाल्को) का सार्वजनिक क्षेत्र की कंपनी के रूप में गठन"}
+  ],
+  "options": [
+    {"en": "4, 2, 3, 1", "hi": "4, 2, 3, 1"},
+    {"en": "2, 4, 3, 1", "hi": "2, 4, 3, 1"},
+    {"en": "2, 3, 4, 1", "hi": "2, 3, 4, 1"},
+    {"en": "4, 2, 1, 3", "hi": "4, 2, 1, 3"}
+  ],
+  "answer": 1, "shuffle": false,
+  "exp": {"en": "Bhilai's first blast furnace was lit in 1959 (the agreement with the USSR was signed in 1955), BALCO was incorporated in 1965, its 51% stake went to Sterlite (Vedanta group) in 2001, and the Nagarnar plant was dedicated by the Prime Minister on 3 October 2023.", "hi": "भिलाई की पहली धमन भट्ठी 1959 में प्रज्वलित हुई (सोवियत संघ से समझौता 1955 में), बाल्को का गठन 1965 में, इसकी 51% हिस्सेदारी 2001 में स्टरलाइट (वेदांता समूह) को और नगरनार संयंत्र 3 अक्टूबर 2023 को प्रधानमंत्री द्वारा राष्ट्र को समर्पित किया गया।"}
+},
+{
+  "topic": "CG_IND", "subtopic": "NMDC Steel Plant Nagarnar", "format": "direct", "difficulty": 1,
+  "q": {"en": "What is the rated capacity of the NMDC integrated steel plant at Nagarnar (Bastar), dedicated to the nation in October 2023?", "hi": "अक्टूबर 2023 में राष्ट्र को समर्पित नगरनार (बस्तर) स्थित एनएमडीसी एकीकृत इस्पात संयंत्र की निर्धारित क्षमता कितनी है?"},
+  "options": [
+    {"en": "2 million tonnes per annum", "hi": "20 लाख टन प्रति वर्ष"},
+    {"en": "2.5 million tonnes per annum", "hi": "25 लाख टन प्रति वर्ष"},
+    {"en": "3 million tonnes per annum", "hi": "30 लाख टन प्रति वर्ष"},
+    {"en": "4 million tonnes per annum", "hi": "40 लाख टन प्रति वर्ष"}
+  ],
+  "answer": 2,
+  "exp": {"en": "Nagarnar, about 16 km from Jagdalpur, is a 3 MTPA greenfield plant (blast furnace - basic oxygen furnace - thin slab caster route) that makes hot-rolled coils; it now runs as NMDC Steel Ltd and reached its rated capacity in April 2025.", "hi": "जगदलपुर से लगभग 16 किमी दूर नगरनार 30 लाख टन वार्षिक क्षमता का ग्रीनफील्ड संयंत्र है जो हॉट-रोल्ड कॉइल बनाता है; यह अब एनएमडीसी स्टील लिमिटेड के रूप में संचालित है और अप्रैल 2025 में निर्धारित क्षमता तक पहुँचा।"},
+  "asOf": "April 2025", "src": "https://pib.gov.in/PressReleasePage.aspx?PRID=1963562"
+},
+{
+  "topic": "CG_IND", "subtopic": "BALCO Korba ownership", "format": "assertion_reason", "difficulty": 2,
+  "q": {"en": "Consider the following Assertion (A) and Reason (R) about the aluminium plant at Korba:", "hi": "कोरबा स्थित एल्यूमिनियम संयंत्र के संबंध में निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:"},
+  "statements": [
+    {"en": "Assertion (A): Bharat Aluminium Company (BALCO), Korba, is today a private-sector company.", "hi": "अभिकथन (A): भारत एल्यूमिनियम कंपनी (बाल्को), कोरबा आज निजी क्षेत्र की कंपनी है।"},
+    {"en": "Reason (R): In 2001 the Government of India sold a 51% stake in BALCO to Sterlite Industries of the Vedanta group.", "hi": "कारण (R): वर्ष 2001 में भारत सरकार ने बाल्को की 51% हिस्सेदारी वेदांता समूह की स्टरलाइट इंडस्ट्रीज को बेच दी थी।"}
+  ],
+  "options": [
+    {"en": "Both A and R are true and R is the correct explanation of A", "hi": "A और R दोनों सही हैं तथा R, A की सही व्याख्या है"},
+    {"en": "Both A and R are true but R is not the correct explanation of A", "hi": "A और R दोनों सही हैं परंतु R, A की सही व्याख्या नहीं है"},
+    {"en": "A is true but R is false", "hi": "A सही है परंतु R गलत है"},
+    {"en": "A is false but R is true", "hi": "A गलत है परंतु R सही है"}
+  ],
+  "answer": 0, "shuffle": false,
+  "exp": {"en": "BALCO, set up as a public sector company in 1965, became a Vedanta-group company when 51% was disinvested to Sterlite in 2001; the Government of India keeps the remaining 49%. Its smelter and captive power plant are at Korba.", "hi": "1965 में सार्वजनिक उपक्रम के रूप में स्थापित बाल्को 2001 में 51% विनिवेश के बाद वेदांता समूह की कंपनी बन गई; शेष 49% भारत सरकार के पास है। इसका प्रगलक (स्मेल्टर) और कैप्टिव बिजलीघर कोरबा में है।"}
+},
+{
+  "topic": "CG_IND", "subtopic": "Cement plants and their locations", "format": "pair", "difficulty": 1,
+  "q": {"en": "Which of the following pairs of cement plant location and company is NOT correctly matched?", "hi": "सीमेंट संयंत्र के स्थान और कंपनी का निम्नलिखित में से कौन सा युग्म सुमेलित नहीं है?"},
+  "options": [
+    {"en": "Jamul – ACC", "hi": "जामुल – एसीसी"},
+    {"en": "Rawan – Ambuja Cement", "hi": "रवान – अंबुजा सीमेंट"},
+    {"en": "Baikunth (Tilda) – Century Cement", "hi": "बैकुंठ (तिल्दा) – सेंचुरी सीमेंट"},
+    {"en": "Ahiwara – UltraTech Cement", "hi": "अहिवारा – अल्ट्राटेक सीमेंट"}
+  ],
+  "answer": 3,
+  "exp": {"en": "The cement plant at Ahiwara (Durg) belongs to JK Lakshmi Cement; UltraTech's Hirmi works is in Baloda Bazar-Bhatapara district. Jamul (Durg) is ACC, Rawan (Baloda Bazar) is Ambuja and Baikunth near Tilda (Raipur) is Century.", "hi": "अहिवारा (दुर्ग) का सीमेंट संयंत्र जे.के. लक्ष्मी सीमेंट का है; अल्ट्राटेक का हिरमी संयंत्र बलौदाबाजार-भाटापारा जिले में है। जामुल (दुर्ग) में एसीसी, रवान (बलौदाबाजार) में अंबुजा तथा तिल्दा (रायपुर) के निकट बैकुंठ में सेंचुरी सीमेंट है।"}
+},
+{
+  "topic": "CG_IND", "subtopic": "NTPC Korba and Sipat", "format": "direct", "difficulty": 2,
+  "q": {"en": "The supercritical Stage-I of NTPC's Sipat Super Thermal Power Station (Bilaspur) consists of three units of which size each?", "hi": "एनटीपीसी के सीपत सुपर ताप विद्युत केंद्र (बिलासपुर) के सुपरक्रिटिकल प्रथम चरण में प्रत्येक कितनी क्षमता की तीन इकाइयाँ हैं?"},
+  "options": [
+    {"en": "500 MW", "hi": "500 मेगावाट"},
+    {"en": "660 MW", "hi": "660 मेगावाट"},
+    {"en": "800 MW", "hi": "800 मेगावाट"},
+    {"en": "210 MW", "hi": "210 मेगावाट"}
+  ],
+  "answer": 1,
+  "exp": {"en": "Sipat has 3 x 660 MW supercritical units (Stage-I) and 2 x 500 MW units (Stage-II), 2,980 MW in all. NTPC's older Korba station (2,600 MW), begun in the early 1980s with World Bank assistance, has 3 x 200 MW and 4 x 500 MW units.", "hi": "सीपत में 3 x 660 मेगावाट की सुपरक्रिटिकल इकाइयाँ (प्रथम चरण) तथा 2 x 500 मेगावाट (द्वितीय चरण) हैं, कुल 2,980 मेगावाट। विश्व बैंक की सहायता से 1980 के दशक के आरंभ में शुरू एनटीपीसी कोरबा (2,600 मेगावाट) में 3 x 200 और 4 x 500 मेगावाट की इकाइयाँ हैं।"}
+},
+{
+  "topic": "CG_IND", "subtopic": "CSPGCL thermal power stations", "format": "match", "difficulty": 3,
+  "q": {"en": "Match the thermal power stations in Column – I with their installed capacity in Column – II.", "hi": "कॉलम – I के ताप विद्युत केंद्रों को कॉलम – II की उनकी स्थापित क्षमता से सुमेलित कीजिए।"},
+  "match": {
+    "left": [
+      {"en": "Atal Bihari Vajpayee TPS, Marwa (Janjgir-Champa)", "hi": "अटल बिहारी वाजपेयी ताप विद्युत गृह, मड़वा (जांजगीर-चांपा)"},
+      {"en": "Dr. Shyama Prasad Mukherjee TPS, Korba East", "hi": "डॉ. श्यामा प्रसाद मुखर्जी ताप विद्युत गृह, कोरबा पूर्व"},
+      {"en": "Hasdeo TPS, Korba West", "hi": "हसदेव ताप विद्युत गृह, कोरबा पश्चिम"},
+      {"en": "NTPC Sipat", "hi": "एनटीपीसी सीपत"}
+    ],
+    "right": [
+      {"en": "500 MW", "hi": "500 मेगावाट"},
+      {"en": "2,980 MW", "hi": "2,980 मेगावाट"},
+      {"en": "1,000 MW", "hi": "1,000 मेगावाट"},
+      {"en": "1,340 MW", "hi": "1,340 मेगावाट"}
+    ]
+  },
+  "options": [
+    {"en": "1-a, 2-c, 3-d, 4-b", "hi": "1-a, 2-c, 3-d, 4-b"},
+    {"en": "1-d, 2-a, 3-c, 4-b", "hi": "1-d, 2-a, 3-c, 4-b"},
+    {"en": "1-c, 2-a, 3-d, 4-b", "hi": "1-c, 2-a, 3-d, 4-b"},
+    {"en": "1-c, 2-d, 3-a, 4-b", "hi": "1-c, 2-d, 3-a, 4-b"}
+  ],
+  "answer": 2,
+  "exp": {"en": "Marwa has 2 x 500 MW, DSPM 2 x 250 MW and Hasdeo (Korba West) 4 x 210 MW plus a 500 MW extension unit; together these three CSPGCL stations make 2,840 MW. Sipat (2,980 MW) belongs to NTPC, not the state company.", "hi": "मड़वा में 2 x 500 मेगावाट, डीएसपीएम में 2 x 250 मेगावाट तथा हसदेव (कोरबा पश्चिम) में 4 x 210 मेगावाट और 500 मेगावाट की विस्तार इकाई है; छत्तीसगढ़ राज्य विद्युत उत्पादन कंपनी के ये तीनों केंद्र मिलकर 2,840 मेगावाट के हैं। सीपत (2,980 मेगावाट) एनटीपीसी का है, राज्य कंपनी का नहीं।"},
+  "asOf": "July 2025", "src": "https://renewablewatch.in/2025/07/14/interview-with-sanjiv-k-katiyar-the-focus-will-be-on-renewable-power/"
+},
+{
+  "topic": "CG_IND", "subtopic": "Installed power capacity of Chhattisgarh", "format": "statements", "difficulty": 3,
+  "q": {"en": "Consider the following statements about the installed power capacity of Chhattisgarh as of March 2026:", "hi": "मार्च 2026 की स्थिति में छत्तीसगढ़ की स्थापित विद्युत क्षमता के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+  "statements": [
+    {"en": "The total installed capacity was a little over 15,000 MW.", "hi": "कुल स्थापित क्षमता 15,000 मेगावाट से कुछ अधिक थी।"},
+    {"en": "Private-sector utilities accounted for more than 60% of the total.", "hi": "कुल क्षमता में निजी क्षेत्र की यूटिलिटीज का हिस्सा 60% से अधिक था।"},
+    {"en": "The share of state-sector utilities was larger than that of central-sector utilities.", "hi": "राज्य क्षेत्र की यूटिलिटीज का हिस्सा केंद्रीय क्षेत्र की यूटिलिटीज से अधिक था।"}
+  ],
+  "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+  "options": [
+    {"en": "1 and 2", "hi": "1 और 2"},
+    {"en": "2 and 3", "hi": "2 और 3"},
+    {"en": "Only 1", "hi": "केवल 1"},
+    {"en": "1, 2 and 3", "hi": "1, 2 और 3"}
+  ],
+  "answer": 0, "shuffle": false,
+  "exp": {"en": "In March 2026 the state had 15,373.10 MW: private 10,066.98 MW (about 65%), central 3,137.04 MW and state 2,169.08 MW, so statement 3 is wrong. Coal-based thermal plants dominate this capacity.", "hi": "मार्च 2026 में राज्य की क्षमता 15,373.10 मेगावाट थी: निजी 10,066.98 मेगावाट (लगभग 65%), केंद्रीय 3,137.04 मेगावाट और राज्य 2,169.08 मेगावाट; अतः कथन 3 गलत है। इस क्षमता में कोयला-आधारित ताप संयंत्रों का प्रभुत्व है।"},
+  "asOf": "March 2026", "src": "https://www.ibef.org/states/chhattisgarh"
+},
+{
+  "topic": "CG_IND", "subtopic": "Hasdeo Bango and Gangrel hydel projects", "format": "direct", "difficulty": 2,
+  "q": {"en": "The Minimata Hasdeo Bango hydro-electric plant of the Chhattisgarh State Power Generation Company has which unit configuration?", "hi": "छत्तीसगढ़ राज्य विद्युत उत्पादन कंपनी के मिनीमाता हसदेव बांगो जल-विद्युत संयंत्र में इकाइयों का विन्यास क्या है?"},
+  "options": [
+    {"en": "4 x 30 MW", "hi": "4 x 30 मेगावाट"},
+    {"en": "2 x 60 MW", "hi": "2 x 60 मेगावाट"},
+    {"en": "6 x 20 MW", "hi": "6 x 20 मेगावाट"},
+    {"en": "3 x 40 MW", "hi": "3 x 40 मेगावाट"}
+  ],
+  "answer": 3,
+  "exp": {"en": "Hasdeo Bango (Korba district) has three 40 MW units, 120 MW in all, and is the state's only large conventional hydro plant. The smaller Gangrel (Dhamtari, 10 MW) and Sikasar (Gariaband, 7 MW) plants take CSPGCL's hydel total to about 138 MW.", "hi": "हसदेव बांगो (कोरबा जिला) में 40 मेगावाट की तीन इकाइयाँ, कुल 120 मेगावाट हैं; यह राज्य का एकमात्र बड़ा पारंपरिक जल-विद्युत संयंत्र है। छोटे गंगरेल (धमतरी, 10 मेगावाट) और सिकासार (गरियाबंद, 7 मेगावाट) संयंत्रों के साथ कंपनी की कुल जल-विद्युत क्षमता लगभग 138 मेगावाट है।"}
+},
+{
+  "topic": "CG_IND", "subtopic": "Renewable energy - CREDA and Tattapani geothermal", "format": "negative", "difficulty": 2,
+  "q": {"en": "Which of the following statements about renewable energy in Chhattisgarh is NOT correct?", "hi": "छत्तीसगढ़ में नवीकरणीय ऊर्जा के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"},
+  "options": [
+    {"en": "CREDA works under the state Energy Department as the nodal agency for renewable energy.", "hi": "क्रेडा राज्य के ऊर्जा विभाग के अधीन नवीकरणीय ऊर्जा की नोडल एजेंसी के रूप में कार्य करती है।"},
+    {"en": "The Tattapani geothermal field lies in Balrampur-Ramanujganj district.", "hi": "तातापानी भू-तापीय क्षेत्र बलरामपुर-रामानुजगंज जिले में स्थित है।"},
+    {"en": "The MoU for a geothermal power plant at Tattapani was signed between CREDA and ONGC.", "hi": "तातापानी में भू-तापीय विद्युत संयंत्र हेतु समझौता ज्ञापन क्रेडा और ओएनजीसी के बीच हुआ था।"},
+    {"en": "Tattapani lies in the Surguja division of the state.", "hi": "तातापानी राज्य के सरगुजा संभाग में स्थित है।"}
+  ],
+  "answer": 2,
+  "exp": {"en": "The 2013 MoU for the Tattapani geothermal plant was between CREDA and NTPC (NTPC to fund it, CREDA to provide land); ONGC was only approached for drilling. Tattapani's hot springs are in Balrampur district of Surguja division.", "hi": "तातापानी भू-तापीय संयंत्र के लिए 2013 का समझौता ज्ञापन क्रेडा और एनटीपीसी के बीच हुआ था (वित्त एनटीपीसी, भूमि क्रेडा); ओएनजीसी से केवल ड्रिलिंग हेतु चर्चा हुई थी। तातापानी के गर्म जल स्रोत सरगुजा संभाग के बलरामपुर जिले में हैं।"},
+  "src": "https://www.thinkgeoenergy.com/new-geothermal-project-planned-at-tattapani-chhattisgarh-india/"
+},
+{
+  "topic": "CG_IND", "subtopic": "Industrial Development Policy 2024-30", "format": "statements", "difficulty": 2,
+  "q": {"en": "Consider the following statements about the Chhattisgarh Industrial Development Policy 2024-30:", "hi": "छत्तीसगढ़ औद्योगिक विकास नीति 2024-30 के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+  "statements": [
+    {"en": "It came into effect from 1 November 2024.", "hi": "यह 1 नवंबर 2024 से प्रभावी हुई।"},
+    {"en": "It offers additional incentives to retired Agniveers and surrendered Naxalites who set up enterprises.", "hi": "इसमें उद्यम स्थापित करने वाले सेवानिवृत्त अग्निवीरों और आत्मसमर्पित नक्सलियों को अतिरिक्त प्रोत्साहन दिए गए हैं।"},
+    {"en": "Pharmaceuticals are kept out of its list of thrust sectors.", "hi": "फार्मास्युटिकल (औषधि) क्षेत्र को इसके थ्रस्ट सेक्टरों की सूची से बाहर रखा गया है।"}
+  ],
+  "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+  "options": [
+    {"en": "Only 1", "hi": "केवल 1"},
+    {"en": "1 and 2", "hi": "1 और 2"},
+    {"en": "2 and 3", "hi": "2 और 3"},
+    {"en": "1, 2 and 3", "hi": "1, 2 और 3"}
+  ],
+  "answer": 1, "shuffle": false,
+  "exp": {"en": "The policy runs from 1 November 2024 and gives extra benefits to women, third-gender persons, retired Agniveers, ex-servicemen, SC/ST entrepreneurs and surrendered Naxalites. Pharmaceuticals, textiles, food processing, green hydrogen, electronics and AI are among its thrust sectors.", "hi": "यह नीति 1 नवंबर 2024 से लागू है तथा महिलाओं, तृतीय लिंग, सेवानिवृत्त अग्निवीरों, पूर्व सैनिकों, अनुसूचित जाति/जनजाति उद्यमियों और आत्मसमर्पित नक्सलियों को अतिरिक्त लाभ देती है। फार्मास्युटिकल, वस्त्र, खाद्य प्रसंस्करण, ग्रीन हाइड्रोजन, इलेक्ट्रॉनिक्स और एआई इसके थ्रस्ट सेक्टरों में शामिल हैं।"},
+  "asOf": "November 2024", "src": "https://www.theweek.in/wire-updates/business/2024/11/14/bom75-cg-industrial-policy-launch.html"
+},
+{
+  "topic": "CG_IND", "subtopic": "Cooperative sugar factories", "format": "match", "difficulty": 2,
+  "q": {"en": "Match the cooperative sugar factories of Chhattisgarh in Column – I with their locations in Column – II.", "hi": "कॉलम – I के छत्तीसगढ़ के सहकारी शक्कर कारखानों को कॉलम – II के उनके स्थानों से सुमेलित कीजिए।"},
+  "match": {
+    "left": [
+      {"en": "Bhoramdev Sahakari Shakkar Karkhana", "hi": "भोरमदेव सहकारी शक्कर कारखाना"},
+      {"en": "Danteshwari Maiyya Sahakari Shakkar Karkhana", "hi": "दंतेश्वरी मैया सहकारी शक्कर कारखाना"},
+      {"en": "Maa Mahamaya Sahakari Shakkar Karkhana", "hi": "माँ महामाया सहकारी शक्कर कारखाना"},
+      {"en": "Sardar Vallabhbhai Patel Sahakari Shakkar Karkhana", "hi": "सरदार वल्लभभाई पटेल सहकारी शक्कर कारखाना"}
+    ],
+    "right": [
+      {"en": "Kerta (Surajpur)", "hi": "केरता (सूरजपुर)"},
+      {"en": "Pandariya (Kabirdham)", "hi": "पंडरिया (कबीरधाम)"},
+      {"en": "Ramhepur (Kabirdham)", "hi": "राम्हेपुर (कबीरधाम)"},
+      {"en": "Karkabhat (Balod)", "hi": "करकाभाट (बालोद)"}
+    ]
+  },
+  "options": [
+    {"en": "1-b, 2-d, 3-a, 4-c", "hi": "1-b, 2-d, 3-a, 4-c"},
+    {"en": "1-c, 2-a, 3-d, 4-b", "hi": "1-c, 2-a, 3-d, 4-b"},
+    {"en": "1-d, 2-c, 3-a, 4-b", "hi": "1-d, 2-c, 3-a, 4-b"},
+    {"en": "1-c, 2-d, 3-a, 4-b", "hi": "1-c, 2-d, 3-a, 4-b"}
+  ],
+  "answer": 3,
+  "exp": {"en": "Bhoramdev is at Ramhepur and Sardar Patel at Pandariya, both in Kabirdham (Kawardha); Danteshwari Maiyya is at Karkabhat in Balod and Maa Mahamaya at Kerta in Surajpur. In 2021-22 Pandariya and Ramhepur ranked first and second in India for sugar recovery rate.", "hi": "भोरमदेव राम्हेपुर में और सरदार पटेल पंडरिया में, दोनों कबीरधाम (कवर्धा) जिले में हैं; दंतेश्वरी मैया बालोद के करकाभाट में तथा माँ महामाया सूरजपुर के केरता में है। 2021-22 में शक्कर रिकवरी दर में पंडरिया देश में प्रथम और राम्हेपुर द्वितीय रहा।"}
+},
+{
+  "topic": "CG_IND", "subtopic": "Kosa silk - Champa and Raigarh", "format": "direct", "difficulty": 1,
+  "q": {"en": "Kosa silk, woven mainly at Champa and Raigarh, is obtained from the cocoons of which silkworm?", "hi": "मुख्यतः चांपा और रायगढ़ में बुना जाने वाला कोसा रेशम किस रेशम कीट के कोकून से प्राप्त होता है?"},
+  "options": [
+    {"en": "Antheraea mylitta (tasar silkworm)", "hi": "एंथेरिया मायलिटा (टसर रेशम कीट)"},
+    {"en": "Bombyx mori (mulberry silkworm)", "hi": "बॉम्बिक्स मोरी (शहतूती रेशम कीट)"},
+    {"en": "Antheraea assamensis (muga silkworm)", "hi": "एंथेरिया असामेंसिस (मूगा रेशम कीट)"},
+    {"en": "Samia ricini (eri silkworm)", "hi": "सामिया रिसिनी (एरी रेशम कीट)"}
+  ],
+  "answer": 0,
+  "exp": {"en": "Kosa is a tasar silk from the wild silkworm Antheraea mylitta, reared on trees such as arjun, saja and sal. Champa in Janjgir-Champa district is known as the hub of kosa weaving; muga belongs to Assam and eri is fed on castor.", "hi": "कोसा एक टसर रेशम है जो वन्य रेशम कीट एंथेरिया मायलिटा से मिलता है, जिसे अर्जुन, साजा, साल जैसे वृक्षों पर पाला जाता है। जांजगीर-चांपा जिले का चांपा कोसा बुनाई का प्रमुख केंद्र है; मूगा असम का है और एरी कीट अरंडी पर पलता है।"}
+},
+{
+  "topic": "CG_IND", "subtopic": "Industrial areas, IT and data-centre parks", "format": "pair", "difficulty": 2,
+  "q": {"en": "Which of the following pairs is NOT correctly matched?", "hi": "निम्नलिखित में से कौन सा युग्म सुमेलित नहीं है?"},
+  "options": [
+    {"en": "Software Technology Parks of India (STPI) centre – Bhilai", "hi": "सॉफ्टवेयर टेक्नोलॉजी पार्क्स ऑफ इंडिया (एसटीपीआई) केंद्र – भिलाई"},
+    {"en": "India's first AI data centre park (launched May 2025) – Nava Raipur", "hi": "देश का पहला एआई डेटा सेंटर पार्क (मई 2025 में शुरू) – नवा रायपुर"},
+    {"en": "Borai Industrial Growth Centre – Bilaspur district", "hi": "बोरई औद्योगिक विकास केंद्र – बिलासपुर जिला"},
+    {"en": "Siltara industrial area – Raipur district", "hi": "सिलतरा औद्योगिक क्षेत्र – रायपुर जिला"}
+  ],
+  "answer": 2,
+  "exp": {"en": "Borai Industrial Growth Centre is in Durg district, not Bilaspur. The AI data centre park (RackBank, Sector-22, Nava Raipur, about Rs 1,000 crore) was launched in May 2025, and Siltara and Urla are the main industrial areas around Raipur.", "hi": "बोरई औद्योगिक विकास केंद्र दुर्ग जिले में है, बिलासपुर में नहीं। एआई डेटा सेंटर पार्क (रैकबैंक, सेक्टर-22, नवा रायपुर, लगभग 1,000 करोड़ रुपये) मई 2025 में शुरू हुआ तथा सिलतरा और उरला रायपुर के प्रमुख औद्योगिक क्षेत्र हैं।"},
+  "asOf": "May 2025", "src": "https://yourstory.com/2025/05/india-first-ai-data-center-nava-raipur-launch"
+},
+{
+  "topic": "CG_IND", "subtopic": "Irrigation potential and major projects", "format": "statements", "difficulty": 3,
+  "q": {"en": "Consider the following statements about irrigation in Chhattisgarh:", "hi": "छत्तीसगढ़ में सिंचाई के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+  "statements": [
+    {"en": "The Ravishankar Sagar (Gangrel) dam is built on the Mahanadi in Dhamtari district.", "hi": "रविशंकर सागर (गंगरेल) बाँध धमतरी जिले में महानदी पर बना है।"},
+    {"en": "The Minimata Hasdeo Bango dam is built on the Mahanadi in Janjgir-Champa district.", "hi": "मिनीमाता हसदेव बांगो बाँध जांजगीर-चांपा जिले में महानदी पर बना है।"},
+    {"en": "The Kodar irrigation project is in Mahasamund district.", "hi": "कोडार सिंचाई परियोजना महासमुंद जिले में है।"},
+    {"en": "As reported in December 2025, the developed irrigation potential of the state stood at about 21.76 lakh hectares.", "hi": "दिसंबर 2025 में बताए अनुसार राज्य की विकसित सिंचाई क्षमता लगभग 21.76 लाख हेक्टेयर थी।"}
+  ],
+  "tail": {"en": "Which of the statements given above are correct?", "hi": "उपर्युक्त कथनों में से कौन से सही हैं?"},
+  "options": [
+    {"en": "1 and 3 only", "hi": "केवल 1 और 3"},
+    {"en": "1, 3 and 4", "hi": "1, 3 और 4"},
+    {"en": "2 and 4", "hi": "2 और 4"},
+    {"en": "1, 2, 3 and 4", "hi": "1, 2, 3 और 4"}
+  ],
+  "answer": 1, "shuffle": false,
+  "exp": {"en": "Hasdeo Bango is on the Hasdeo river in Korba district, so statement 2 is wrong. The Water Resources Department put developed potential at 21.76 lakh ha in December 2025; in 2024-25 irrigation actually reached 14.52 lakh ha against a target of 16.53 lakh ha.", "hi": "हसदेव बांगो कोरबा जिले में हसदेव नदी पर है, अतः कथन 2 गलत है। जल संसाधन विभाग के अनुसार दिसंबर 2025 में विकसित सिंचाई क्षमता 21.76 लाख हेक्टेयर थी; 2024-25 में 16.53 लाख हेक्टेयर के लक्ष्य के विरुद्ध 14.52 लाख हेक्टेयर में सिंचाई हुई।"},
+  "asOf": "December 2025", "src": "https://www.pratidintime.com/national/two-years-of-achievements-of-the-water-resources-department-strong-push-to-irrigation-and-water-conservation-10920402"
+},
+{
+  "topic": "CG_IND", "subtopic": "Bodhghat project and PMKSY-AIBP projects", "format": "direct", "difficulty": 1,
+  "q": {"en": "The long-pending Bodhghat multipurpose project on the Indravati river is proposed in which district of Chhattisgarh?", "hi": "इंद्रावती नदी पर लंबे समय से लंबित बोधघाट बहुउद्देशीय परियोजना छत्तीसगढ़ के किस जिले में प्रस्तावित है?"},
+  "options": [
+    {"en": "Bastar", "hi": "बस्तर"},
+    {"en": "Bijapur", "hi": "बीजापुर"},
+    {"en": "Narayanpur", "hi": "नारायणपुर"},
+    {"en": "Dantewada", "hi": "दंतेवाड़ा"}
+  ],
+  "answer": 3,
+  "exp": {"en": "Bodhghat is planned near Barsur in Dantewada district, mainly to irrigate the southern Bastar districts and generate hydropower. The state's projects funded under PMKSY-AIBP include Kelo (Raigarh), Kharung and Maniyari.", "hi": "बोधघाट दंतेवाड़ा जिले में बारसूर के निकट प्रस्तावित है, जिसका उद्देश्य मुख्यतः दक्षिण बस्तर के जिलों में सिंचाई और जल-विद्युत उत्पादन है। प्रधानमंत्री कृषि सिंचाई योजना-एआईबीपी के अंतर्गत वित्तपोषित राज्य की परियोजनाओं में केलो (रायगढ़), खारंग और मनियारी शामिल हैं।"},
+  "src": "https://cwc.gov.in/sites/default/files/status-projects-schemes-under-nbo-pdf.pdf"
+}
+]

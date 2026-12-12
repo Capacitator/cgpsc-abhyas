@@ -1,0 +1,509 @@
+[
+  {
+    "topic": "CG_CA",
+    "subtopic": "Mahtari Vandan Yojana",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Under the Mahtari Vandan Yojana of Chhattisgarh, whose first instalment was released on 10 March 2024, eligible married women of what minimum age receive how much assistance per month?",
+      "hi": "छत्तीसगढ़ की महतारी वंदन योजना, जिसकी पहली किस्त 10 मार्च 2024 को जारी की गई, के अंतर्गत न्यूनतम कितनी आयु की पात्र विवाहित महिलाओं को प्रति माह कितनी सहायता दी जाती है?"
+    },
+    "options": [
+      {
+        "en": "18 years, Rs 1,000",
+        "hi": "18 वर्ष, ₹1,000"
+      },
+      {
+        "en": "21 years, Rs 1,000",
+        "hi": "21 वर्ष, ₹1,000"
+      },
+      {
+        "en": "21 years, Rs 1,500",
+        "hi": "21 वर्ष, ₹1,500"
+      },
+      {
+        "en": "25 years, Rs 500",
+        "hi": "25 वर्ष, ₹500"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "Eligible married women aged 21 and above get Rs 1,000 a month by DBT. Prime Minister Narendra Modi released the first instalment (about Rs 655 crore to about 70 lakh women) through video conferencing on 10 March 2024.",
+      "hi": "21 वर्ष या अधिक आयु की पात्र विवाहित महिलाओं को DBT से प्रति माह ₹1,000 मिलते हैं। प्रधानमंत्री नरेंद्र मोदी ने 10 मार्च 2024 को वीडियो कॉन्फ्रेंसिंग से पहली किस्त (लगभग 70 लाख महिलाओं को लगभग ₹655 करोड़) जारी की।"
+    },
+    "asOf": "March 2024",
+    "src": "https://pmindia.gov.in/en/news_updates/pm-launches-mahtari-vandan-yojana-in-chhattisgarh"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Mahtari Vandan Yojana instalments 2026",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {
+      "en": "Consider the following statements about the instalments of the Mahtari Vandan Yojana released in 2026:",
+      "hi": "वर्ष 2026 में जारी महतारी वंदन योजना की किस्तों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "The 31st instalment was released at Balod in August 2026, ahead of Rakshabandhan.",
+        "hi": "31वीं किस्त अगस्त 2026 में रक्षाबंधन से पहले बालोद में जारी की गई।"
+      },
+      {
+        "en": "The 32nd instalment was released at Durg on 8 October 2026.",
+        "hi": "32वीं किस्त 8 अक्टूबर 2026 को दुर्ग में जारी की गई।"
+      },
+      {
+        "en": "The 32nd instalment reached about 40 lakh women.",
+        "hi": "32वीं किस्त लगभग 40 लाख महिलाओं तक पहुँची।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "1 and 2",
+        "hi": "1 और 2"
+      },
+      {
+        "en": "2 and 3",
+        "hi": "2 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "The 31st instalment (meant for September, about Rs 631 crore) was released in advance at Balod on 25 August 2026, and the 32nd at Durg on 8 October 2026; the 32nd (about Rs 632 crore) went to about 67 lakh women, not 40 lakh. The Budget 2026-27 provides Rs 8,200 crore for the scheme.",
+      "hi": "31वीं किस्त (सितंबर माह की, लगभग ₹631 करोड़) 25 अगस्त 2026 को बालोद में अग्रिम रूप से और 32वीं किस्त 8 अक्टूबर 2026 को दुर्ग में जारी हुई; 32वीं किस्त (लगभग ₹632 करोड़) लगभग 67 लाख महिलाओं को मिली, 40 लाख को नहीं। बजट 2026-27 में इस योजना हेतु ₹8,200 करोड़ का प्रावधान है।"
+    },
+    "asOf": "October 2026",
+    "src": "https://www.uniindia.com/north-india/politics-chhattisgarh-cm-women-welfare/207342"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Krishak Unnati Yojana",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "In June 2025 the Krishak Unnati Yojana of Chhattisgarh, under which paddy farmers get input assistance so that they receive Rs 3,100 per quintal, was extended to which crops?",
+      "hi": "जून 2025 में छत्तीसगढ़ की कृषक उन्नति योजना, जिसके अंतर्गत धान उत्पादक किसानों को आदान सहायता देकर ₹3,100 प्रति क्विंटल का मूल्य दिलाया जाता है, का विस्तार किन फसलों तक किया गया?"
+    },
+    "options": [
+      {
+        "en": "Sugarcane, cotton and jute",
+        "hi": "गन्ना, कपास और जूट"
+      },
+      {
+        "en": "Vegetables, fruits and flowers",
+        "hi": "सब्जियाँ, फल और फूल"
+      },
+      {
+        "en": "Pulses, oilseeds and maize",
+        "hi": "दलहन, तिलहन और मक्का"
+      },
+      {
+        "en": "Only kodo, kutki and ragi",
+        "hi": "केवल कोदो, कुटकी और रागी"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "On 30 June 2025 the state cabinet extended the scheme to pulses, oilseeds and maize. It was launched by CM Vishnu Deo Sai at Balod on 12 March 2024 and pays the difference between MSP and Rs 3,100 per quintal.",
+      "hi": "30 जून 2025 को राज्य मंत्रिपरिषद ने योजना का विस्तार दलहन, तिलहन और मक्का तक किया। मुख्यमंत्री विष्णु देव साय ने 12 मार्च 2024 को बालोद में इसका शुभारंभ किया था; इसमें समर्थन मूल्य और ₹3,100 प्रति क्विंटल के अंतर की राशि दी जाती है।"
+    },
+    "asOf": "June 2025",
+    "src": "https://www.theweek.in/wire-updates/national/2025/06/30/bes12-cg-farmers-scheme.html"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Paddy procurement Kharif 2025-26",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {
+      "en": "Consider the following statements about the decisions of the Chhattisgarh cabinet in October 2025 on paddy procurement for Kharif Marketing Year 2025-26:",
+      "hi": "खरीफ विपणन वर्ष 2025-26 के धान उपार्जन के संबंध में अक्टूबर 2025 में छत्तीसगढ़ मंत्रिपरिषद द्वारा लिए गए निर्णयों के बारे में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Paddy was to be purchased at Rs 3,100 per quintal.",
+        "hi": "धान ₹3,100 प्रति क्विंटल की दर से खरीदा जाना था।"
+      },
+      {
+        "en": "The purchase limit was fixed at 15 quintals per acre.",
+        "hi": "खरीदी की सीमा 15 क्विंटल प्रति एकड़ निर्धारित की गई।"
+      },
+      {
+        "en": "The procurement period was fixed from 15 November 2025 to 31 January 2026.",
+        "hi": "उपार्जन की अवधि 15 नवंबर 2025 से 31 जनवरी 2026 तक निर्धारित की गई।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "1 and 2",
+        "hi": "1 और 2"
+      },
+      {
+        "en": "1 and 3",
+        "hi": "1 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {
+      "en": "The limit was 21 quintals per acre, not 15. The cabinet decided to buy paddy at Rs 3,100 per quintal from 15 November 2025 to 31 January 2026 at 2,739 procurement centres.",
+      "hi": "सीमा 21 क्विंटल प्रति एकड़ थी, 15 नहीं। मंत्रिपरिषद ने 15 नवंबर 2025 से 31 जनवरी 2026 तक 2,739 उपार्जन केंद्रों पर ₹3,100 प्रति क्विंटल की दर से धान खरीदने का निर्णय लिया।"
+    },
+    "asOf": "October 2025",
+    "src": "https://www.drishtiias.com/state-pcs-current-affairs/chhattisgarh-cabinet-sets-paddy-procurement-price"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Deendayal Upadhyay Bhumiheen Krishi Mazdoor Kalyan Yojana",
+    "format": "assertion_reason",
+    "difficulty": 2,
+    "q": {
+      "en": "Read the following Assertion and Reason about a Chhattisgarh scheme launched on 20 January 2025:",
+      "hi": "20 जनवरी 2025 को आरंभ की गई छत्तीसगढ़ की एक योजना के संबंध में निम्नलिखित अभिकथन और कारण पढ़िए:"
+    },
+    "statements": [
+      {
+        "en": "Assertion (A): Under the Deendayal Upadhyay Bhumiheen Krishi Mazdoor Kalyan Yojana, landless agricultural labourers get Rs 10,000 a year.",
+        "hi": "अभिकथन (A): दीनदयाल उपाध्याय भूमिहीन कृषि मजदूर कल्याण योजना के अंतर्गत भूमिहीन कृषि मजदूरों को प्रति वर्ष ₹10,000 मिलते हैं।"
+      },
+      {
+        "en": "Reason (R): Baigas and Gunias are also included among the beneficiaries of the scheme.",
+        "hi": "कारण (R): बैगा और गुनिया भी इस योजना के हितग्राहियों में सम्मिलित हैं।"
+      }
+    ],
+    "options": [
+      {
+        "en": "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"
+      },
+      {
+        "en": "Both (A) and (R) are correct, but (R) is not the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+      },
+      {
+        "en": "(A) is correct, but (R) is incorrect",
+        "hi": "(A) सही है, परंतु (R) गलत है"
+      },
+      {
+        "en": "(A) is incorrect, but (R) is correct",
+        "hi": "(A) गलत है, परंतु (R) सही है"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "Both are true: the scheme, launched by CM Vishnu Deo Sai at Raipur, pays Rs 10,000 a year, and its first payout went to over 5.62 lakh landless agricultural labourers, Baigas and Gunias. But who is covered does not explain the amount paid, so (R) is not the explanation of (A).",
+      "hi": "दोनों सही हैं: मुख्यमंत्री विष्णु देव साय द्वारा रायपुर में आरंभ की गई इस योजना में प्रति वर्ष ₹10,000 दिए जाते हैं और इसकी पहली राशि 5.62 लाख से अधिक भूमिहीन कृषि मजदूरों, बैगा और गुनिया को मिली। परंतु हितग्राही कौन हैं, यह दी जाने वाली राशि की व्याख्या नहीं करता, अतः (R), (A) की व्याख्या नहीं है।"
+    },
+    "asOf": "January 2025",
+    "src": "https://organiser.org/2025/01/21/274379/bharat/chhattisgarh-cm-launches-scheme-to-provide-rs-10000-annual-aid-to-landless-labourers/"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Niyad Nellanar Yojana",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "What does the name of the 'Niyad Nellanar' scheme, announced in February 2024 for villages near security camps in Bastar, mean?",
+      "hi": "बस्तर में सुरक्षा कैंपों के निकट स्थित गाँवों के लिए फरवरी 2024 में घोषित 'नियद नेल्लानार' योजना के नाम का अर्थ क्या है?"
+    },
+    "options": [
+      {
+        "en": "Your good village",
+        "hi": "आपका अच्छा गाँव"
+      },
+      {
+        "en": "Our forest, our right",
+        "hi": "हमारा जंगल, हमारा अधिकार"
+      },
+      {
+        "en": "A new dawn",
+        "hi": "नई सुबह"
+      },
+      {
+        "en": "Peaceful Bastar",
+        "hi": "शांत बस्तर"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "'Niyad Nellanar' means 'your good village' in the Dandami dialect of south Bastar. The scheme brings basic amenities and individual-benefit schemes to villages around new security camps in Bastar.",
+      "hi": "दक्षिण बस्तर की दंडामी बोली में 'नियद नेल्लानार' का अर्थ है 'आपका अच्छा गाँव'। यह योजना बस्तर के नए सुरक्षा कैंपों के आसपास के गाँवों तक मूलभूत सुविधाएँ और व्यक्तिमूलक योजनाएँ पहुँचाती है।"
+    },
+    "asOf": "February 2024",
+    "src": "https://www.drishtiias.com/state-pcs-current-affairs/chhattisgarh-to-launch-niyad-nellanar"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Chhattisgarh Anjor Vision @2047",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "The 'Chhattisgarh Anjor Vision @2047' document, released on 17 July 2025, sets its short-term, medium-term and long-term goals up to which years respectively?",
+      "hi": "17 जुलाई 2025 को जारी 'छत्तीसगढ़ अंजोर विजन @2047' दस्तावेज़ में अल्पकालिक, मध्यकालिक और दीर्घकालिक लक्ष्य क्रमशः किन वर्षों तक के लिए निर्धारित किए गए हैं?"
+    },
+    "options": [
+      {
+        "en": "2028, 2036 and 2047",
+        "hi": "2028, 2036 और 2047"
+      },
+      {
+        "en": "2027, 2037 and 2047",
+        "hi": "2027, 2037 और 2047"
+      },
+      {
+        "en": "2030, 2040 and 2047",
+        "hi": "2030, 2040 और 2047"
+      },
+      {
+        "en": "2030, 2035 and 2047",
+        "hi": "2030, 2035 और 2047"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "The vision document sets short-term goals up to 2030, medium-term goals up to 2035 and long-term goals up to 2047. 'Anjor' is a Chhattisgarhi word meaning light; the draft was earlier called 'Amritkaal: Chhattisgarh Vision @2047'.",
+      "hi": "विजन दस्तावेज़ में अल्पकालिक लक्ष्य 2030 तक, मध्यकालिक लक्ष्य 2035 तक और दीर्घकालिक लक्ष्य 2047 तक निर्धारित हैं। 'अंजोर' छत्तीसगढ़ी शब्द है जिसका अर्थ प्रकाश है; मसौदे का पूर्व नाम 'अमृतकाल: छत्तीसगढ़ विजन @2047' था।"
+    },
+    "asOf": "July 2025",
+    "src": "https://www.theweek.in/wire-updates/business/2025/07/17/bes41-cg-vision-document-sai.html"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Industrial Development Policy 2024-30",
+    "format": "negative",
+    "difficulty": 2,
+    "q": {
+      "en": "Which of the following statements about the Chhattisgarh Industrial Development Policy 2024-30 is NOT correct?",
+      "hi": "छत्तीसगढ़ औद्योगिक विकास नीति 2024-30 के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Its period began on 1 November 2024.",
+        "hi": "इसकी अवधि 1 नवंबर 2024 से आरंभ हुई।"
+      },
+      {
+        "en": "It offers additional incentives to women entrepreneurs.",
+        "hi": "यह महिला उद्यमियों को अतिरिक्त प्रोत्साहन देती है।"
+      },
+      {
+        "en": "It offers special incentives for pharmaceutical and textile units.",
+        "hi": "यह फार्मास्युटिकल और वस्त्र इकाइयों के लिए विशेष प्रोत्साहन देती है।"
+      },
+      {
+        "en": "It is the first industrial policy issued since the formation of the state.",
+        "hi": "यह राज्य गठन के बाद जारी की गई पहली औद्योगिक नीति है।"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Chhattisgarh has issued industrial policies since 2001 (the previous one was for 2019-24), so the 2024-30 policy is not the first. It took effect from 1 November 2024, gives additional incentives to women entrepreneurs and enhanced incentives to sectors such as pharmaceuticals and textiles.",
+      "hi": "छत्तीसगढ़ 2001 से औद्योगिक नीतियाँ जारी करता रहा है (पिछली नीति 2019-24 की थी), अतः 2024-30 की नीति पहली नहीं है। यह 1 नवंबर 2024 से प्रभावी है, महिला उद्यमियों को अतिरिक्त प्रोत्साहन तथा फार्मास्युटिकल और वस्त्र जैसे क्षेत्रों को बढ़े हुए प्रोत्साहन देती है।"
+    },
+    "asOf": "November 2024",
+    "src": "https://www.teamleaseregtech.com/updates/article/40104/chhattisgarh-industrial-development-policy-2024-30/"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "PMAY-Gramin record 2025-26",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "In financial year 2025-26 Chhattisgarh completed the highest number of rural houses in a single year since 2016. How many houses were completed?",
+      "hi": "वित्तीय वर्ष 2025-26 में छत्तीसगढ़ ने 2016 के बाद किसी एक वर्ष में सर्वाधिक ग्रामीण आवास पूर्ण किए। कितने आवास पूर्ण किए गए?"
+    },
+    "options": [
+      {
+        "en": "About 2 lakh",
+        "hi": "लगभग 2 लाख"
+      },
+      {
+        "en": "About 3.5 lakh",
+        "hi": "लगभग 3.5 लाख"
+      },
+      {
+        "en": "About 4.5 lakh",
+        "hi": "लगभग 4.5 लाख"
+      },
+      {
+        "en": "More than 6 lakh",
+        "hi": "6 लाख से अधिक"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Over 6 lakh rural houses were completed in 2025-26: about 5.87 lakh under PMAY-Gramin, about 13,000 under PM JANMAN and over 10,000 under the Mukhyamantri Awas scheme.",
+      "hi": "2025-26 में 6 लाख से अधिक ग्रामीण आवास पूर्ण हुए: प्रधानमंत्री आवास योजना-ग्रामीण में लगभग 5.87 लाख, पीएम जनमन में लगभग 13,000 और मुख्यमंत्री आवास योजना में 10,000 से अधिक।"
+    },
+    "asOf": "March 2026",
+    "src": "https://www.theweek.in/wire-updates/national/2026/03/30/chhattisgarh-leads-in-rural-housing-completes-over-6-lakh-homes-in-fiscal-2025-26.html"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "CRISIL-NITI Aayog Investment Friendliness Index 2026",
+    "format": "pair",
+    "difficulty": 3,
+    "q": {
+      "en": "With reference to the CRISIL-NITI Aayog Investment Friendliness Index 2026 (July 2026), which of the following pairs is correctly matched?",
+      "hi": "क्रिसिल-नीति आयोग निवेश अनुकूलता सूचकांक 2026 (जुलाई 2026) के संदर्भ में निम्नलिखित में से कौन सा युग्म सही सुमेलित है?"
+    },
+    "options": [
+      {
+        "en": "Overall rank of Chhattisgarh – 9th",
+        "hi": "छत्तीसगढ़ का समग्र रैंक – 9वाँ"
+      },
+      {
+        "en": "Chhattisgarh in regulatory ease and institutional environment – 5th",
+        "hi": "नियामक सुगमता एवं संस्थागत वातावरण में छत्तीसगढ़ – 5वाँ"
+      },
+      {
+        "en": "Chhattisgarh in environmental resilience – 1st",
+        "hi": "पर्यावरणीय लचीलेपन में छत्तीसगढ़ – पहला"
+      },
+      {
+        "en": "Chhattisgarh in resource availability – 1st",
+        "hi": "संसाधन उपलब्धता में छत्तीसगढ़ – पहला"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "Chhattisgarh ranked 9th overall (score 47.5) but 1st among 17 major states in regulatory ease and institutional environment; it was 2nd in environmental resilience (behind Tamil Nadu) and 3rd in resource availability.",
+      "hi": "छत्तीसगढ़ समग्र रूप से 9वें स्थान (स्कोर 47.5) पर रहा, परंतु 17 बड़े राज्यों में नियामक सुगमता एवं संस्थागत वातावरण में पहले स्थान पर; पर्यावरणीय लचीलेपन में यह दूसरे (तमिलनाडु के बाद) और संसाधन उपलब्धता में तीसरे स्थान पर रहा।"
+    },
+    "asOf": "July 2026",
+    "src": "https://www.thehitavada.com/Encyc/2026/7/20/cg-tops-key-investment-climate-rankings-receives-rs-8-lakh-cr-proposals.html"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "AI data centre park Nava Raipur",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Where was India's first AI data centre park, developed by RackBank and launched in May 2025, set up?",
+      "hi": "रैकबैंक द्वारा विकसित और मई 2025 में शुभारंभ किया गया भारत का पहला एआई डेटा सेंटर पार्क कहाँ स्थापित किया गया?"
+    },
+    "options": [
+      {
+        "en": "Nava Raipur",
+        "hi": "नवा रायपुर"
+      },
+      {
+        "en": "Bhilai",
+        "hi": "भिलाई"
+      },
+      {
+        "en": "Bilaspur",
+        "hi": "बिलासपुर"
+      },
+      {
+        "en": "Korba",
+        "hi": "कोरबा"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "The park is in Sector-22, Nava Raipur, with an investment of about Rs 1,000 crore. Nava Raipur also has the new Vidhan Sabha building inaugurated by Prime Minister Narendra Modi on 1 November 2025.",
+      "hi": "यह पार्क नवा रायपुर के सेक्टर-22 में लगभग ₹1,000 करोड़ के निवेश से बना है। प्रधानमंत्री नरेंद्र मोदी द्वारा 1 नवंबर 2025 को उद्घाटित नया विधानसभा भवन भी नवा रायपुर में है।"
+    },
+    "asOf": "May 2025",
+    "src": "https://yourstory.com/2025/05/india-first-ai-data-center-nava-raipur-launch"
+  },
+  {
+    "topic": "CG_CA",
+    "subtopic": "Swachh Survekshan 2024-25",
+    "format": "match",
+    "difficulty": 2,
+    "q": {
+      "en": "Match the cities of Chhattisgarh in Column – I with their achievements in Swachh Survekshan 2024-25 in Column – II.",
+      "hi": "कॉलम – I में छत्तीसगढ़ के शहरों को कॉलम – II में स्वच्छ सर्वेक्षण 2024-25 की उनकी उपलब्धियों से सुमेलित कीजिए।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "Bilha",
+          "hi": "बिल्हा"
+        },
+        {
+          "en": "Ambikapur",
+          "hi": "अंबिकापुर"
+        },
+        {
+          "en": "Bilaspur",
+          "hi": "बिलासपुर"
+        },
+        {
+          "en": "Raipur",
+          "hi": "रायपुर"
+        }
+      ],
+      "right": [
+        {
+          "en": "2nd in the 3-10 lakh population category",
+          "hi": "3-10 लाख जनसंख्या श्रेणी में दूसरा स्थान"
+        },
+        {
+          "en": "Promising Swachh City",
+          "hi": "प्रॉमिसिंग स्वच्छ शहर"
+        },
+        {
+          "en": "Cleanest town with population below 20,000",
+          "hi": "20,000 से कम जनसंख्या वाला सबसे स्वच्छ नगर"
+        },
+        {
+          "en": "Super Swachh League",
+          "hi": "सुपर स्वच्छ लीग"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-c, 2-a, 3-d, 4-b",
+        "hi": "1-c, 2-a, 3-d, 4-b"
+      },
+      {
+        "en": "1-d, 2-c, 3-a, 4-b",
+        "hi": "1-d, 2-c, 3-a, 4-b"
+      },
+      {
+        "en": "1-c, 2-d, 3-a, 4-b",
+        "hi": "1-c, 2-d, 3-a, 4-b"
+      },
+      {
+        "en": "1-c, 2-d, 3-b, 4-a",
+        "hi": "1-c, 2-d, 3-b, 4-a"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "At the awards presented by President Droupadi Murmu in New Delhi on 17 July 2025, Bilha (Bilaspur district) was the cleanest town below 20,000 population, Ambikapur entered the Super Swachh League, Bilaspur was 2nd in the 3-10 lakh category and Raipur was named a Promising Swachh City.",
+      "hi": "17 जुलाई 2025 को नई दिल्ली में राष्ट्रपति द्रौपदी मुर्मु द्वारा प्रदान किए गए पुरस्कारों में बिल्हा (बिलासपुर जिला) 20,000 से कम जनसंख्या वाला सबसे स्वच्छ नगर, अंबिकापुर सुपर स्वच्छ लीग में, बिलासपुर 3-10 लाख श्रेणी में दूसरा और रायपुर प्रॉमिसिंग स्वच्छ शहर रहा।"
+    },
+    "asOf": "July 2025",
+    "src": "https://www.thehitavada.com/Encyc/2025/7/18/chhattisgarh-shines-on-national-stage.html"
+  }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 51,
+  "q": "If the letters of the word \"NUTAN\" are arranged alphabetically from left to right, how many will remain in same position?",
+  "options": [
+   "None",
+   "One",
+   "Two",
+   "Three"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "letter rearrangement"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 52,
+  "q": "It is the ability to share someone's feelings or experiences by imagining what it would be like to be in that person's situation",
+  "options": [
+   "Sympathy",
+   "Empathy",
+   "Attention",
+   "Listening"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "interpersonal skills: empathy"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 53,
+  "q": "An army contingent of 616 members are to march behind an army band of 32 members in a parade. The two groups are to march in the same number of columns. What is the maximum number of columns in which they can march?",
+  "options": [
+   "16",
+   "32",
+   "24",
+   "8"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "HCF"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 54,
+  "q": "The essential component that is the result of a positive flow in our thought process to communicate well with others is",
+  "options": [
+   "Demanding",
+   "Assertiveness",
+   "Micromanagement",
+   "Attitude"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "communication skills"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 55,
+  "q": "If an object travels at the speed of five feet per second, how many feet does it travel in one hour?",
+  "options": [
+   "300 feet",
+   "3000 feet",
+   "7200 feet",
+   "18000 feet"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "speed-distance-time"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 56,
+  "q": "In the below arrangement, which is the 7th digit to the right of 25th digit from right end? 7, 2, 6, 3, 7, 5, 6, 4, 2, 9, 6, 1, 3, 4, 1, 6, 3, 9, 1, 5, 6, 9, 2, 3, 1, 6, 5, 4, 3, 2, 1, 9, 6, 7, 1, 6, 3",
+  "options": [
+   "5",
+   "1",
+   "6",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "number series position"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 57,
+  "q": "Bar graph of book sales (in thousand) of six branches of a publishing company in 2000/2001: B1 80/105, B2 75/65, B3 95/110, B4 85/95, B5 75/95, B6 70/80. Total sales of branch B6 for both the years is what percent of the total sales of branch B3 for both the years?",
+  "options": [
+   "71.11%",
+   "68.54%",
+   "73.17%",
+   "75.55%"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "data interpretation: bar graph percentage"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 58,
+  "q": "Bar graph of book sales (in thousand) of six branches of a publishing company in 2000/2001: B1 80/105, B2 75/65, B3 95/110, B4 85/95, B5 75/95, B6 70/80. What is the ratio of the total sales of branch B2 for both years to the total sales of branch B4 for both years?",
+  "options": [
+   "3 : 5",
+   "2 : 3",
+   "4 : 5",
+   "7 : 9"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "data interpretation: bar graph ratio"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 59,
+  "q": "Study the following table: Expenditures of a company (in lakh) per annum, columns Year / Salary / Fuel and Transport / Bonus / Interest on loans / Taxes: 1998: 288, 98, 3.00, 23.4, 83; 1999: 342, 112, 2.52, 32.5, 108; 2000: 324, 101, 3.84, 41.6, 74; 2001: 336, 133, 3.68, 36.4, 88; 2002: 420, 142, 3.96, 49.4, 98. What is the average amount of interest per year which the company had to pay during this period?",
+  "options": [
+   "Rs 33.72 lakhs",
+   "Rs 32.43 lakhs",
+   "Rs 34.18 lakhs",
+   "Rs 36.66 lakhs"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "data interpretation: table average"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 60,
+  "q": "Complete the following analogy. BAYZ : CDXW :: FEUV : ?",
+  "options": [
+   "HGST",
+   "GHTS",
+   "EFYU",
+   "BAYZ"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "letter analogy"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 61,
+  "q": "Lack of communication skills can result in which of the following?",
+  "options": [
+   "Confusion",
+   "Frustration",
+   "Missed opportunities",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "communication skills"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 62,
+  "q": "What should come in the place of question mark? ANZBOYCPXD?W",
+  "options": [
+   "Q",
+   "R",
+   "S",
+   "T"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "letter series"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 63,
+  "q": "If Rs 120 maintain a family of 4 persons for 30 days, how long Rs 300 maintain a family of 6 persons?",
+  "options": [
+   "25",
+   "40",
+   "50",
+   "55"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "unitary method / proportion"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 64,
+  "q": "Which of the following is not an example of soft skills?",
+  "options": [
+   "Ability to communicate with clients, co-workers",
+   "Leading a team",
+   "Social media marketing",
+   "Negotiating a contract"
+  ],
+  "format": "negative",
+  "topic": "APT_IPS",
+  "subtopic": "soft skills"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 65,
+  "q": "This is the ability to persuade others to our point of view",
+  "options": [
+   "Influence",
+   "Aptitude",
+   "Inspiration",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "APT_IPS",
+  "subtopic": "interpersonal skills: influence"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 66,
+  "q": "Rajesh walked 25 m towards South, then he turned to his left and walked 20 m. He then turned to his left and walked 25 m. He again turned to his right and walked 15 m. At what distance is he from the starting point and in which direction?",
+  "options": [
+   "60 m East",
+   "35 m East",
+   "40 m East",
+   "35 m North"
+  ],
+  "format": "direct",
+  "topic": "APT_REASON",
+  "subtopic": "direction sense"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 67,
+  "q": "Which of the following fraction is greater than 1/2?",
+  "options": [
+   "2/5",
+   "4/7",
+   "5/11",
+   "6/13"
+  ],
+  "format": "direct",
+  "topic": "APT_NUM",
+  "subtopic": "fraction comparison"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 68,
+  "q": "सूची - I में शब्द के तीन प्रकार दिए गए हैं तथा सूची - II में उनके उदाहरण दिए गए हैं। सूची - I का मिलान सूची - II से कीजिए तथा नीचे दिए गए कूट से सही उत्तर चुनिए। सूची - I: (a) रूढ़ (b) यौगिक (c) योगरूढ़; सूची - II: (i) पंकज (ii) घोड़ा (iii) पाठशाला",
+  "options": [
+   "(a)-(ii), (b)-(iii), (c)-(i)",
+   "(a)-(i), (b)-(iii), (c)-(ii)",
+   "(a)-(ii), (b)-(i), (c)-(iii)",
+   "(a)-(iii), (b)-(ii), (c)-(i)"
+  ],
+  "format": "match",
+  "topic": "APT_HINDI",
+  "subtopic": "शब्द भेद: रूढ़, यौगिक, योगरूढ़"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 69,
+  "q": "'सुवक्ता' शब्द का सही अर्थ होता है",
+  "options": [
+   "जिसका आचार अच्छा हो।",
+   "जिसका आचार अच्छा न हो।",
+   "अच्छा बोलने वाला।",
+   "सबको समान देखने वाला।"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "शब्द अर्थ"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 70,
+  "q": "सूची - I में तीन उद्देश्य से संबंधित शब्दों को दिए गए हैं तथा सूची - II में तीन विधेय से संबंधित वाक्यों को दिए गए हैं। सूची - I का मिलान सूची - II से कीजिए तथा नीचे दिए गए कूट से सही उत्तर चुनिए। सूची - I: (a) मेरे पिताजी (b) माताजी (c) अध्यापक; सूची - II: (i) मंदिर में पूजा कर रही हैं। (ii) कक्षा में पढ़ाते हैं। (iii) बाज़ार से खिलौने खरीद कर लाए।",
+  "options": [
+   "(a)-(iii), (b)-(i), (c)-(ii)",
+   "(a)-(ii), (b)-(i), (c)-(iii)",
+   "(a)-(i), (b)-(iii), (c)-(ii)",
+   "(a)-(ii), (b)-(iii), (c)-(i)"
+  ],
+  "format": "match",
+  "topic": "APT_HINDI",
+  "subtopic": "उद्देश्य और विधेय"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 71,
+  "q": "निम्नलिखित चार वाक्यों में निश्चयवाचक सर्वनाम से संबंधित उदाहरण को चुनिए।",
+  "options": [
+   "सामने जो सुन्दर मकान दिखाई दे रहा है, वह मेरा है।",
+   "कुछ आम यहाँ पड़े हैं।",
+   "जो सोयेगा सो खोयेगा।",
+   "आज तुमने क्या खाया ?"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "सर्वनाम भेद: निश्चयवाचक"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 72,
+  "q": "'रिपोर्ट' अंग्रेजी भाषा का शब्द है, निम्नलिखित शब्दों में सही अर्थ को चुनकर लिखिए।",
+  "options": [
+   "आयोजन",
+   "गतिविधि",
+   "प्रतिवेदन",
+   "तथ्यात्मक"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "अंग्रेजी शब्द का हिन्दी पर्याय"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 73,
+  "q": "'मृषा' शब्द के सही अर्थ को चुनकर लिखिए।",
+  "options": [
+   "कुंजर",
+   "मिथ्या",
+   "रण",
+   "भूप"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "पर्यायवाची / शब्द अर्थ"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 74,
+  "q": "सूची - I में पुरुषवाचक सर्वनाम के तीन भेद दिए गए हैं तथा सूची - II में उन तीन भेदों के उदाहरण दिए गए हैं। सूची - I का मिलान, सूची - II से कीजिए तथा नीचे दिए गए कूट से सही उत्तर चुनिए। सूची - I: (a) उत्तम पुरुष (b) मध्यम पुरुष (c) अन्य पुरुष; सूची - II: (i) वे, वे लोग, ये, यह, आप (ii) मैं, हम, हम लोग (iii) तू, तुम, आप, आप लोग",
+  "options": [
+   "(a)-(i), (b)-(iii), (c)-(ii)",
+   "(a)-(ii), (b)-(iii), (c)-(i)",
+   "(a)-(iii), (b)-(i), (c)-(ii)",
+   "(a)-(i), (b)-(ii), (c)-(iii)"
+  ],
+  "format": "match",
+  "topic": "APT_HINDI",
+  "subtopic": "पुरुषवाचक सर्वनाम"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 75,
+  "q": "निम्नलिखित में से व्याकरणिक दृष्टि से शुद्ध वाक्य को चुनिए।",
+  "options": [
+   "साहित्य और जीवन को घोर संबंध है।",
+   "साहित्य और जीवन का कनिष्ठ संबंध है।",
+   "साहित्य और जीवन का सीमित संबंध है।",
+   "साहित्य और जीवन का घनिष्ठ संबंध है।"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "शुद्ध वाक्य"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 76,
+  "q": "'आड़े हाथों लेना' मुहावरे के सही अर्थ को चुनकर लिखिए।",
+  "options": [
+   "सच्चाई न दिखाई देना",
+   "सारी रात जागते रहना",
+   "खरी-खरी सुनाना",
+   "सत्कार करना"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "मुहावरा"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 77,
+  "q": "विधानवाचक वाक्य किसे कहते हैं ?",
+  "options": [
+   "जिन वाक्यों से किसी कार्य के न होने का बोध होता है।",
+   "जिन वाक्यों से किसी क्रिया को करने अथवा होने का बोध होता है।",
+   "जिन वाक्यों में कार्य के होने में संदेह का बोध हो।",
+   "जिन वाक्यों द्वारा वक्ता की आशा, इच्छा अथवा आशीर्वाद का बोध हो।"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "वाक्य भेद (अर्थ के आधार पर)"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 78,
+  "q": "पूर्वी हिन्दी के अंतर्गत कौन-सी बोलियों का प्रयोग होता है ?",
+  "options": [
+   "अवधी, बघेली, छत्तीसगढ़ी",
+   "मारवाड़ी, मेवाड़ी, मेवाती, हडौती",
+   "ब्रज, खड़ीबोली, हरियाणवी",
+   "इनमें से कोई नहीं"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "हिन्दी की बोलियाँ"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 79,
+  "q": "'थोथा चना बाजे घना' लोकोक्ति के सही अर्थ को चुनकर लिखिए।",
+  "options": [
+   "आय के अनुसार व्यय करना चाहिए।",
+   "आडंबर युक्त व्यक्ति इतराता बहुत है।",
+   "जो जैसा करे उसको वैसा ही बदल देना।",
+   "जो बात अधिक करता है वह कार्य नहीं करता।"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "लोकोक्ति"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 80,
+  "q": "मिश्रित वाक्य के परिभाषा को चुनिए।",
+  "options": [
+   "जिस वाक्य में एक ही उद्देश्य तथा एक ही विधेय होता है।",
+   "जिस वाक्य में सभी उपवाक्य समान स्तर के हो।",
+   "जिस वाक्य में एक प्रधान उपवाक्य और उसके आश्रित एक अथवा अनेक उपवाक्य हों।",
+   "वाक्य छोटा या बड़ा किसी भी प्रकार का हो सकता है।"
+  ],
+  "format": "direct",
+  "topic": "APT_HINDI",
+  "subtopic": "वाक्य भेद (रचना के आधार पर)"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 81,
+  "q": "'अकरस' के मतलब होथे :",
+  "options": [
+   "बिना जुते खेत",
+   "बेमौसम के वर्षा",
+   "अकाल",
+   "अकारथ"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "शब्द अर्थ"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 82,
+  "q": "मुहावरा मन के अर्थ के सही जोड़ी मिलाके खाल्हे दिए हुए (A), (B), (C), (D) म ले सही विकल्प ला चुनौ : (a) गरमी उतारना (b) गरुआ होना (c) गरम होना (d) गर फँसना; (i) गुस्सा होना (ii) विपत म पड़ना (iii) निच्चट सिधवा होना (iv) गरब टोरना",
+  "options": [
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+   "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)"
+  ],
+  "format": "match",
+  "topic": "APT_CGL",
+  "subtopic": "मुहावरा अर्थ मिलान"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 83,
+  "q": "'मुख्य मंत्री' ला छत्तीसगढ़ी म लिखे जाथे :",
+  "options": [
+   "मुखिया मंत्री",
+   "मुखिया मंतरी",
+   "मुख मंत्री",
+   "मुख्य मंत्री"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "हिन्दी से छत्तीसगढ़ी शब्द"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 84,
+  "q": "'साफ़' बर सही छत्तीसगढ़ी शब्द हे :",
+  "options": [
+   "सप्फा",
+   "सफ्फा",
+   "सप्पा",
+   "सफा"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "हिन्दी से छत्तीसगढ़ी शब्द"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 85,
+  "q": "'बरार' के मतलब छत्तीसगढ़ी म होथे :",
+  "options": [
+   "बदला",
+   "बरोबर",
+   "बरेंडी",
+   "चंदा"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "शब्द अर्थ"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 86,
+  "q": "'हाँत-गोड़ धर के आना' मुहावरा के मतलब हे :",
+  "options": [
+   "सही-सलामत आना",
+   "परिवार सहित आना",
+   "खाली हाथ आना",
+   "डर के भागना"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "मुहावरा"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 87,
+  "q": "सही जोड़ी ला मिलाके खाल्हे म दिए हुए (A), (B), (C), (D) म ले सही विकल्प ला चुनौ : (a) अल्लर (b) अलकर (c) अलहन (d) अलमल; (i) पर्याप्त (ii) हादसा (iii) मुश्किल (iv) सुस्त, थका हुआ",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+   "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)"
+  ],
+  "format": "match",
+  "topic": "APT_CGL",
+  "subtopic": "शब्द अर्थ मिलान"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 88,
+  "q": "'हकलानेवाला' ला छत्तीसगढ़ी म कहिथें :",
+  "options": [
+   "हेकरहा",
+   "हेढुआ",
+   "हरहा",
+   "हेकला"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "हिन्दी से छत्तीसगढ़ी शब्द"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 89,
+  "q": "छत्तीसगढ़ी म 'सूखा' ला कहिथें :",
+  "options": [
+   "सूखा",
+   "सुख्खा",
+   "सुक्खा",
+   "सुखा"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "हिन्दी से छत्तीसगढ़ी शब्द"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 90,
+  "q": "गाँव के बाहिर म ओ मैदान जिहाँ जानवर मन ला इकट्ठा करथें, ओ हे :",
+  "options": [
+   "खरिया",
+   "खरिहर",
+   "खरिखा",
+   "खरी"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "ग्रामीण शब्दावली"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 91,
+  "q": "सही जोड़ी मिलाके खाल्हे म दिए हुए (A), (B), (C), (D) म ले सही विकल्प ला चुनौ : (a) झँझरी (b) झँवा (c) झिरी (d) झाँगा; (i) बेहोशी (ii) पानी के स्रोत (iii) अचकन कस शाही कपड़ा (iv) जाली",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+   "(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)"
+  ],
+  "format": "match",
+  "topic": "APT_CGL",
+  "subtopic": "शब्द अर्थ मिलान"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 92,
+  "q": "'देवारी' के संबंध जेकर ले हे, ओ हे :",
+  "options": [
+   "देवार",
+   "दीया",
+   "दीवार",
+   "देवघर"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "शब्द संबंध / तिहार"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 93,
+  "q": "सही जोड़ी मिलाके खाल्हे म दिए हुए (A), (B), (C), (D) विकल्प म ले सही ला चुनौ : (a) एती-ओती (b) जेती-तेती (c) इहाँ-उहाँ (d) कतिहाँ; (i) यहाँ-वहाँ (ii) कहाँ (iii) इधर-उधर (iv) जहाँ-तहाँ",
+  "options": [
+   "(a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)",
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)"
+  ],
+  "format": "match",
+  "topic": "APT_CGL",
+  "subtopic": "स्थानवाचक शब्द मिलान"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 94,
+  "q": "'कमरा-खमरी' म समास हे :",
+  "options": [
+   "तत्पुरुष",
+   "बहुब्रीहि",
+   "द्वंद्व",
+   "अव्ययीभाव"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "समास"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 95,
+  "q": "छत्तीसगढ़ी म 'झाड़ू' ला कहिथें :",
+  "options": [
+   "पोंछा",
+   "झाड़न",
+   "बहरी",
+   "बहरा"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "हिन्दी से छत्तीसगढ़ी शब्द"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 96,
+  "q": "'पँचहर' के मतलब होथे :",
+  "options": [
+   "पाँच घर",
+   "दुलहिन के मामा घर ले टिकावन के पाँच ठन बरतन",
+   "पाँच धार",
+   "पंचमी के नेंग"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "शब्द अर्थ / बिहाव नेंग"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 97,
+  "q": "कोसा या कच्चा रेशम के साड़ी या धोती ला छत्तीसगढ़ी म कहिथें :",
+  "options": [
+   "पोतनी",
+   "पोती",
+   "पोतिया",
+   "पोता"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "वस्त्र शब्दावली"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 98,
+  "q": "'बारी-बारी' ला छत्तीसगढ़ी म कहिथें :",
+  "options": [
+   "बार-बार",
+   "पाही-पाही",
+   "बार-बारी",
+   "बारी-बार"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "हिन्दी से छत्तीसगढ़ी शब्द"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 99,
+  "q": "'रउनियाँ' के मतलब हे :",
+  "options": [
+   "रावण",
+   "घाम",
+   "रोनहा",
+   "रथिया"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "शब्द अर्थ"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 100,
+  "q": "सही वाक्य हे :",
+  "options": [
+   "तैं ह तोर काम करबे।",
+   "हमन ह हमर काम करबो।",
+   "ओमन ह अपन काम करहीं।",
+   "मैं ह मोर काम करहूँ।"
+  ],
+  "format": "direct",
+  "topic": "APT_CGL",
+  "subtopic": "शुद्ध वाक्य"
+ }
+]

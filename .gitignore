@@ -1,0 +1,9 @@
+# Downloaded past papers (large scans; get them from the links in papers/README.md)
+papers/*.pdf
+# Working files from paper analysis
+analysis/pages/
+extracted/
+content/blind/
+.DS_Store
+__pycache__/
+content/checked/

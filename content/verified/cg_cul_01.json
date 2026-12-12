@@ -1,0 +1,594 @@
+[
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Vinod Kumar Shukla - Jnanpith",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Vinod Kumar Shukla, author of the novel 'Naukar Ki Kameez', was selected in March 2025 for which award, becoming the first litterateur from Chhattisgarh to receive it?",
+   "hi": "उपन्यास 'नौकर की कमीज़' के लेखक विनोद कुमार शुक्ल को मार्च 2025 में किस पुरस्कार के लिए चुना गया, जिसे पाने वाले वे छत्तीसगढ़ के प्रथम साहित्यकार बने?"
+  },
+  "options": [
+   {
+    "en": "Sahitya Akademi Award",
+    "hi": "साहित्य अकादमी पुरस्कार"
+   },
+   {
+    "en": "Jnanpith Award",
+    "hi": "ज्ञानपीठ पुरस्कार"
+   },
+   {
+    "en": "Saraswati Samman",
+    "hi": "सरस्वती सम्मान"
+   },
+   {
+    "en": "Vyas Samman",
+    "hi": "व्यास सम्मान"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "On 22 March 2025 Vinod Kumar Shukla was named for the 59th Jnanpith Award (for 2024); he is the first Jnanpith laureate from Chhattisgarh. He had already received the Sahitya Akademi Award in 1999.",
+   "hi": "22 मार्च 2025 को विनोद कुमार शुक्ल को 59वें ज्ञानपीठ पुरस्कार (वर्ष 2024) के लिए चुना गया; वे छत्तीसगढ़ के प्रथम ज्ञानपीठ विजेता हैं। साहित्य अकादमी पुरस्कार उन्हें 1999 में ही मिल चुका था।"
+  },
+  "asOf": "March 2025",
+  "src": "https://www.newsonair.gov.in/hindi-writer-vinod-kumar-shukla-wins-jnanpith-award"
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Gajanan Madhav Muktibodh",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about Gajanan Madhav Muktibodh:",
+   "hi": "गजानन माधव मुक्तिबोध के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "He taught at Digvijay College, Rajnandgaon.",
+    "hi": "उन्होंने दिग्विजय महाविद्यालय, राजनांदगांव में अध्यापन किया।"
+   },
+   {
+    "en": "'Chand Ka Munh Tedha Hai' is a collection of his poems.",
+    "hi": "'चाँद का मुँह टेढ़ा है' उनका कविता संग्रह है।"
+   },
+   {
+    "en": "'Andhere Mein' is his novel.",
+    "hi": "'अंधेरे में' उनका उपन्यास है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "Only 2 and 3",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "Only 1 and 2",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Muktibodh spent his last years teaching at Digvijay College, Rajnandgaon, and 'Chand Ka Munh Tedha Hai' is his famous poetry collection. 'Andhere Mein' is a long poem, not a novel. The Triveni memorial in Rajnandgaon honours him with Bakshi and Baldev Prasad Mishra.",
+   "hi": "मुक्तिबोध ने अपने अंतिम वर्ष दिग्विजय महाविद्यालय, राजनांदगांव में अध्यापन करते बिताए और 'चाँद का मुँह टेढ़ा है' उनका प्रसिद्ध कविता संग्रह है। 'अंधेरे में' एक लंबी कविता है, उपन्यास नहीं। राजनांदगांव का त्रिवेणी स्मारक उन्हें बख्शी और बलदेव प्रसाद मिश्र के साथ समर्पित है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Padumlal Punnalal Bakshi - Saraswati",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Padumlal Punnalal Bakshi of Khairagarh is remembered as the editor of which famous Hindi magazine?",
+   "hi": "खैरागढ़ के पदुमलाल पुन्नालाल बख्शी किस प्रसिद्ध हिंदी पत्रिका के संपादक के रूप में स्मरण किए जाते हैं?"
+  },
+  "options": [
+   {
+    "en": "Chhattisgarh Mitra",
+    "hi": "छत्तीसगढ़ मित्र"
+   },
+   {
+    "en": "Hans",
+    "hi": "हंस"
+   },
+   {
+    "en": "Madhuri",
+    "hi": "माधुरी"
+   },
+   {
+    "en": "Saraswati",
+    "hi": "सरस्वती"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Bakshi succeeded Mahavir Prasad Dwivedi as editor of 'Saraswati' and is best known as an essayist. 'Chhattisgarh Mitra' was brought out from Pendra by Madhavrao Sapre.",
+   "hi": "बख्शी जी महावीर प्रसाद द्विवेदी के बाद 'सरस्वती' के संपादक बने और निबंधकार के रूप में विख्यात हैं। 'छत्तीसगढ़ मित्र' माधवराव सप्रे द्वारा पेंड्रा से निकाला गया था।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Madhavrao Sapre - Ek Tokri Bhar Mitti",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The story 'Ek Tokri Bhar Mitti', regarded among the first short stories of Hindi, was written by",
+   "hi": "हिंदी की प्रथम कहानियों में गिनी जाने वाली कहानी 'एक टोकरी भर मिट्टी' के लेखक हैं"
+  },
+  "options": [
+   {
+    "en": "Madhavrao Sapre",
+    "hi": "माधवराव सप्रे"
+   },
+   {
+    "en": "Pt. Lochan Prasad Pandey",
+    "hi": "पं. लोचन प्रसाद पाण्डेय"
+   },
+   {
+    "en": "Padumlal Punnalal Bakshi",
+    "hi": "पदुमलाल पुन्नालाल बख्शी"
+   },
+   {
+    "en": "Baldev Prasad Mishra",
+    "hi": "बलदेव प्रसाद मिश्र"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Madhavrao Sapre's 'Ek Tokri Bhar Mitti' appeared in 1901 in his magazine 'Chhattisgarh Mitra', published from Pendra.",
+   "hi": "माधवराव सप्रे की 'एक टोकरी भर मिट्टी' 1901 में पेंड्रा से प्रकाशित उनकी पत्रिका 'छत्तीसगढ़ मित्र' में छपी थी।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Pt. Sundarlal Sharma - Chhattisgarhi Daanlila",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "'Chhattisgarhi Daanlila', counted among the earliest poetic works in Chhattisgarhi, was composed by",
+   "hi": "छत्तीसगढ़ी की आरंभिक काव्य रचनाओं में गिनी जाने वाली 'छत्तीसगढ़ी दानलीला' की रचना किसने की?"
+  },
+  "options": [
+   {
+    "en": "Pt. Mukutdhar Pandey",
+    "hi": "पं. मुकुटधर पाण्डेय"
+   },
+   {
+    "en": "Kodu Ram 'Dalit'",
+    "hi": "कोदूराम 'दलित'"
+   },
+   {
+    "en": "Pt. Sundarlal Sharma",
+    "hi": "पं. सुंदरलाल शर्मा"
+   },
+   {
+    "en": "Hiralal Kavyopadhyay",
+    "hi": "हीरालाल काव्योपाध्याय"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Pt. Sundarlal Sharma of Rajim, also known for his campaign against untouchability, wrote 'Chhattisgarhi Daanlila' on Krishna's daan-leela; it is often called the first prabandh kavya of Chhattisgarhi.",
+   "hi": "राजिम के पं. सुंदरलाल शर्मा, जो अछूतोद्धार आंदोलन के लिए भी प्रसिद्ध हैं, ने कृष्ण की दानलीला पर 'छत्तीसगढ़ी दानलीला' लिखी; इसे प्रायः छत्तीसगढ़ी का प्रथम प्रबंध काव्य कहा जाता है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Hiralal Kavyopadhyay - Chhattisgarhi grammar",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "The grammar of Chhattisgarhi written in Hindi by Hiralal Kavyopadhyay of Dhamtari was translated into English by",
+   "hi": "धमतरी के हीरालाल काव्योपाध्याय द्वारा हिंदी में लिखे गए छत्तीसगढ़ी व्याकरण का अंग्रेज़ी अनुवाद किसने किया?"
+  },
+  "options": [
+   {
+    "en": "Verrier Elwin",
+    "hi": "वेरियर एल्विन"
+   },
+   {
+    "en": "R. V. Russell",
+    "hi": "आर. वी. रसेल"
+   },
+   {
+    "en": "Alexander Cunningham",
+    "hi": "अलेक्ज़ेंडर कनिंघम"
+   },
+   {
+    "en": "George A. Grierson",
+    "hi": "जॉर्ज ए. ग्रियर्सन"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Grierson's English translation, with notes, appeared in the Journal of the Asiatic Society of Bengal around 1890. A revised edition by Pt. Lochan Prasad Pandey came out in 1921.",
+   "hi": "ग्रियर्सन का टिप्पणियों सहित अंग्रेज़ी अनुवाद लगभग 1890 में जर्नल ऑफ द एशियाटिक सोसाइटी ऑफ बंगाल में प्रकाशित हुआ। पं. लोचन प्रसाद पाण्डेय द्वारा संशोधित संस्करण 1921 में आया।"
+  },
+  "src": "https://glottolog.org/resource/reference/id/555470"
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Pt. Mukutdhar Pandey - Chhayavad",
+  "format": "assertion_reason",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following Assertion (A) and Reason (R):",
+   "hi": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): Pt. Mukutdhar Pandey is regarded as the pioneer (pravartak) of Chhayavad in Hindi poetry.",
+    "hi": "अभिकथन (A): पं. मुकुटधर पाण्डेय को हिंदी कविता में छायावाद का प्रवर्तक माना जाता है।"
+   },
+   {
+    "en": "Reason (R): He was the first to use the term 'Chhayavad', in his 1920 essays 'Hindi mein Chhayavad', and his poem 'Kurari ke prati' (1920) is counted among the earliest Chhayavadi poems.",
+    "hi": "कारण (R): उन्होंने 1920 के अपने लेखों 'हिंदी में छायावाद' में 'छायावाद' शब्द का सर्वप्रथम प्रयोग किया और उनकी कविता 'कुररी के प्रति' (1920) प्रारंभिक छायावादी कविताओं में गिनी जाती है।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both A and R are true, and R is the correct explanation of A",
+    "hi": "A और R दोनों सही हैं, और R, A की सही व्याख्या है"
+   },
+   {
+    "en": "Both A and R are true, but R is not the correct explanation of A",
+    "hi": "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है"
+   },
+   {
+    "en": "A is true, but R is false",
+    "hi": "A सही है, परंतु R गलत है"
+   },
+   {
+    "en": "A is false, but R is true",
+    "hi": "A गलत है, परंतु R सही है"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "Mukutdhar Pandey of Balpur (then in Bilaspur district) named the new trend 'Chhayavad' in his 1920 essays and wrote 'Kurari ke prati' the same year; this is exactly why he is called its pioneer. He received the Padma Shri in 1976.",
+   "hi": "बालपुर (तत्कालीन बिलासपुर जिला) के मुकुटधर पाण्डेय ने 1920 के अपने लेखों में इस नई धारा को 'छायावाद' नाम दिया और उसी वर्ष 'कुररी के प्रति' लिखी; इसी कारण उन्हें इसका प्रवर्तक कहा जाता है। उन्हें 1976 में पद्मश्री मिला।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Lala Jagdalpuri - Bastar literature",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "The book 'Bastar: Itihas Evam Sanskriti' was written by",
+   "hi": "'बस्तर: इतिहास एवं संस्कृति' पुस्तक के लेखक हैं"
+  },
+  "options": [
+   {
+    "en": "Dr. Hiralal Shukla",
+    "hi": "डॉ. हीरालाल शुक्ल"
+   },
+   {
+    "en": "Lala Jagdalpuri",
+    "hi": "लाला जगदलपुरी"
+   },
+   {
+    "en": "Shrikant Verma",
+    "hi": "श्रीकांत वर्मा"
+   },
+   {
+    "en": "Pt. Shyamlal Chaturvedi",
+    "hi": "पं. श्यामलाल चतुर्वेदी"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Lala Jagdalpuri of Jagdalpur wrote on Bastar's history, folk tales and culture (this book appeared in 1994) and also wrote in Halbi and Bhatri; he is regarded as the first litterateur of Halbi.",
+   "hi": "जगदलपुर के लाला जगदलपुरी ने बस्तर के इतिहास, लोककथाओं और संस्कृति पर लिखा (यह पुस्तक 1994 में प्रकाशित हुई) तथा हल्बी और भतरी में भी रचना की; उन्हें हल्बी का प्रथम साहित्यकार माना जाता है।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Arpa Pairi Ke Dhar - State song",
+  "format": "statements",
+  "difficulty": 1,
+  "q": {
+   "en": "Consider the following statements about 'Arpa Pairi Ke Dhar':",
+   "hi": "'अरपा पैरी के धार' के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "It was written by Dr. Narendra Dev Verma.",
+    "hi": "इसकी रचना डॉ. नरेंद्र देव वर्मा ने की।"
+   },
+   {
+    "en": "It was notified as the State song (Rajgeet) of Chhattisgarh in November 2019.",
+    "hi": "इसे नवंबर 2019 में छत्तीसगढ़ का राजगीत अधिसूचित किया गया।"
+   },
+   {
+    "en": "Its title refers to the rivers Arpa and Pairi.",
+    "hi": "इसका शीर्षक अरपा और पैरी नदियों को संदर्भित करता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1 and 2",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "Only 2 and 3",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "Only 1 and 3",
+    "hi": "केवल 1 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "All three are correct: the song by Dr. Narendra Dev Verma was declared the State song at Rajyotsava on 3 November 2019 and notified later that month; it is sung after Vande Mataram at the start of Assembly sessions.",
+   "hi": "तीनों कथन सही हैं: डॉ. नरेंद्र देव वर्मा के इस गीत को 3 नवंबर 2019 को राज्योत्सव में राजगीत घोषित किया गया और उसी माह अधिसूचित किया गया; यह विधानसभा सत्र के आरंभ में वंदे मातरम् के बाद गाया जाता है।"
+  },
+  "src": "https://en.wikipedia.org/wiki/Arpa_Pairi_Ke_Dhar"
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Shrikant Verma - Magadh",
+  "format": "direct",
+  "difficulty": 3,
+  "q": {
+   "en": "Shrikant Verma of Bilaspur was given the Sahitya Akademi Award for which of his poetry collections?",
+   "hi": "बिलासपुर के श्रीकांत वर्मा को उनके किस कविता संग्रह के लिए साहित्य अकादमी पुरस्कार दिया गया?"
+  },
+  "options": [
+   {
+    "en": "Jalsaghar",
+    "hi": "जलसाघर"
+   },
+   {
+    "en": "Mayadarpan",
+    "hi": "मायादर्पण"
+   },
+   {
+    "en": "Magadh",
+    "hi": "मगध"
+   },
+   {
+    "en": "Dinarambh",
+    "hi": "दिनारंभ"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "'Magadh' won the Sahitya Akademi Award in 1987, after the poet's death in 1986. 'Jalsaghar', 'Mayadarpan' and 'Dinarambh' are also his collections.",
+   "hi": "'मगध' को 1987 में, कवि के 1986 में निधन के बाद, साहित्य अकादमी पुरस्कार मिला। 'जलसाघर', 'मायादर्पण' और 'दिनारंभ' भी उन्हीं के संग्रह हैं।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Litterateurs and their districts",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following pairs of litterateur and associated district is correctly matched?",
+   "hi": "निम्नलिखित में से साहित्यकार और संबंधित जिले का कौन सा युग्म सही सुमेलित है?"
+  },
+  "options": [
+   {
+    "en": "Shrikant Verma – Bastar",
+    "hi": "श्रीकांत वर्मा – बस्तर"
+   },
+   {
+    "en": "Kodu Ram 'Dalit' – Durg",
+    "hi": "कोदूराम 'दलित' – दुर्ग"
+   },
+   {
+    "en": "Lala Jagdalpuri – Surguja",
+    "hi": "लाला जगदलपुरी – सरगुजा"
+   },
+   {
+    "en": "Padumlal Punnalal Bakshi – Raigarh",
+    "hi": "पदुमलाल पुन्नालाल बख्शी – रायगढ़"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Kodu Ram 'Dalit', known for satirical (vyangya) poetry in Chhattisgarhi, was born at Tikri (Arjunda) in the old Durg district and taught in Durg. Shrikant Verma was from Bilaspur, Lala Jagdalpuri from Jagdalpur (Bastar) and Bakshi from Khairagarh.",
+   "hi": "छत्तीसगढ़ी व्यंग्य कविता के लिए प्रसिद्ध कोदूराम 'दलित' का जन्म पुराने दुर्ग जिले के टिकरी (अर्जुंदा) में हुआ और उन्होंने दुर्ग में अध्यापन किया। श्रीकांत वर्मा बिलासपुर, लाला जगदलपुरी जगदलपुर (बस्तर) और बख्शी जी खैरागढ़ के थे।"
+  }
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Chhattisgarh Rajbhasha Ayog",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about the Chhattisgarhi language:",
+   "hi": "छत्तीसगढ़ी भाषा के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "The State Assembly passed the amendment making Chhattisgarhi an official language of the State on 28 November 2007.",
+    "hi": "राज्य विधानसभा ने छत्तीसगढ़ी को राज्य की राजभाषा बनाने वाला संशोधन 28 नवंबर 2007 को पारित किया।"
+   },
+   {
+    "en": "Pt. Shyamlal Chaturvedi was the first chairman of the Chhattisgarh Rajbhasha Ayog.",
+    "hi": "पं. श्यामलाल चतुर्वेदी छत्तीसगढ़ राजभाषा आयोग के प्रथम अध्यक्ष थे।"
+   },
+   {
+    "en": "Chhattisgarhi has been included in the Eighth Schedule of the Constitution.",
+    "hi": "छत्तीसगढ़ी को संविधान की आठवीं अनुसूची में शामिल किया जा चुका है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "Only 1 and 2",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "Only 2 and 3",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "28 November is therefore observed as Chhattisgarhi Rajbhasha Diwas, and journalist-writer Pt. Shyamlal Chaturvedi (Padma Shri 2018) was the first chairman of the Rajbhasha Ayog. Chhattisgarhi is still not in the Eighth Schedule; its inclusion remains a demand.",
+   "hi": "इसीलिए 28 नवंबर को छत्तीसगढ़ी राजभाषा दिवस मनाया जाता है, और पत्रकार-साहित्यकार पं. श्यामलाल चतुर्वेदी (पद्मश्री 2018) राजभाषा आयोग के प्रथम अध्यक्ष थे। छत्तीसगढ़ी अभी आठवीं अनुसूची में शामिल नहीं है; इसे शामिल करने की मांग लंबित है।"
+  },
+  "asOf": "December 2026",
+  "src": "https://www.business-standard.com/article/economy-policy/chhatisgarhi-is-now-an-official-language-107112800044_1.html"
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Dialects of Chhattisgarh and regions",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the dialects in Column – I with their regions in Column – II.",
+   "hi": "कॉलम – I की बोलियों को कॉलम – II के उनके क्षेत्रों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Sargujiha",
+     "hi": "सरगुजिहा"
+    },
+    {
+     "en": "Laria",
+     "hi": "लरिया"
+    },
+    {
+     "en": "Halbi",
+     "hi": "हल्बी"
+    },
+    {
+     "en": "Baigani",
+     "hi": "बैगानी"
+    }
+   ],
+   "right": [
+    {
+     "en": "Northern hilly region",
+     "hi": "उत्तरी पहाड़ी क्षेत्र"
+    },
+    {
+     "en": "Eastern border with Odisha",
+     "hi": "ओडिशा से लगा पूर्वी सीमांत"
+    },
+    {
+     "en": "Bastar plateau in the south",
+     "hi": "दक्षिण का बस्तर पठार"
+    },
+    {
+     "en": "Baiga areas of the Maikal hills (Kabirdham)",
+     "hi": "मैकल पहाड़ियों (कबीरधाम) के बैगा क्षेत्र"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-a, 2-b, 3-c, 4-d",
+    "hi": "1-a, 2-b, 3-c, 4-d"
+   },
+   {
+    "en": "1-b, 2-a, 3-c, 4-d",
+    "hi": "1-b, 2-a, 3-c, 4-d"
+   },
+   {
+    "en": "1-a, 2-c, 3-b, 4-d",
+    "hi": "1-a, 2-c, 3-b, 4-d"
+   },
+   {
+    "en": "1-d, 2-b, 3-c, 4-a",
+    "hi": "1-d, 2-b, 3-c, 4-a"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Sargujiha is spoken in the Surguja region of the north, Laria on the eastern side towards Odisha (around Mahasamund, Saraipali, Basna and Pithora), Halbi in Bastar, and Baigani among the Baiga of the Maikal hills (Kawardha).",
+   "hi": "सरगुजिहा उत्तर के सरगुजा क्षेत्र में, लरिया ओडिशा की ओर पूर्वी भाग में (महासमुंद, सराईपाली, बसना, पिथौरा के आसपास), हल्बी बस्तर में और बैगानी मैकल पहाड़ियों (कवर्धा) के बैगाओं में बोली जाती है।"
+  },
+  "asOf": "December 2026",
+  "src": "https://bharatdiscovery.org/india/छत्तीसगढ़ी"
+ },
+ {
+  "topic": "CG_CUL",
+  "subtopic": "Chhattisgarhi cinema chronology",
+  "format": "chronology",
+  "difficulty": 2,
+  "q": {
+   "en": "Arrange the following Chhattisgarhi films in chronological order of release:",
+   "hi": "निम्नलिखित छत्तीसगढ़ी फिल्मों को उनके प्रदर्शन के कालक्रम में व्यवस्थित कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Mor Chhainha Bhuinya",
+    "hi": "मोर छंइहा भुंइया"
+   },
+   {
+    "en": "Kahi Debe Sandesh",
+    "hi": "कहि देबे संदेस"
+   },
+   {
+    "en": "Ghar Dwar",
+    "hi": "घर द्वार"
+   }
+  ],
+  "options": [
+   {
+    "en": "2, 1, 3",
+    "hi": "2, 1, 3"
+   },
+   {
+    "en": "3, 2, 1",
+    "hi": "3, 2, 1"
+   },
+   {
+    "en": "2, 3, 1",
+    "hi": "2, 3, 1"
+   },
+   {
+    "en": "1, 3, 2",
+    "hi": "1, 3, 2"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Manu Nayak's 'Kahi Debe Sandesh' (1965), an inter-caste love story against untouchability, was the first Chhattisgarhi film; 'Ghar Dwar' followed in 1971; Satish Jain's 'Mor Chhainha Bhuinya' (2000) began the modern era of Chhattisgarhi cinema.",
+   "hi": "मनु नायक की 'कहि देबे संदेस' (1965), जो छुआछूत के विरुद्ध एक अंतर्जातीय प्रेमकथा थी, पहली छत्तीसगढ़ी फिल्म थी; 'घर द्वार' 1971 में आई; सतीश जैन की 'मोर छंइहा भुंइया' (2000) से छत्तीसगढ़ी सिनेमा का आधुनिक दौर शुरू हुआ।"
+  },
+  "src": "https://en.wikipedia.org/wiki/Chhattisgarhi_cinema"
+ }
+]

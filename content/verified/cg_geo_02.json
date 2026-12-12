@@ -1,0 +1,612 @@
+[
+ {
+  "topic": "CG_GEO",
+  "subtopic": "Koppen climate type of Chhattisgarh",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "According to Köppen's classification, most of Chhattisgarh falls under which climate type?",
+   "hi": "कोपेन के वर्गीकरण के अनुसार छत्तीसगढ़ का अधिकांश भाग किस जलवायु प्रकार के अंतर्गत आता है?"
+  },
+  "options": [
+   {
+    "en": "BWh – Hot desert",
+    "hi": "BWh – उष्ण मरुस्थलीय"
+   },
+   {
+    "en": "Aw – Tropical savanna (tropical wet and dry)",
+    "hi": "Aw – उष्णकटिबंधीय सवाना (उष्ण आर्द्र एवं शुष्क)"
+   },
+   {
+    "en": "Cfa – Humid subtropical without a dry season",
+    "hi": "Cfa – शुष्क ऋतु रहित आर्द्र उपोष्ण"
+   },
+   {
+    "en": "Dfb – Cold continental",
+    "hi": "Dfb – शीत महाद्वीपीय"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Chhattisgarh has a tropical monsoon climate of the savanna (Aw) type, with a hot summer, a rainy season from June to September and a mild dry winter – three clear seasons.",
+   "hi": "छत्तीसगढ़ की जलवायु उष्णकटिबंधीय मानसूनी, सवाना (Aw) प्रकार की है जिसमें गर्म ग्रीष्म, जून से सितंबर तक वर्षा ऋतु और सुहावनी शुष्क शीत ऋतु – तीन स्पष्ट ऋतुएँ होती हैं।"
+  }
+ },
+ {
+  "topic": "CG_GEO",
+  "subtopic": "Highest rainfall region of Chhattisgarh",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following areas of Chhattisgarh receives the highest annual rainfall?",
+   "hi": "छत्तीसगढ़ के निम्नलिखित में से किस क्षेत्र में सर्वाधिक वार्षिक वर्षा होती है?"
+  },
+  "options": [
+   {
+    "en": "Kawardha region at the foot of the Maikal range",
+    "hi": "मैकल श्रेणी की तलहटी का कवर्धा क्षेत्र"
+   },
+   {
+    "en": "Central Mahanadi plain around Raipur",
+    "hi": "रायपुर के आसपास का मध्य महानदी मैदान"
+   },
+   {
+    "en": "Abujhmarh hills of the Bastar region",
+    "hi": "बस्तर अंचल की अबूझमाड़ पहाड़ियाँ"
+   },
+   {
+    "en": "Trans-Shivnath plain around Bemetara",
+    "hi": "बेमेतरा के आसपास का शिवनाथ पार मैदान"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "The state as a whole gets roughly 1,200–1,400 mm of rain a year, mostly from the south-west monsoon; the forested Abujhmarh hills (Narayanpur) in the south of the state get the most. The Kawardha area on the leeward side of the Maikal range is among the driest parts.",
+   "hi": "पूरे राज्य में औसतन लगभग 1,200–1,400 मिमी वार्षिक वर्षा होती है, जो मुख्यतः दक्षिण-पश्चिम मानसून से प्राप्त होती है; सर्वाधिक वर्षा राज्य के दक्षिणी भाग की वनाच्छादित अबूझमाड़ पहाड़ियों (नारायणपुर) में होती है। मैकल श्रेणी के वृष्टि-छाया भाग में स्थित कवर्धा क्षेत्र सबसे कम वर्षा वाले भागों में है।"
+  }
+ },
+ {
+  "topic": "CG_GEO",
+  "subtopic": "Coldest region in winter",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Which of the following places of Chhattisgarh generally records the lowest temperatures and cold-wave conditions in winter?",
+   "hi": "छत्तीसगढ़ के निम्नलिखित में से किस स्थान पर शीत ऋतु में सामान्यतः सबसे कम तापमान और शीतलहर की स्थिति रहती है?"
+  },
+  "options": [
+   {
+    "en": "Jagdalpur",
+    "hi": "जगदलपुर"
+   },
+   {
+    "en": "Raipur",
+    "hi": "रायपुर"
+   },
+   {
+    "en": "Rajnandgaon",
+    "hi": "राजनांदगांव"
+   },
+   {
+    "en": "Ambikapur",
+    "hi": "अंबिकापुर"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The northern hill region (Surguja, Mainpat, Pendra plateau) is the coldest part of the state because of its higher latitude and altitude; Ambikapur and Mainpat often record the state's lowest winter minimum.",
+   "hi": "उत्तरी पहाड़ी क्षेत्र (सरगुजा, मैनपाट, पेंड्रा पठार) अधिक अक्षांश और ऊँचाई के कारण राज्य का सबसे ठंडा भाग है; अंबिकापुर और मैनपाट में प्रायः राज्य का न्यूनतम शीतकालीन तापमान दर्ज होता है।"
+  }
+ },
+ {
+  "topic": "CG_GEO",
+  "subtopic": "Agro-climatic zones and districts",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the districts in Column – I with the agro-climatic zones of Chhattisgarh in Column – II.",
+   "hi": "कॉलम – I के जिलों को कॉलम – II के छत्तीसगढ़ के कृषि-जलवायु क्षेत्रों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Jashpur",
+     "hi": "जशपुर"
+    },
+    {
+     "en": "Dantewada",
+     "hi": "दंतेवाड़ा"
+    },
+    {
+     "en": "Bemetara",
+     "hi": "बेमेतरा"
+    }
+   ],
+   "right": [
+    {
+     "en": "Northern Hills zone",
+     "hi": "उत्तरी पहाड़ी क्षेत्र"
+    },
+    {
+     "en": "Bastar Plateau zone",
+     "hi": "बस्तर पठार क्षेत्र"
+    },
+    {
+     "en": "Chhattisgarh Plains zone",
+     "hi": "छत्तीसगढ़ मैदानी क्षेत्र"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-a, 2-b, 3-c",
+    "hi": "1-a, 2-b, 3-c"
+   },
+   {
+    "en": "1-b, 2-a, 3-c",
+    "hi": "1-b, 2-a, 3-c"
+   },
+   {
+    "en": "1-a, 2-c, 3-b",
+    "hi": "1-a, 2-c, 3-b"
+   },
+   {
+    "en": "1-c, 2-b, 3-a",
+    "hi": "1-c, 2-b, 3-a"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Chhattisgarh has three agro-climatic zones: the Northern Hills (Surguja, Jashpur, Koriya, Balrampur, Surajpur), the Chhattisgarh Plains (Raipur, Durg, Bilaspur, Bemetara and other Mahanadi-basin districts) and the Bastar Plateau (Bastar, Dantewada, Bijapur, Sukma, Narayanpur, Kondagaon).",
+   "hi": "छत्तीसगढ़ में तीन कृषि-जलवायु क्षेत्र हैं: उत्तरी पहाड़ी क्षेत्र (सरगुजा, जशपुर, कोरिया, बलरामपुर, सूरजपुर), छत्तीसगढ़ मैदानी क्षेत्र (रायपुर, दुर्ग, बिलासपुर, बेमेतरा तथा महानदी बेसिन के अन्य जिले) और बस्तर पठार क्षेत्र (बस्तर, दंतेवाड़ा, बीजापुर, सुकमा, नारायणपुर, कोंडागांव)।"
+  }
+ },
+ {
+  "topic": "CG_GEO",
+  "subtopic": "Kanhar soil",
+  "format": "assertion_reason",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following Assertion (A) and Reason (R) about soils of Chhattisgarh:",
+   "hi": "छत्तीसगढ़ की मिट्टियों के संबंध में निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): Kanhar soil of the low-lying parts of the Chhattisgarh plain is well suited to rabi crops such as gram and wheat.",
+    "hi": "अभिकथन (A): छत्तीसगढ़ मैदान के निचले भागों की कन्हार मिट्टी चना और गेहूँ जैसी रबी फसलों के लिए उपयुक्त है।"
+   },
+   {
+    "en": "Reason (R): Kanhar is a black, clay-rich soil that holds moisture for a long time after the monsoon.",
+    "hi": "कारण (R): कन्हार काली, मृत्तिका-प्रधान मिट्टी है जो मानसून के बाद लंबे समय तक नमी बनाए रखती है।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"
+   },
+   {
+    "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+   },
+   {
+    "en": "(A) is true, but (R) is false",
+    "hi": "(A) सही है, परंतु (R) गलत है"
+   },
+   {
+    "en": "(A) is false, but (R) is true",
+    "hi": "(A) गलत है, परंतु (R) सही है"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "Kanhar is the local name of the deep black clayey soil; its high water-holding capacity keeps residual moisture for the winter crop, so it supports rabi crops like gram and wheat. It is common in the western plain (Bemetara, Kabirdham, Mungeli, Rajnandgaon).",
+   "hi": "कन्हार गहरी काली मृत्तिका मिट्टी का स्थानीय नाम है; इसकी उच्च जलधारण क्षमता शीतकालीन फसल के लिए अवशिष्ट नमी बनाए रखती है, इसलिए इसमें चना, गेहूँ जैसी रबी फसलें अच्छी होती हैं। यह पश्चिमी मैदान (बेमेतरा, कबीरधाम, मुंगेली, राजनांदगांव) में अधिक मिलती है।"
+  }
+ },
+ {
+  "topic": "CG_GEO",
+  "subtopic": "Bhata (laterite) soil",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "In the local classification of soils in Chhattisgarh, 'Bhata' soil is best described as:",
+   "hi": "छत्तीसगढ़ की मिट्टियों के स्थानीय वर्गीकरण में 'भाटा' मिट्टी का सर्वोत्तम वर्णन है:"
+  },
+  "options": [
+   {
+    "en": "Deep black clayey soil of low-lying fields with high moisture retention",
+    "hi": "निचले खेतों की गहरी काली मृत्तिका मिट्टी जिसकी नमी धारण क्षमता अधिक है"
+   },
+   {
+    "en": "Gravelly, reddish laterite soil of uplands with low fertility",
+    "hi": "उच्चभूमि की कंकरीली, लाल रंग की लैटेराइट मिट्टी जिसकी उर्वरता कम है"
+   },
+   {
+    "en": "Fine alluvial soil deposited along river banks",
+    "hi": "नदी तटों पर जमा महीन जलोढ़ मिट्टी"
+   },
+   {
+    "en": "Yellowish loamy soil lying between uplands and low-lying fields",
+    "hi": "उच्चभूमि और निचले खेतों के बीच पाई जाने वाली पीली दोमट मिट्टी"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Bhata is the coarse, gravelly laterite soil of the uplands; it holds little water and has low fertility, so it mostly carries coarse grains or is left as pasture. Option A describes Kanhar, C Kachhar and D Matasi.",
+   "hi": "भाटा उच्चभूमि की मोटी, कंकरीली लैटेराइट मिट्टी है; इसकी जलधारण क्षमता और उर्वरता कम होती है, इसलिए इसमें प्रायः मोटे अनाज उगाए जाते हैं या यह चरागाह के रूप में रहती है। विकल्प A कन्हार, C कछार और D मटासी का वर्णन है।"
+  }
+ },
+ {
+  "topic": "CG_GEO",
+  "subtopic": "Sal and teak forest belts",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "In Chhattisgarh, Sal-dominated tropical deciduous forests are found mainly in which regions?",
+   "hi": "छत्तीसगढ़ में साल-प्रधान उष्णकटिबंधीय पर्णपाती वन मुख्यतः किन क्षेत्रों में पाए जाते हैं?"
+  },
+  "options": [
+   {
+    "en": "The Maikal range of Kabirdham and the Bhopalpatnam area of Bijapur",
+    "hi": "कबीरधाम की मैकल श्रेणी और बीजापुर का भोपालपट्टनम क्षेत्र"
+   },
+   {
+    "en": "Only the central Mahanadi plain",
+    "hi": "केवल मध्य महानदी मैदान"
+   },
+   {
+    "en": "The northern hills (Surguja–Jashpur) and the Bastar plateau",
+    "hi": "उत्तरी पहाड़ी क्षेत्र (सरगुजा–जशपुर) और बस्तर पठार"
+   },
+   {
+    "en": "Only the Trans-Shivnath plain",
+    "hi": "केवल शिवनाथ पार मैदान"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Sal forests dominate the moister north (Surguja, Jashpur, Korba) and the Bastar plateau, while teak forests occur mainly in the west and south-west, such as the Maikal foothills and the Bhopalpatnam area. The plains are largely cleared for agriculture.",
+   "hi": "साल वन अपेक्षाकृत आर्द्र उत्तरी भाग (सरगुजा, जशपुर, कोरबा) और बस्तर पठार में प्रमुख हैं, जबकि सागौन वन मुख्यतः पश्चिम और दक्षिण-पश्चिम, जैसे मैकल तलहटी और भोपालपट्टनम क्षेत्र में मिलते हैं। मैदानी भाग अधिकांशतः कृषि हेतु साफ किए जा चुके हैं।"
+  }
+ },
+ {
+  "topic": "CG_GEO",
+  "subtopic": "ISFR 2023 forest cover",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about Chhattisgarh in the India State of Forest Report (ISFR) 2023, released in December 2024:",
+   "hi": "दिसंबर 2024 में जारी भारत वन स्थिति रिपोर्ट (ISFR) 2023 में छत्तीसगढ़ के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "The forest cover of Chhattisgarh is about 55,812 sq km.",
+    "hi": "छत्तीसगढ़ का वनावरण लगभग 55,812 वर्ग किमी है।"
+   },
+   {
+    "en": "Chhattisgarh ranks third in India in forest cover, after Madhya Pradesh and Arunachal Pradesh.",
+    "hi": "वनावरण में छत्तीसगढ़ मध्य प्रदेश और अरुणाचल प्रदेश के बाद भारत में तीसरे स्थान पर है।"
+   },
+   {
+    "en": "Compared with ISFR 2021, Chhattisgarh recorded the largest increase in combined forest and tree cover among all States.",
+    "hi": "ISFR 2021 की तुलना में छत्तीसगढ़ ने सभी राज्यों में वन एवं वृक्ष आवरण में सर्वाधिक वृद्धि दर्ज की।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1 and 2",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "Only 2 and 3",
+    "hi": "केवल 2 और 3"
+   },
+   {
+    "en": "Only 1 and 3",
+    "hi": "केवल 1 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "ISFR 2023 puts Chhattisgarh's forest cover at 55,811.75 sq km, third after Madhya Pradesh (77,073) and Arunachal Pradesh (65,882). Its forest and tree cover grew by about 684 sq km over ISFR 2021, the highest of any State.",
+   "hi": "ISFR 2023 के अनुसार छत्तीसगढ़ का वनावरण 55,811.75 वर्ग किमी है, जो मध्य प्रदेश (77,073) और अरुणाचल प्रदेश (65,882) के बाद तीसरा है। ISFR 2021 की तुलना में इसके वन एवं वृक्ष आवरण में लगभग 684 वर्ग किमी की वृद्धि हुई, जो सभी राज्यों में सर्वाधिक है।"
+  },
+  "asOf": "December 2024",
+  "src": "https://www.drishtiias.com/state-pcs-current-affairs/chhattisgarh-tops-in-forest-and-tree-cover-growth-isfr"
+ },
+ {
+  "topic": "CG_GEO",
+  "subtopic": "Guru Ghasidas-Tamor Pingla Tiger Reserve",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "en": "Guru Ghasidas–Tamor Pingla, notified in November 2024 as India's 56th Tiger Reserve, does NOT extend into which of the following districts?",
+   "hi": "नवंबर 2024 में भारत के 56वें टाइगर रिज़र्व के रूप में अधिसूचित गुरु घासीदास–तमोर पिंगला का विस्तार निम्नलिखित में से किस जिले में नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Jashpur",
+    "hi": "जशपुर"
+   },
+   {
+    "en": "Surajpur",
+    "hi": "सूरजपुर"
+   },
+   {
+    "en": "Koriya",
+    "hi": "कोरिया"
+   },
+   {
+    "en": "Manendragarh-Chirmiri-Bharatpur",
+    "hi": "मनेंद्रगढ़-चिरमिरी-भरतपुर"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The reserve (about 2,829 sq km, India's third largest tiger reserve) spans Koriya, Manendragarh-Chirmiri-Bharatpur, Surajpur and Balrampur. Jashpur instead has the Badalkhol sanctuary.",
+   "hi": "यह रिज़र्व (लगभग 2,829 वर्ग किमी, भारत का तीसरा सबसे बड़ा टाइगर रिज़र्व) कोरिया, मनेंद्रगढ़-चिरमिरी-भरतपुर, सूरजपुर और बलरामपुर जिलों में फैला है। जशपुर में बादलखोल अभयारण्य है।"
+  },
+  "asOf": "November 2024",
+  "src": "https://www.outlookindia.com/traveller/chhattisgarhs-guru-ghasidas-tamor-pingla-declared-indias-56th-and-3rd-largest-tiger-reserve"
+ },
+ {
+  "topic": "CG_GEO",
+  "subtopic": "Kopra Reservoir Ramsar site",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Kopra Reservoir, which became Chhattisgarh's first Ramsar site in December 2025, is located in which district?",
+   "hi": "दिसंबर 2025 में छत्तीसगढ़ का पहला रामसर स्थल बना कोपरा जलाशय किस जिले में स्थित है?"
+  },
+  "options": [
+   {
+    "en": "Baloda Bazar-Bhatapara",
+    "hi": "बलौदाबाजार-भाटापारा"
+   },
+   {
+    "en": "Bilaspur",
+    "hi": "बिलासपुर"
+   },
+   {
+    "en": "Janjgir-Champa",
+    "hi": "जांजगीर-चांपा"
+   },
+   {
+    "en": "Korba",
+    "hi": "कोरबा"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Kopra Reservoir in Bilaspur district was designated a Ramsar site (wetland of international importance) in December 2025, the first in Chhattisgarh. Some coaching notes wrongly place it in Baloda Bazar.",
+   "hi": "बिलासपुर जिले के कोपरा जलाशय को दिसंबर 2025 में रामसर स्थल (अंतरराष्ट्रीय महत्व की आर्द्रभूमि) घोषित किया गया, जो छत्तीसगढ़ का पहला रामसर स्थल है। कुछ कोचिंग नोट्स में इसे भूलवश बलौदाबाजार में बताया गया है।"
+  },
+  "asOf": "December 2025",
+  "src": "https://www.deccanchronicle.com/nation/kopra-reservoir-becomes-chhattisgarhs-first-ramsar-site-sai-hails-global-recognition-of-water-body-1923756"
+ },
+ {
+  "topic": "CG_GEO",
+  "subtopic": "Wildlife sanctuaries and districts",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the wildlife sanctuaries in Column – I with their districts in Column – II.",
+   "hi": "कॉलम – I के वन्यजीव अभयारण्यों को कॉलम – II के उनके जिलों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Barnawapara",
+     "hi": "बारनवापारा"
+    },
+    {
+     "en": "Bhoramdev",
+     "hi": "भोरमदेव"
+    },
+    {
+     "en": "Semarsot",
+     "hi": "सेमरसोत"
+    },
+    {
+     "en": "Badalkhol",
+     "hi": "बादलखोल"
+    }
+   ],
+   "right": [
+    {
+     "en": "Jashpur",
+     "hi": "जशपुर"
+    },
+    {
+     "en": "Balrampur",
+     "hi": "बलरामपुर"
+    },
+    {
+     "en": "Baloda Bazar-Bhatapara",
+     "hi": "बलौदाबाजार-भाटापारा"
+    },
+    {
+     "en": "Kabirdham",
+     "hi": "कबीरधाम"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-b, 3-d, 4-a",
+    "hi": "1-c, 2-b, 3-d, 4-a"
+   },
+   {
+    "en": "1-d, 2-c, 3-a, 4-b",
+    "hi": "1-d, 2-c, 3-a, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   },
+   {
+    "en": "1-a, 2-d, 3-b, 4-c",
+    "hi": "1-a, 2-d, 3-b, 4-c"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Barnawapara is in Baloda Bazar-Bhatapara, Bhoramdev in Kabirdham, Semarsot in Balrampur and Badalkhol in Jashpur. Badalkhol is also part of the Badalkhol-Tamor Pingla Elephant Reserve.",
+   "hi": "बारनवापारा बलौदाबाजार-भाटापारा में, भोरमदेव कबीरधाम में, सेमरसोत बलरामपुर में और बादलखोल जशपुर में है। बादलखोल, बादलखोल-तमोर पिंगला हाथी रिज़र्व का भी भाग है।"
+  }
+ },
+ {
+  "topic": "CG_GEO",
+  "subtopic": "Census 2011 sex ratio and child sex ratio",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "As per Census 2011, the overall sex ratio and the child sex ratio (0–6 years) of Chhattisgarh were, respectively:",
+   "hi": "जनगणना 2011 के अनुसार छत्तीसगढ़ का समग्र लिंगानुपात और शिशु लिंगानुपात (0–6 वर्ष) क्रमशः था:"
+  },
+  "options": [
+   {
+    "en": "943 and 919",
+    "hi": "943 और 919"
+   },
+   {
+    "en": "969 and 991",
+    "hi": "969 और 991"
+   },
+   {
+    "en": "991 and 919",
+    "hi": "991 और 919"
+   },
+   {
+    "en": "991 and 969",
+    "hi": "991 और 969"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Chhattisgarh's sex ratio was 991 females per 1,000 males and its child sex ratio 969, both well above the national figures (943 overall). Bastar-region districts had among the highest ratios.",
+   "hi": "छत्तीसगढ़ का लिंगानुपात 991 महिलाएँ प्रति 1,000 पुरुष और शिशु लिंगानुपात 969 था, दोनों ही राष्ट्रीय आँकड़ों (समग्र 943) से काफी अधिक हैं। बस्तर क्षेत्र के जिलों में लिंगानुपात सर्वाधिक में से था।"
+  },
+  "asOf": "Census 2011",
+  "src": "https://www.census2011.co.in/census/state/chhattisgarh.html"
+ },
+ {
+  "topic": "CG_GEO",
+  "subtopic": "Census 2011 district literacy",
+  "format": "chronology",
+  "difficulty": 3,
+  "q": {
+   "en": "Arrange the following districts of Chhattisgarh in decreasing order of literacy rate as per Census 2011 (18-district set-up):",
+   "hi": "जनगणना 2011 (18 जिलों की व्यवस्था) के अनुसार छत्तीसगढ़ के निम्नलिखित जिलों को साक्षरता दर के घटते क्रम में व्यवस्थित कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Bastar",
+    "hi": "बस्तर"
+   },
+   {
+    "en": "Durg",
+    "hi": "दुर्ग"
+   },
+   {
+    "en": "Bijapur",
+    "hi": "बीजापुर"
+   },
+   {
+    "en": "Dhamtari",
+    "hi": "धमतरी"
+   }
+  ],
+  "options": [
+   {
+    "en": "2, 4, 1, 3",
+    "hi": "2, 4, 1, 3"
+   },
+   {
+    "en": "4, 2, 1, 3",
+    "hi": "4, 2, 1, 3"
+   },
+   {
+    "en": "2, 4, 3, 1",
+    "hi": "2, 4, 3, 1"
+   },
+   {
+    "en": "4, 2, 3, 1",
+    "hi": "4, 2, 3, 1"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "Durg had the highest literacy (79.06%), followed closely by Dhamtari (78.36%); Bastar had 54.40% and Bijapur the lowest in the state (40.86%). The state average was 70.28%.",
+   "hi": "दुर्ग की साक्षरता सर्वाधिक (79.06%) थी, उसके ठीक बाद धमतरी (78.36%); बस्तर की 54.40% तथा बीजापुर की राज्य में सबसे कम (40.86%) थी। राज्य का औसत 70.28% था।"
+  },
+  "asOf": "Census 2011",
+  "src": "https://www.census2011.co.in/census/state/districtlist/chhattisgarh.html"
+ },
+ {
+  "topic": "CG_GEO",
+  "subtopic": "Census 2011 urbanisation and density",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about Chhattisgarh as per Census 2011 (18-district set-up):",
+   "hi": "जनगणना 2011 (18 जिलों की व्यवस्था) के अनुसार छत्तीसगढ़ के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "About 23% of the state's population lived in urban areas, which is lower than the national share.",
+    "hi": "राज्य की लगभग 23% जनसंख्या नगरीय क्षेत्रों में रहती थी, जो राष्ट्रीय अनुपात से कम है।"
+   },
+   {
+    "en": "The population density of the state was 189 persons per sq km, which is lower than the national density.",
+    "hi": "राज्य का जनसंख्या घनत्व 189 व्यक्ति प्रति वर्ग किमी था, जो राष्ट्रीय घनत्व से कम है।"
+   },
+   {
+    "en": "Durg was the district with the highest population density.",
+    "hi": "दुर्ग सर्वाधिक जनसंख्या घनत्व वाला जिला था।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "Only 2",
+    "hi": "केवल 2"
+   },
+   {
+    "en": "Only 1 and 2",
+    "hi": "केवल 1 और 2"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Urban population was 59.37 lakh out of 255.45 lakh (23.24%), against about 31% for India, and the state's density was 189 per sq km against 382 for India. The densest district was Janjgir-Champa (about 420 per sq km), not Durg (about 392).",
+   "hi": "नगरीय जनसंख्या 255.45 लाख में से 59.37 लाख (23.24%) थी, जबकि भारत में यह लगभग 31% थी; राज्य का घनत्व 189 प्रति वर्ग किमी था, जबकि भारत का 382। सर्वाधिक घनत्व वाला जिला जांजगीर-चांपा (लगभग 420 प्रति वर्ग किमी) था, दुर्ग (लगभग 392) नहीं।"
+  },
+  "asOf": "Census 2011",
+  "src": "https://www.census2011.co.in/census/state/districtlist/chhattisgarh.html"
+ }
+]

@@ -1,0 +1,757 @@
+[
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 60,
+  "q": "Group entertainment song of Ghotul is",
+  "options": [
+   "Kaksar",
+   "Lorik Chanda",
+   "Hullkipata",
+   "Dola Para"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Ghotul songs"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 64,
+  "q": "The following statement regarding housing is related to which tribe? \"Traditionally three types of houses are built, Khaddar Ghar or Ban Khaddar, Bhithi Ghar and Ladi or Nan-Ak-Ladi.\"",
+  "options": [
+   "Baiga Tribe",
+   "Dorla Tribe",
+   "Munda Tribe",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Tribal housing types"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 89,
+  "q": "Which of the following tribes believe in spirits?",
+  "options": [
+   "Toda",
+   "Kota",
+   "Oraon",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Tribal belief in spirits"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 97,
+  "q": "'Dharmesh' is the chief Deity of which tribe?",
+  "options": [
+   "Oraon",
+   "Muriya",
+   "Bhunjiya",
+   "Binjhwar"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Tribal deities"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 99,
+  "q": "When is the 'Sarhul' festival celebrated in the Oraon tribe?",
+  "options": [
+   "On the arrival of new crops",
+   "On growing flowers in sal tree",
+   "During agriculture",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Sarhul festival"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 51,
+  "q": "Among one of the special tribes of Chhattisgarh which of the following festival is related to animals?",
+  "options": [
+   "Beesu",
+   "Choura Pooja",
+   "Sohrai",
+   "Dussehra"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Tribal animal festival Sohrai"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 53,
+  "q": "In Chhattisgarh traditional headgear (Maur) are worn by the bride and bridegroom during marriages are made from the leaves of which tree?",
+  "options": [
+   "Chhind or Chhin",
+   "Kaner",
+   "Bamboo",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Wedding Maur headgear material"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 57,
+  "q": "On which special tithi/date grains are sown in small baskets for the festival of 'Bhojali'?",
+  "options": [
+   "Kwar Shukla Paksha Dwitiya",
+   "Chaitra Shukla Paksha Dwitiya",
+   "Shravan Shukla Paksha Panchami",
+   "Bhadra Krishna Paksha Pratipada"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Bhojali sowing date"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 75,
+  "q": "\"Shikar Devi\" is mainly related to which tribe?",
+  "options": [
+   "Kamar",
+   "Baiga",
+   "Oraon",
+   "Bhatra"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Shikar Devi tribal deity"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 87,
+  "q": "The Tribes of Chhattisgarh obtain black colour for tattoo making from which tree?",
+  "options": [
+   "Sakhua",
+   "Karam",
+   "Bamboo",
+   "Khurai"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Godna tattoo black dye source"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 91,
+  "q": "Which tribe is called the most tattoo loving tribe?",
+  "options": [
+   "Pando",
+   "Baiga",
+   "Bhunjia",
+   "Kamar"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Godna-loving tribe"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 99,
+  "q": "Which one of the following is not related to hunting rituals?",
+  "options": [
+   "Phag Sendra",
+   "Bisu Sikror",
+   "Jeth Hunting",
+   "Magh Hunting"
+  ],
+  "format": "negative",
+  "topic": "CG_TRB",
+  "subtopic": "Tribal hunting rituals"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 100,
+  "q": "What is Siropav?",
+  "options": [
+   "Pagri",
+   "Dhoti and Pichhori",
+   "Panhi, Chhakaliya Anga",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Siropav traditional attire"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 53,
+  "q": "Given below are two statements, one is labelled as Assertion (A) and the other as Reason (R). Assertion (A): 'Lingo Pen' is the founder of origin of Ghotul. Reason (R): 'Lingo Pen' is also an agriculture god of Bastar land.",
+  "options": [
+   "Both (A) and (R) are correct",
+   "(A) is wrong and (R) is correct",
+   "(A) is correct and (R) is wrong",
+   "Both (A) and (R) are wrong"
+  ],
+  "format": "assertion_reason",
+  "topic": "CG_TRB",
+  "subtopic": "Lingo Pen and Ghotul"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 57,
+  "q": "Females of which tribe celebrate 'Kappal Pandum' festival?",
+  "options": [
+   "Dorla",
+   "Bhatra",
+   "Halba",
+   "Muria"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Kappal Pandum festival tribe"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 71,
+  "q": "In Muria tribe, the song sung at the time of death by the aged people is known as",
+  "options": [
+   "Lingo Pata",
+   "Ghotul Pata",
+   "Maram Pata",
+   "Hulki Pata"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Muria death song"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 78,
+  "q": "In folk culture of Bastar which among the following wood is used to prepare 'Mongrahan Kham' in 'Vivah-Mando' (Mandap)?",
+  "options": [
+   "Mahua",
+   "Bel",
+   "Aam",
+   "Sarai"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Bastar marriage mandap wood"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 80,
+  "q": "Match the folk festival based on agriculture of Bastar with the agriculture work. (a) Kare Pandum (b) Botigati Pandum (c) Pachchig Pandum (d) Toram Pandum -- (i) Festival of cutting (ii) Festival of Biyasi (iii) Festival of cutting tree and burning (iv) Festival of seed sowing. Code (a)(b)(c)(d):",
+  "options": [
+   "(iii) (iv) (ii) (i)",
+   "(i) (ii) (iii) (iv)",
+   "(iv) (iii) (ii) (i)",
+   "(ii) (iv) (iii) (i)"
+  ],
+  "format": "match",
+  "topic": "CG_TRB",
+  "subtopic": "Bastar agricultural pandum festivals"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 85,
+  "q": "What are the criteria of classify some of the scheduled tribes as 'PVTG'? (i) Caste (ii) Declining population or static population (iii) Extremely low literacy (iv) Sex ratio",
+  "options": [
+   "(i) and (ii) are correct",
+   "(iii) and (iv) are correct",
+   "(i) and (iv) are correct",
+   "(ii) and (iii) are correct"
+  ],
+  "format": "statements",
+  "topic": "CG_TRB",
+  "subtopic": "PVTG criteria"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 96,
+  "q": "'Bali Barab' a festival lasting for three months is celebrated in which tribe?",
+  "options": [
+   "Bhatra",
+   "Parja",
+   "Gadba",
+   "Halba"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Bali festival tribe"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 1,
+  "q": "Which tribe is related to Lal Bangla?",
+  "options": [
+   "Kamar",
+   "Baiga",
+   "Bhunjia",
+   "Pando"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Lal Bangla tribe association"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 3,
+  "q": "On which of the following days the State Government declared public holiday for the preservation of rural culture?",
+  "options": [
+   "Hareli, Teej",
+   "Karma Jayanti",
+   "Vishwa Adivasi Diwas",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "State public holidays for rural culture"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 7,
+  "q": "Properly match the following:\nFestival - Month\n(a) Aamus - (i) Chait\n(b) Sarhul - (ii) Kwar\n(c) Navakhai - (iii) Sawan\n(d) Dussehra - (iv) Bhadon",
+  "options": [
+   "(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",
+   "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+   "(a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)",
+   "(a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)"
+  ],
+  "format": "match",
+  "topic": "CG_TRB",
+  "subtopic": "Tribal festivals and their months"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 8,
+  "q": "Match the following Tribes according to their Main Area of Residence (District):\nTribes - Main Area of Residence (District)\n(a) Hill Korwa - (i) Balodabazar-Bhatapara\n(b) Bhunjia - (ii) Jashpur\n(c) Binjhwar - (iii) Gariyaband\n(d) Abujhmaria - (iv) Narayanpur",
+  "options": [
+   "(a)-(i), (b)-(iii), (c)-(iv), (d)-(ii)",
+   "(a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)",
+   "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+   "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)"
+  ],
+  "format": "match",
+  "topic": "CG_TRB",
+  "subtopic": "Tribes and districts of residence"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 76,
+  "q": "In which tribe 'Dhuku Marriage' is in practice?",
+  "options": [
+   "Pando",
+   "Korwa",
+   "Muria",
+   "Kamar"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Dhuku marriage tribe"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 78,
+  "q": "When is the Bahura Chouth Festival celebrated?",
+  "options": [
+   "Bhado Krishna Chaturthi",
+   "Bhado Shukla Chaturthi",
+   "Kwar Krishna Chaturthi",
+   "Kwar Shukla Chaturthi"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Bahura Chauth festival date"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 79,
+  "q": "Khamb Swang is performed by which tribe?",
+  "options": [
+   "Korku",
+   "Muria",
+   "Kharia",
+   "Munda"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Khamb Swang tribal performance"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 80,
+  "q": "Youth dormitory of which tribe is called 'Gituona'?",
+  "options": [
+   "Oraon",
+   "Kamar",
+   "Birhor",
+   "Baiga"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Gituona youth dormitory"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 85,
+  "q": "Why is the Halshashthi Festival celebrated?",
+  "options": [
+   "For good harvest of crops",
+   "For long life of husband",
+   "For long life of son",
+   "For prosperity"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Purpose of Halshashthi festival"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 87,
+  "q": "In Chhattisgarh when is Dehrauri Sweet made?",
+  "options": [
+   "Deepavali",
+   "Marriage",
+   "Nawakhai",
+   "Pitripaksh"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Dehrauri sweet occasion"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 89,
+  "q": "Which of the following is not a Scheduled Tribe's beverage?",
+  "options": [
+   "Kosma",
+   "Dhersa",
+   "Hadia",
+   "Tari"
+  ],
+  "format": "negative",
+  "topic": "CG_TRB",
+  "subtopic": "Tribal traditional beverages"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 45,
+  "q": "'Ganga Dussehra' is celebrated in which month and day according to the Hindu calendar?",
+  "options": [
+   "Tenth bright lunar day of Jyeshtha",
+   "Tenth bright lunar day of Chaitra",
+   "Tenth dark lunar day of Ashwin",
+   "Tenth dark lunar day of Magh"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Ganga Dussehra date",
+  "note": "English print says 'vright' for options c and d, likely 'bright'; Hindi (c),(d) say शुक्ल (bright)"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 48,
+  "q": "In which tribe is the kitchen called 'Lal Bangla' found?",
+  "options": [
+   "Kamar",
+   "Bhunjia",
+   "Halba",
+   "Gond"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Bhunjia Lal Bangla kitchen"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 49,
+  "q": "Which tribe traditionally has its livelihood based on 'bamboo'?",
+  "options": [
+   "Binjhwar",
+   "Kanwar",
+   "Kamar",
+   "Sawara"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Bamboo-based tribal livelihood"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 52,
+  "q": "Tribes of which division celebrate the 'Goncha' festival?",
+  "options": [
+   "Surguja",
+   "Bastar",
+   "Durg",
+   "Raipur"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Goncha festival of Bastar"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 53,
+  "q": "Which Particularly Vulnerable (primitive) Tribal Group has the largest population in Chhattisgarh?",
+  "options": [
+   "Abujhmadia",
+   "Kamar",
+   "Baiga",
+   "Pahadi Korwa"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Largest PVTG population"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 55,
+  "q": "'Gahira Guru' belonged to which tribe?",
+  "options": [
+   "Kamar",
+   "Gond",
+   "Kanwar",
+   "Oraon"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Gahira Guru tribe"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 58,
+  "q": "Which Scheduled Tribe community is the 'tattoo maker' (godna maker)?",
+  "options": [
+   "Ojha",
+   "Gadaba",
+   "Nagesia",
+   "Kharia"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Godna tattoo-making tribe"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 51,
+  "q": "'Naat' is famous with the name of which tribe?",
+  "options": [
+   "Muria",
+   "Bhatra",
+   "Dorla",
+   "Dhurwa"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Naat of Chhattisgarh tribe"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 52,
+  "q": "'Paik' is related to which tribe?",
+  "options": [
+   "Kanwar",
+   "Baiga",
+   "Oraon",
+   "Gond"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Paik tribal dance"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 53,
+  "q": "'Dhumkuriya' is a youth dormitory of which tribe?",
+  "options": [
+   "Nagasia",
+   "Kamar",
+   "Oraon",
+   "Bhaina"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Dhumkuria youth dormitory"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 61,
+  "q": "Kaksar is a dance of which tribe?",
+  "options": [
+   "Oraon",
+   "Halba",
+   "Nagesia",
+   "Muria"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Kaksar dance tribe"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 94,
+  "q": "Which of the following is a primitive tribal group?",
+  "options": [
+   "Kanwar",
+   "Halba",
+   "Muria",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Particularly vulnerable tribal group"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 97,
+  "q": "What is the total duration of Bastar Dashahara?",
+  "options": [
+   "105 days",
+   "15 days",
+   "70 days",
+   "75 days"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Bastar Dussehra duration"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 98,
+  "q": "When is Ganga Dushahara celebrated?",
+  "options": [
+   "Chaitra",
+   "Vaishakh",
+   "Jyeshtha",
+   "Aashad"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Ganga Dussehra month"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 99,
+  "q": "When is Bade Bhajan Ramnami Mela held?",
+  "options": [
+   "Paush",
+   "Magh",
+   "Bhado",
+   "Fagun"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Ramnami Mela Bade Bhajan"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 100,
+  "q": "At which place is Jajalladev Mahotsava organised?",
+  "options": [
+   "Kurud",
+   "Kawardha",
+   "Janjgir",
+   "Jashpur"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Jajalladev Mahotsav venue"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 75,
+  "q": "Who is the particularly backward tribal group in Raipur division?",
+  "options": [
+   "Binjhwar",
+   "Kanwar",
+   "Kamar",
+   "Halba",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "PVTG of Raipur division"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 92,
+  "q": "Who speak 'Kudukh' dialect?",
+  "options": [
+   "Karnar",
+   "Kol",
+   "Oraon",
+   "Gond",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Kudukh language speakers",
+  "note": "Hindi option (a) is कमार (Kamar), English print shows 'Karnar'."
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 93,
+  "q": "Tribe of which division celebrate 'Mati' festival?",
+  "options": [
+   "Bastar division",
+   "Sarguja division",
+   "Bilaspur division",
+   "Raipur division",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_TRB",
+  "subtopic": "Mati tihar festival"
+ }
+]

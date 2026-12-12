@@ -1,0 +1,523 @@
+[
+ {
+  "topic": "HIS",
+  "subtopic": "Gandhara and Mathura schools of art",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about the Gandhara and Mathura schools of art:",
+   "hi": "गांधार और मथुरा कला शैलियों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Gandhara sculptures were mostly made of grey-blue schist and stucco, while Mathura sculptures used spotted red sandstone.",
+    "hi": "गांधार मूर्तियाँ अधिकतर धूसर-नीले शिस्ट पत्थर और चूने-गारे (स्टको) से बनी थीं, जबकि मथुरा मूर्तियों में चित्तीदार लाल बलुआ पत्थर का प्रयोग हुआ।"
+   },
+   {
+    "en": "The Gandhara school shows strong Hellenistic (Greco-Roman) influence.",
+    "hi": "गांधार शैली पर यूनानी-रोमन (हेलेनिस्टिक) कला का गहरा प्रभाव दिखाई देता है।"
+   },
+   {
+    "en": "The Mathura school flourished only under the Kushanas and came to an end with their decline.",
+    "hi": "मथुरा शैली केवल कुषाणों के अधीन फली-फूली और उनके पतन के साथ समाप्त हो गई।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "2 and 3",
+    "hi": "2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Statements 1 and 2 are correct. The Mathura school was indigenous in origin and continued to flourish after the Kushanas, reaching its height under the Guptas, so statement 3 is wrong.",
+   "hi": "कथन 1 और 2 सही हैं। मथुरा शैली स्वदेशी थी और कुषाणों के बाद भी चलती रही तथा गुप्त काल में अपने चरम पर पहुँची, इसलिए कथन 3 गलत है।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Sangam literature",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the Tamil works in Column – I with their authors in Column – II.",
+   "hi": "कॉलम – I की तमिल कृतियों को कॉलम – II के उनके रचनाकारों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Tolkappiyam",
+     "hi": "तोलकाप्पियम"
+    },
+    {
+     "en": "Silappadikaram",
+     "hi": "शिलप्पदिकारम"
+    },
+    {
+     "en": "Manimekalai",
+     "hi": "मणिमेकलै"
+    },
+    {
+     "en": "Tirukkural",
+     "hi": "तिरुक्कुरल"
+    }
+   ],
+   "right": [
+    {
+     "en": "Ilango Adigal",
+     "hi": "इलंगो अडिगल"
+    },
+    {
+     "en": "Tiruvalluvar",
+     "hi": "तिरुवल्लुवर"
+    },
+    {
+     "en": "Tolkappiyar",
+     "hi": "तोलकाप्पियर"
+    },
+    {
+     "en": "Sittalai Sattanar",
+     "hi": "सीतलै सत्तनार"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   },
+   {
+    "en": "1-a, 2-c, 3-d, 4-b",
+    "hi": "1-a, 2-c, 3-d, 4-b"
+   },
+   {
+    "en": "1-c, 2-a, 3-b, 4-d",
+    "hi": "1-c, 2-a, 3-b, 4-d"
+   },
+   {
+    "en": "1-c, 2-a, 3-d, 4-b",
+    "hi": "1-c, 2-a, 3-d, 4-b"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Tolkappiyam, the earliest Tamil grammar, is by Tolkappiyar; Silappadikaram (story of Kovalan and Kannagi) by Ilango Adigal; its sequel Manimekalai by Sittalai Sattanar; and Tirukkural by Tiruvalluvar.",
+   "hi": "सबसे प्राचीन तमिल व्याकरण तोलकाप्पियम तोलकाप्पियर की रचना है; शिलप्पदिकारम (कोवलन और कण्णगी की कथा) इलंगो अडिगल की; उसकी अगली कड़ी मणिमेकलै सीतलै सत्तनार की तथा तिरुक्कुरल तिरुवल्लुवर की रचना है।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Samudragupta's southern policy",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "According to the Prayag prashasti, which policy did Samudragupta adopt towards the kings of Dakshinapatha (the south)?",
+   "hi": "प्रयाग प्रशस्ति के अनुसार, समुद्रगुप्त ने दक्षिणापथ के राजाओं के प्रति कौन सी नीति अपनाई?"
+  },
+  "options": [
+   {
+    "en": "Grahana-moksha-anugraha (capture, release and reinstatement)",
+    "hi": "ग्रहण-मोक्ष-अनुग्रह (बंदी बनाना, मुक्त करना और राज्य लौटाना)"
+   },
+   {
+    "en": "Prasabhoddharana (violent uprooting and annexation)",
+    "hi": "प्रसभोद्धरण (बलपूर्वक उन्मूलन और राज्य-विलय)"
+   },
+   {
+    "en": "Paricharakikarana (reducing them to servants)",
+    "hi": "परिचारकीकरण (उन्हें सेवक बनाना)"
+   },
+   {
+    "en": "Kanya-upayana (receiving daughters in marriage only)",
+    "hi": "कन्योपायन (केवल कन्याएँ विवाह में ग्रहण करना)"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Harishena's Prayag prashasti says Samudragupta captured the southern kings, then freed them and restored their kingdoms. The kings of Aryavarta were violently uprooted, and the forest (atavika) kings were made his servants.",
+   "hi": "हरिषेण की प्रयाग प्रशस्ति के अनुसार समुद्रगुप्त ने दक्षिण के राजाओं को बंदी बनाकर मुक्त किया और उनके राज्य लौटा दिए। आर्यावर्त के राजाओं का बलपूर्वक उन्मूलन किया गया तथा आटविक (वन) राज्यों के राजाओं को सेवक बनाया गया।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Ancient Indian astronomers and their works",
+  "format": "pair",
+  "difficulty": 2,
+  "q": {
+   "en": "Which of the following pairs of scholar and work is NOT correctly matched?",
+   "hi": "निम्नलिखित में से विद्वान और कृति का कौन सा युग्म सही सुमेलित नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Aryabhata – Aryabhatiya",
+    "hi": "आर्यभट – आर्यभटीय"
+   },
+   {
+    "en": "Varahamihira – Brihat Samhita",
+    "hi": "वराहमिहिर – बृहत्संहिता"
+   },
+   {
+    "en": "Brahmagupta – Pancha Siddhantika",
+    "hi": "ब्रह्मगुप्त – पंचसिद्धांतिका"
+   },
+   {
+    "en": "Bhaskara I – Mahabhaskariya",
+    "hi": "भास्कर प्रथम – महाभास्करीय"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Pancha Siddhantika, a summary of five astronomical systems, was written by Varahamihira. Brahmagupta's main work is the Brahmasphuta Siddhanta (628 CE).",
+   "hi": "पाँच खगोलीय सिद्धांतों का सार पंचसिद्धांतिका वराहमिहिर ने लिखी थी। ब्रह्मगुप्त की प्रमुख कृति ब्रह्मस्फुट सिद्धांत (628 ई.) है।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Harshavardhana and Hiuen Tsang",
+  "format": "statements",
+  "difficulty": 3,
+  "q": {
+   "en": "Consider the following statements about Harshavardhana and Hiuen Tsang:",
+   "hi": "हर्षवर्धन और ह्वेनसांग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Harsha convened a religious assembly at Kannauj which was presided over by Hiuen Tsang to explain the Mahayana doctrine.",
+    "hi": "हर्ष ने कन्नौज में एक धार्मिक सभा बुलाई थी, जिसकी अध्यक्षता महायान सिद्धांतों की व्याख्या के लिए ह्वेनसांग ने की।"
+   },
+   {
+    "en": "At Prayag, Harsha held an assembly every five years at which he gave away his accumulated wealth in charity.",
+    "hi": "प्रयाग में हर्ष प्रत्येक पाँच वर्ष पर एक सभा आयोजित करता था, जिसमें वह अपना संचित धन दान कर देता था।"
+   },
+   {
+    "en": "Hiuen Tsang's account of his travels is known as Si-yu-ki.",
+    "hi": "ह्वेनसांग का यात्रा-वृत्तांत सि-यू-की के नाम से जाना जाता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 3",
+    "hi": "1 और 3"
+   },
+   {
+    "en": "2 and 3",
+    "hi": "2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 3,
+  "shuffle": false,
+  "exp": {
+   "en": "All three are correct. Hiuen Tsang attended both the Kannauj assembly (643 CE) and the quinquennial Prayag assembly (Mahamoksha Parishad); his record of the western regions is the Si-yu-ki.",
+   "hi": "तीनों कथन सही हैं। ह्वेनसांग कन्नौज सभा (643 ई.) और प्रयाग की पंचवर्षीय सभा (महामोक्ष परिषद) दोनों में उपस्थित था; उसका वृत्तांत सि-यू-की कहलाता है।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Aihole inscription of Pulakeshin II",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The Aihole inscription, which records Pulakeshin II's victory over Harshavardhana on the Narmada, was composed by:",
+   "hi": "नर्मदा तट पर हर्षवर्धन पर पुलकेशिन द्वितीय की विजय का वर्णन करने वाले ऐहोल अभिलेख की रचना किसने की?"
+  },
+  "options": [
+   {
+    "en": "Harishena",
+    "hi": "हरिषेण"
+   },
+   {
+    "en": "Ravikirti",
+    "hi": "रविकीर्ति"
+   },
+   {
+    "en": "Banabhatta",
+    "hi": "बाणभट्ट"
+   },
+   {
+    "en": "Vatsabhatti",
+    "hi": "वत्सभट्टि"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "The Aihole prashasti of Pulakeshin II, a Chalukya king of Badami (Vatapi), was composed in Sanskrit by the Jain poet Ravikirti. Harishena wrote Samudragupta's Prayag prashasti and Banabhatta wrote Harshacharita.",
+   "hi": "बादामी (वातापी) के चालुक्य राजा पुलकेशिन द्वितीय की ऐहोल प्रशस्ति की रचना जैन कवि रविकीर्ति ने संस्कृत में की। हरिषेण ने समुद्रगुप्त की प्रयाग प्रशस्ति और बाणभट्ट ने हर्षचरित लिखा।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Tripartite struggle for Kannauj",
+  "format": "negative",
+  "difficulty": 1,
+  "q": {
+   "en": "Which of the following dynasties was NOT a party to the tripartite struggle for control of Kannauj?",
+   "hi": "निम्नलिखित में से कौन सा राजवंश कन्नौज पर नियंत्रण के लिए हुए त्रिपक्षीय संघर्ष में शामिल नहीं था?"
+  },
+  "options": [
+   {
+    "en": "Palas",
+    "hi": "पाल"
+   },
+   {
+    "en": "Gurjara-Pratiharas",
+    "hi": "गुर्जर-प्रतिहार"
+   },
+   {
+    "en": "Cholas",
+    "hi": "चोल"
+   },
+   {
+    "en": "Rashtrakutas",
+    "hi": "राष्ट्रकूट"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "The struggle for Kannauj in the 8th–10th centuries was fought among the Palas of Bengal, the Gurjara-Pratiharas of western India and the Rashtrakutas of the Deccan. The Pratiharas finally held Kannauj.",
+   "hi": "8वीं–10वीं शताब्दी में कन्नौज के लिए संघर्ष बंगाल के पालों, पश्चिमी भारत के गुर्जर-प्रतिहारों और दक्कन के राष्ट्रकूटों के बीच हुआ। अंततः कन्नौज प्रतिहारों के अधिकार में रहा।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Uttaramerur inscription",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "The Uttaramerur inscriptions, which describe the election of members of the village sabha by the kudavolai (pot-ticket) method, belong to the reign of which Chola ruler?",
+   "hi": "ग्राम सभा के सदस्यों के कुडवोलै (घड़ा-पर्ची) पद्धति से चुनाव का वर्णन करने वाले उत्तरमेरूर अभिलेख किस चोल शासक के काल के हैं?"
+  },
+  "options": [
+   {
+    "en": "Rajaraja I",
+    "hi": "राजराज प्रथम"
+   },
+   {
+    "en": "Parantaka I",
+    "hi": "परांतक प्रथम"
+   },
+   {
+    "en": "Rajendra I",
+    "hi": "राजेंद्र प्रथम"
+   },
+   {
+    "en": "Kulottunga I",
+    "hi": "कुलोत्तुंग प्रथम"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "The Uttaramerur inscriptions (919 and 921 CE) of Parantaka I lay down qualifications and the lottery-based election of committees (variyams) of the Brahmin village assembly called the sabha.",
+   "hi": "परांतक प्रथम के उत्तरमेरूर अभिलेख (919 और 921 ई.) ब्राह्मण ग्रामों की सभा की समितियों (वारियम) के सदस्यों की योग्यताओं और पर्ची द्वारा चुनाव की प्रक्रिया बताते हैं।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Alauddin Khalji's market reforms",
+  "format": "match",
+  "difficulty": 3,
+  "q": {
+   "en": "Match the departments/officials of the Delhi Sultanate in Column – I with their functions in Column – II.",
+   "hi": "कॉलम – I के दिल्ली सल्तनत के विभागों/अधिकारियों को कॉलम – II के उनके कार्यों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Diwan-i-Riyasat",
+     "hi": "दीवान-ए-रियासत"
+    },
+    {
+     "en": "Shahna-i-Mandi",
+     "hi": "शहना-ए-मंडी"
+    },
+    {
+     "en": "Diwan-i-Mustakhraj",
+     "hi": "दीवान-ए-मुस्तखराज"
+    },
+    {
+     "en": "Diwan-i-Arz",
+     "hi": "दीवान-ए-अर्ज"
+    }
+   ],
+   "right": [
+    {
+     "en": "Recovery of arrears of land revenue",
+     "hi": "बकाया भू-राजस्व की वसूली"
+    },
+    {
+     "en": "Department controlling the markets",
+     "hi": "बाजारों पर नियंत्रण रखने वाला विभाग"
+    },
+    {
+     "en": "Military department",
+     "hi": "सैन्य विभाग"
+    },
+    {
+     "en": "Superintendent of the market",
+     "hi": "बाजार का अधीक्षक"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-b, 2-d, 3-a, 4-c",
+    "hi": "1-b, 2-d, 3-a, 4-c"
+   },
+   {
+    "en": "1-d, 2-b, 3-a, 4-c",
+    "hi": "1-d, 2-b, 3-a, 4-c"
+   },
+   {
+    "en": "1-b, 2-d, 3-c, 4-a",
+    "hi": "1-b, 2-d, 3-c, 4-a"
+   },
+   {
+    "en": "1-a, 2-d, 3-b, 4-c",
+    "hi": "1-a, 2-d, 3-b, 4-c"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Alauddin Khalji set up the Diwan-i-Riyasat to enforce fixed prices, with a Shahna-i-Mandi in charge of each market; he also created the Diwan-i-Mustakhraj to collect revenue arrears. The Diwan-i-Arz looked after the army.",
+   "hi": "अलाउद्दीन खिलजी ने निश्चित मूल्य लागू करने के लिए दीवान-ए-रियासत बनाया और प्रत्येक बाजार पर शहना-ए-मंडी नियुक्त किया; बकाया राजस्व वसूली के लिए उसने दीवान-ए-मुस्तखराज भी बनाया। दीवान-ए-अर्ज सेना का विभाग था।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Muhammad bin Tughluq's token currency",
+  "format": "assertion_reason",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following Assertion (A) and Reason (R) and choose the correct option:",
+   "hi": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए तथा सही विकल्प चुनिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): Muhammad bin Tughluq's experiment with token currency failed and the tokens had to be withdrawn.",
+    "hi": "अभिकथन (A): मुहम्मद बिन तुगलक का सांकेतिक मुद्रा का प्रयोग असफल रहा और सिक्कों को वापस लेना पड़ा।"
+   },
+   {
+    "en": "Reason (R): The bronze/copper tokens were easy to imitate and the state could not stop large-scale forgery.",
+    "hi": "कारण (R): कांसे/तांबे के सांकेतिक सिक्कों की नकल करना आसान था और राज्य बड़े पैमाने पर जालसाजी को रोक नहीं सका।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both A and R are true, and R is the correct explanation of A",
+    "hi": "A और R दोनों सही हैं, तथा R, A की सही व्याख्या है"
+   },
+   {
+    "en": "Both A and R are true, but R is not the correct explanation of A",
+    "hi": "A और R दोनों सही हैं, परंतु R, A की सही व्याख्या नहीं है"
+   },
+   {
+    "en": "A is true, but R is false",
+    "hi": "A सही है, परंतु R गलत है"
+   },
+   {
+    "en": "A is false, but R is true",
+    "hi": "A गलत है, परंतु R सही है"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "Since the state had no monopoly over minting the tokens, forged coins flooded the market and the tokens lost value; the Sultan exchanged them for gold and silver coins from the treasury. His other well-known experiment was shifting the capital from Delhi to Daulatabad (Devagiri).",
+   "hi": "सिक्का ढालने पर राज्य का एकाधिकार न होने से बाजार में जाली सिक्के भर गए और उनका मूल्य गिर गया; सुल्तान को उन्हें राजकोष से सोने-चाँदी के सिक्कों में बदलना पड़ा। उसका दूसरा प्रसिद्ध प्रयोग राजधानी को दिल्ली से दौलताबाद (देवगिरि) ले जाना था।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Krishnadevaraya and Amuktamalyada",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The Telugu work Amuktamalyada, based on the life of the Alvar saint Andal, was written by:",
+   "hi": "आलवार संत आण्डाल के जीवन पर आधारित तेलुगु कृति आमुक्तमाल्यद की रचना किसने की?"
+  },
+  "options": [
+   {
+    "en": "Allasani Peddana",
+    "hi": "अल्लसानि पेद्दन"
+   },
+   {
+    "en": "Tenali Ramakrishna",
+    "hi": "तेनालि रामकृष्ण"
+   },
+   {
+    "en": "Devaraya II",
+    "hi": "देवराय द्वितीय"
+   },
+   {
+    "en": "Krishnadevaraya",
+    "hi": "कृष्णदेवराय"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Amuktamalyada was composed by the Vijayanagara ruler Krishnadevaraya himself. His court had eight great Telugu poets called the Ashtadiggajas, among whom Allasani Peddana (Manucharitram) is called Andhra Kavita Pitamaha.",
+   "hi": "आमुक्तमाल्यद की रचना विजयनगर शासक कृष्णदेवराय ने स्वयं की थी। उसके दरबार में अष्टदिग्गज कहलाने वाले आठ तेलुगु कवि थे, जिनमें अल्लसानि पेद्दन (मनुचरित्रम) को आंध्र कविता पितामह कहा जाता है।"
+  }
+ },
+ {
+  "topic": "HIS",
+  "subtopic": "Bhakti saints - Ramananda and Kabir",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "According to tradition, Kabir and Raidas were disciples of which Bhakti saint?",
+   "hi": "परंपरा के अनुसार कबीर और रैदास किस भक्ति संत के शिष्य थे?"
+  },
+  "options": [
+   {
+    "en": "Ramanuja",
+    "hi": "रामानुज"
+   },
+   {
+    "en": "Chaitanya",
+    "hi": "चैतन्य"
+   },
+   {
+    "en": "Ramananda",
+    "hi": "रामानंद"
+   },
+   {
+    "en": "Vallabhacharya",
+    "hi": "वल्लभाचार्य"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Ramananda carried Rama-bhakti to north India, preached in Hindi and accepted disciples from all castes, including Kabir and Raidas. Chaitanya spread Krishna-bhakti in Bengal, while the Chishti silsila was established in India by Muinuddin Chishti at Ajmer.",
+   "hi": "रामानंद ने उत्तर भारत में राम-भक्ति का प्रसार किया, हिंदी में उपदेश दिया और कबीर व रैदास सहित सभी जातियों के शिष्य बनाए। चैतन्य ने बंगाल में कृष्ण-भक्ति फैलाई, जबकि भारत में चिश्ती सिलसिले की स्थापना ख्वाजा मुईनुद्दीन चिश्ती ने अजमेर में की।"
+  }
+ }
+]

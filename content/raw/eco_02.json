@@ -1,0 +1,105 @@
+[
+{"topic":"ECO","subtopic":"Types of deficit","format":"statements","difficulty":2,
+ "q":{"en":"Consider the following statements regarding the deficits shown in the Union Budget:","hi":"केंद्रीय बजट में दर्शाए जाने वाले घाटों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+ "statements":[
+  {"en":"Fiscal deficit is total expenditure minus the sum of revenue receipts and non-debt capital receipts.","hi":"राजकोषीय घाटा कुल व्यय में से राजस्व प्राप्तियों और ऋणेतर पूंजीगत प्राप्तियों के योग को घटाने पर प्राप्त होता है।"},
+  {"en":"Primary deficit is fiscal deficit minus interest payments.","hi":"प्राथमिक घाटा राजकोषीय घाटे में से ब्याज भुगतान घटाने पर प्राप्त होता है।"},
+  {"en":"Effective revenue deficit is revenue deficit minus grants for the creation of capital assets.","hi":"प्रभावी राजस्व घाटा राजस्व घाटे में से पूंजीगत परिसंपत्तियों के सृजन हेतु दिए गए अनुदानों को घटाने पर प्राप्त होता है।"}
+ ],
+ "tail":{"en":"Which of the statements given above is/are correct?","hi":"उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+ "options":[{"en":"Only 1 and 2","hi":"केवल 1 और 2"},{"en":"Only 2 and 3","hi":"केवल 2 और 3"},{"en":"Only 1 and 3","hi":"केवल 1 और 3"},{"en":"1, 2 and 3","hi":"1, 2 और 3"}],
+ "answer":3,"shuffle":false,
+ "exp":{"en":"All three definitions are correct. Fiscal deficit equals the government's total borrowing requirement; the concept of effective revenue deficit was introduced in the Union Budget 2011-12.","hi":"तीनों परिभाषाएँ सही हैं। राजकोषीय घाटा सरकार की कुल उधारी आवश्यकता के बराबर होता है; प्रभावी राजस्व घाटे की अवधारणा केंद्रीय बजट 2011-12 में प्रारंभ की गई थी।"}},
+
+{"topic":"ECO","subtopic":"Union Budget 2026-27 fiscal deficit","format":"direct","difficulty":1,
+ "q":{"en":"What fiscal deficit target, as a percentage of GDP, was set for 2026-27 in the Union Budget presented on 1 February 2026?","hi":"1 फरवरी 2026 को प्रस्तुत केंद्रीय बजट में वर्ष 2026-27 के लिए राजकोषीय घाटे का लक्ष्य GDP के कितने प्रतिशत पर रखा गया?"},
+ "options":[{"en":"4.4%","hi":"4.4%"},{"en":"4.3%","hi":"4.3%"},{"en":"4.5%","hi":"4.5%"},{"en":"4.0%","hi":"4.0%"}],
+ "answer":1,
+ "exp":{"en":"The Budget 2026-27 pegged the fiscal deficit at 4.3% of GDP; the revised estimate for 2025-26 was 4.4%. Gross market borrowing for 2026-27 was set at about Rs 17.2 lakh crore.","hi":"बजट 2026-27 में राजकोषीय घाटा GDP का 4.3% रखा गया; 2025-26 का संशोधित अनुमान 4.4% था। 2026-27 के लिए सकल बाज़ार उधारी लगभग 17.2 लाख करोड़ रुपये रखी गई।"},
+ "asOf":"February 2026","src":"https://prsindia.org/budgets/parliament/union-budget-2026-27-analysis"},
+
+{"topic":"ECO","subtopic":"FRBM Act and N.K. Singh Committee","format":"statements","difficulty":3,
+ "q":{"en":"Consider the following statements about fiscal responsibility legislation in India:","hi":"भारत में राजकोषीय उत्तरदायित्व विधान के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+ "statements":[
+  {"en":"The FRBM Act, 2003 originally required the Centre to bring its fiscal deficit down to 3% of GDP.","hi":"FRBM अधिनियम, 2003 में मूल रूप से केंद्र के राजकोषीय घाटे को GDP के 3% तक लाने का प्रावधान था।"},
+  {"en":"The FRBM Review Committee (2017) recommended a debt ceiling of 20% of GDP for the Centre and 40% for the States.","hi":"FRBM समीक्षा समिति (2017) ने केंद्र के लिए GDP के 20% और राज्यों के लिए 40% ऋण सीमा की अनुशंसा की।"},
+  {"en":"The FRBM Review Committee (2017) recommended debt-to-GDP ratio as the primary fiscal anchor, with general government debt at 60% of GDP.","hi":"FRBM समीक्षा समिति (2017) ने ऋण-GDP अनुपात को प्रमुख राजकोषीय आधार (एंकर) बनाने तथा सामान्य सरकार के ऋण को GDP के 60% पर रखने की अनुशंसा की।"}
+ ],
+ "tail":{"en":"Which of the statements given above is/are correct?","hi":"उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+ "options":[{"en":"Only 1 and 2","hi":"केवल 1 और 2"},{"en":"Only 1 and 3","hi":"केवल 1 और 3"},{"en":"Only 2 and 3","hi":"केवल 2 और 3"},{"en":"1, 2 and 3","hi":"1, 2 और 3"}],
+ "answer":1,"shuffle":false,
+ "exp":{"en":"The N.K. Singh Committee split the 60% general government debt target as 40% for the Centre and 20% for the States, so statement 2 reverses it. The original Act also aimed to eliminate the revenue deficit.","hi":"एन.के. सिंह समिति ने 60% सामान्य सरकारी ऋण को केंद्र के लिए 40% और राज्यों के लिए 20% में बाँटा था, अतः कथन 2 उलटा है। मूल अधिनियम का एक लक्ष्य राजस्व घाटे को समाप्त करना भी था।"}},
+
+{"topic":"ECO","subtopic":"Capital vs revenue receipts","format":"direct","difficulty":2,
+ "q":{"en":"Which of the following is a capital receipt of the Union Government?","hi":"निम्नलिखित में से कौन सी केंद्र सरकार की पूंजीगत प्राप्ति है?"},
+ "options":[{"en":"Interest received on loans given to States","hi":"राज्यों को दिए गए ऋणों पर प्राप्त ब्याज"},{"en":"Dividends received from public sector enterprises","hi":"सार्वजनिक क्षेत्र के उपक्रमों से प्राप्त लाभांश"},{"en":"Proceeds from disinvestment","hi":"विनिवेश से प्राप्त राशि"},{"en":"Central GST collections","hi":"केंद्रीय GST संग्रह"}],
+ "answer":2,
+ "exp":{"en":"Disinvestment reduces the government's assets, so it is a non-debt capital receipt; borrowings and recovery of loans are also capital receipts. Interest, dividends and taxes are revenue receipts.","hi":"विनिवेश से सरकार की परिसंपत्तियाँ घटती हैं, इसलिए यह ऋणेतर पूंजीगत प्राप्ति है; उधारियाँ और ऋणों की वसूली भी पूंजीगत प्राप्तियाँ हैं। ब्याज, लाभांश और कर राजस्व प्राप्तियाँ हैं।"}},
+
+{"topic":"ECO","subtopic":"Direct vs indirect taxes","format":"negative","difficulty":1,
+ "q":{"en":"Which of the following is NOT a direct tax?","hi":"निम्नलिखित में से कौन सा प्रत्यक्ष कर नहीं है?"},
+ "options":[{"en":"Customs duty","hi":"सीमा शुल्क"},{"en":"Corporation tax","hi":"निगम कर"},{"en":"Securities Transaction Tax","hi":"प्रतिभूति लेनदेन कर"},{"en":"Personal income tax","hi":"व्यक्तिगत आयकर"}],
+ "answer":0,
+ "exp":{"en":"Customs duty is an indirect tax administered by the CBIC, like GST. Corporation tax, income tax and Securities Transaction Tax are direct taxes administered by the CBDT.","hi":"सीमा शुल्क GST की तरह अप्रत्यक्ष कर है, जिसका प्रशासन CBIC करता है। निगम कर, आयकर और प्रतिभूति लेनदेन कर प्रत्यक्ष कर हैं, जिनका प्रशासन CBDT करता है।"}},
+
+{"topic":"ECO","subtopic":"GST rate rationalisation 2025","format":"direct","difficulty":2,
+ "q":{"en":"Under the GST rate rationalisation approved by the 56th GST Council meeting and effective from 22 September 2025, which two became the main GST slabs, besides a special 40% rate on sin and luxury goods?","hi":"56वीं GST परिषद बैठक द्वारा अनुमोदित तथा 22 सितंबर 2025 से प्रभावी GST दर युक्तिकरण के अंतर्गत, विलासिता और हानिकारक वस्तुओं पर 40% की विशेष दर के अतिरिक्त, कौन सी दो दरें मुख्य GST स्लैब बनीं?"},
+ "options":[{"en":"5% and 12%","hi":"5% और 12%"},{"en":"12% and 18%","hi":"12% और 18%"},{"en":"5% and 18%","hi":"5% और 18%"},{"en":"5% and 28%","hi":"5% और 28%"}],
+ "answer":2,
+ "exp":{"en":"The Council meeting of 3 September 2025 merged the 12% and 28% slabs into a two-rate structure of 5% and 18%, with 40% for sin and luxury goods. Individual life and health insurance were exempted.","hi":"3 सितंबर 2025 की परिषद बैठक में 12% और 28% स्लैब समाप्त कर 5% और 18% की दो-दर संरचना बनाई गई तथा विलासिता व हानिकारक वस्तुओं पर 40% दर रखी गई। व्यक्तिगत जीवन और स्वास्थ्य बीमा को छूट दी गई।"},
+ "asOf":"September 2025","src":"https://www.business-standard.com/economy/news/gst-council-adopts-two-rate-structure-with-exemptions-125090301624_1.html"},
+
+{"topic":"ECO","subtopic":"GST Council Article 279A","format":"statements","difficulty":2,
+ "q":{"en":"Consider the following statements about the GST Council constituted under Article 279A of the Constitution:","hi":"संविधान के अनुच्छेद 279A के अंतर्गत गठित GST परिषद के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+ "statements":[
+  {"en":"The Union Finance Minister is its Chairperson.","hi":"केंद्रीय वित्त मंत्री इसका अध्यक्ष होता है।"},
+  {"en":"The vote of the Central Government carries a weightage of one-third of the total votes cast.","hi":"केंद्र सरकार के मत का भार डाले गए कुल मतों का एक-तिहाई होता है।"},
+  {"en":"Its decisions are taken by a simple majority of the members present and voting.","hi":"इसके निर्णय उपस्थित और मतदान करने वाले सदस्यों के साधारण बहुमत से लिए जाते हैं।"}
+ ],
+ "tail":{"en":"Which of the statements given above is/are correct?","hi":"उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+ "options":[{"en":"Only 1 and 2","hi":"केवल 1 और 2"},{"en":"Only 2 and 3","hi":"केवल 2 और 3"},{"en":"Only 1 and 3","hi":"केवल 1 और 3"},{"en":"1, 2 and 3","hi":"1, 2 और 3"}],
+ "answer":0,"shuffle":false,
+ "exp":{"en":"The Centre's vote has one-third weightage and all States together two-thirds; decisions need a majority of not less than three-fourths of the weighted votes of members present and voting. Article 279A was inserted by the 101st Amendment Act, 2016.","hi":"केंद्र के मत का भार एक-तिहाई और सभी राज्यों का मिलाकर दो-तिहाई होता है; निर्णय के लिए उपस्थित और मतदान करने वाले सदस्यों के भारित मतों का कम से कम तीन-चौथाई बहुमत आवश्यक है। अनुच्छेद 279A 101वें संशोधन अधिनियम, 2016 द्वारा जोड़ा गया।"}},
+
+{"topic":"ECO","subtopic":"Finance Commission chairpersons","format":"pair","difficulty":2,
+ "q":{"en":"Which of the following pairs of Finance Commission and its Chairperson is NOT correctly matched?","hi":"वित्त आयोग और उसके अध्यक्ष का निम्नलिखित में से कौन सा युग्म सुमेलित नहीं है?"},
+ "options":[{"en":"14th Finance Commission – Y.V. Reddy","hi":"14वाँ वित्त आयोग – वाई.वी. रेड्डी"},{"en":"15th Finance Commission – N.K. Singh","hi":"15वाँ वित्त आयोग – एन.के. सिंह"},{"en":"16th Finance Commission – Arvind Panagariya","hi":"16वाँ वित्त आयोग – अरविंद पनगढ़िया"},{"en":"13th Finance Commission – C. Rangarajan","hi":"13वाँ वित्त आयोग – सी. रंगराजन"}],
+ "answer":3,"shuffle":false,
+ "exp":{"en":"The 13th Finance Commission was chaired by Vijay Kelkar; C. Rangarajan headed the 12th. The 16th Commission (Article 280), under Arvind Panagariya, covers 2026-31 and kept the States' share in central taxes at 41%.","hi":"13वें वित्त आयोग के अध्यक्ष विजय केलकर थे; सी. रंगराजन 12वें आयोग के अध्यक्ष थे। अरविंद पनगढ़िया की अध्यक्षता वाला 16वाँ आयोग (अनुच्छेद 280) 2026-31 की अवधि के लिए है और इसने केंद्रीय करों में राज्यों का हिस्सा 41% बनाए रखा।"},
+ "asOf":"February 2026","src":"https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"},
+
+{"topic":"ECO","subtopic":"Monetary Policy Committee and inflation target","format":"direct","difficulty":1,
+ "q":{"en":"In March 2026 the Central Government notified the CPI inflation target for the RBI for the period April 2026 to March 2031. What is this target?","hi":"मार्च 2026 में केंद्र सरकार ने अप्रैल 2026 से मार्च 2031 की अवधि के लिए RBI हेतु CPI मुद्रास्फीति लक्ष्य अधिसूचित किया। यह लक्ष्य क्या है?"},
+ "options":[{"en":"4% with a band of +/- 2%","hi":"4%, +/- 2% के दायरे के साथ"},{"en":"4% with a band of +/- 1%","hi":"4%, +/- 1% के दायरे के साथ"},{"en":"5% with a band of +/- 2%","hi":"5%, +/- 2% के दायरे के साथ"},{"en":"3% with a band of +/- 1%","hi":"3%, +/- 1% के दायरे के साथ"}],
+ "answer":0,
+ "exp":{"en":"The target was retained at 4% with a lower tolerance of 2% and upper tolerance of 6%, notified under Section 45ZA of the RBI Act, 1934. The six-member Monetary Policy Committee, chaired by the RBI Governor, sets the repo rate to meet it.","hi":"लक्ष्य 4% पर बरकरार रखा गया, निचली सहनसीमा 2% और ऊपरी 6%; यह RBI अधिनियम, 1934 की धारा 45ZA के अंतर्गत अधिसूचित है। RBI गवर्नर की अध्यक्षता वाली छह सदस्यीय मौद्रिक नीति समिति इसे प्राप्त करने हेतु रेपो दर तय करती है।"},
+ "asOf":"March 2026","src":"https://www.businesstoday.in/latest/economy/story/govt-retains-inflation-target-at-4-with-2-6-band-for-next-five-years-522390-2026-03-25"},
+
+{"topic":"ECO","subtopic":"Instruments of monetary policy","format":"match","difficulty":2,
+ "q":{"en":"Match the monetary policy instruments in Column – I with their descriptions in Column – II.","hi":"कॉलम – I के मौद्रिक नीति उपकरणों को कॉलम – II के विवरणों से सुमेलित कीजिए।"},
+ "match":{
+  "left":[{"en":"Repo rate","hi":"रेपो दर"},{"en":"Standing Deposit Facility (SDF)","hi":"स्थायी जमा सुविधा (SDF)"},{"en":"Cash Reserve Ratio (CRR)","hi":"नकद आरक्षित अनुपात (CRR)"},{"en":"Margin requirement","hi":"मार्जिन आवश्यकता"}],
+  "right":[{"en":"A qualitative (selective) credit control","hi":"एक गुणात्मक (चयनात्मक) साख नियंत्रण"},{"en":"Share of net demand and time liabilities kept as cash balance with the RBI","hi":"शुद्ध मांग एवं सावधि देयताओं का वह अंश जो RBI के पास नकद शेष के रूप में रखा जाता है"},{"en":"Rate at which the RBI lends to banks against government securities","hi":"वह दर जिस पर RBI सरकारी प्रतिभूतियों के बदले बैंकों को ऋण देता है"},{"en":"Absorption of surplus liquidity from banks without collateral","hi":"बिना संपार्श्विक के बैंकों से अधिशेष तरलता का अवशोषण"}]
+ },
+ "options":[{"en":"1-d, 2-c, 3-b, 4-a","hi":"1-d, 2-c, 3-b, 4-a"},{"en":"1-c, 2-d, 3-a, 4-b","hi":"1-c, 2-d, 3-a, 4-b"},{"en":"1-c, 2-d, 3-b, 4-a","hi":"1-c, 2-d, 3-b, 4-a"},{"en":"1-b, 2-d, 3-c, 4-a","hi":"1-b, 2-d, 3-c, 4-a"}],
+ "answer":2,
+ "exp":{"en":"Repo, SDF and CRR are quantitative tools that change the overall volume of credit; margin requirements are qualitative, aimed at credit for particular purposes. SDF, introduced in April 2022, replaced fixed-rate reverse repo as the floor of the liquidity corridor.","hi":"रेपो, SDF और CRR मात्रात्मक उपकरण हैं जो कुल साख की मात्रा बदलते हैं; मार्जिन आवश्यकता गुणात्मक उपकरण है जो विशेष उद्देश्यों के लिए साख को लक्षित करता है। अप्रैल 2022 में शुरू SDF ने स्थिर दर रिवर्स रेपो के स्थान पर तरलता गलियारे की निचली सीमा का स्थान लिया।"}},
+
+{"topic":"ECO","subtopic":"Banking history chronology","format":"chronology","difficulty":2,
+ "q":{"en":"Arrange the following events in Indian banking history in chronological order:","hi":"भारतीय बैंकिंग इतिहास की निम्नलिखित घटनाओं को कालानुक्रम में व्यवस्थित कीजिए:"},
+ "statements":[
+  {"en":"Formation of the State Bank of India","hi":"भारतीय स्टेट बैंक का गठन"},
+  {"en":"Nationalisation of the Reserve Bank of India","hi":"भारतीय रिज़र्व बैंक का राष्ट्रीयकरण"},
+  {"en":"Nationalisation of six private banks","hi":"छह निजी बैंकों का राष्ट्रीयकरण"},
+  {"en":"Establishment of the Reserve Bank of India","hi":"भारतीय रिज़र्व बैंक की स्थापना"}
+ ],
+ "options":[{"en":"4, 1, 2, 3","hi":"4, 1, 2, 3"},{"en":"2, 4, 1, 3","hi":"2, 4, 1, 3"},{"en":"4, 2, 3, 1","hi":"4, 2, 3, 1"},{"en":"4, 2, 1, 3","hi":"4, 2, 1, 3"}],
+ "answer":3,"shuffle":false,
+ "exp":{"en":"RBI was established on 1 April 1935, nationalised on 1 January 1949; SBI was formed on 1 July 1955 from the Imperial Bank of India; six banks were nationalised on 15 April 1980, after 14 banks in July 1969.","hi":"RBI की स्थापना 1 अप्रैल 1935 को और राष्ट्रीयकरण 1 जनवरी 1949 को हुआ; इंपीरियल बैंक ऑफ इंडिया से 1 जुलाई 1955 को SBI बना; जुलाई 1969 में 14 बैंकों के बाद 15 अप्रैल 1980 को छह बैंकों का राष्ट्रीयकरण हुआ।"}},
+
+{"topic":"ECO","subtopic":"Money supply measures","format":"direct","difficulty":3,
+ "q":{"en":"Which of the following is included in broad money (M3) but NOT in narrow money (M1)?","hi":"निम्नलिखित में से कौन सा व्यापक मुद्रा (M3) में शामिल है, किंतु संकीर्ण मुद्रा (M1) में नहीं?"},
+ "options":[{"en":"Currency with the public","hi":"जनता के पास मुद्रा"},{"en":"Net time deposits with banks","hi":"बैंकों के पास शुद्ध सावधि जमाएँ"},{"en":"Demand deposits with banks","hi":"बैंकों के पास मांग जमाएँ"},{"en":"Other deposits with the RBI","hi":"RBI के पास अन्य जमाएँ"}],
+ "answer":1,
+ "exp":{"en":"M1 = currency with the public + demand deposits with banks + other deposits with the RBI; M3 = M1 + net time deposits with banks. Reserve money (M0) is currency in circulation + bankers' deposits with the RBI + other deposits with the RBI.","hi":"M1 = जनता के पास मुद्रा + बैंकों के पास मांग जमाएँ + RBI के पास अन्य जमाएँ; M3 = M1 + बैंकों के पास शुद्ध सावधि जमाएँ। आरक्षित मुद्रा (M0) = प्रचलन में मुद्रा + RBI के पास बैंकों की जमाएँ + RBI के पास अन्य जमाएँ।"}}
+]

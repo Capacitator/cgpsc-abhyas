@@ -1,0 +1,686 @@
+[
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 5,
+  "q": "From which Fiscal year, the planned and non-planned classification of expenditure of budget was discontinued?",
+  "options": [
+   "2012-13",
+   "2015-16",
+   "2017-18",
+   "2020-21"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Plan/non-plan expenditure merger"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 10,
+  "q": "What is the revised investment limit for small enterprises as per the Union Budget 2025-26?",
+  "options": [
+   "Rs 15 Crore",
+   "Rs 25 Crore",
+   "Rs 35 Crore",
+   "Rs 50 Crore"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "MSME investment limit Budget 2025-26"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 21,
+  "q": "In which of the following years, Indian Rupee was not devalued?",
+  "options": [
+   "1949",
+   "1966",
+   "1991",
+   "1998"
+  ],
+  "format": "negative",
+  "topic": "ECO",
+  "subtopic": "Rupee devaluation years"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 22,
+  "q": "Who was the Chairman of Committee on 'doubling of farmers' income'?",
+  "options": [
+   "M. S. Swaminathan",
+   "C. Rangarajan",
+   "Ashok Dalwai",
+   "Ramesh Chand"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Doubling farmers income committee"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 28,
+  "q": "Arrange the following deficits given in the Union Budget 2025-26 in descending order of percentage of Gross Domestic Product (GDP). i. Effective Revenue Deficit ii. Fiscal Deficit iii. Primary Deficit iv. Revenue Deficit",
+  "options": [
+   "(i), (ii), (iii), (iv)",
+   "(iv), (iii), (ii), (i)",
+   "(ii), (iii), (iv), (i)",
+   "(ii), (iv), (iii), (i)"
+  ],
+  "format": "chronology",
+  "topic": "ECO",
+  "subtopic": "Budget 2025-26 deficits"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 37,
+  "q": "Which of the following products was the first to get a Geographical Indication (GI) tag in India?",
+  "options": [
+   "Darjeeling Tea",
+   "Banarasi Saree",
+   "Tirupati Laddu",
+   "Blue Pottery of Jaipur"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "First GI tag"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 39,
+  "q": "What is the correct number of different crops covered under the Minimum Support Price in India? i. 5 Pulses ii. 7 Cereals iii. 7 Oilseeds. Choose the correct answer.",
+  "options": [
+   "Only (i) and (ii)",
+   "Only (i) and (iii)",
+   "Only (ii) and (iii)",
+   "(i), (ii) and (iii)"
+  ],
+  "format": "statements",
+  "topic": "ECO",
+  "subtopic": "MSP crop coverage"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 41,
+  "q": "In context of New Labour Code, consider the following statements and select the correct answer: i. 29 labour laws have been codified into 4 labour codes. ii. Employers must provide all workers above the age of 40 years with a free annual health check up. iii. Review of minimum wage in every 5 years. iv. Paid maternity leave of 24 weeks for women workers is mandatory.",
+  "options": [
+   "(i), (iii) and (iv)",
+   "(i), (ii) and (iii)",
+   "(ii), (iii) and (iv)",
+   "(i), (ii) and (iv)"
+  ],
+  "format": "statements",
+  "topic": "ECO",
+  "subtopic": "New Labour Codes"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 45,
+  "q": "Which of the following Committee was formed for the amendment in Fiscal Responsibility and Budget Management (FRBM) Act, 2003?",
+  "options": [
+   "Vijay Kelkar Committee",
+   "N. K. Singh Committee",
+   "C. Rangarajan Committee",
+   "Nachiket Mor Committee"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "FRBM review committee"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 46,
+  "q": "Which two (02) of the following indicators included by NITI Aayog in its National Multidimensional Poverty Index have not been included by UNDP in its Multidimensional Poverty Index? i. Bank Account ii. Maternal Health iii. Electricity iv. Cooking Fuel",
+  "options": [
+   "(i) and (ii)",
+   "(iii) and (iv)",
+   "(i) and (iii)",
+   "(ii) and (iv)"
+  ],
+  "format": "negative",
+  "topic": "ECO",
+  "subtopic": "National MPI indicators"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 1,
+  "q": "What is the maximum limit of loan at present, provided under the Prime Minister Mudra Yojana?",
+  "options": [
+   "Rupees 10 Lakh",
+   "Rupees 15 Lakh",
+   "Rupees 20 Lakh",
+   "Rupees 25 Lakh"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "PM Mudra Yojana loan limit"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 6,
+  "q": "As per the Economic Survey 2022-23, which of the following commodities has highest percent share in the export from India in the financial year 2021-22?",
+  "options": [
+   "Agriculture and allied products",
+   "Crude oil and petroleum products",
+   "Manufactured goods",
+   "Ore and minerals"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Export composition Economic Survey"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 9,
+  "q": "With reference to \"ANNA DARPAN\" project consider the following statements. (a) It is initiated by the Ministry of Agriculture and Farmer's Welfare Government of India. (b) Its objective is to modernise the Supply Chain Management System. (c) It is also known as 'Depot Online system'. (d) It will not cover its operations at Mandis, Mills and Depots (both owned and hired) as well as divisional, regional, zonal and headquarters levels. Which of the statement/s given above is/are correct?",
+  "options": [
+   "Only (a), (b) and (d)",
+   "Only (b) and (c)",
+   "Only (a), (c) and (d)",
+   "None of the above"
+  ],
+  "format": "statements",
+  "topic": "ECO",
+  "subtopic": "Anna Darpan FCI supply chain"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 12,
+  "q": "'PM-AASHA' Scheme is related to the welfare of",
+  "options": [
+   "Women",
+   "Disabled",
+   "Farmer",
+   "Student"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "PM-AASHA scheme"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 25,
+  "q": "On the basis of Chellaiah Committee's recommendations, in which of the following field reforms were initiated?",
+  "options": [
+   "Monetary Policy",
+   "Trade Policy",
+   "Foreign Exchange Policy",
+   "Tax Policy"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Chelliah Committee tax reform"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 28,
+  "q": "Central Government in its Union Budget 2023-24 adopted seven priorities of the Government, these 7 priorities are named as",
+  "options": [
+   "Saptadev",
+   "Saptarishi",
+   "Saat Vachan",
+   "Saptadwar"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Budget 2023-24 Saptarishi"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 35,
+  "q": "Who is the founder of the \"Indian Statistical Institute\"?",
+  "options": [
+   "V. K. R. V. Rao",
+   "Prof. Raj Krishna",
+   "P. C. Mahalanobis",
+   "D. T. Lakdawala"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Indian Statistical Institute founder"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 43,
+  "q": "As per Union Budget 2024-25 of India, estimated Fiscal Deficit for the Financial year 2024-25 as percentage of Gross Domestic Product is",
+  "options": [
+   "4.9 percent",
+   "3.9 percent",
+   "2.9 percent",
+   "3.5 percent"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Budget 2024-25 fiscal deficit"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 89,
+  "q": "Who is eligible for \"Stand up India Scheme\" in Chhattisgarh?",
+  "options": [
+   "Scheduled Caste",
+   "Scheduled Tribe",
+   "Women Entrepreneurs",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Stand Up India eligibility"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 6,
+  "q": "What was the period of India's 12th Five Year Plan?",
+  "options": [
+   "2001-2006",
+   "2007-2012",
+   "2012-2017",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Five Year Plans"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 18,
+  "q": "National Income (NI) is",
+  "options": [
+   "NI = NNP at Basic price - (Indirect taxes - Subsidies)",
+   "NI = NNP at Market price - (Indirect taxes - Subsidies)",
+   "NI = NNP at Market price - (Direct taxes - Subsidies)",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "National income concepts"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 42,
+  "q": "Nominal (GDP) is",
+  "options": [
+   "GDP evaluated at exchange rate",
+   "GDP evaluated at current market prices",
+   "GDP evaluated at constant market prices",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Nominal vs real GDP"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 50,
+  "q": "Personal Disposable Income (PDI) is",
+  "options": [
+   "PDI = Personal income - Personal tax payments",
+   "PDI = Personal income - Personal tax payments - Non-tax payments",
+   "PDI = Personal income - Non-tax payments",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Personal disposable income"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 49,
+  "q": "Choose the incorrect match:",
+  "options": [
+   "HRIDAY-Heritage City Development and Augmentation Yojana",
+   "SEHAT-Social Endeavour for Healthcare and Telemedicine",
+   "AMRUT-Atal Mission for Rejuvenation and Urban Transformation",
+   "None of the above"
+  ],
+  "format": "pair",
+  "topic": "ECO",
+  "subtopic": "Scheme acronyms"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 88,
+  "q": "'Fair and Remunerative Price' is related to which of the following crops?",
+  "options": [
+   "Sugarcane",
+   "Paddy",
+   "Oilseeds",
+   "Wheat sop"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Fair and Remunerative Price sugarcane"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 89,
+  "q": "What is the weightage (in percent) of manufactured products in calculation of Wholesale Price Index (WPI)?",
+  "options": [
+   "62.43%",
+   "64.23%",
+   "63.43%",
+   "60.23%"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Wholesale Price Index weights"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 90,
+  "q": "What are the special drawing rights percentage and vote percentage respectively of India in International Monetary Fund (IMF)?",
+  "options": [
+   "2.75%, 2.63%",
+   "2.63%, 2.75%",
+   "2.36%, 2.75%",
+   "2.36%, 2.57%"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "India's SDR quota and vote in IMF"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 91,
+  "q": "As per Economic Survey 2020-21, arrange the following States in decreasing order of milk production:",
+  "options": [
+   "Gujarat > Madhya Pradesh > Punjab > Haryana",
+   "Madhya Pradesh > Gujarat > Punjab > Haryana",
+   "Gujarat > Punjab > Madhya Pradesh > Haryana",
+   "Madhya Pradesh > Gujarat > Haryana > Punjab"
+  ],
+  "format": "chronology",
+  "topic": "ECO",
+  "subtopic": "State-wise milk production ranking"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 93,
+  "q": "What is/are true in reference to Agriculture Census (2015-16)?\n(i) Small and marginal farmers are 86.2% of total farmers whereas they hold only 47.3% of farm land (out of total farm land)\n(ii) Statewise, based on total number of farmers, Maharashtra is at third position\n(iii) Statewise, based on total farmed land area, Rajasthan at first position",
+  "options": [
+   "(i), (ii) and (iii)",
+   "(i) and (iii)",
+   "(i) and (ii)",
+   "Only (i)"
+  ],
+  "format": "statements",
+  "topic": "ECO",
+  "subtopic": "Agriculture Census 2015-16"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 36,
+  "q": "Which of the following countries have formed NAMA-11?",
+  "options": [
+   "Developed countries",
+   "Developing countries",
+   "Least developed countries",
+   "Developing and least developed countries"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "NAMA-11 group in WTO",
+  "note": "Printed as 'NAMA-11' in both languages"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 37,
+  "q": "The term 'paper gold' refers to:",
+  "options": [
+   "Special Drawing Rights (SDR) of IMF",
+   "Special Accommodation Rights",
+   "Currencies pegged to gold",
+   "None of the above"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Paper gold SDR"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 41,
+  "q": "Read the following statements and choose the correct option:\nStatement I: Net Domestic Product = Gross Domestic Product + Depreciation\nStatement II: Per Capita Income = Net Domestic Product / Total Population of the Nation\nStatement III: Net Domestic Product is the better metrics than Gross Domestic Product for comparing the economies of the world",
+  "options": [
+   "Statement I, II and III all are true",
+   "Only Statement I and II are true",
+   "Only Statement II and III are true",
+   "None of the above is true"
+  ],
+  "format": "statements",
+  "topic": "ECO",
+  "subtopic": "NDP, GDP and per capita income"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 1,
+  "q": "As on October 2019, how many Maharatna companies are there in India?",
+  "options": [
+   "08",
+   "09",
+   "10",
+   "12"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Maharatna PSUs count 2019"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 4,
+  "q": "In the Union Budget 2019-20, what amount has been targeted from disinvestment of Public Sector Enterprises including Air India?",
+  "options": [
+   "Rs 90,000 crore",
+   "Rs 1,05,000 crore",
+   "Rs 1,50,000 crore",
+   "Rs 1,95,000 crore"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Disinvestment target Budget 2019-20"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 7,
+  "q": "Which of the following tax is not included in Goods and Services Tax (GST)?",
+  "options": [
+   "Excise duty",
+   "Customs duty",
+   "Value added tax",
+   "Service tax"
+  ],
+  "format": "negative",
+  "topic": "ECO",
+  "subtopic": "Taxes subsumed in GST"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 1,
+  "q": "Which Committee recommended abolition of tax rebates under section 88?",
+  "options": [
+   "Shome Committee",
+   "Chelliah Committee",
+   "Rangarajan Committee",
+   "Kelkar Committee"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Tax reform committees"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 2,
+  "q": "Economic Survey of India is related to",
+  "options": [
+   "Planning Commission",
+   "Reserve Bank of India",
+   "Ministry of Finance",
+   "Finance Commission"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Economic Survey publisher"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 3,
+  "q": "Measures of distribution of income-",
+  "options": [
+   "Philip Curve",
+   "Lorenz Curve",
+   "Marshall Curve",
+   "Lafer Curve"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Lorenz curve income inequality"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 11,
+  "q": "During 2011-12 to 2015-16, the contribution of Service Sector in the growth rate of Indian economy is",
+  "options": [
+   "72.4 percent",
+   "50.7 percent",
+   "69.0 percent",
+   "66.0 percent",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Service sector share in growth"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 12,
+  "q": "What is Current Account Deficit (CAD)?",
+  "options": [
+   "Excess amount drawn over the total deposit amount in Current Accounts of the Banks",
+   "Deficit due to excess of Govt. expenditure over Govt. Revenue in current year",
+   "Deficit caused due to excess of total imports over total exports during the year",
+   "Loss due to highest cost of production over market price of the commodity",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Current account deficit meaning"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 13,
+  "q": "Which of the following correctly explain that India is underdeveloped economy?\n1. Inequitable distribution of income.\n2. High dependency ratio.\n3. Slower rate of increase in national income.\n4. Change in banking and financial sector.\nSelect the correct answer using the codes given below.",
+  "options": [
+   "1, 3 and 4",
+   "1, 2 and 4",
+   "1 and 4",
+   "All of these",
+   "None of these"
+  ],
+  "format": "statements",
+  "topic": "ECO",
+  "subtopic": "Features of underdeveloped economy"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 38,
+  "q": "Which is the largest item under Non-plan Expenditure of Central Government?",
+  "options": [
+   "Defence",
+   "Subsidy",
+   "Interest payment",
+   "Pension",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Largest non-plan expenditure item"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 39,
+  "q": "Which Central Public Enterprise has borne loss in India in the year 2014-15?",
+  "options": [
+   "Oil and Natural Gas Corporation (ONGC)",
+   "National Mineral Development Corporation",
+   "Bharat Sanchar Nigam Ltd.",
+   "Coal India Ltd.",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Loss-making CPSE 2014-15"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 40,
+  "q": "When RBI announced an increase in Cash Reserve Ratio (CRR) then what does it mean?",
+  "options": [
+   "The Union Government will have less money to lend",
+   "The RBI will have less money to lend",
+   "The commercial bank will have less money to lend",
+   "All of the above",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "ECO",
+  "subtopic": "Effect of CRR increase",
+  "note": "English text printed 'CAR'; Hindi text and sense indicate CRR."
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 41,
+  "q": "Arrange the following in chronological order.\n1. Nationalisation of 14 major banks\n2. Nationalisation of SBI\n3. Nationalisation of RBI\n4. Nationalisation of LIC\nCodes:",
+  "options": [
+   "3, 2, 4, 1",
+   "2, 3, 4, 1",
+   "3, 4, 2, 1",
+   "4, 3, 2, 1",
+   "None of these"
+  ],
+  "format": "chronology",
+  "topic": "ECO",
+  "subtopic": "Chronology of nationalisations in India"
+ }
+]

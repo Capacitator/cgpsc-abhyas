@@ -1,0 +1,902 @@
+[
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 2,
+  "q": "The total of two numbers is 36 and their HCF and LCM are respectively 3 and 105. Then what will be the sum of their inverses?",
+  "options": [
+   "4/35",
+   "3/25",
+   "2/25",
+   "3/35"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "HCF-LCM sum of reciprocals"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 5,
+  "q": "If x^4 + x^2y^2 + y^4 = 8 and x^2 + xy + y^2 = 4, then what is the value of xy?",
+  "options": [
+   "-1",
+   "0 (zero)",
+   "1",
+   "2"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Algebraic identities"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 10,
+  "q": "There are three baskets of fruits. The number of fruits in the first basket is twice that of second basket. Third basket contains 3/4 number of fruits than that of first. The average number of fruits of all baskets is 30. Then, how many fruits are in the first basket?",
+  "options": [
+   "25",
+   "30",
+   "35",
+   "40"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Averages"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 11,
+  "q": "How many complete square numbers are between 120 and 300?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Perfect squares in range"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 15,
+  "q": "Which is the smallest fraction in the following? 8/15, 14/33, 7/13, 11/13",
+  "options": [
+   "8/15",
+   "7/13",
+   "11/13",
+   "14/33"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Comparing fractions"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 16,
+  "q": "The population of a place was 81 lakh at the beginning of a decade and it became 121 lakh at the end of this decade. What would have been the population of this place at midpoint of this decade if geometric model is applied?",
+  "options": [
+   "101 lakh",
+   "99 lakh",
+   "99.5 lakh",
+   "None of the above"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Geometric mean population growth"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 20,
+  "q": "7 men can complete a work in 12 days. To complete double of this work in 8 days, how many more men will be needed?",
+  "options": [
+   "7",
+   "14",
+   "21",
+   "28"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Time and work"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 21,
+  "q": "In a family, age of mother is twice as that of her daughter. Father is 10 years older than mother. Brother is younger than mother by 20 years and is elder than sister by 5 years. What is the age of father?",
+  "options": [
+   "62 years",
+   "60 years",
+   "56 years",
+   "52 years"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Ages"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 22,
+  "q": "Reena climbs up 5 stairs every second and then climbs 2 stairs over the next second. How many seconds will she take to climb 60 stairs?",
+  "options": [
+   "30 seconds",
+   "40 seconds",
+   "50 seconds",
+   "12 seconds"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Rate pattern problem"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 26,
+  "q": "If x/y = 3/2, then what is the value of (x^2 + y^2)/(x^2 - y^2)?",
+  "options": [
+   "3/5",
+   "2 3/5",
+   "1 3/5",
+   "7/5"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Ratio algebra"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 28,
+  "q": "Pie chart of valid votes (total 720) for university leadership candidates: S 80°, P 60°, R 100°, Q 120°. The winning candidate defeated his nearest opponent by how many votes?",
+  "options": [
+   "40",
+   "45",
+   "48",
+   "50"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Pie chart DI"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 29,
+  "q": "Pie chart of valid votes (total 720): S 80°, P 60°, R 100°, Q 120°. What was the minimum number of valid votes polled to a candidate?",
+  "options": [
+   "100",
+   "110",
+   "120",
+   "150"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Pie chart DI"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 30,
+  "q": "Pie chart of valid votes (total 720): S 80°, P 60°, R 100°, Q 120°. What is the difference of valid votes polled to P and R?",
+  "options": [
+   "20",
+   "40",
+   "60",
+   "80"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Pie chart DI"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 31,
+  "q": "Pie chart of valid votes (total 720): S 80°, P 60°, R 100°, Q 120°. Who was the winner?",
+  "options": [
+   "P",
+   "Q",
+   "R",
+   "S"
+  ],
+  "format": "direct",
+  "topic": "APT_NUM",
+  "subtopic": "Pie chart DI"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 32,
+  "q": "A pipe fills up a tank of water three times quickly in comparison to another pipe. If both these pipes collectively take 36 minutes to fill up the empty tank, then slower pipe will take how much time to fill up the tank alone?",
+  "options": [
+   "2 hours",
+   "1 hour 48 minutes",
+   "1 hour 21 minutes",
+   "2 hours 24 minutes"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Pipes and cisterns"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 33,
+  "q": "In a utensil which is fully filled with water, 3 litres of water is taken out and it is replaced by 3 litres of milk. This procedure is repeated two times more. At end the ratio of milk and water is found to be 1728 : 27. What is the total amount of mixture in this utensil now?",
+  "options": [
+   "4 litres",
+   "8 litres",
+   "3 litres",
+   "2 litres"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Mixture replacement"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 35,
+  "q": "If y + 1/z = 1 and x + 1/y = 1, then what is the value of (xyz)?",
+  "options": [
+   "-1",
+   "0 (Zero)",
+   "1/2",
+   "1"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Algebra"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 37,
+  "q": "Rs 2186 are distributed among P, Q and R such that if their shares are respectively reduced by Rs 26, Rs 28 and Rs 32, then the remainder amount is distributed among them in the ratio 9 : 13 : 8. What is the total amount of money received by P?",
+  "options": [
+   "Rs 672",
+   "Rs 656",
+   "Rs 640",
+   "Rs 575"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Ratio and proportion"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 38,
+  "q": "What is the smallest number which when added to 757896 will give a multiple of 9?",
+  "options": [
+   "5",
+   "3",
+   "2",
+   "4"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Divisibility"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 41,
+  "q": "In survey of a city, it was found 65% surveyed people watch news on T.V., 40% read newspaper and 25% watch news on TV as well as they read newspaper. What percentage of people who were surveyed neither watch news on TV nor they read newspaper?",
+  "options": [
+   "20%",
+   "15%",
+   "10%",
+   "5%"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Set theory percentages"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 42,
+  "q": "A train crosses a platform of length 162 m in 18 seconds and another platform of length 120 m in 15 seconds. What is the length of the train?",
+  "options": [
+   "70 m",
+   "80 m",
+   "85 m",
+   "90 m"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Trains"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 44,
+  "q": "The average of three numbers x, y and z is 45. The number x is 9 more than the average of y and z. Moreover, the average of y and z is 2 more than y. Accordingly, what is the difference between x and z?",
+  "options": [
+   "11",
+   "7",
+   "5",
+   "3"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Averages"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 45,
+  "q": "With simple interest of 6 1/4% annual rate, an amount of money will become its double in how many years?",
+  "options": [
+   "24 years",
+   "20 years",
+   "16 years",
+   "12 years"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Simple interest"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 48,
+  "q": "A certain freezing process requires room temperature be lowered from 40°C at the rate of 5°C every hour. What will be the room temperature 10 hours after the process begins?",
+  "options": [
+   "10°C",
+   "20°C",
+   "-5°C",
+   "-10°C"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Linear rate"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 49,
+  "q": "In an examination a student obtained 30% marks and failed by 6 marks. Another student obtained 40% marks and secured 6 more marks than minimum passing marks. Then what are the maximum marks of the examination?",
+  "options": [
+   "180",
+   "150",
+   "120",
+   "100"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Percentage pass marks"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 50,
+  "q": "In a 100 meter race Vimal lost to Kamal by 5 seconds. If speed of Kamal is 18 km per hour, then what is the speed of Vimal?",
+  "options": [
+   "14 km per hour",
+   "14.4 km per hour",
+   "14.5 km per hour",
+   "15 km per hour"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Races"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 51,
+  "q": "Bar chart: cotton demand/production (tonnes) of companies P,Q,R,S,T (Demand: P 3000, Q 600, R 2400, S 1200, T 3300; Production: P 1500, Q 1800, R 900, S 2700, T 1500). How many times is the production of company S with respect to company P?",
+  "options": [
+   "1.8",
+   "1.5",
+   "0.5",
+   "0.4"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "DI bar chart ratio"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 52,
+  "q": "Bar chart: cotton demand/production (tonnes) of companies P,Q,R,S,T (Demand: P 3000, Q 600, R 2400, S 1200, T 3300; Production: P 1500, Q 1800, R 900, S 2700, T 1500). What is the difference between the average demand and average production of five companies? (in tonnes)",
+  "options": [
+   "320",
+   "420",
+   "2100",
+   "1050"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "DI bar chart averages"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 53,
+  "q": "Bar chart: cotton demand/production (tonnes) of companies P,Q,R,S,T (Demand: P 3000, Q 600, R 2400, S 1200, T 3300; Production: P 1500, Q 1800, R 900, S 2700, T 1500). What is the mutual proportion of companies having more demand than production and more production than demand?",
+  "options": [
+   "2 : 3",
+   "4 : 1",
+   "3 : 2",
+   "1 : 4"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "DI bar chart ratio"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 54,
+  "q": "Bar chart: cotton demand/production (tonnes) of companies P,Q,R,S,T (Demand: P 3000, Q 600, R 2400, S 1200, T 3300; Production: P 1500, Q 1800, R 900, S 2700, T 1500). The demand of company Q is in what percentage of demand with respect to company R?",
+  "options": [
+   "1.5 %",
+   "2.5 %",
+   "25 %",
+   "30 %"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "DI bar chart percentage"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 56,
+  "q": "The harmonic mean of three numbers is 18. The two numbers of them are 12 and 36. What should be the third number?",
+  "options": [
+   "12",
+   "15",
+   "18",
+   "24"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "harmonic mean"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 58,
+  "q": "A sphere has been made by melting a copper wire whose length is 36 m. and diameter is 2 mm. What is the radius of this sphere?",
+  "options": [
+   "4 cm",
+   "3.5 cm",
+   "3 cm",
+   "2.5 cm"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "mensuration volume"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 61,
+  "q": "What value of t would make the expression 4t + 5 and -t + 15 equal?",
+  "options": [
+   "-2",
+   "2",
+   "1",
+   "-1"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "linear equation"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 64,
+  "q": "The income and expenditure of a person are in the ratio 11:10. If he saves Rs 9,000 per year, then what is his monthly income?",
+  "options": [
+   "Rs 8,800",
+   "Rs 8,500",
+   "Rs 8,250",
+   "Rs 8,000"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "ratio income savings"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 67,
+  "q": "In a business P and Q invest an amount of money in the ratio of 5 : 7 and the ratio of time invested between them is 14:15. If total profit is Rs 4,895, then what is the difference between the profit received by them?",
+  "options": [
+   "Rs 989",
+   "Rs 979",
+   "Rs 969",
+   "Rs 959"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "partnership"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 68,
+  "q": "If 1.5a = 0.04b, then (b - a)/(b + a) is equal to",
+  "options": [
+   "73/77",
+   "75/2",
+   "77/33",
+   "2/75"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "ratio algebra"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 69,
+  "q": "A tank is 3/5 full of water, to fill it up completely 50 litres more water is required, how many litres can the tank hold?",
+  "options": [
+   "175 litres",
+   "150 litres",
+   "125 litres",
+   "200 litres"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "fractions"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 73,
+  "q": "A shopkeeper gives a discount of 15% on an item at its marked price. To earn a profit of 19% on it, how much more will the price of cost than its marked price? (Hindi: by how much should the marked price exceed the cost price?)",
+  "options": [
+   "34%",
+   "36%",
+   "36.85%",
+   "40%"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "profit loss discount"
+ },
+ {
+  "year": 2025,
+  "paper": 2,
+  "n": 80,
+  "q": "If the total of first three natural numbers out of six consecutive natural numbers is 27, then what will be the total of other three consecutive numbers?",
+  "options": [
+   "24",
+   "25",
+   "35",
+   "36"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "consecutive numbers"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 3,
+  "q": "Sham tells his daughter, 7 years ago, I was seven times as old as you were then. Also 3 years from now, I shall be three times as old as you will be. What is Sham's present age?",
+  "options": [
+   "46",
+   "50",
+   "42",
+   "55"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Ages problem"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 4,
+  "q": "2^30 + 2^30 + 2^30 + 2^30 = ?",
+  "options": [
+   "8^120",
+   "8^30",
+   "2^26",
+   "2^32"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Exponents"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 9,
+  "q": "In a class of 78 students, 41 are taking French, 22 are taking German. Of the students taking French or German, 9 are taking both courses. How many students are not enrolled in either course?",
+  "options": [
+   "6",
+   "15",
+   "24",
+   "18"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Sets / Venn counting"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 11,
+  "q": "Consider the following three digit numbers: 574 658 821 945 247. If 1 is subtracted from the first digit of each number, then how many numbers thus formed will be divisible by three?",
+  "options": [
+   "None",
+   "One",
+   "Two",
+   "Three"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Divisibility by 3"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 12,
+  "q": "Two tankers contain 850 L and 680 L of petrol respectively. What is the maximum capacity of a container which can measure the petrol of either tanker, in exact number of times?",
+  "options": [
+   "170 L",
+   "180 L",
+   "200 L",
+   "195 L"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "HCF application"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 13,
+  "q": "500 workers can finish a work in 8 days. How many workers will finish the same work in 5 days?",
+  "options": [
+   "800",
+   "575",
+   "925",
+   "None of these"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Time and work"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 18,
+  "q": "A sum of Rs 2,000 is invested at 7% simple interest per year. Calculate the interest at the end of each year. What will be the interest at the end of 20th year?",
+  "options": [
+   "Rs 2,800",
+   "Rs 3,000",
+   "Rs 2,950",
+   "Rs 2,750"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Simple interest"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 20,
+  "q": "What is the average of all the multiples of ten from 10 to 190 (Both are inclusive)?",
+  "options": [
+   "90",
+   "95",
+   "110",
+   "100"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Average of series"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 27,
+  "q": "The ratio of incomes of two persons is 9 : 7 and the ratio of their expenditure is 4 : 3. If each of them manages to save Rs 2,000 per month, then find their monthly incomes.",
+  "options": [
+   "Rs 18,000 and Rs 14,000",
+   "Rs 20,000 and Rs 20,000",
+   "Rs 22,000 and Rs 20,000",
+   "Rs 16,000 and Rs 12,000"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Ratio - income and expenditure"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 34,
+  "q": "An aeroplane leaves an airport and flies due north at a speed of 1000 km/hr. At the same time, another aeroplane leaves the same airport and flies due west at a speed of 1200 km/hr. How far apart will be the two aeroplanes after 1 1/2 hr?",
+  "options": [
+   "300√15 km",
+   "300√33 km",
+   "300√61 km",
+   "300√57 km"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Speed-distance with Pythagoras"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 37,
+  "q": "The angles of a triangle are in the ratio 2 : 3 : 4. Which is the biggest angle?",
+  "options": [
+   "80°",
+   "76°",
+   "84°",
+   "92°"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Ratio - triangle angles"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 42,
+  "q": "What is the sum of first 22 terms of A.P. 8, 3, -2, ...?",
+  "options": [
+   "979",
+   "-979",
+   "799",
+   "-997"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Arithmetic progression sum"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 43,
+  "q": "An article is sold at 20% gain on the cost price. What is the ratio of selling price and cost price?",
+  "options": [
+   "6 : 5",
+   "5 : 4",
+   "7 : 3",
+   "2 : 5"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Profit and loss ratio"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 49,
+  "q": "Rajeev planned his journey to Mumbai as follows: He will travel 5/9th of the total distance by an aeroplane, 3/4th of the remaining by train and the remaining distance of 200 km by a car. What is the total distance of Mumbai?",
+  "options": [
+   "1800 km",
+   "2400 km",
+   "1600 km",
+   "2250 km"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "Fractions - distance"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 53,
+  "q": "An army contingent of 616 members are to march behind an army band of 32 members in a parade. The two groups are to march in the same number of columns. What is the maximum number of columns in which they can march?",
+  "options": [
+   "16",
+   "32",
+   "24",
+   "8"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "HCF"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 55,
+  "q": "If an object travels at the speed of five feet per second, how many feet does it travel in one hour?",
+  "options": [
+   "300 feet",
+   "3000 feet",
+   "7200 feet",
+   "18000 feet"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "speed-distance-time"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 57,
+  "q": "Bar graph of book sales (in thousand) of six branches of a publishing company in 2000/2001: B1 80/105, B2 75/65, B3 95/110, B4 85/95, B5 75/95, B6 70/80. Total sales of branch B6 for both the years is what percent of the total sales of branch B3 for both the years?",
+  "options": [
+   "71.11%",
+   "68.54%",
+   "73.17%",
+   "75.55%"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "data interpretation: bar graph percentage"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 58,
+  "q": "Bar graph of book sales (in thousand) of six branches of a publishing company in 2000/2001: B1 80/105, B2 75/65, B3 95/110, B4 85/95, B5 75/95, B6 70/80. What is the ratio of the total sales of branch B2 for both years to the total sales of branch B4 for both years?",
+  "options": [
+   "3 : 5",
+   "2 : 3",
+   "4 : 5",
+   "7 : 9"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "data interpretation: bar graph ratio"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 59,
+  "q": "Study the following table: Expenditures of a company (in lakh) per annum, columns Year / Salary / Fuel and Transport / Bonus / Interest on loans / Taxes: 1998: 288, 98, 3.00, 23.4, 83; 1999: 342, 112, 2.52, 32.5, 108; 2000: 324, 101, 3.84, 41.6, 74; 2001: 336, 133, 3.68, 36.4, 88; 2002: 420, 142, 3.96, 49.4, 98. What is the average amount of interest per year which the company had to pay during this period?",
+  "options": [
+   "Rs 33.72 lakhs",
+   "Rs 32.43 lakhs",
+   "Rs 34.18 lakhs",
+   "Rs 36.66 lakhs"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "data interpretation: table average"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 63,
+  "q": "If Rs 120 maintain a family of 4 persons for 30 days, how long Rs 300 maintain a family of 6 persons?",
+  "options": [
+   "25",
+   "40",
+   "50",
+   "55"
+  ],
+  "format": "numeric",
+  "topic": "APT_NUM",
+  "subtopic": "unitary method / proportion"
+ },
+ {
+  "year": 2023,
+  "paper": 2,
+  "n": 67,
+  "q": "Which of the following fraction is greater than 1/2?",
+  "options": [
+   "2/5",
+   "4/7",
+   "5/11",
+   "6/13"
+  ],
+  "format": "direct",
+  "topic": "APT_NUM",
+  "subtopic": "fraction comparison"
+ }
+]

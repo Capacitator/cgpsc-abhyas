@@ -1,0 +1,641 @@
+[
+ {
+  "topic": "CUL",
+  "subtopic": "Darshanas and their sutrakaras",
+  "format": "match",
+  "difficulty": 1,
+  "q": {
+   "en": "Match the darshanas in Column – I with their sutrakaras (founders) in Column – II.",
+   "hi": "कॉलम – I के दर्शनों को कॉलम – II के उनके सूत्रकारों (प्रवर्तकों) से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Vaisheshika",
+     "hi": "वैशेषिक"
+    },
+    {
+     "en": "Yoga",
+     "hi": "योग"
+    },
+    {
+     "en": "Purva Mimamsa",
+     "hi": "पूर्व मीमांसा"
+    },
+    {
+     "en": "Vedanta (Uttara Mimamsa)",
+     "hi": "वेदांत (उत्तर मीमांसा)"
+    }
+   ],
+   "right": [
+    {
+     "en": "Jaimini",
+     "hi": "जैमिनि"
+    },
+    {
+     "en": "Badarayana",
+     "hi": "बादरायण"
+    },
+    {
+     "en": "Kanada",
+     "hi": "कणाद"
+    },
+    {
+     "en": "Patanjali",
+     "hi": "पतंजलि"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-d, 2-c, 3-a, 4-b",
+    "hi": "1-d, 2-c, 3-a, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   },
+   {
+    "en": "1-a, 2-d, 3-c, 4-b",
+    "hi": "1-a, 2-d, 3-c, 4-b"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Kanada composed the Vaisheshika Sutra, Patanjali the Yoga Sutra, Jaimini the Mimamsa Sutra and Badarayana the Brahma Sutra (Vedanta Sutra). Gautama wrote the Nyaya Sutra and Kapila is regarded as the founder of Sankhya.",
+   "hi": "कणाद ने वैशेषिक सूत्र, पतंजलि ने योगसूत्र, जैमिनि ने मीमांसा सूत्र और बादरायण ने ब्रह्मसूत्र (वेदांत सूत्र) की रचना की। न्याय सूत्र गौतम ने लिखा और कपिल को सांख्य का प्रवर्तक माना जाता है।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Nyaya pramanas and syllogism",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about the Nyaya darshana:",
+   "hi": "न्याय दर्शन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Nyaya accepts four pramanas: pratyaksha, anumana, upamana and shabda.",
+    "hi": "न्याय चार प्रमाण स्वीकार करता है: प्रत्यक्ष, अनुमान, उपमान और शब्द।"
+   },
+   {
+    "en": "The Nyaya inference for others (pararthanumana) has five members, the last of which is nigamana.",
+    "hi": "न्याय के परार्थानुमान में पाँच अवयव होते हैं, जिनमें अंतिम निगमन है।"
+   },
+   {
+    "en": "Nyaya accepts arthapatti (postulation) as an independent pramana.",
+    "hi": "न्याय अर्थापत्ति को एक स्वतंत्र प्रमाण के रूप में स्वीकार करता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "2 and 3",
+    "hi": "2 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Nyaya has four pramanas, and its five-membered syllogism runs pratijna, hetu, udaharana, upanaya and nigamana. Arthapatti is an independent pramana only for Mimamsa and Advaita Vedanta; Nyaya treats it as a kind of inference.",
+   "hi": "न्याय के चार प्रमाण हैं और उसका पंचावयव वाक्य प्रतिज्ञा, हेतु, उदाहरण, उपनय और निगमन से बनता है। अर्थापत्ति को स्वतंत्र प्रमाण केवल मीमांसा और अद्वैत वेदांत मानते हैं; न्याय इसे अनुमान का ही एक रूप मानता है।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Vaisheshika atomism",
+  "format": "negative",
+  "difficulty": 2,
+  "q": {
+   "en": "According to the paramanuvada (atomism) of the Vaisheshika darshana, which of the following substances (dravya) is NOT made up of atoms?",
+   "hi": "वैशेषिक दर्शन के परमाणुवाद के अनुसार निम्नलिखित में से कौन सा द्रव्य परमाणुओं से निर्मित नहीं है?"
+  },
+  "options": [
+   {
+    "en": "Earth (Prithvi)",
+    "hi": "पृथ्वी"
+   },
+   {
+    "en": "Water (Jala)",
+    "hi": "जल"
+   },
+   {
+    "en": "Air (Vayu)",
+    "hi": "वायु"
+   },
+   {
+    "en": "Akasha (Ether)",
+    "hi": "आकाश"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Vaisheshika recognises atoms only of earth, water, fire and air; akasha is a single, eternal and all-pervading substance without parts. Kanada listed six padarthas (dravya, guna, karma, samanya, vishesha, samavaya); abhava was added as the seventh by later thinkers.",
+   "hi": "वैशेषिक केवल पृथ्वी, जल, तेज (अग्नि) और वायु के परमाणु मानता है; आकाश एक, नित्य, विभु और निरवयव द्रव्य है। कणाद ने छह पदार्थ (द्रव्य, गुण, कर्म, सामान्य, विशेष, समवाय) बताए थे; अभाव को सातवें पदार्थ के रूप में बाद के आचार्यों ने जोड़ा।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Sankhya satkaryavada and gunas",
+  "format": "assertion_reason",
+  "difficulty": 3,
+  "q": {
+   "en": "Read the following Assertion (A) and Reason (R) about the Sankhya darshana and choose the correct option:",
+   "hi": "सांख्य दर्शन के संबंध में निम्नलिखित अभिकथन (A) और कारण (R) को पढ़िए तथा सही विकल्प चुनिए:"
+  },
+  "statements": [
+   {
+    "en": "Assertion (A): According to Sankhya, the effect already exists in a latent form in its material cause before it is produced.",
+    "hi": "अभिकथन (A): सांख्य के अनुसार कार्य अपनी उत्पत्ति से पहले ही अपने उपादान कारण में अव्यक्त रूप में विद्यमान रहता है।"
+   },
+   {
+    "en": "Reason (R): Sankhya holds that Prakriti is made up of the three gunas: sattva, rajas and tamas.",
+    "hi": "कारण (R): सांख्य के अनुसार प्रकृति सत्त्व, रजस् और तमस् इन तीन गुणों से बनी है।"
+   }
+  ],
+  "options": [
+   {
+    "en": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"
+   },
+   {
+    "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+    "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+   },
+   {
+    "en": "(A) is true, but (R) is false",
+    "hi": "(A) सही है, परंतु (R) गलत है"
+   },
+   {
+    "en": "(A) is false, but (R) is true",
+    "hi": "(A) गलत है, परंतु (R) सही है"
+   }
+  ],
+  "answer": 1,
+  "shuffle": false,
+  "exp": {
+   "en": "Both are true Sankhya doctrines, but satkaryavada is argued from reasons such as 'what does not exist cannot be produced' and 'a specific cause yields only its specific effect', not from the theory of the three gunas. Sankhya is dualist: conscious Purusha and unconscious Prakriti.",
+   "hi": "दोनों सांख्य के सही सिद्धांत हैं, परंतु सत्कार्यवाद को 'असत् से उत्पत्ति नहीं हो सकती' और 'विशिष्ट कारण से विशिष्ट कार्य ही उत्पन्न होता है' जैसे तर्कों से सिद्ध किया जाता है, त्रिगुण सिद्धांत से नहीं। सांख्य द्वैतवादी है: चेतन पुरुष और अचेतन प्रकृति।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Ashtanga Yoga sequence",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "In Patanjali's Ashtanga Yoga, which limb comes immediately before Dharana?",
+   "hi": "पतंजलि के अष्टांग योग में धारणा से ठीक पहले कौन सा अंग आता है?"
+  },
+  "options": [
+   {
+    "en": "Pratyahara",
+    "hi": "प्रत्याहार"
+   },
+   {
+    "en": "Dhyana",
+    "hi": "ध्यान"
+   },
+   {
+    "en": "Pranayama",
+    "hi": "प्राणायाम"
+   },
+   {
+    "en": "Asana",
+    "hi": "आसन"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The eight limbs run yama, niyama, asana, pranayama, pratyahara, dharana, dhyana and samadhi. The last three together are called samyama.",
+   "hi": "आठ अंगों का क्रम है: यम, नियम, आसन, प्राणायाम, प्रत्याहार, धारणा, ध्यान और समाधि। अंतिम तीन को मिलाकर संयम कहा जाता है।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Purva Mimamsa schools",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The Bhatta school of Kumarila and the Prabhakara school belong to which darshana, which holds the Vedas to be apaurusheya (not composed by any author)?",
+   "hi": "कुमारिल का भाट्ट मत और प्रभाकर मत किस दर्शन से संबंधित हैं, जो वेदों को अपौरुषेय (किसी रचयिता द्वारा न रचित) मानता है?"
+  },
+  "options": [
+   {
+    "en": "Nyaya",
+    "hi": "न्याय"
+   },
+   {
+    "en": "Sankhya",
+    "hi": "सांख्य"
+   },
+   {
+    "en": "Purva Mimamsa",
+    "hi": "पूर्व मीमांसा"
+   },
+   {
+    "en": "Vaisheshika",
+    "hi": "वैशेषिक"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "Purva Mimamsa, systematised by Jaimini, treats the Vedas as eternal and authorless and centres on the interpretation of Vedic ritual. Its two main sub-schools are those of Kumarila Bhatta and Prabhakara Mishra.",
+   "hi": "जैमिनि द्वारा व्यवस्थित पूर्व मीमांसा वेदों को नित्य और अपौरुषेय मानती है तथा वैदिक कर्मकांड की व्याख्या पर केंद्रित है। इसकी दो प्रमुख शाखाएँ कुमारिल भट्ट और प्रभाकर मिश्र की हैं।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Charvaka doctrines",
+  "format": "statements",
+  "difficulty": 2,
+  "q": {
+   "en": "Consider the following statements about the Charvaka (Lokayata) darshana:",
+   "hi": "चार्वाक (लोकायत) दर्शन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Brihaspati is traditionally regarded as its founder.",
+    "hi": "परंपरागत रूप से बृहस्पति को इसका प्रवर्तक माना जाता है।"
+   },
+   {
+    "en": "It accepts inference (anumana) as a valid source of knowledge.",
+    "hi": "यह अनुमान को ज्ञान का प्रामाणिक साधन स्वीकार करता है।"
+   },
+   {
+    "en": "It denies a soul that survives death and rejects rebirth and an afterlife.",
+    "hi": "यह मृत्यु के बाद भी बनी रहने वाली आत्मा को नहीं मानता तथा पुनर्जन्म और परलोक को अस्वीकार करता है।"
+   }
+  ],
+  "tail": {
+   "en": "Which of the statements given above is/are correct?",
+   "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+  },
+  "options": [
+   {
+    "en": "Only 1",
+    "hi": "केवल 1"
+   },
+   {
+    "en": "1 and 2",
+    "hi": "1 और 2"
+   },
+   {
+    "en": "1 and 3",
+    "hi": "1 और 3"
+   },
+   {
+    "en": "1, 2 and 3",
+    "hi": "1, 2 और 3"
+   }
+  ],
+  "answer": 2,
+  "shuffle": false,
+  "exp": {
+   "en": "Charvaka accepts only perception (pratyaksha) as a pramana and rejects inference, so statement 2 is wrong. For it consciousness arises from the body made of four elements, and there is no soul beyond death.",
+   "hi": "चार्वाक केवल प्रत्यक्ष को प्रमाण मानता है और अनुमान को अस्वीकार करता है, इसलिए कथन 2 गलत है। उसके अनुसार चेतना चार भूतों से बने शरीर से उत्पन्न होती है और मृत्यु के बाद कोई आत्मा शेष नहीं रहती।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Jain Saptabhangi",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "Saptabhangi naya, the sevenfold form of predication, is the method of which Jain doctrine?",
+   "hi": "सप्तभंगी नय, अर्थात् कथन के सात रूप, जैन दर्शन के किस सिद्धांत की पद्धति है?"
+  },
+  "options": [
+   {
+    "en": "Syadvada",
+    "hi": "स्याद्वाद"
+   },
+   {
+    "en": "Kshanikavada",
+    "hi": "क्षणिकवाद"
+   },
+   {
+    "en": "Satkaryavada",
+    "hi": "सत्कार्यवाद"
+   },
+   {
+    "en": "Pratityasamutpada",
+    "hi": "प्रतीत्यसमुत्पाद"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "Syadvada qualifies every statement with 'syat' (in some respect) and sets it out in seven forms; it rests on Anekantavada, the view that reality has many aspects. Kshanikavada and Pratityasamutpada are Buddhist; Satkaryavada belongs to Sankhya.",
+   "hi": "स्याद्वाद प्रत्येक कथन के साथ 'स्यात्' (किसी अपेक्षा से) जोड़कर उसे सात रूपों में रखता है; इसका आधार अनेकांतवाद है, अर्थात् सत्य के अनेक पक्ष होते हैं। क्षणिकवाद और प्रतीत्यसमुत्पाद बौद्ध सिद्धांत हैं; सत्कार्यवाद सांख्य का है।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Jain councils",
+  "format": "pair",
+  "difficulty": 3,
+  "q": {
+   "en": "Which of the following pairs about the Jain councils is correctly matched?",
+   "hi": "जैन संगीतियों के संबंध में निम्नलिखित में से कौन सा युग्म सही सुमेलित है?"
+  },
+  "options": [
+   {
+    "en": "First Jain council – Valabhi",
+    "hi": "प्रथम जैन संगीति – वल्लभी"
+   },
+   {
+    "en": "Valabhi council – Sthulabhadra",
+    "hi": "वल्लभी संगीति – स्थूलभद्र"
+   },
+   {
+    "en": "Pataliputra council – Devardhigani Kshamashramana",
+    "hi": "पाटलिपुत्र संगीति – देवर्धिगणि क्षमाश्रमण"
+   },
+   {
+    "en": "Pataliputra council – Sthulabhadra",
+    "hi": "पाटलिपुत्र संगीति – स्थूलभद्र"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "The first council at Pataliputra was presided over by Sthulabhadra and compiled the 12 Angas; the later council at Valabhi (Gujarat) under Devardhigani Kshamashramana put the Svetambara canon into writing. The followers of Bhadrabahu, who had gone south, did not accept the Pataliputra compilation, a root of the Digambara–Svetambara split.",
+   "hi": "पाटलिपुत्र की प्रथम संगीति स्थूलभद्र की अध्यक्षता में हुई और इसमें 12 अंगों का संकलन हुआ; बाद में वल्लभी (गुजरात) की संगीति देवर्धिगणि क्षमाश्रमण की अध्यक्षता में हुई, जिसमें श्वेतांबर आगम लिपिबद्ध किए गए। दक्षिण गए भद्रबाहु के अनुयायियों ने पाटलिपुत्र के संकलन को स्वीकार नहीं किया, जो दिगंबर–श्वेतांबर विभाजन का एक कारण बना।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Four Noble Truths",
+  "format": "direct",
+  "difficulty": 1,
+  "q": {
+   "en": "The second of the Buddha's Four Noble Truths (dukkha-samudaya) is concerned with:",
+   "hi": "बुद्ध के चार आर्य सत्यों में दूसरा आर्य सत्य (दुःख समुदय) किससे संबंधित है?"
+  },
+  "options": [
+   {
+    "en": "The existence of suffering",
+    "hi": "दुःख का अस्तित्व"
+   },
+   {
+    "en": "The cause of suffering",
+    "hi": "दुःख का कारण"
+   },
+   {
+    "en": "The cessation of suffering",
+    "hi": "दुःख का निरोध"
+   },
+   {
+    "en": "The path leading to the end of suffering",
+    "hi": "दुःख निरोध का मार्ग"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "The four truths are dukkha, dukkha-samudaya (its cause, craving or trishna), dukkha-nirodha and dukkha-nirodha-gamini pratipada. The fourth truth is the Ashtangika Marga, the Noble Eightfold Path from right view to right concentration.",
+   "hi": "चार आर्य सत्य हैं: दुःख, दुःख समुदय (उसका कारण, तृष्णा), दुःख निरोध और दुःख निरोध गामिनी प्रतिपदा। चौथा सत्य ही अष्टांगिक मार्ग है, जो सम्यक् दृष्टि से सम्यक् समाधि तक जाता है।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Buddhist councils order",
+  "format": "chronology",
+  "difficulty": 3,
+  "q": {
+   "en": "Arrange the following rulers in the chronological order of the Buddhist councils held under their patronage:",
+   "hi": "निम्नलिखित शासकों को उनके संरक्षण में हुई बौद्ध संगीतियों के कालक्रम के अनुसार व्यवस्थित कीजिए:"
+  },
+  "statements": [
+   {
+    "en": "Kanishka",
+    "hi": "कनिष्क"
+   },
+   {
+    "en": "Ajatashatru",
+    "hi": "अजातशत्रु"
+   },
+   {
+    "en": "Ashoka",
+    "hi": "अशोक"
+   },
+   {
+    "en": "Kalashoka",
+    "hi": "कालाशोक"
+   }
+  ],
+  "options": [
+   {
+    "en": "2, 4, 3, 1",
+    "hi": "2, 4, 3, 1"
+   },
+   {
+    "en": "2, 3, 4, 1",
+    "hi": "2, 3, 4, 1"
+   },
+   {
+    "en": "4, 2, 3, 1",
+    "hi": "4, 2, 3, 1"
+   },
+   {
+    "en": "2, 4, 1, 3",
+    "hi": "2, 4, 1, 3"
+   }
+  ],
+  "answer": 0,
+  "shuffle": false,
+  "exp": {
+   "en": "First council at Rajagriha under Ajatashatru (presided by Mahakassapa), second at Vaishali under Kalashoka (Sabbakami), third at Pataliputra under Ashoka (Moggaliputta Tissa) and fourth at Kundalvana, Kashmir under Kanishka (Vasumitra).",
+   "hi": "प्रथम संगीति राजगृह में अजातशत्रु के संरक्षण में (अध्यक्ष महाकस्सप), द्वितीय वैशाली में कालाशोक के समय (सब्बकामी), तृतीय पाटलिपुत्र में अशोक के समय (मोग्गलिपुत्त तिस्स) और चतुर्थ कश्मीर के कुंडलवन में कनिष्क के समय (वसुमित्र) हुई।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Yogachara (Vijnanavada)",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "The Yogachara (Vijnanavada) school of Mahayana Buddhism is chiefly associated with which pair of thinkers?",
+   "hi": "महायान बौद्ध धर्म का योगाचार (विज्ञानवाद) संप्रदाय मुख्य रूप से किन दो विचारकों से संबंधित है?"
+  },
+  "options": [
+   {
+    "en": "Nagarjuna and Aryadeva",
+    "hi": "नागार्जुन और आर्यदेव"
+   },
+   {
+    "en": "Asanga and Vasubandhu",
+    "hi": "असंग और वसुबंधु"
+   },
+   {
+    "en": "Buddhaghosha and Dhammapala",
+    "hi": "बुद्धघोष और धम्मपाल"
+   },
+   {
+    "en": "Ashvaghosha and Vasumitra",
+    "hi": "अश्वघोष और वसुमित्र"
+   }
+  ],
+  "answer": 1,
+  "exp": {
+   "en": "Asanga and his brother Vasubandhu systematised Yogachara, which holds that only consciousness (vijnana) is real. Nagarjuna and his disciple Aryadeva belong to the Madhyamaka (Shunyavada) school.",
+   "hi": "असंग और उनके भाई वसुबंधु ने योगाचार को व्यवस्थित रूप दिया, जिसके अनुसार केवल विज्ञान (चेतना) ही सत् है। नागार्जुन और उनके शिष्य आर्यदेव माध्यमिक (शून्यवाद) संप्रदाय से संबंधित हैं।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Tripitaka contents",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "The Abhidhamma Pitaka of the Buddhist canon mainly contains:",
+   "hi": "बौद्ध त्रिपिटक के अभिधम्म पिटक में मुख्य रूप से क्या है?"
+  },
+  "options": [
+   {
+    "en": "Rules of discipline for monks and nuns",
+    "hi": "भिक्षु-भिक्षुणियों के अनुशासन के नियम"
+   },
+   {
+    "en": "Discourses of the Buddha in the form of dialogues",
+    "hi": "संवाद के रूप में बुद्ध के उपदेश"
+   },
+   {
+    "en": "Philosophical and psychological analysis of the doctrine",
+    "hi": "सिद्धांतों का दार्शनिक एवं मनोवैज्ञानिक विश्लेषण"
+   },
+   {
+    "en": "Stories of the previous births of the Buddha",
+    "hi": "बुद्ध के पूर्वजन्मों की कथाएँ"
+   }
+  ],
+  "answer": 2,
+  "exp": {
+   "en": "The Vinaya Pitaka holds the monastic rules, the Sutta Pitaka the Buddha's discourses and the Abhidhamma Pitaka the systematic analysis of doctrine. The Jataka tales form part of the Khuddaka Nikaya of the Sutta Pitaka.",
+   "hi": "विनय पिटक में संघ के नियम, सुत्त पिटक में बुद्ध के उपदेश और अभिधम्म पिटक में सिद्धांतों का व्यवस्थित विश्लेषण है। जातक कथाएँ सुत्त पिटक के खुद्दक निकाय का भाग हैं।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Vedanta acharyas and schools",
+  "format": "match",
+  "difficulty": 2,
+  "q": {
+   "en": "Match the Vedanta acharyas in Column – I with their schools in Column – II.",
+   "hi": "कॉलम – I के वेदांत आचार्यों को कॉलम – II के उनके मतों से सुमेलित कीजिए।"
+  },
+  "match": {
+   "left": [
+    {
+     "en": "Ramanuja",
+     "hi": "रामानुज"
+    },
+    {
+     "en": "Madhva",
+     "hi": "मध्व"
+    },
+    {
+     "en": "Nimbarka",
+     "hi": "निंबार्क"
+    },
+    {
+     "en": "Vallabha",
+     "hi": "वल्लभ"
+    }
+   ],
+   "right": [
+    {
+     "en": "Dvaitadvaita",
+     "hi": "द्वैताद्वैत"
+    },
+    {
+     "en": "Shuddhadvaita",
+     "hi": "शुद्धाद्वैत"
+    },
+    {
+     "en": "Vishishtadvaita",
+     "hi": "विशिष्टाद्वैत"
+    },
+    {
+     "en": "Dvaita",
+     "hi": "द्वैत"
+    }
+   ]
+  },
+  "options": [
+   {
+    "en": "1-c, 2-a, 3-d, 4-b",
+    "hi": "1-c, 2-a, 3-d, 4-b"
+   },
+   {
+    "en": "1-d, 2-c, 3-a, 4-b",
+    "hi": "1-d, 2-c, 3-a, 4-b"
+   },
+   {
+    "en": "1-c, 2-d, 3-b, 4-a",
+    "hi": "1-c, 2-d, 3-b, 4-a"
+   },
+   {
+    "en": "1-c, 2-d, 3-a, 4-b",
+    "hi": "1-c, 2-d, 3-a, 4-b"
+   }
+  ],
+  "answer": 3,
+  "exp": {
+   "en": "Ramanuja taught qualified non-dualism (Vishishtadvaita), Madhva dualism (Dvaita), Nimbarka dualistic non-dualism (Dvaitadvaita) and Vallabha pure non-dualism (Shuddhadvaita). Shankara's Advaita holds Brahman alone to be real.",
+   "hi": "रामानुज ने विशिष्टाद्वैत, मध्व ने द्वैत, निंबार्क ने द्वैताद्वैत और वल्लभ ने शुद्धाद्वैत का प्रतिपादन किया। शंकर के अद्वैत के अनुसार केवल ब्रह्म ही सत्य है।"
+  }
+ },
+ {
+  "topic": "CUL",
+  "subtopic": "Shankaracharya's mathas",
+  "format": "direct",
+  "difficulty": 2,
+  "q": {
+   "en": "Govardhan Math, one of the four mathas established by Adi Shankaracharya, is located at:",
+   "hi": "आदि शंकराचार्य द्वारा स्थापित चार मठों में से एक, गोवर्धन मठ कहाँ स्थित है?"
+  },
+  "options": [
+   {
+    "en": "Puri",
+    "hi": "पुरी"
+   },
+   {
+    "en": "Dwarka",
+    "hi": "द्वारका"
+   },
+   {
+    "en": "Sringeri",
+    "hi": "शृंगेरी"
+   },
+   {
+    "en": "Jyotirmath",
+    "hi": "ज्योतिर्मठ"
+   }
+  ],
+  "answer": 0,
+  "exp": {
+   "en": "The four mathas are Govardhan at Puri (east), Sharada at Dwarka (west), Sringeri in Karnataka (south) and Jyotirmath in Uttarakhand (north).",
+   "hi": "चार मठ हैं: पूर्व में पुरी का गोवर्धन मठ, पश्चिम में द्वारका का शारदा मठ, दक्षिण में कर्नाटक का शृंगेरी मठ और उत्तर में उत्तराखंड का ज्योतिर्मठ।"
+  }
+ }
+]

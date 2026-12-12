@@ -1,0 +1,529 @@
+[
+  {
+    "topic": "CG_ADM",
+    "subtopic": "Districts and revenue divisions",
+    "format": "match",
+    "difficulty": 2,
+    "q": {
+      "en": "Match the districts in Column – I with the revenue divisions of Chhattisgarh in Column – II to which they belong.",
+      "hi": "कॉलम – I के जिलों को कॉलम – II के छत्तीसगढ़ के उन राजस्व संभागों से सुमेलित कीजिए जिनमें वे आते हैं।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "Sakti",
+          "hi": "सक्ती"
+        },
+        {
+          "en": "Gariaband",
+          "hi": "गरियाबंद"
+        },
+        {
+          "en": "Kabirdham",
+          "hi": "कबीरधाम"
+        },
+        {
+          "en": "Kondagaon",
+          "hi": "कोंडागांव"
+        }
+      ],
+      "right": [
+        {
+          "en": "Bastar",
+          "hi": "बस्तर"
+        },
+        {
+          "en": "Durg",
+          "hi": "दुर्ग"
+        },
+        {
+          "en": "Bilaspur",
+          "hi": "बिलासपुर"
+        },
+        {
+          "en": "Raipur",
+          "hi": "रायपुर"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-d, 2-c, 3-b, 4-a",
+        "hi": "1-d, 2-c, 3-b, 4-a"
+      },
+      {
+        "en": "1-c, 2-d, 3-a, 4-b",
+        "hi": "1-c, 2-d, 3-a, 4-b"
+      },
+      {
+        "en": "1-c, 2-d, 3-b, 4-a",
+        "hi": "1-c, 2-d, 3-b, 4-a"
+      },
+      {
+        "en": "1-b, 2-d, 3-c, 4-a",
+        "hi": "1-b, 2-d, 3-c, 4-a"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Sakti is in Bilaspur division, Gariaband in Raipur division, Kabirdham in Durg division and Kondagaon in Bastar division. The State's 33 districts are grouped into 5 divisions: Surguja, Bilaspur, Raipur, Durg and Bastar.",
+      "hi": "सक्ती बिलासपुर संभाग में, गरियाबंद रायपुर संभाग में, कबीरधाम दुर्ग संभाग में और कोंडागांव बस्तर संभाग में है। राज्य के 33 जिले 5 संभागों - सरगुजा, बिलासपुर, रायपुर, दुर्ग और बस्तर - में बँटे हैं।"
+    },
+    "asOf": "December 2026",
+    "src": "https://en.wikipedia.org/wiki/List_of_districts_of_Chhattisgarh"
+  },
+  {
+    "topic": "CG_ADM",
+    "subtopic": "Timeline of district creation",
+    "format": "chronology",
+    "difficulty": 3,
+    "q": {
+      "en": "Arrange the following events in the formation of districts of Chhattisgarh in chronological order:",
+      "hi": "छत्तीसगढ़ में जिलों के गठन से संबंधित निम्नलिखित घटनाओं को कालानुक्रम में व्यवस्थित कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Creation of Bijapur and Narayanpur districts",
+        "hi": "बीजापुर और नारायणपुर जिलों का गठन"
+      },
+      {
+        "en": "Creation of Sakti district",
+        "hi": "सक्ती जिले का गठन"
+      },
+      {
+        "en": "Inauguration of Gaurela-Pendra-Marwahi district",
+        "hi": "गौरेला-पेंड्रा-मरवाही जिले का शुभारंभ"
+      },
+      {
+        "en": "Creation of Mungeli district",
+        "hi": "मुंगेली जिले का गठन"
+      }
+    ],
+    "options": [
+      {
+        "en": "1, 4, 3, 2",
+        "hi": "1, 4, 3, 2"
+      },
+      {
+        "en": "1, 3, 4, 2",
+        "hi": "1, 3, 4, 2"
+      },
+      {
+        "en": "4, 1, 3, 2",
+        "hi": "4, 1, 3, 2"
+      },
+      {
+        "en": "1, 4, 2, 3",
+        "hi": "1, 4, 2, 3"
+      }
+    ],
+    "answer": 0,
+    "shuffle": false,
+    "exp": {
+      "en": "Bijapur and Narayanpur were created in May 2007, Mungeli among nine new districts in January 2012, Gaurela-Pendra-Marwahi was inaugurated in February 2020 and Sakti among five new districts in September 2022, taking the total from 16 (in 2000) to 33.",
+      "hi": "बीजापुर और नारायणपुर मई 2007 में, मुंगेली जनवरी 2012 में नौ नए जिलों के साथ बना, गौरेला-पेंड्रा-मरवाही का शुभारंभ फरवरी 2020 में हुआ और सक्ती सितंबर 2022 में पाँच नए जिलों के साथ बना। इससे जिलों की संख्या 16 (वर्ष 2000) से बढ़कर 33 हो गई।"
+    },
+    "src": "https://en.wikipedia.org/wiki/List_of_districts_of_Chhattisgarh"
+  },
+  {
+    "topic": "CG_ADM",
+    "subtopic": "Revenue administration under Land Revenue Code 1959",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {
+      "en": "Consider the following statements about revenue administration under the Chhattisgarh Land Revenue Code, 1959:",
+      "hi": "छत्तीसगढ़ भू-राजस्व संहिता, 1959 के अंतर्गत राजस्व प्रशासन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "The Collector is the chief revenue officer of a district.",
+        "hi": "कलेक्टर जिले का मुख्य राजस्व अधिकारी होता है।"
+      },
+      {
+        "en": "A Patwari is appointed for a Patwari halka.",
+        "hi": "पटवारी की नियुक्ति पटवारी हल्के के लिए की जाती है।"
+      },
+      {
+        "en": "The Divisional Commissioner is the revenue officer in charge of a tehsil.",
+        "hi": "संभागीय आयुक्त तहसील का प्रभारी राजस्व अधिकारी होता है।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "Only 1 and 2",
+        "hi": "केवल 1 और 2"
+      },
+      {
+        "en": "Only 2 and 3",
+        "hi": "केवल 2 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "The chain runs Divisional Commissioner (division), Collector (district), SDO (Revenue) (sub-division), Tehsildar (tehsil) and Patwari (Patwari halka). A tehsil is in the charge of the Tehsildar, not the Commissioner, so statement 3 is wrong.",
+      "hi": "राजस्व प्रशासन का क्रम है: संभागीय आयुक्त (संभाग), कलेक्टर (जिला), एसडीओ (राजस्व) (अनुविभाग), तहसीलदार (तहसील) और पटवारी (पटवारी हल्का)। तहसील का प्रभार तहसीलदार के पास होता है, आयुक्त के पास नहीं, अतः कथन 3 गलत है।"
+    }
+  },
+  {
+    "topic": "CG_ADM",
+    "subtopic": "Governors of Chhattisgarh",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Who was appointed Governor of Chhattisgarh in July 2024?",
+      "hi": "जुलाई 2024 में छत्तीसगढ़ के राज्यपाल के रूप में किसे नियुक्त किया गया?"
+    },
+    "options": [
+      {
+        "en": "Biswabhusan Harichandan",
+        "hi": "विश्वभूषण हरिचंदन"
+      },
+      {
+        "en": "Anusuiya Uikey",
+        "hi": "अनुसुईया उइके"
+      },
+      {
+        "en": "Gulab Chand Kataria",
+        "hi": "गुलाब चंद कटारिया"
+      },
+      {
+        "en": "Ramen Deka",
+        "hi": "रामेन डेका"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Ramen Deka was appointed Governor in July 2024 and took oath on 31 July 2024, succeeding Biswabhusan Harichandan. The first Governor of Chhattisgarh (2000) was Dinesh Nandan Sahay.",
+      "hi": "रामेन डेका को जुलाई 2024 में राज्यपाल नियुक्त किया गया और उन्होंने 31 जुलाई 2024 को शपथ ली; उन्होंने विश्वभूषण हरिचंदन का स्थान लिया। छत्तीसगढ़ के प्रथम राज्यपाल (2000) दिनेश नंदन सहाय थे।"
+    },
+    "asOf": "July 2024",
+    "src": "https://www.deccanherald.com/amp/story/india/chhattisgarh/ramen-deka-sworn-in-as-chhattisgarh-governor-3129931"
+  },
+  {
+    "topic": "CG_ADM",
+    "subtopic": "Chhattisgarh High Court Chief Justice",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "Who took oath as the Chief Justice of the Chhattisgarh High Court at Bilaspur on 7 September 2026?",
+      "hi": "7 सितंबर 2026 को बिलासपुर स्थित छत्तीसगढ़ उच्च न्यायालय के मुख्य न्यायाधीश पद की शपथ किसने ली?"
+    },
+    "options": [
+      {
+        "en": "Justice Krushna Ram Mohapatra",
+        "hi": "न्यायमूर्ति कृष्ण राम महापात्र"
+      },
+      {
+        "en": "Justice Ramesh Sinha",
+        "hi": "न्यायमूर्ति रमेश सिन्हा"
+      },
+      {
+        "en": "Justice W. A. Shishak",
+        "hi": "न्यायमूर्ति डब्ल्यू. ए. शिशक"
+      },
+      {
+        "en": "Justice Arup Kumar Goswami",
+        "hi": "न्यायमूर्ति अरूप कुमार गोस्वामी"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "Justice Krushna Ram Mohapatra, from the Orissa High Court, took oath on 7 September 2026 as the 16th Chief Justice, succeeding Justice Ramesh Sinha; Governor Ramen Deka administered the oath. The High Court was set up on 1 November 2000 and its first Chief Justice was W. A. Shishak.",
+      "hi": "उड़ीसा उच्च न्यायालय से आए न्यायमूर्ति कृष्ण राम महापात्र ने 7 सितंबर 2026 को 16वें मुख्य न्यायाधीश के रूप में शपथ ली और न्यायमूर्ति रमेश सिन्हा का स्थान लिया; राज्यपाल रामेन डेका ने शपथ दिलाई। उच्च न्यायालय 1 नवंबर 2000 को स्थापित हुआ और इसके प्रथम मुख्य न्यायाधीश डब्ल्यू. ए. शिशक थे।"
+    },
+    "asOf": "September 2026",
+    "src": "https://www.uniindia.com/north-india/law-chhattisgarh-justice-krushna-ram-mohapatra/171932"
+  },
+  {
+    "topic": "CG_ADM",
+    "subtopic": "Chief Secretary and DGP appointments",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "Which IAS officer became Chief Secretary of Chhattisgarh in 2025 on the retirement of Amitabh Jain?",
+      "hi": "वर्ष 2025 में अमिताभ जैन की सेवानिवृत्ति पर कौन से आईएएस अधिकारी छत्तीसगढ़ के मुख्य सचिव बने?"
+    },
+    "options": [
+      {
+        "en": "Subrat Sahoo",
+        "hi": "सुब्रत साहू"
+      },
+      {
+        "en": "Renu Pillay",
+        "hi": "रेणु पिल्ले"
+      },
+      {
+        "en": "Vikas Sheel",
+        "hi": "विकास शील"
+      },
+      {
+        "en": "Manoj Kumar Pingua",
+        "hi": "मनोज कुमार पिंगुआ"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Vikas Sheel (1994-batch IAS) took charge as Chief Secretary when Amitabh Jain retired on 30 September 2025. The State's police chief at that time was Arun Dev Gautam (1992-batch IPS), who had taken charge as DGP in February 2025 after Ashok Juneja.",
+      "hi": "30 सितंबर 2025 को अमिताभ जैन की सेवानिवृत्ति पर विकास शील (1994 बैच आईएएस) ने मुख्य सचिव का पदभार संभाला। उस समय राज्य के पुलिस प्रमुख अरुण देव गौतम (1992 बैच आईपीएस) थे, जिन्होंने फरवरी 2025 में अशोक जुनेजा के बाद पुलिस महानिदेशक का पदभार संभाला था।"
+    },
+    "asOf": "September 2025",
+    "src": "https://www.patrika.com/raipur-news/cg-news-ias-vikas-sheel-is-the-13th-chief-secretary-of-chhattisgarh-19976173"
+  },
+  {
+    "topic": "CG_ADM",
+    "subtopic": "Chhattisgarh Lok Aayog Adhiniyam 2002",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {
+      "en": "Consider the following statements about the Lokayukta institution of Chhattisgarh:",
+      "hi": "छत्तीसगढ़ की लोकायुक्त संस्था के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Under the Chhattisgarh Lok Aayog Adhiniyam, 2002, the Pramukh Lokayukta is appointed by the Governor.",
+        "hi": "छत्तीसगढ़ लोक आयोग अधिनियम, 2002 के अंतर्गत प्रमुख लोकायुक्त की नियुक्ति राज्यपाल द्वारा की जाती है।"
+      },
+      {
+        "en": "Justice (retd) Inder Singh Uboweja was administered the oath of office of Pramukh Lokayukta by Governor Ramen Deka in August 2024.",
+        "hi": "न्यायमूर्ति (सेवानिवृत्त) इंदर सिंह उबोवेजा को अगस्त 2024 में राज्यपाल रामेन डेका ने प्रमुख लोकायुक्त पद की शपथ दिलाई।"
+      },
+      {
+        "en": "Before becoming Pramukh Lokayukta, Justice Uboweja had served as Chief Justice of the Chhattisgarh High Court.",
+        "hi": "प्रमुख लोकायुक्त बनने से पहले न्यायमूर्ति उबोवेजा छत्तीसगढ़ उच्च न्यायालय के मुख्य न्यायाधीश रह चुके थे।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "Only 1 and 2",
+        "hi": "केवल 1 और 2"
+      },
+      {
+        "en": "Only 2 and 3",
+        "hi": "केवल 2 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "The Governor appoints the Pramukh Lokayukta and administers the oath; Uboweja took oath at Raj Bhavan on 27 August 2024, succeeding Justice (retd) T. P. Sharma. He is a former judge of the Chhattisgarh High Court, not a former Chief Justice, so statement 3 is wrong.",
+      "hi": "प्रमुख लोकायुक्त की नियुक्ति राज्यपाल करते हैं और वही शपथ दिलाते हैं; उबोवेजा ने 27 अगस्त 2024 को राजभवन में शपथ ली और न्यायमूर्ति (सेवानिवृत्त) टी. पी. शर्मा का स्थान लिया। वे छत्तीसगढ़ उच्च न्यायालय के पूर्व न्यायाधीश हैं, पूर्व मुख्य न्यायाधीश नहीं, अतः कथन 3 गलत है।"
+    },
+    "asOf": "August 2024",
+    "src": "https://www.newsdrum.in/national/ex-hc-judge-uboweja-takes-oath-as-chhattisgarh-pramukh-lokayukta-6929940"
+  },
+  {
+    "topic": "CG_ADM",
+    "subtopic": "Chhattisgarh Legislative Assembly",
+    "format": "negative",
+    "difficulty": 1,
+    "q": {
+      "en": "Which of the following statements about the Chhattisgarh Legislative Assembly is NOT correct?",
+      "hi": "छत्तीसगढ़ विधानसभा के संबंध में निम्नलिखित में से कौन सा कथन सही नहीं है?"
+    },
+    "options": [
+      {
+        "en": "It has 90 elected seats.",
+        "hi": "इसमें 90 निर्वाचित सीटें हैं।"
+      },
+      {
+        "en": "29 of its seats are reserved for Scheduled Tribes.",
+        "hi": "इसकी 29 सीटें अनुसूचित जनजातियों के लिए आरक्षित हैं।"
+      },
+      {
+        "en": "Raman Singh was elected its Speaker in December 2023.",
+        "hi": "दिसंबर 2023 में रमन सिंह इसके अध्यक्ष चुने गए।"
+      },
+      {
+        "en": "The State legislature has a Legislative Council as its upper house.",
+        "hi": "राज्य विधानमंडल में उच्च सदन के रूप में विधान परिषद है।"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Chhattisgarh has a unicameral legislature with no Legislative Council. Of the 90 seats, 10 are reserved for Scheduled Castes and 29 for Scheduled Tribes (since the 2008 delimitation).",
+      "hi": "छत्तीसगढ़ में एकसदनीय विधानमंडल है, विधान परिषद नहीं है। 90 सीटों में से 10 अनुसूचित जाति और 29 अनुसूचित जनजाति के लिए आरक्षित हैं (2008 के परिसीमन से)।"
+    },
+    "asOf": "December 2023",
+    "src": "https://en.wikipedia.org/wiki/List_of_constituencies_of_the_Chhattisgarh_Legislative_Assembly"
+  },
+  {
+    "topic": "CG_ADM",
+    "subtopic": "Council of Ministers size",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "After the expansion of 20 August 2025, what was the strength of the Chhattisgarh Council of Ministers, including the Chief Minister?",
+      "hi": "20 अगस्त 2025 के विस्तार के बाद मुख्यमंत्री सहित छत्तीसगढ़ मंत्रिपरिषद की सदस्य संख्या कितनी हो गई?"
+    },
+    "options": [
+      {
+        "en": "11",
+        "hi": "11"
+      },
+      {
+        "en": "13",
+        "hi": "13"
+      },
+      {
+        "en": "15",
+        "hi": "15"
+      },
+      {
+        "en": "14",
+        "hi": "14"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Gajendra Yadav, Rajesh Agrawal and Guru Khushwant Saheb were sworn in, raising the strength from 11 to 14 including the Chief Minister. Article 164(1A) limits a State's Council of Ministers to 15 per cent of the Assembly's strength (and not fewer than 12); for a 90-member House this works out to 13.5, and the State adopted 14, as Haryana (also 90 seats) had done.",
+      "hi": "गजेंद्र यादव, राजेश अग्रवाल और गुरु खुशवंत साहेब ने शपथ ली, जिससे मुख्यमंत्री सहित संख्या 11 से बढ़कर 14 हो गई। अनुच्छेद 164(1क) राज्य मंत्रिपरिषद को विधानसभा की सदस्य संख्या के 15 प्रतिशत तक सीमित करता है (और 12 से कम नहीं); 90 सदस्यीय सदन के लिए यह 13.5 आता है, और राज्य ने हरियाणा (वहाँ भी 90 सीटें) की तरह 14 की संख्या अपनाई।"
+    },
+    "asOf": "August 2025",
+    "src": "https://www.newsonair.gov.in/chhattisgarh-cabinet-expanded-gajendra-yadav-rajesh-agrawal-and-guru-khushwant-saheb-sworn-in-as-ministers"
+  },
+  {
+    "topic": "CG_ADM",
+    "subtopic": "Aspirational Districts Programme",
+    "format": "negative",
+    "difficulty": 2,
+    "q": {
+      "en": "Ten districts of Chhattisgarh are covered by NITI Aayog's Aspirational Districts Programme. Which of the following is NOT one of them?",
+      "hi": "नीति आयोग के आकांक्षी जिला कार्यक्रम में छत्तीसगढ़ के दस जिले शामिल हैं। निम्नलिखित में से कौन सा उनमें से नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Korba",
+        "hi": "कोरबा"
+      },
+      {
+        "en": "Durg",
+        "hi": "दुर्ग"
+      },
+      {
+        "en": "Mahasamund",
+        "hi": "महासमुंद"
+      },
+      {
+        "en": "Rajnandgaon",
+        "hi": "राजनांदगांव"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "The ten are Bastar, Bijapur, Dantewada, Kanker, Kondagaon, Korba, Mahasamund, Narayanpur, Rajnandgaon and Sukma. Durg, an industrial district, is not in the list. The programme was launched in January 2018 and covers 112 districts across the country.",
+      "hi": "ये दस जिले हैं: बस्तर, बीजापुर, दंतेवाड़ा, कांकेर, कोंडागांव, कोरबा, महासमुंद, नारायणपुर, राजनांदगांव और सुकमा। औद्योगिक जिला दुर्ग इस सूची में नहीं है। यह कार्यक्रम जनवरी 2018 में शुरू हुआ और देश के 112 जिलों को शामिल करता है।"
+    },
+    "src": "https://www.niti.gov.in/sites/default/files/2023-07/List-of-112-Aspirational-Districts%20%281%29.pdf"
+  },
+  {
+    "topic": "CG_ADM",
+    "subtopic": "E-governance in Chhattisgarh",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {
+      "en": "Consider the following statements about e-governance in Chhattisgarh:",
+      "hi": "छत्तीसगढ़ में ई-गवर्नेंस के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "The Chhattisgarh Infotech Promotion Society (CHiPS) has its headquarters at Bilaspur.",
+        "hi": "छत्तीसगढ़ इन्फोटेक प्रमोशन सोसाइटी (चिप्स) का मुख्यालय बिलासपुर में है।"
+      },
+      {
+        "en": "The CHOiCE citizen service project is a project of CHiPS, the State's nodal agency for e-governance.",
+        "hi": "चॉइस (CHOiCE) नागरिक सेवा परियोजना राज्य की ई-गवर्नेंस नोडल एजेंसी चिप्स की परियोजना है।"
+      },
+      {
+        "en": "The State Wide Area Network (CG-SWAN) is part of the core infrastructure of the National e-Governance Plan (NeGP).",
+        "hi": "स्टेट वाइड एरिया नेटवर्क (सीजी-स्वान) राष्ट्रीय ई-गवर्नेंस योजना (NeGP) की मूल अवसंरचना का भाग है।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "Only 1 and 2",
+        "hi": "केवल 1 और 2"
+      },
+      {
+        "en": "Only 2 and 3",
+        "hi": "केवल 2 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {
+      "en": "CHiPS is headquartered at Raipur, not Bilaspur, so statement 1 is wrong. CHOiCE (Chhattisgarh Online Information for Citizen Empowerment) is its citizen service project, and the State Wide Area Network, State Data Centres and Common Service Centres form the core infrastructure of NeGP.",
+      "hi": "चिप्स का मुख्यालय बिलासपुर में नहीं, रायपुर में है, अतः कथन 1 गलत है। चॉइस (छत्तीसगढ़ ऑनलाइन इन्फॉर्मेशन फॉर सिटीजन एम्पावरमेंट) इसकी नागरिक सेवा परियोजना है, और स्टेट वाइड एरिया नेटवर्क, राज्य डेटा केंद्र तथा कॉमन सर्विस सेंटर NeGP की मूल अवसंरचना हैं।"
+    }
+  },
+  {
+    "topic": "CG_ADM",
+    "subtopic": "State institutions and their years",
+    "format": "pair",
+    "difficulty": 2,
+    "q": {
+      "en": "Which of the following pairs is NOT correctly matched?",
+      "hi": "निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Chhattisgarh State Human Rights Commission – 2005",
+        "hi": "छत्तीसगढ़ राज्य मानव अधिकार आयोग – 2005"
+      },
+      {
+        "en": "Chhattisgarh High Court – Bilaspur",
+        "hi": "छत्तीसगढ़ उच्च न्यायालय – बिलासपुर"
+      },
+      {
+        "en": "Thakur Pyarelal State Institute of Panchayat and Rural Development – Nimora",
+        "hi": "ठाकुर प्यारेलाल राज्य पंचायत एवं ग्रामीण विकास संस्थान – निमोरा"
+      },
+      {
+        "en": "Family Courts Act, under which family courts are set up – 1984",
+        "hi": "कुटुंब न्यायालय अधिनियम, जिसके अंतर्गत कुटुंब न्यायालय स्थापित होते हैं – 1984"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "The State Human Rights Commission was constituted on 16 April 2001, not 2005. The High Court sits at Bilaspur, the State's panchayat training institute is at Nimora near Raipur, and family courts in the State are set up under the central Family Courts Act, 1984.",
+      "hi": "राज्य मानव अधिकार आयोग का गठन 16 अप्रैल 2001 को हुआ था, 2005 में नहीं। उच्च न्यायालय बिलासपुर में स्थित है, राज्य का पंचायत प्रशिक्षण संस्थान रायपुर के निकट निमोरा में है, और राज्य में कुटुंब न्यायालय केंद्रीय कुटुंब न्यायालय अधिनियम, 1984 के अंतर्गत स्थापित होते हैं।"
+    },
+    "src": "https://en.wikipedia.org/wiki/Chhattisgarh_Human_Rights_Commission"
+  }
+]

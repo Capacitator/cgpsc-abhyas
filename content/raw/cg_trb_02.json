@@ -1,0 +1,270 @@
+[
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Hareli festival",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {"en": "'Hareli', regarded as the first festival of the agricultural year in Chhattisgarh, is celebrated on which tithi?", "hi": "छत्तीसगढ़ में कृषि वर्ष का पहला त्योहार माना जाने वाला 'हरेली' किस तिथि को मनाया जाता है?"},
+    "options": [
+      {"en": "Shravan Amavasya", "hi": "श्रावण अमावस्या"},
+      {"en": "Bhado Amavasya", "hi": "भादो अमावस्या"},
+      {"en": "Shravan Purnima", "hi": "श्रावण पूर्णिमा"},
+      {"en": "Ashadh Shukla Dwitiya", "hi": "आषाढ़ शुक्ल द्वितीया"}
+    ],
+    "answer": 0,
+    "exp": {"en": "Hareli falls on Shravan Amavasya: farmers worship ploughs and other implements, children walk on bamboo stilts (Gedi) and neem twigs are fixed at doorways to ward off illness. Bhado Amavasya is Pola.", "hi": "हरेली श्रावण अमावस्या को मनाई जाती है: किसान नांगर व अन्य कृषि औज़ारों की पूजा करते हैं, बच्चे गेड़ी चढ़ते हैं और रोगों से बचाव के लिए घरों के दरवाज़ों पर नीम की टहनियाँ लगाई जाती हैं। भादो अमावस्या को पोला मनाया जाता है।"}
+  },
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Pola festival",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {"en": "Consider the following statements about the 'Pola' festival of Chhattisgarh:", "hi": "छत्तीसगढ़ के 'पोला' त्योहार के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+    "statements": [
+      {"en": "It is celebrated on Bhado Amavasya and bulls are worshipped on this day.", "hi": "यह भादो अमावस्या को मनाया जाता है और इस दिन बैलों की पूजा की जाती है।"},
+      {"en": "Clay bull toys called 'Nandiya-bail' (नंदिया-बैल) are made for boys to play with.", "hi": "लड़कों के खेलने के लिए मिट्टी के 'नंदिया-बैल' बनाए जाते हैं।"},
+      {"en": "It falls on the same tithi as Hareli.", "hi": "यह हरेली की ही तिथि को पड़ता है।"}
+    ],
+    "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+    "options": [
+      {"en": "Only 1", "hi": "केवल 1"},
+      {"en": "1 and 2", "hi": "1 और 2"},
+      {"en": "2 and 3", "hi": "2 और 3"},
+      {"en": "1, 2 and 3", "hi": "1, 2 और 3"}
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {"en": "Pola is the bull-worship festival of Bhado Amavasya; boys get clay Nandiya-bail and girls get small clay kitchen utensils, and Thethri-Khurmi are prepared. Hareli is a month earlier, on Shravan Amavasya, so statement 3 is wrong.", "hi": "पोला भादो अमावस्या का बैल-पूजन पर्व है; लड़कों को मिट्टी के नंदिया-बैल और लड़कियों को मिट्टी के छोटे रसोई-बर्तन दिए जाते हैं तथा ठेठरी-खुरमी बनाई जाती है। हरेली एक माह पहले श्रावण अमावस्या को होती है, अतः कथन 3 गलत है।"}
+  },
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Teeja (Hartalika Teej)",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {"en": "On the night before the Teeja fast, which dish do married women of Chhattisgarh traditionally eat at their maika (parental home)?", "hi": "तीजा के उपवास से पहले की रात छत्तीसगढ़ की विवाहित महिलाएँ अपने मायके में परंपरागत रूप से कौन सा व्यंजन खाती हैं?"},
+    "options": [
+      {"en": "Thethri-Khurmi", "hi": "ठेठरी-खुरमी"},
+      {"en": "Pasahar Bhat", "hi": "पसहर भात"},
+      {"en": "Karu Bhat", "hi": "करू भात"},
+      {"en": "Dehrauri", "hi": "देहरौरी"}
+    ],
+    "answer": 2,
+    "exp": {"en": "Teeja (Hartalika Teej) is on Bhado Shukla Tritiya. Women are fetched to their maika by a brother or father, eat Karu Bhat (rice with bitter gourd) the night before and then keep a waterless fast for the husband's long life. Pasahar Bhat belongs to Kamarchhath.", "hi": "तीजा (हरतालिका तीज) भादो शुक्ल तृतीया को होता है। भाई या पिता महिलाओं को मायके लाते हैं, वे एक रात पहले करू भात (करेले के साथ भात) खाती हैं और फिर पति की दीर्घायु के लिए निर्जला व्रत रखती हैं। पसहर भात कमरछठ से संबंधित है।"}
+  },
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Kamarchhath (Halshashthi)",
+    "format": "negative",
+    "difficulty": 2,
+    "q": {"en": "Which of the following is NOT a custom of the Kamarchhath (Halshashthi) fast in Chhattisgarh?", "hi": "निम्नलिखित में से कौन सा छत्तीसगढ़ में कमरछठ (हलषष्ठी) व्रत की प्रथा नहीं है?"},
+    "options": [
+      {"en": "Eating Pasahar rice, which grows without ploughing", "hi": "बिना जुताई के उगने वाला पसहर चावल खाना"},
+      {"en": "Worship beside small ponds called 'Sagri' dug in the courtyard", "hi": "आँगन में खोदे गए 'सगरी' नामक छोटे तालाबों के पास पूजा करना"},
+      {"en": "Fast kept by mothers for the long life of their sons", "hi": "माताओं द्वारा पुत्रों की दीर्घायु के लिए व्रत रखना"},
+      {"en": "Breaking the fast with grain grown in a ploughed field", "hi": "जुते हुए खेत में उगे अनाज से व्रत तोड़ना"}
+    ],
+    "answer": 3,
+    "exp": {"en": "Kamarchhath (Bhado Krishna Shashthi) honours Balarama, whose weapon is the plough (hal); so anything grown in a ploughed field is forbidden and Pasahar rice, buffalo milk and wild greens are eaten. Mothers worship beside the Sagri for their sons' long life.", "hi": "कमरछठ (भादो कृष्ण षष्ठी) बलराम से जुड़ा है, जिनका अस्त्र हल है; इसलिए जुते खेत की उपज वर्जित है और पसहर चावल, भैंस का दूध तथा भाजियाँ खाई जाती हैं। माताएँ पुत्रों की दीर्घायु के लिए सगरी के पास पूजा करती हैं।"}
+  },
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Bhojali festival",
+    "format": "assertion_reason",
+    "difficulty": 3,
+    "q": {"en": "Given below are two statements, one labelled as Assertion (A) and the other as Reason (R):", "hi": "नीचे दो कथन दिए गए हैं, एक को अभिकथन (A) और दूसरे को कारण (R) कहा गया है:"},
+    "statements": [
+      {"en": "Assertion (A): In Chhattisgarh, girls who exchange Bhojali sprouts become lifelong friends and address each other as 'Bhojali'.", "hi": "अभिकथन (A): छत्तीसगढ़ में भोजली के अंकुर आपस में बदलने वाली लड़कियाँ आजीवन मित्र बन जाती हैं और एक-दूसरे को 'भोजली' कहकर संबोधित करती हैं।"},
+      {"en": "Reason (R): Bhojali is immersed on Bhado Krishna Pratipada, the day after Rakshabandhan.", "hi": "कारण (R): भोजली का विसर्जन रक्षाबंधन के अगले दिन भादो कृष्ण प्रतिपदा को किया जाता है।"}
+    ],
+    "options": [
+      {"en": "Both (A) and (R) are true and (R) is the correct explanation of (A)", "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"},
+      {"en": "Both (A) and (R) are true but (R) is not the correct explanation of (A)", "hi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"},
+      {"en": "(A) is true but (R) is false", "hi": "(A) सही है परंतु (R) गलत है"},
+      {"en": "(A) is false but (R) is true", "hi": "(A) गलत है परंतु (R) सही है"}
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {"en": "Both are true: Bhojali (wheat sprouts grown in baskets during Shravan) is immersed the day after Rakshabandhan, and exchanging its sprouts creates a lasting 'Bhojali' friendship, one of the mitan (friendship) bonds of Chhattisgarh. The date of immersion does not explain why the friendship is formed.", "hi": "दोनों कथन सही हैं: श्रावण में टोकरियों में उगाई गई भोजली (गेहूँ के अंकुर) का विसर्जन रक्षाबंधन के अगले दिन होता है और इसके अंकुर बदलकर 'भोजली' मितानी जुड़ती है, जो छत्तीसगढ़ के मितान संबंधों में से एक है। विसर्जन की तिथि मित्रता बनने का कारण नहीं बताती।"}
+  },
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Cherchera festival",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {"en": "'Chherchhera', when children and young people go from house to house collecting newly harvested paddy, is celebrated on which day?", "hi": "'छेरछेरा', जिसमें बच्चे और युवा घर-घर जाकर नई फसल का धान माँगते हैं, किस दिन मनाया जाता है?"},
+    "options": [
+      {"en": "Kartik Purnima", "hi": "कार्तिक पूर्णिमा"},
+      {"en": "Magh Purnima", "hi": "माघ पूर्णिमा"},
+      {"en": "Phalgun Purnima", "hi": "फाल्गुन पूर्णिमा"},
+      {"en": "Paush Purnima", "hi": "पौष पूर्णिमा"}
+    ],
+    "answer": 3,
+    "exp": {"en": "Chherchhera is the harvest-charity festival of Paush Purnima, when stored paddy is given freely to callers; the same day is observed as Shakambhari Jayanti, linked to the goddess of food and vegetation. Magh Purnima marks the start of the Rajim mela.", "hi": "छेरछेरा पौष पूर्णिमा का दान-पर्व है, जब कोठी का धान माँगने वालों को खुले मन से दिया जाता है; यही दिन अन्न-वनस्पति की देवी शाकंभरी की जयंती के रूप में भी मनाया जाता है। माघ पूर्णिमा से राजिम मेला प्रारंभ होता है।"}
+  },
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Akti (Akshaya Tritiya)",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {"en": "With which festival of Chhattisgarh is the children's custom of 'Putra-Putri Vivah' (marriage of dolls) associated?", "hi": "छत्तीसगढ़ में बच्चों द्वारा 'पुतरा-पुतरी विवाह' (गुड्डा-गुड़िया का विवाह) की प्रथा किस त्योहार से जुड़ी है?"},
+    "options": [
+      {"en": "Akti", "hi": "अक्ती"},
+      {"en": "Pola", "hi": "पोला"},
+      {"en": "Chherchhera", "hi": "छेरछेरा"},
+      {"en": "Bhojali", "hi": "भोजली"}
+    ],
+    "answer": 0,
+    "exp": {"en": "Akti (Akshaya Tritiya, Vaishakh Shukla Tritiya) is the day children marry dolls and farmers offer seed to the village deity before beginning sowing; it is also considered an auspicious day for weddings without fixing a muhurat.", "hi": "अक्ती (अक्षय तृतीया, वैशाख शुक्ल तृतीया) को बच्चे पुतरा-पुतरी का विवाह रचाते हैं और किसान ग्राम देवता को बीज अर्पित कर बोनी की शुरुआत करते हैं; इसे बिना मुहूर्त देखे विवाह के लिए शुभ दिन भी माना जाता है।"}
+  },
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Gaura-Gauri puja",
+    "format": "pair",
+    "difficulty": 2,
+    "q": {"en": "Which of the following pairs of festival and tithi is correctly matched?", "hi": "निम्नलिखित में से त्योहार और तिथि का कौन सा युग्म सही सुमेलित है?"},
+    "options": [
+      {"en": "Chherchhera – Magh Purnima", "hi": "छेरछेरा – माघ पूर्णिमा"},
+      {"en": "Pola – Shravan Amavasya", "hi": "पोला – श्रावण अमावस्या"},
+      {"en": "Gaura-Gauri puja – Kartik Amavasya", "hi": "गौरा-गौरी पूजा – कार्तिक अमावस्या"},
+      {"en": "Karma – Ashadh Shukla Dwitiya", "hi": "करमा – आषाढ़ शुक्ल द्वितीया"}
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {"en": "Gond communities make clay images of Gaura (Shiva) and Gauri (Parvati) and worship them with Gaura songs on the Diwali night of Kartik Amavasya, immersing them the next day. Chherchhera is on Paush Purnima, Pola on Bhado Amavasya, and Ashadh Shukla Dwitiya is the date of Goncha.", "hi": "गोंड समुदाय कार्तिक अमावस्या (दीपावली की रात) को मिट्टी से गौरा (शिव) और गौरी (पार्वती) बनाकर गौरा गीतों के साथ पूजा करते हैं और अगले दिन विसर्जन करते हैं। छेरछेरा पौष पूर्णिमा को, पोला भादो अमावस्या को होता है और आषाढ़ शुक्ल द्वितीया गोंचा की तिथि है।"}
+  },
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Karma festival",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {"en": "The Karma festival, in which a branch of the Karam tree is planted in the village and worshipped, is mainly celebrated on which tithi?", "hi": "करमा त्योहार, जिसमें करम वृक्ष की डाल गाँव में गाड़कर उसकी पूजा की जाती है, मुख्यतः किस तिथि को मनाया जाता है?"},
+    "options": [
+      {"en": "Shravan Shukla Panchami", "hi": "श्रावण शुक्ल पंचमी"},
+      {"en": "Bhado Shukla Ekadashi", "hi": "भादो शुक्ल एकादशी"},
+      {"en": "Kwar Shukla Dashami", "hi": "क्वार शुक्ल दशमी"},
+      {"en": "Kartik Amavasya", "hi": "कार्तिक अमावस्या"}
+    ],
+    "answer": 1,
+    "exp": {"en": "Karma is celebrated on Bhado Shukla Ekadashi: the Karam branch is worshipped as Karam Devta, the Karma story is told and the night is spent in Karma dance by tribes such as the Oraon, Gond and Baiga.", "hi": "करमा भादो शुक्ल एकादशी को मनाया जाता है: करम डाल की करम देवता के रूप में पूजा होती है, करमा कथा सुनाई जाती है और उरांव, गोंड, बैगा जैसी जनजातियाँ रात भर करमा नृत्य करती हैं।"}
+  },
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Sarhul festival of Oraon",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {"en": "Consider the following statements about the 'Sarhul' festival:", "hi": "'सरहुल' त्योहार के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"},
+    "statements": [
+      {"en": "It is celebrated by the Oraon tribe when the Sal trees come into blossom.", "hi": "यह उरांव जनजाति द्वारा साल वृक्ष में फूल आने पर मनाया जाता है।"},
+      {"en": "The worship is performed by the village priest known as 'Pahan'.", "hi": "पूजा 'पाहन' नामक ग्राम पुजारी द्वारा की जाती है।"},
+      {"en": "It symbolises the marriage of the Sun and the Earth.", "hi": "यह सूर्य और धरती के विवाह का प्रतीक है।"}
+    ],
+    "tail": {"en": "Which of the statements given above is/are correct?", "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"},
+    "options": [
+      {"en": "Only 1", "hi": "केवल 1"},
+      {"en": "1 and 2", "hi": "1 और 2"},
+      {"en": "2 and 3", "hi": "2 और 3"},
+      {"en": "1, 2 and 3", "hi": "1, 2 और 3"}
+    ],
+    "answer": 3,
+    "shuffle": false,
+    "exp": {"en": "All three are correct. Sarhul is the Oraon spring festival of Chaitra, held when Sal flowers appear; the Pahan offers Sal blossoms at the sacred grove (sarna) and the rite enacts the union of the Sun (Dharmesh) and the Earth, after which the new season's farming begins.", "hi": "तीनों कथन सही हैं। सरहुल उरांवों का चैत्र मास का वसंत पर्व है जो साल के फूल आने पर मनाया जाता है; पाहन सरना स्थल पर साल के फूल अर्पित करता है और यह अनुष्ठान सूर्य (धर्मेश) और धरती के मिलन का प्रतीक है, जिसके बाद नए मौसम की खेती आरंभ होती है।"}
+  },
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Bastar Dussehra rituals",
+    "format": "chronology",
+    "difficulty": 3,
+    "q": {"en": "Arrange the following rituals of Bastar Dussehra in the order in which they take place:", "hi": "बस्तर दशहरा की निम्नलिखित रस्मों को उनके संपन्न होने के क्रम में व्यवस्थित कीजिए:"},
+    "statements": [
+      {"en": "Muria Darbar", "hi": "मुरिया दरबार"},
+      {"en": "Pat Jatra", "hi": "पाट जात्रा"},
+      {"en": "Jogi Bithai", "hi": "जोगी बिठाई"},
+      {"en": "Kachhingadi", "hi": "काछनगादी"}
+    ],
+    "options": [
+      {"en": "2, 3, 4, 1", "hi": "2, 3, 4, 1"},
+      {"en": "4, 2, 3, 1", "hi": "4, 2, 3, 1"},
+      {"en": "2, 4, 3, 1", "hi": "2, 4, 3, 1"},
+      {"en": "2, 4, 1, 3", "hi": "2, 4, 1, 3"}
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {"en": "The 75-day Bastar Dussehra opens with Pat Jatra (worship of the wood for the chariot) on Hariyali Amavasya; Kachhingadi, the permission of Kachhan Devi given through a girl seated on a swing of thorns, comes on Ashwin Amavasya; Jogi Bithai, when a youth sits in meditation for nine days, starts with Navratri; Muria Darbar, where tribal headmen meet the ruler, comes near the end.", "hi": "75 दिनों का बस्तर दशहरा हरियाली अमावस्या को पाट जात्रा (रथ की लकड़ी की पूजा) से आरंभ होता है; काछनगादी, जिसमें काँटों के झूले पर बैठी कन्या के माध्यम से काछन देवी अनुमति देती हैं, आश्विन अमावस्या को होती है; जोगी बिठाई, जिसमें एक युवक नौ दिनों तक साधना में बैठता है, नवरात्रि से शुरू होती है; मुरिया दरबार, जिसमें मांझी-मुखिया शासक से मिलते हैं, अंत के निकट होता है।"}
+  },
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Goncha festival and Tupki",
+    "format": "match",
+    "difficulty": 2,
+    "q": {"en": "Match the festivals in Column – I with the customs associated with them in Column – II.", "hi": "कॉलम – I के त्योहारों को कॉलम – II की उनसे जुड़ी प्रथाओं से सुमेलित कीजिए।"},
+    "match": {
+      "left": [
+        {"en": "Goncha", "hi": "गोंचा"},
+        {"en": "Hareli", "hi": "हरेली"},
+        {"en": "Pola", "hi": "पोला"},
+        {"en": "Chherchhera", "hi": "छेरछेरा"}
+      ],
+      "right": [
+        {"en": "Walking on Gedi (bamboo stilts)", "hi": "गेड़ी चढ़ना"},
+        {"en": "Salute with the Tupki bamboo gun", "hi": "बाँस की तुपकी से सलामी"},
+        {"en": "Clay Nandiya-bail toys", "hi": "मिट्टी के नंदिया-बैल"},
+        {"en": "Door-to-door collection of new paddy", "hi": "घर-घर जाकर नए धान का दान माँगना"}
+      ]
+    },
+    "options": [
+      {"en": "1-b, 2-a, 3-c, 4-d", "hi": "1-b, 2-a, 3-c, 4-d"},
+      {"en": "1-a, 2-b, 3-c, 4-d", "hi": "1-a, 2-b, 3-c, 4-d"},
+      {"en": "1-b, 2-c, 3-a, 4-d", "hi": "1-b, 2-c, 3-a, 4-d"},
+      {"en": "1-d, 2-a, 3-c, 4-b", "hi": "1-d, 2-a, 3-c, 4-b"}
+    ],
+    "answer": 0,
+    "exp": {"en": "Goncha is the Jagannath rath festival of Jagdalpur in Ashadh, where the chariot is saluted by firing small wild fruits from Tupki, a hollow bamboo gun. Gedi belongs to Hareli, Nandiya-bail to Pola and paddy collection to Chherchhera.", "hi": "गोंचा आषाढ़ में जगदलपुर का जगन्नाथ रथ-उत्सव है, जिसमें खोखले बाँस की बंदूक तुपकी से जंगली फल दागकर रथ को सलामी दी जाती है। गेड़ी हरेली से, नंदिया-बैल पोला से और धान माँगना छेरछेरा से जुड़ा है।"}
+  },
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Madai of Bastar-Kanker",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {"en": "What is the central feature of the 'Madai' melas held in turn at different places in Bastar and Kanker?", "hi": "बस्तर और कांकेर में बारी-बारी से अलग-अलग स्थानों पर लगने वाले 'मड़ई' मेलों की मुख्य विशेषता क्या है?"},
+    "options": [
+      {"en": "Immersion of baskets of sprouted wheat in a pond", "hi": "अंकुरित गेहूँ की टोकरियों का तालाब में विसर्जन"},
+      {"en": "Pulling of Lord Jagannath's chariot", "hi": "भगवान जगन्नाथ के रथ का खींचा जाना"},
+      {"en": "Worship of decorated bulls", "hi": "सजाए गए बैलों की पूजा"},
+      {"en": "Gathering of the deities of surrounding villages, brought with their symbols such as Anga Dev and Chhatra", "hi": "आसपास के गाँवों के देवी-देवताओं का आंगा देव और छत्र जैसे प्रतीकों के साथ एकत्र होना"}
+    ],
+    "answer": 3,
+    "exp": {"en": "In a Madai the village deities of the area are carried in by their priests and devotees with their symbols (Anga Dev, Chhatra, Dang), meet the presiding deity and are worshipped, while the gathering also serves as a market and fair; Madais move from place to place over the dry season.", "hi": "मड़ई में क्षेत्र के ग्राम देवी-देवताओं को पुजारी और श्रद्धालु उनके प्रतीकों (आंगा देव, छत्र, डांग) के साथ लाते हैं, वे मुख्य देवी से भेंट करते हैं और उनकी पूजा होती है; साथ ही यह हाट-मेले का रूप भी लेता है। मड़ई शुष्क मौसम में एक स्थान से दूसरे स्थान पर लगती है।"}
+  },
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Rajim Punni Mela (Rajim Kumbh)",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {"en": "The Rajim mela, held from Magh Purnima to Mahashivratri, takes place at the confluence of the Mahanadi with which two rivers?", "hi": "माघ पूर्णिमा से महाशिवरात्रि तक लगने वाला राजिम मेला महानदी के किन दो नदियों के साथ संगम पर लगता है?"},
+    "options": [
+      {"en": "Seonath and Arpa", "hi": "शिवनाथ और अरपा"},
+      {"en": "Pairi and Sondhur", "hi": "पैरी और सोंढूर"},
+      {"en": "Hasdeo and Mand", "hi": "हसदेव और मांड"},
+      {"en": "Kharun and Jonk", "hi": "खारुन और जोंक"}
+    ],
+    "answer": 1,
+    "exp": {"en": "Rajim (Gariaband district) stands at the Triveni Sangam of the Mahanadi, Pairi and Sondhur; the Rajiv Lochan temple is on the bank and the Kuleshwar Mahadev temple stands in the riverbed at the confluence. The mela is also called Rajim Kumbh.", "hi": "राजिम (गरियाबंद ज़िला) महानदी, पैरी और सोंढूर के त्रिवेणी संगम पर स्थित है; तट पर राजीव लोचन मंदिर और संगम के बीच नदी तल में कुलेश्वर महादेव मंदिर है। इस मेले को राजिम कुंभ भी कहा जाता है।"}
+  },
+  {
+    "topic": "CG_TRB",
+    "subtopic": "Bastar Pandum 2026",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {"en": "Who inaugurated 'Bastar Pandum 2026', the festival of Bastar's tribal culture, at Jagdalpur on 7 February 2026?", "hi": "बस्तर की जनजातीय संस्कृति के उत्सव 'बस्तर पंडुम 2026' का उद्घाटन 7 फरवरी 2026 को जगदलपुर में किसने किया?"},
+    "options": [
+      {"en": "Prime Minister Narendra Modi", "hi": "प्रधानमंत्री नरेंद्र मोदी"},
+      {"en": "Chief Minister Vishnu Deo Sai", "hi": "मुख्यमंत्री विष्णु देव साय"},
+      {"en": "President Droupadi Murmu", "hi": "राष्ट्रपति द्रौपदी मुर्मु"},
+      {"en": "Union Home Minister Amit Shah", "hi": "केंद्रीय गृह मंत्री अमित शाह"}
+    ],
+    "answer": 2,
+    "asOf": "February 2026",
+    "src": "https://www.presidentofindia.gov.in/press_releases/president-india-inaugurates-bastar-pandum-2026-jagdalpur",
+    "exp": {"en": "President Droupadi Murmu inaugurated Bastar Pandum 2026 at Jagdalpur; it was held from 7 to 9 February 2026. This edition was expanded to twelve competitive categories of tribal dance, song, cuisine, craft and other traditions.", "hi": "राष्ट्रपति द्रौपदी मुर्मु ने जगदलपुर में बस्तर पंडुम 2026 का उद्घाटन किया; यह आयोजन 7 से 9 फरवरी 2026 तक चला। इस संस्करण में जनजातीय नृत्य, गीत, व्यंजन, शिल्प आदि की प्रतियोगी विधाओं की संख्या बढ़ाकर बारह की गई।"}
+  }
+]

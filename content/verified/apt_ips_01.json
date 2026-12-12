@@ -1,0 +1,616 @@
+[
+  {
+    "topic": "APT_IPS",
+    "subtopic": "Decision making process - sequence of steps",
+    "format": "chronology",
+    "difficulty": 1,
+    "q": {
+      "en": "Arrange the following steps of the decision making process in their correct sequence:",
+      "hi": "निर्णय निर्माण प्रक्रिया के निम्नलिखित चरणों को सही क्रम में व्यवस्थित कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Developing alternative courses of action",
+        "hi": "वैकल्पिक कार्य-पथों का विकास"
+      },
+      {
+        "en": "Identifying and defining the problem",
+        "hi": "समस्या की पहचान और परिभाषा"
+      },
+      {
+        "en": "Implementing the chosen alternative",
+        "hi": "चुने गए विकल्प का क्रियान्वयन"
+      },
+      {
+        "en": "Evaluating the alternatives and selecting the best one",
+        "hi": "विकल्पों का मूल्यांकन और सर्वोत्तम विकल्प का चयन"
+      },
+      {
+        "en": "Follow-up and evaluation of results",
+        "hi": "अनुवर्ती कार्रवाई और परिणामों का मूल्यांकन"
+      }
+    ],
+    "options": [
+      {
+        "en": "2, 4, 1, 3, 5",
+        "hi": "2, 4, 1, 3, 5"
+      },
+      {
+        "en": "2, 1, 4, 3, 5",
+        "hi": "2, 1, 4, 3, 5"
+      },
+      {
+        "en": "1, 2, 4, 3, 5",
+        "hi": "1, 2, 4, 3, 5"
+      },
+      {
+        "en": "2, 1, 3, 4, 5",
+        "hi": "2, 1, 3, 4, 5"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "A decision starts with defining the problem, then alternatives are generated, evaluated and one is chosen, the choice is implemented and finally its results are reviewed. Alternatives cannot be evaluated before they are developed, which rules out 2, 4, 1, 3, 5.",
+      "hi": "निर्णय समस्या की परिभाषा से शुरू होता है, फिर विकल्प विकसित किए जाते हैं, उनका मूल्यांकन कर एक चुना जाता है, उसे लागू किया जाता है और अंत में परिणामों की समीक्षा होती है। विकल्प विकसित होने से पहले उनका मूल्यांकन संभव नहीं, अतः 2, 4, 1, 3, 5 गलत है।"
+    }
+  },
+  {
+    "topic": "APT_IPS",
+    "subtopic": "Bounded rationality and satisficing",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "According to Herbert Simon, an administrator with limited information, limited time and limited mental capacity does not search for the best possible alternative but accepts the first one that is 'good enough'. This behaviour is known as",
+      "hi": "हर्बर्ट साइमन के अनुसार सीमित सूचना, सीमित समय और सीमित मानसिक क्षमता वाला प्रशासक सर्वोत्तम विकल्प की खोज नहीं करता, बल्कि पहले 'पर्याप्त रूप से अच्छे' विकल्प को स्वीकार कर लेता है। यह व्यवहार कहलाता है"
+    },
+    "options": [
+      {
+        "en": "Maximising behaviour",
+        "hi": "अधिकतमीकरण व्यवहार"
+      },
+      {
+        "en": "Incrementalism",
+        "hi": "वृद्धिवाद (इंक्रीमेंटलिज्म)"
+      },
+      {
+        "en": "Mixed scanning",
+        "hi": "मिश्रित अवलोकन (मिक्स्ड स्कैनिंग)"
+      },
+      {
+        "en": "Satisficing",
+        "hi": "संतुष्टिकरण (सैटिस्फाइसिंग)"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Simon's theory of 'bounded rationality', whose roots lie in his book Administrative Behavior (1947), says real decision makers 'satisfice' (satisfy + suffice) instead of maximising as the purely rational model assumes. Incrementalism is Lindblom's idea and mixed scanning is Etzioni's.",
+      "hi": "साइमन के 'सीमित तार्किकता' सिद्धांत, जिसकी जड़ें उनकी पुस्तक एडमिनिस्ट्रेटिव बिहेवियर (1947) में हैं, के अनुसार वास्तविक निर्णयकर्ता शुद्ध तार्किक मॉडल की तरह अधिकतमीकरण नहीं, बल्कि 'संतुष्टिकरण' (सैटिस्फाई + सफाइस) करते हैं। वृद्धिवाद लिंडब्लॉम की और मिश्रित अवलोकन एट्ज़ियोनी की अवधारणा है।"
+    }
+  },
+  {
+    "topic": "APT_IPS",
+    "subtopic": "Decision environments - certainty, risk, uncertainty",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "A district officer has to decide how much relief material to stock for a kind of disaster that has never occurred in the district, so neither past records nor any estimate of its likelihood are available. Under which of the following conditions is the officer taking the decision?",
+      "hi": "एक जिला अधिकारी को ऐसी आपदा के लिए राहत सामग्री के भंडारण का निर्णय लेना है जो जिले में पहले कभी नहीं आई, अतः न तो पिछले अभिलेख उपलब्ध हैं और न ही उसकी संभावना का कोई अनुमान। अधिकारी निम्नलिखित में से किस दशा में निर्णय ले रहा है?"
+    },
+    "options": [
+      {
+        "en": "Certainty",
+        "hi": "निश्चितता"
+      },
+      {
+        "en": "Risk",
+        "hi": "जोखिम"
+      },
+      {
+        "en": "Uncertainty",
+        "hi": "अनिश्चितता"
+      },
+      {
+        "en": "Equilibrium",
+        "hi": "संतुलन"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Under uncertainty the probabilities of outcomes are unknown. Under risk the decision maker knows the possible outcomes and can assign probabilities to them, and under certainty the outcome of each alternative is known in advance.",
+      "hi": "अनिश्चितता की दशा में परिणामों की प्रायिकताएँ ज्ञात नहीं होतीं। जोखिम की दशा में संभावित परिणाम और उनकी प्रायिकताएँ ज्ञात होती हैं, जबकि निश्चितता में प्रत्येक विकल्प का परिणाम पहले से ज्ञात होता है।"
+    }
+  },
+  {
+    "topic": "APT_IPS",
+    "subtopic": "Delphi technique vs nominal group technique",
+    "format": "statements",
+    "difficulty": 3,
+    "q": {
+      "en": "Consider the following statements about group decision making techniques:",
+      "hi": "समूह निर्णय निर्माण की तकनीकों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "In the Delphi technique, experts do not meet face to face and give their opinions anonymously through questionnaires over several rounds.",
+        "hi": "डेल्फी तकनीक में विशेषज्ञ आमने-सामने नहीं मिलते और कई चरणों में प्रश्नावलियों के माध्यम से गुमनाम रूप से अपने मत देते हैं।"
+      },
+      {
+        "en": "In the nominal group technique, members sit together but first write down their ideas silently and independently, and the ideas are later ranked by voting.",
+        "hi": "नाममात्र समूह तकनीक (नॉमिनल ग्रुप तकनीक) में सदस्य एक साथ बैठते हैं, परंतु पहले चुपचाप और स्वतंत्र रूप से अपने विचार लिखते हैं, जिन्हें बाद में मतदान द्वारा क्रम दिया जाता है।"
+      },
+      {
+        "en": "In the Delphi technique, the coordinator discloses the name of each expert along with his response so that the others can be persuaded.",
+        "hi": "डेल्फी तकनीक में समन्वयक प्रत्येक विशेषज्ञ के उत्तर के साथ उसका नाम भी बताता है ताकि अन्य सदस्यों को प्रभावित किया जा सके।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above is/are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन सा/से सही है/हैं?"
+    },
+    "options": [
+      {
+        "en": "Only 1",
+        "hi": "केवल 1"
+      },
+      {
+        "en": "1 and 2",
+        "hi": "1 और 2"
+      },
+      {
+        "en": "2 and 3",
+        "hi": "2 और 3"
+      },
+      {
+        "en": "1, 2 and 3",
+        "hi": "1, 2 और 3"
+      }
+    ],
+    "answer": 1,
+    "shuffle": false,
+    "exp": {
+      "en": "Anonymity is the core of the Delphi technique (developed at the RAND Corporation): a coordinator circulates a summary of responses without names, so statement 3 is wrong. The nominal group technique keeps members together but limits discussion so that dominant members cannot sway idea generation.",
+      "hi": "गुमनामी डेल्फी तकनीक (रैंड कॉर्पोरेशन में विकसित) का मूल है: समन्वयक उत्तरों का सारांश बिना नाम के प्रसारित करता है, अतः कथन 3 गलत है। नाममात्र समूह तकनीक में सदस्य साथ रहते हैं पर चर्चा सीमित रखी जाती है ताकि प्रभावशाली सदस्य विचार-सृजन पर हावी न हों।"
+    }
+  },
+  {
+    "topic": "APT_IPS",
+    "subtopic": "Groupthink (Irving Janis)",
+    "format": "negative",
+    "difficulty": 2,
+    "q": {
+      "en": "Which one of the following is NOT a symptom of 'groupthink' as described by Irving Janis?",
+      "hi": "निम्नलिखित में से कौन सा इरविंग जेनिस द्वारा वर्णित 'समूह-चिंतन' (ग्रुपथिंक) का लक्षण नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Appointing a member to act as devil's advocate and challenge the group's plan",
+        "hi": "समूह की योजना को चुनौती देने के लिए किसी सदस्य को 'डेविल्स एडवोकेट' नियुक्त करना"
+      },
+      {
+        "en": "Illusion of invulnerability leading to excessive risk taking",
+        "hi": "अजेयता का भ्रम, जिससे अत्यधिक जोखिम उठाया जाता है"
+      },
+      {
+        "en": "Self-censorship of doubts by members",
+        "hi": "सदस्यों द्वारा अपनी शंकाओं को स्वयं दबा लेना"
+      },
+      {
+        "en": "Illusion of unanimity, treating silence as agreement",
+        "hi": "सर्वसम्मति का भ्रम, अर्थात मौन को सहमति मान लेना"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "Assigning a devil's advocate is one of Janis's remedies for groupthink, not a symptom. Other symptoms include collective rationalisation, stereotyping of outsiders, direct pressure on dissenters and self-appointed 'mindguards'.",
+      "hi": "'डेविल्स एडवोकेट' नियुक्त करना जेनिस द्वारा सुझाया गया समूह-चिंतन का उपाय है, लक्षण नहीं। अन्य लक्षण हैं: सामूहिक औचित्य-स्थापन, बाहरी लोगों के प्रति रूढ़ धारणा, असहमत सदस्यों पर सीधा दबाव और स्वयंभू 'माइंडगार्ड'।"
+    }
+  },
+  {
+    "topic": "APT_IPS",
+    "subtopic": "Rule-based eligibility case - scholarship",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "A (hypothetical) state scholarship requires that the applicant: (I) is a domicile of Chhattisgarh; (II) has an annual family income not exceeding Rs 2.5 lakh; (III) has at least 60% marks in the last qualifying examination; (IV) has at least 75% attendance in the previous academic year. Exceptions: (i) if condition III is not met but the applicant has at least 50% marks and is a person with disability, the case is referred to the District Scholarship Officer; (ii) if condition II is not met but the income does not exceed Rs 3 lakh and the applicant is an orphan, the case is referred to the Collector. Meena, a domicile of Raigarh (Chhattisgarh), lost both her parents and lives with her uncle, who is her guardian; the annual income of this family is Rs 2.8 lakh. She scored 72% marks and had 81% attendance last year. What should be done with her application?",
+      "hi": "एक (काल्पनिक) राज्य छात्रवृत्ति के लिए आवेदक को: (I) छत्तीसगढ़ का मूल निवासी होना चाहिए; (II) परिवार की वार्षिक आय 2.5 लाख रुपये से अधिक नहीं होनी चाहिए; (III) अंतिम अर्हक परीक्षा में कम से कम 60% अंक होने चाहिए; (IV) पिछले शैक्षणिक वर्ष में कम से कम 75% उपस्थिति होनी चाहिए। अपवाद: (i) यदि शर्त III पूरी नहीं होती परंतु आवेदक के कम से कम 50% अंक हैं और वह दिव्यांग है, तो प्रकरण जिला छात्रवृत्ति अधिकारी को भेजा जाएगा; (ii) यदि शर्त II पूरी नहीं होती परंतु आय 3 लाख रुपये से अधिक नहीं है और आवेदक अनाथ है, तो प्रकरण कलेक्टर को भेजा जाएगा। रायगढ़ (छत्तीसगढ़) की मूल निवासी मीना के माता-पिता दोनों का निधन हो चुका है और वह अपने चाचा के साथ रहती है, जो उसके अभिभावक हैं; इस परिवार की वार्षिक आय 2.8 लाख रुपये है। उसने 72% अंक प्राप्त किए और पिछले वर्ष उसकी उपस्थिति 81% रही। उसके आवेदन पर क्या किया जाना चाहिए?"
+    },
+    "options": [
+      {
+        "en": "Scholarship is to be granted",
+        "hi": "छात्रवृत्ति स्वीकृत की जाए"
+      },
+      {
+        "en": "Application is to be rejected",
+        "hi": "आवेदन अस्वीकृत किया जाए"
+      },
+      {
+        "en": "Case is to be referred to the District Scholarship Officer",
+        "hi": "प्रकरण जिला छात्रवृत्ति अधिकारी को भेजा जाए"
+      },
+      {
+        "en": "Case is to be referred to the Collector",
+        "hi": "प्रकरण कलेक्टर को भेजा जाए"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Meena meets conditions I, III and IV but fails II (family income of Rs 2.8 lakh exceeds Rs 2.5 lakh). Since the income is within Rs 3 lakh and she is an orphan, exception (ii) applies and the case goes to the Collector. Exception (i) is irrelevant because she meets condition III.",
+      "hi": "मीना शर्त I, III और IV पूरी करती है पर शर्त II नहीं (परिवार की आय 2.8 लाख, 2.5 लाख से अधिक है)। आय 3 लाख के भीतर है और वह अनाथ है, अतः अपवाद (ii) लागू होगा और प्रकरण कलेक्टर को जाएगा। अपवाद (i) अप्रासंगिक है क्योंकि वह शर्त III पूरी करती है।"
+    }
+  },
+  {
+    "topic": "APT_IPS",
+    "subtopic": "Situational judgement - flood relief vs review meeting",
+    "format": "direct",
+    "difficulty": 1,
+    "q": {
+      "en": "You are the Collector of a district. Late at night a river embankment breaches and several villages start flooding. The next morning you are scheduled to attend a progress review meeting chaired by the Divisional Commissioner at the division headquarters. What is the most appropriate course of action?",
+      "hi": "आप एक जिले के कलेक्टर हैं। देर रात एक नदी का तटबंध टूट जाता है और कई गाँवों में बाढ़ का पानी भरने लगता है। अगली सुबह आपको संभाग मुख्यालय में संभागायुक्त की अध्यक्षता में होने वाली प्रगति समीक्षा बैठक में उपस्थित होना है। सबसे उपयुक्त कार्यवाही क्या होगी?"
+    },
+    "options": [
+      {
+        "en": "Attend the review meeting as scheduled, since it was called by a superior, and leave the relief work to the Tehsildar",
+        "hi": "बैठक वरिष्ठ अधिकारी द्वारा बुलाई गई है, अतः निर्धारित समय पर बैठक में जाएँ और राहत कार्य तहसीलदार पर छोड़ दें"
+      },
+      {
+        "en": "Skip the meeting without informing anyone, as the emergency speaks for itself",
+        "hi": "किसी को सूचित किए बिना बैठक में न जाएँ, क्योंकि आपात स्थिति स्वयं स्पष्ट है"
+      },
+      {
+        "en": "Inform the Commissioner of the emergency, send a senior officer with the review data, and personally lead the rescue and relief operations",
+        "hi": "संभागायुक्त को आपात स्थिति की सूचना दें, समीक्षा के आँकड़ों के साथ किसी वरिष्ठ अधिकारी को भेजें और स्वयं बचाव एवं राहत कार्यों का नेतृत्व करें"
+      },
+      {
+        "en": "Wait for written instructions from the state government before starting relief work",
+        "hi": "राहत कार्य शुरू करने से पहले राज्य शासन के लिखित निर्देशों की प्रतीक्षा करें"
+      }
+    ],
+    "answer": 2,
+    "exp": {
+      "en": "Saving lives in an emergency takes priority over a routine review, but the superior must be kept informed and the meeting's needs still met through a deputy. Skipping without information breaks hierarchy, and waiting for orders wastes critical time.",
+      "hi": "आपात स्थिति में जीवन-रक्षा नियमित समीक्षा से अधिक महत्वपूर्ण है, परंतु वरिष्ठ को सूचित रखना और प्रतिनिधि के माध्यम से बैठक की आवश्यकता पूरी करना भी आवश्यक है। बिना सूचना अनुपस्थित रहना पदानुक्रम का उल्लंघन है और आदेश की प्रतीक्षा से बहुमूल्य समय नष्ट होता है।"
+    }
+  },
+  {
+    "topic": "APT_IPS",
+    "subtopic": "Programmed vs non-programmed decisions",
+    "format": "pair",
+    "difficulty": 2,
+    "q": {
+      "en": "Which one of the following pairs is NOT correctly matched?",
+      "hi": "निम्नलिखित में से कौन सा युग्म सही सुमेलित नहीं है?"
+    },
+    "options": [
+      {
+        "en": "Deciding whether to shift the district headquarters to a new town – Programmed decision",
+        "hi": "जिला मुख्यालय को नए नगर में स्थानांतरित करने का निर्णय – कार्यक्रमित निर्णय"
+      },
+      {
+        "en": "Sanctioning casual leave to an employee under the leave rules – Programmed decision",
+        "hi": "अवकाश नियमों के अंतर्गत कर्मचारी को आकस्मिक अवकाश स्वीकृत करना – कार्यक्रमित निर्णय"
+      },
+      {
+        "en": "Reordering stationery when the stock falls below a fixed level – Programmed decision",
+        "hi": "भंडार निर्धारित स्तर से नीचे जाने पर लेखन सामग्री पुनः मँगाना – कार्यक्रमित निर्णय"
+      },
+      {
+        "en": "Responding to a sudden outbreak of an unknown disease – Non-programmed decision",
+        "hi": "किसी अज्ञात रोग के अचानक प्रकोप से निपटना – अकार्यक्रमित निर्णय"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "Shifting a district headquarters is a one-time, unstructured and high-impact choice, so it is a non-programmed decision. Programmed decisions are routine and repetitive and are handled by existing rules or procedures, like leave sanction or stock reordering.",
+      "hi": "जिला मुख्यालय का स्थानांतरण एक बार का, असंरचित और बड़े प्रभाव वाला निर्णय है, अतः यह अकार्यक्रमित निर्णय है। कार्यक्रमित निर्णय नियमित और दोहराए जाने वाले होते हैं तथा मौजूदा नियमों या प्रक्रियाओं से लिए जाते हैं, जैसे अवकाश स्वीकृति या भंडार की पुनः पूर्ति।"
+    }
+  },
+  {
+    "topic": "APT_IPS",
+    "subtopic": "Root-cause tools - fishbone diagram and 5 Whys",
+    "format": "assertion_reason",
+    "difficulty": 3,
+    "q": {
+      "en": "Consider the following Assertion (A) and Reason (R) and select the correct answer using the code given below:",
+      "hi": "निम्नलिखित अभिकथन (A) और कारण (R) पर विचार कीजिए तथा नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:"
+    },
+    "statements": [
+      {
+        "en": "Assertion (A): The '5 Whys' technique helps a problem solver move from the visible symptom of a problem to its root cause.",
+        "hi": "अभिकथन (A): '5 क्यों' (5 Whys) तकनीक समस्या-समाधानकर्ता को समस्या के दिखाई देने वाले लक्षण से उसके मूल कारण तक पहुँचने में सहायता करती है।"
+      },
+      {
+        "en": "Reason (R): The '5 Whys' technique was developed by Kaoru Ishikawa as the method of drawing the fishbone (cause-and-effect) diagram.",
+        "hi": "कारण (R): '5 क्यों' तकनीक को काओरू इशिकावा ने फिशबोन (कारण-प्रभाव) आरेख बनाने की विधि के रूप में विकसित किया था।"
+      }
+    ],
+    "options": [
+      {
+        "en": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है"
+      },
+      {
+        "en": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+        "hi": "(A) और (R) दोनों सही हैं, परंतु (R), (A) की सही व्याख्या नहीं है"
+      },
+      {
+        "en": "(A) is true, but (R) is false",
+        "hi": "(A) सही है, परंतु (R) गलत है"
+      },
+      {
+        "en": "(A) is false, but (R) is true",
+        "hi": "(A) गलत है, परंतु (R) सही है"
+      }
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {
+      "en": "Asking 'why' repeatedly peels back layers of cause, so (A) is true. But the 5 Whys comes from Sakichi Toyoda and the Toyota Production System; Kaoru Ishikawa devised the separate fishbone diagram, which groups causes under heads such as man, machine, method and material.",
+      "hi": "बार-बार 'क्यों' पूछने से कारणों की परतें खुलती हैं, अतः (A) सही है। परंतु '5 क्यों' तकनीक सकिची टोयोडा और टोयोटा उत्पादन प्रणाली से जुड़ी है; काओरू इशिकावा ने अलग फिशबोन आरेख बनाया, जिसमें कारणों को मानव, मशीन, विधि और सामग्री जैसे शीर्षों में बाँटा जाता है।"
+    }
+  },
+  {
+    "topic": "APT_IPS",
+    "subtopic": "Elements of the communication process",
+    "format": "match",
+    "difficulty": 1,
+    "q": {
+      "en": "Match the elements of the communication process in Column – I with their meanings in Column – II.",
+      "hi": "कॉलम – I में दिए संप्रेषण प्रक्रिया के तत्वों को कॉलम – II में दिए उनके अर्थों से सुमेलित कीजिए।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "Encoding",
+          "hi": "कूटबद्धता (एन्कोडिंग)"
+        },
+        {
+          "en": "Channel",
+          "hi": "माध्यम (चैनल)"
+        },
+        {
+          "en": "Noise",
+          "hi": "शोर (नॉइज़)"
+        },
+        {
+          "en": "Feedback",
+          "hi": "प्रतिपुष्टि (फीडबैक)"
+        }
+      ],
+      "right": [
+        {
+          "en": "Any disturbance that distorts the message",
+          "hi": "कोई भी बाधा जो संदेश को विकृत करती है"
+        },
+        {
+          "en": "Medium through which the message travels",
+          "hi": "वह माध्यम जिससे संदेश जाता है"
+        },
+        {
+          "en": "Receiver's response going back to the sender",
+          "hi": "प्रेषक तक लौटने वाली प्राप्तकर्ता की प्रतिक्रिया"
+        },
+        {
+          "en": "Converting an idea into words, symbols or gestures",
+          "hi": "विचार को शब्दों, प्रतीकों या हाव-भावों में बदलना"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-d, 2-b, 3-a, 4-c",
+        "hi": "1-d, 2-b, 3-a, 4-c"
+      },
+      {
+        "en": "1-b, 2-d, 3-a, 4-c",
+        "hi": "1-b, 2-d, 3-a, 4-c"
+      },
+      {
+        "en": "1-d, 2-b, 3-c, 4-a",
+        "hi": "1-d, 2-b, 3-c, 4-a"
+      },
+      {
+        "en": "1-a, 2-b, 3-d, 4-c",
+        "hi": "1-a, 2-b, 3-d, 4-c"
+      }
+    ],
+    "answer": 0,
+    "exp": {
+      "en": "The sender encodes an idea, sends it through a channel, the receiver decodes it and responds with feedback; noise can disturb any stage. The Shannon–Weaver model (1949) introduced the idea of noise, while feedback was added in later models.",
+      "hi": "प्रेषक विचार को कूटबद्ध करता है, माध्यम से भेजता है, प्राप्तकर्ता उसे विकूटित (डिकोड) कर प्रतिपुष्टि देता है; शोर किसी भी चरण में बाधा डाल सकता है। शैनन–वीवर मॉडल (1949) ने शोर की अवधारणा दी, जबकि प्रतिपुष्टि बाद के मॉडलों में जोड़ी गई।"
+    }
+  },
+  {
+    "topic": "APT_IPS",
+    "subtopic": "Organisational communication flows and grapevine",
+    "format": "statements",
+    "difficulty": 2,
+    "q": {
+      "en": "Consider the following statements about communication in an organisation:",
+      "hi": "किसी संगठन में संप्रेषण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:"
+    },
+    "statements": [
+      {
+        "en": "Grievances, suggestions and progress reports sent by subordinates to superiors are examples of upward communication.",
+        "hi": "अधीनस्थों द्वारा वरिष्ठों को भेजी गई शिकायतें, सुझाव और प्रगति प्रतिवेदन ऊर्ध्वगामी संप्रेषण के उदाहरण हैं।"
+      },
+      {
+        "en": "Communication between heads of different departments at the same level is called horizontal or lateral communication.",
+        "hi": "समान स्तर पर विभिन्न विभागों के प्रमुखों के बीच संप्रेषण क्षैतिज या पार्श्व संप्रेषण कहलाता है।"
+      },
+      {
+        "en": "The grapevine is a formal channel of communication laid down in the organisation chart.",
+        "hi": "अंगूरलता (ग्रेपवाइन) संगठन चार्ट में निर्धारित एक औपचारिक संप्रेषण माध्यम है।"
+      },
+      {
+        "en": "Orders, circulars and instructions issued by superiors to subordinates are examples of downward communication.",
+        "hi": "वरिष्ठों द्वारा अधीनस्थों को जारी आदेश, परिपत्र और निर्देश अधोगामी संप्रेषण के उदाहरण हैं।"
+      }
+    ],
+    "tail": {
+      "en": "Which of the statements given above are correct?",
+      "hi": "उपर्युक्त कथनों में से कौन से सही हैं?"
+    },
+    "options": [
+      {
+        "en": "1 and 2 only",
+        "hi": "केवल 1 और 2"
+      },
+      {
+        "en": "2, 3 and 4 only",
+        "hi": "केवल 2, 3 और 4"
+      },
+      {
+        "en": "1, 2 and 4 only",
+        "hi": "केवल 1, 2 और 4"
+      },
+      {
+        "en": "1, 2, 3 and 4",
+        "hi": "1, 2, 3 और 4"
+      }
+    ],
+    "answer": 2,
+    "shuffle": false,
+    "exp": {
+      "en": "The grapevine is the informal network that grows out of social relationships; it is fast but can spread rumours, so statement 3 is wrong. Upward, downward and horizontal flows run through the formal structure.",
+      "hi": "अंगूरलता सामाजिक संबंधों से बनने वाला अनौपचारिक तंत्र है; यह तेज होता है पर अफवाहें भी फैला सकता है, अतः कथन 3 गलत है। ऊर्ध्वगामी, अधोगामी और क्षैतिज प्रवाह औपचारिक संरचना से होकर चलते हैं।"
+    }
+  },
+  {
+    "topic": "APT_IPS",
+    "subtopic": "Non-verbal communication - proxemics, haptics, chronemics, paralanguage",
+    "format": "match",
+    "difficulty": 3,
+    "q": {
+      "en": "Match the branches of non-verbal communication in Column – I with what they study in Column – II.",
+      "hi": "कॉलम – I में दी गई अशाब्दिक संप्रेषण की शाखाओं को कॉलम – II में दिए उनके अध्ययन-विषय से सुमेलित कीजिए।"
+    },
+    "match": {
+      "left": [
+        {
+          "en": "Proxemics",
+          "hi": "प्रॉक्सेमिक्स"
+        },
+        {
+          "en": "Haptics",
+          "hi": "हैप्टिक्स"
+        },
+        {
+          "en": "Chronemics",
+          "hi": "क्रोनेमिक्स"
+        },
+        {
+          "en": "Paralanguage",
+          "hi": "परभाषा (पैरालैंग्वेज)"
+        }
+      ],
+      "right": [
+        {
+          "en": "Touch, such as a handshake or a pat on the back",
+          "hi": "स्पर्श, जैसे हाथ मिलाना या पीठ थपथपाना"
+        },
+        {
+          "en": "Tone, pitch, pace and volume of the voice",
+          "hi": "आवाज़ का लहजा, तारत्व, गति और तीव्रता"
+        },
+        {
+          "en": "Use of space and distance between people",
+          "hi": "लोगों के बीच स्थान और दूरी का उपयोग"
+        },
+        {
+          "en": "Use of time, such as punctuality and waiting",
+          "hi": "समय का उपयोग, जैसे समयनिष्ठा और प्रतीक्षा"
+        }
+      ]
+    },
+    "options": [
+      {
+        "en": "1-a, 2-c, 3-d, 4-b",
+        "hi": "1-a, 2-c, 3-d, 4-b"
+      },
+      {
+        "en": "1-c, 2-a, 3-b, 4-d",
+        "hi": "1-c, 2-a, 3-b, 4-d"
+      },
+      {
+        "en": "1-d, 2-a, 3-c, 4-b",
+        "hi": "1-d, 2-a, 3-c, 4-b"
+      },
+      {
+        "en": "1-c, 2-a, 3-d, 4-b",
+        "hi": "1-c, 2-a, 3-d, 4-b"
+      }
+    ],
+    "answer": 3,
+    "exp": {
+      "en": "Proxemics (a term coined by Edward T. Hall) deals with space, haptics with touch, chronemics with time and paralanguage with how something is said rather than the words. Body movements and gestures form a separate branch, kinesics.",
+      "hi": "प्रॉक्सेमिक्स (एडवर्ड टी. हॉल द्वारा दिया गया शब्द) स्थान से, हैप्टिक्स स्पर्श से, क्रोनेमिक्स समय से और परभाषा शब्दों के बजाय बोलने के ढंग से संबंधित है। शारीरिक गतियाँ और हाव-भाव एक अलग शाखा काइनेसिक्स में आते हैं।"
+    }
+  },
+  {
+    "topic": "APT_IPS",
+    "subtopic": "Johari window",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "In the Johari window model of self-awareness, the area that contains things about a person which others know but the person himself does not know is called the",
+      "hi": "आत्म-जागरूकता के जोहारी खिड़की (जोहारी विंडो) मॉडल में व्यक्ति के बारे में वे बातें जो दूसरे जानते हैं परंतु वह स्वयं नहीं जानता, किस क्षेत्र में आती हैं?"
+    },
+    "options": [
+      {
+        "en": "Open area",
+        "hi": "खुला क्षेत्र"
+      },
+      {
+        "en": "Blind area",
+        "hi": "अंध क्षेत्र"
+      },
+      {
+        "en": "Hidden area",
+        "hi": "छिपा क्षेत्र"
+      },
+      {
+        "en": "Unknown area",
+        "hi": "अज्ञात क्षेत्र"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "The Johari window (Joseph Luft and Harrington Ingham, 1955) has four panes: open (known to self and others), blind (known to others only), hidden (known to self only) and unknown (known to neither). Seeking feedback shrinks the blind area.",
+      "hi": "जोहारी खिड़की (जोसेफ लुफ्ट और हैरिंगटन इंगहम, 1955) के चार भाग हैं: खुला (स्वयं और दूसरों को ज्ञात), अंध (केवल दूसरों को ज्ञात), छिपा (केवल स्वयं को ज्ञात) और अज्ञात (किसी को ज्ञात नहीं)। प्रतिपुष्टि माँगने से अंध क्षेत्र छोटा होता है।"
+    }
+  },
+  {
+    "topic": "APT_IPS",
+    "subtopic": "Emotional intelligence components (Goleman)",
+    "format": "direct",
+    "difficulty": 2,
+    "q": {
+      "en": "During a public hearing, an angry citizen shouts at a Block officer. The officer stays calm, controls his irritation, does not react impulsively and replies politely. Which component of emotional intelligence, as described by Daniel Goleman, is he mainly showing?",
+      "hi": "जनसुनवाई के दौरान एक क्रोधित नागरिक विकासखंड अधिकारी पर चिल्लाता है। अधिकारी शांत रहता है, अपनी झुँझलाहट पर नियंत्रण रखता है, आवेग में प्रतिक्रिया नहीं देता और विनम्रता से उत्तर देता है। डैनियल गोलमैन द्वारा वर्णित भावनात्मक बुद्धिमत्ता का कौन सा घटक वह मुख्य रूप से प्रदर्शित कर रहा है?"
+    },
+    "options": [
+      {
+        "en": "Self-awareness",
+        "hi": "आत्म-जागरूकता"
+      },
+      {
+        "en": "Self-regulation",
+        "hi": "आत्म-नियमन"
+      },
+      {
+        "en": "Motivation",
+        "hi": "अभिप्रेरणा"
+      },
+      {
+        "en": "Empathy",
+        "hi": "समानुभूति"
+      }
+    ],
+    "answer": 1,
+    "exp": {
+      "en": "Self-regulation is the ability to manage one's own emotions and impulses. Self-awareness is only recognising one's feelings; Goleman's five components are self-awareness, self-regulation, motivation, empathy and social skills.",
+      "hi": "आत्म-नियमन अपनी भावनाओं और आवेगों को नियंत्रित करने की क्षमता है। आत्म-जागरूकता केवल अपनी भावनाओं को पहचानना है; गोलमैन के पाँच घटक हैं: आत्म-जागरूकता, आत्म-नियमन, अभिप्रेरणा, समानुभूति और सामाजिक कौशल।"
+    }
+  }
+]

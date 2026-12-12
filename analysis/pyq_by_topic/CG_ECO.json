@@ -1,0 +1,780 @@
+[
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 70,
+  "q": "Which of the following statements is/are correct about the Dry Sal Forest of Chhattisgarh? 1. Dry Sal Forests are found on the slopes in Kanai, Ras, Pidia and Patkura Development Blocks. 2. Dry Sal Forest reaches a height of 21 to 22 m. 3. Dry Sal Forests are found in flat plateau region with laterite soil where drainage is good. 4. Dry Sal Forests are found in Dongargarh and Khairagarh range.",
+  "options": [
+   "Only 1",
+   "Only 1 and 2",
+   "Only 1, 2 and 3",
+   "All of the above"
+  ],
+  "format": "statements",
+  "topic": "CG_ECO",
+  "subtopic": "Dry Sal forests"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 79,
+  "q": "In which year was the growth rate (constant prices 2011-12) in the contribution of electricity, gas and water supply to the Gross Domestic Product of Chhattisgarh been the lowest?",
+  "options": [
+   "2022-23",
+   "2023-24",
+   "2024-25",
+   "Never been"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "GSDP sector growth (economic survey)"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 90,
+  "q": "Which of the following statements is/are correct regarding agriculture in Dandakaranya region of Chhattisgarh? 1. Pulses are sown on 8% of the total sown land of the Dandakaranya region. 2. Jowar is sown on 1% of the total sown land of the Dandakaranya region. 3. Under Kharif Chana, Tivra, Peas, Moong and Urad are cultivated. 4. Kodo and Kutki are sown on 25% of the total sown land of the Dandakaranya region.",
+  "options": [
+   "Only 1",
+   "Only 2 and 3",
+   "Only 1, 2 and 4",
+   "Only 1 and 4"
+  ],
+  "format": "statements",
+  "topic": "CG_ECO",
+  "subtopic": "Dandakaranya agriculture"
+ },
+ {
+  "year": 2025,
+  "paper": 1,
+  "n": 92,
+  "q": "What percentage of subsidy is given to small marginal and other farmers respectively for providing sprinkler sets and drip systems under PMKSY?",
+  "options": [
+   "55% small marginal farmers, 45% other farmers",
+   "45% small marginal farmers, 55% other farmers",
+   "50% small marginal farmers, 40% other farmers",
+   "65% small marginal farmers, 55% other farmers"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "PMKSY micro-irrigation subsidy"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 65,
+  "q": "Pandit Deendayal Upadhyay Rural Industry Crafts Centre (Bamboo Art Centre) is operated in",
+  "options": [
+   "Jagdalpur",
+   "Dhamtari",
+   "Raipur",
+   "Bilaspur"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Bamboo art centre location"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 68,
+  "q": "What is the position of Chhattisgarh in India in linking forest ecosystem with Green Gross Domestic Product?",
+  "options": [
+   "First",
+   "Second",
+   "Third",
+   "Fourth"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Green GDP forest linkage rank"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 74,
+  "q": "The primary sector of Chhattisgarh State includes",
+  "options": [
+   "Animal Husbandry, Mining, Fishing",
+   "Animal Husbandry, Construction, Forestry",
+   "Railways, Trade, Storage",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Primary sector components"
+ },
+ {
+  "year": 2024,
+  "paper": 1,
+  "n": 82,
+  "q": "Which of the following is not a hybrid (improved) variety of wheat developed by the Indira Gandhi Krishi Vishwavidyalaya, Raipur?",
+  "options": [
+   "Kanishka",
+   "Ratan",
+   "Indira Sona",
+   "Arpa"
+  ],
+  "format": "negative",
+  "topic": "CG_ECO",
+  "subtopic": "IGKV wheat varieties"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 61,
+  "q": "Which of the following is/are not true? (i) Javanphool and Motichoor are aromatic varieties of paddy in Chhattisgarh. (ii) Rainfed Area Development aims to increase the productivity and sustainability of agriculture through integrated cropping. (iii) Kali Kamod and Loctimanchi are pulse and oil-seed crops.",
+  "options": [
+   "Only (iii)",
+   "(ii) and (iii)",
+   "(i) and (iii)",
+   "Only (i)"
+  ],
+  "format": "negative",
+  "topic": "CG_ECO",
+  "subtopic": "Aromatic paddy varieties, RAD scheme"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 77,
+  "q": "According to the Economic Survey 2022-23 the forest area of the State is",
+  "options": [
+   "60,038 square kilometer",
+   "59,772 square kilometer",
+   "59,702 square kilometer",
+   "57,972 square kilometer"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "State forest area Economic Survey"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 81,
+  "q": "'Lakh' is not obtained from which of the following trees of Chhattisgarh?",
+  "options": [
+   "Palash",
+   "Kusum",
+   "Parijat",
+   "Ber"
+  ],
+  "format": "negative",
+  "topic": "CG_ECO",
+  "subtopic": "Lac host trees"
+ },
+ {
+  "year": 2023,
+  "paper": 1,
+  "n": 87,
+  "q": "Read the following statements and choose the correct option. Statement I: At present irrigation facility is available in more than 49 percent area from all the irrigation sources of the State. Statement II: Shakambhari scheme helps small marginal farmers to install irrigation wells and pumps. Statement III: Use of treated (certified) seeds is the main basis for increasing agricultural production and productivity.",
+  "options": [
+   "Statement I, II and III all are correct",
+   "Statement I, II and III all are incorrect",
+   "Only Statement I and III are correct",
+   "Only Statement I is incorrect"
+  ],
+  "format": "statements",
+  "topic": "CG_ECO",
+  "subtopic": "Irrigation, Shakambhari scheme, seeds"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 60,
+  "q": "As per budget of Chhattisgarh 2022, Sectorwise Components of GSDP (Current Price) for 2021-22 are the following (match them): (a) Agriculture (b) Difference between excise tax (Utpadan Kar) and subsidy (c) Service (d) Industry -- (i) 40% (ii) 7% (iii) 20% (iv) 33%",
+  "options": [
+   "(a)(i) (b)(ii) (c)(iii) (d)(iv)",
+   "(a)(iii) (b)(ii) (c)(iv) (d)(i)",
+   "(a)(iv) (b)(ii) (c)(i) (d)(iii)",
+   "(a)(iv) (b)(ii) (c)(iii) (d)(i)"
+  ],
+  "format": "match",
+  "topic": "CG_ECO",
+  "subtopic": "CG GSDP sectoral shares 2021-22"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 74,
+  "q": "Which of the following are very low irrigated districts in Chhattisgarh?",
+  "options": [
+   "Durg, Balaud, Baloda Bazar",
+   "Sarguja, Korba, Sukma",
+   "Bijapur, Mungeli, Mahasamund",
+   "Narayanpur, Bilaspur, Gariyaband"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Irrigation by district"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 77,
+  "q": "Which tree is found in plurality in Sita Nadi area?",
+  "options": [
+   "Bamboo",
+   "Teak",
+   "Mahua",
+   "Sal"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Sitanadi forest dominant tree"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 78,
+  "q": "According to the Economic Survey 2021-22 of Chhattisgarh, which sector of the Chhattisgarh economy registered highest growth rate in 2021-22 at constant prices?",
+  "options": [
+   "Mining and quarrying",
+   "Construction",
+   "Manufacturing",
+   "Services"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Economic Survey 2021-22 highest sector growth"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 79,
+  "q": "According to the Economic Survey 2021-22 of Chhattisgarh, which sector of the Chhattisgarh economy registered lowest growth rate in 2021-22 at constant prices?",
+  "options": [
+   "Animal husbandry",
+   "Forestry and logging",
+   "Storage",
+   "Fishing industry"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Economic Survey 2021-22 lowest sector growth"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 80,
+  "q": "According to the Chhattisgarh Economic Survey 2021-22, agriculture sector of Chhattisgarh registered average growth rate at constant prices between 2012-13 to 2021-22 is:",
+  "options": [
+   "5.19 percent",
+   "5.09 percent",
+   "5.21 percent",
+   "5.17 percent"
+  ],
+  "format": "numeric",
+  "topic": "CG_ECO",
+  "subtopic": "Agriculture average growth 2012-22"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 82,
+  "q": "What is the number of students beneficiaries as on December 2020 under mid-day meal as per Economic Survey of 2021-22 of Chhattisgarh?",
+  "options": [
+   "28.66 lakh students",
+   "28.26 lakh students",
+   "27.97 lakh students",
+   "27.74 lakh students"
+  ],
+  "format": "numeric",
+  "topic": "CG_ECO",
+  "subtopic": "Mid-day meal beneficiaries"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 83,
+  "q": "According to the Chhattisgarh Budget Estimates 2021-22, the contribution of tax revenue in total revenue receipts in financial year 2021-22 is:",
+  "options": [
+   "61.05 percent",
+   "62.05 percent",
+   "62.15 percent",
+   "62.37 percent"
+  ],
+  "format": "numeric",
+  "topic": "CG_ECO",
+  "subtopic": "Budget 2021-22 tax revenue share"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 84,
+  "q": "In the year 2020-21, which oilseed has recorded maximum production in Chhattisgarh, according to Chhattisgarh Economic Survey 2021-22?",
+  "options": [
+   "Groundnut",
+   "Til",
+   "Soyabean",
+   "Rai-Sarson (Mustard)"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Oilseed production 2020-21"
+ },
+ {
+  "year": 2022,
+  "paper": 1,
+  "n": 85,
+  "q": "According to the Chhattisgarh Economic Survey 2021-22, the respective share of agriculture, industry and services in Gross State Domestic Product of Chhattisgarh in 2021-22 at constant prices is:",
+  "options": [
+   "16.73%, 50.69%, 32.58%",
+   "16.73%, 50.61%, 32.66%",
+   "16.71%, 50.63%, 32.66%",
+   "16.76%, 50.61%, 32.63%"
+  ],
+  "format": "numeric",
+  "topic": "CG_ECO",
+  "subtopic": "GSDP sectoral shares constant prices"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 17,
+  "q": "The GDP of Chhattisgarh estimated in the Economic Survey, 2020-2021 of Chhattisgarh is:\nArea - Growth Rate\n(a) Agriculture - (i) 0.75%\n(b) Service - (ii) 4.61%\n(c) Industry - (iii) -5.28%\nMatch correctly-",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii)",
+   "(a)-(i), (b)-(iii), (c)-(ii)",
+   "(a)-(ii), (b)-(iii), (c)-(i)",
+   "(a)-(iii), (b)-(ii), (c)-(i)"
+  ],
+  "format": "match",
+  "topic": "CG_ECO",
+  "subtopic": "GDP growth by sector 2020-21"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 19,
+  "q": "Match correctly the famous places in the state:\n(a) Tomato Capital - (i) Rajnandgaon\n(b) Rice Research Institute - (ii) Ludeng\n(c) Kisan Shopping Mall - (iii) Bastar\n(d) Kosa Research Center - (iv) Labhandi",
+  "options": [
+   "(a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)",
+   "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+   "(a)-(i), (b)-(ii), (c)-(iv), (d)-(iii)",
+   "(a)-(ii), (b)-(v), (c)-(iii), (d)-(iv)"
+  ],
+  "format": "match",
+  "topic": "CG_ECO",
+  "subtopic": "Famous agricultural and research places",
+  "note": "Option (d) prints (v) although the list has only (i)-(iv); transcribed as printed. Left column labelled (a)-(d) and right (i)-(iv) as in the scan."
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 20,
+  "q": "Statement (A): Very little agricultural growth (-10.90%) was recorded in the year 2017-18.\nCause (R): Many Districts were facing the problem of drought in 2017-18.",
+  "options": [
+   "Statement (A) and Cause (R) both are true. Statement (A) explains the Cause (R)",
+   "Statement (A) and Cause (R) both are true. Statement (A) does not explain the Cause (R)",
+   "Statement (A) and Cause (R) both are not true",
+   "None of the above"
+  ],
+  "format": "assertion_reason",
+  "topic": "CG_ECO",
+  "subtopic": "Agricultural growth drought 2017-18"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 21,
+  "q": "In which district respectively the maximum and minimum paddy was procured in the marketing year 2019-2020 (according to Agriculture Department)?",
+  "options": [
+   "Janjgir-Champa, Dantewad",
+   "Bilaspur, Dantewada",
+   "Janjgir-Champa, Narayanpur",
+   "Dhamtari, Narayanpur"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Paddy procurement by district 2019-20"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 22,
+  "q": "Which of the following statements is not true about Matasi soil?",
+  "options": [
+   "This soil is usually found at altitude higher than that of Bhata soil and lower than that of Kanhar soil",
+   "This soil is less fertile than Kanhar soil",
+   "Iron content is high in this soil",
+   "Sand content is high in this soils"
+  ],
+  "format": "negative",
+  "topic": "CG_ECO",
+  "subtopic": "Matasi soil characteristics"
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 23,
+  "q": "Read the following statements carefully and choose the correct answer:\n(i) There are about 37.46 lakh farming families in the Chhattisgarh State.\n(ii) Agriculture sector has the highest contribution in GSDP of the Chhattisgarh State.\n(iii) Agriculture is kept in primary sector in the Chhattisgarh State\nWhich of the statements is / are true?",
+  "options": [
+   "Only (i) and (ii)",
+   "Only (ii) and (iii)",
+   "Only (i) and (iii)",
+   "Only (i)"
+  ],
+  "format": "statements",
+  "topic": "CG_ECO",
+  "subtopic": "Agriculture sector of Chhattisgarh",
+  "note": "English option (b) prints 'Only (ii) and (ii)', evidently a typo for (ii) and (iii); Hindi version confirms (ii) and (iii)."
+ },
+ {
+  "year": 2021,
+  "paper": 1,
+  "n": 25,
+  "q": "Which variety of paddy of Chhattisgarh has been granted the Geographical Index Tag (G.I. Tag)?",
+  "options": [
+   "Badshah Bhog",
+   "Dubraj",
+   "Jeeraphool",
+   "Tarun Bhog"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "GI tag paddy variety"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 59,
+  "q": "Which of the following tree species in Chhattisgarh is included in nationalized tree list?",
+  "options": [
+   "Sal",
+   "Teak",
+   "Khair (Catech)",
+   "All of the above"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Nationalised tree species"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 65,
+  "q": "In which two years Chhattisgarh State's growth rate of agricultural production (at constant price) was recorded negative?",
+  "options": [
+   "2015-16 and 2016-17",
+   "2012-13 and 2017-18",
+   "2015-16 and 2017-18",
+   "2017-18 and 2018-19"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Negative agricultural growth years"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 66,
+  "q": "With the point of view of availability, which of the following forest (territorial) circle is the largest in Chhattisgarh?",
+  "options": [
+   "Bilaspur forest circle",
+   "Sarguja forest circle",
+   "Bastar forest circle",
+   "Raipur forest circle"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Largest forest circle"
+ },
+ {
+  "year": 2020,
+  "paper": 1,
+  "n": 74,
+  "q": "How many agricultural produce mandis are currently working in the State of Chhattisgarh?",
+  "options": [
+   "118",
+   "69",
+   "112",
+   "72"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Number of agricultural mandis"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 56,
+  "q": "In Chhattisgarh, the 'Kisan Shopping Mall' is established in",
+  "options": [
+   "Dhamtari mandi",
+   "Kawardha mandi",
+   "Rajnandgaon mandi",
+   "Durg mandi"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Kisan Shopping Mall location"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 57,
+  "q": "In the state of Chhattisgarh, in which year was the whole system of paddy procurement at support price computerised by the Public Distribution System department?",
+  "options": [
+   "2007-08",
+   "2004-05",
+   "2006-07",
+   "2005-06"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Computerised paddy procurement year"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 59,
+  "q": "The Chhattisgarh State Forest Development Corporation came into existence in",
+  "options": [
+   "May 2001",
+   "June 2001",
+   "July 2001",
+   "August 2001"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "CG Forest Development Corporation founding"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 60,
+  "q": "What is the percentage of irrigation through tube wells in total irrigation through all sources till March 2018 in Chhattisgarh?",
+  "options": [
+   "35 percent",
+   "52 percent",
+   "29 percent",
+   "55 percent"
+  ],
+  "format": "numeric",
+  "topic": "CG_ECO",
+  "subtopic": "Tube-well irrigation share 2018"
+ },
+ {
+  "year": 2019,
+  "paper": 1,
+  "n": 63,
+  "q": "Under which bank does the Chhattisgarh State Rural Bank work?",
+  "options": [
+   "Central Bank of India",
+   "State Bank of India",
+   "Bank of India",
+   "Allahabad Bank"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "CG Gramin Bank sponsor bank"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 86,
+  "q": "Which sector has major role to accelerate industry's economic growth rate of Chhattisgarh State during 2012-13 to 2017-18 period?",
+  "options": [
+   "Mining & Quarry",
+   "Manufacturing",
+   "Electricity, Gas & Water supply",
+   "Construction"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Industrial growth sectors 2012-18"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 93,
+  "q": "In which year, the percentage of Own Tax Revenue to Total Tax Revenue of this state is least during the period 2014-15 to 2017-18?",
+  "options": [
+   "2014-15",
+   "2015-16",
+   "2016-17",
+   "2017-18"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Own tax revenue share trend"
+ },
+ {
+  "year": 2018,
+  "paper": 1,
+  "n": 96,
+  "q": "What growth rate of Gross State Domestic Product at constant price is estimated for this state in year 2017-18?",
+  "options": [
+   "6.56%",
+   "5.84%",
+   "6.65%",
+   "7.1%"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "GSDP growth rate 2017-18"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 55,
+  "q": "What average annual growth rate of Gross State Domestic Producer of Chhattisgarh State is estimated at constant prices in 12th Five Year Plan?",
+  "options": [
+   "7.13 percent",
+   "7.23 percent",
+   "7.33 percent",
+   "7.43 percent",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "GSDP growth target in 12th Plan"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 56,
+  "q": "What per capita income is estimated at constant prices of 2011-12 in Chhattisgarh for the year 2016-17?",
+  "options": [
+   "Rs. 91,772",
+   "Rs. 94,862",
+   "Rs. 1,03,870",
+   "Rs. 86,860",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Per capita income of Chhattisgarh 2016-17",
+  "note": "English print shows 91,112 (blurred); Hindi shows 91,772. Hindi value used."
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 58,
+  "q": "From which year farmers are given agricultural loan on zero interest in Chhattisgarh State?",
+  "options": [
+   "2013-14",
+   "2012-13",
+   "2011-12",
+   "2014-15",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Zero-interest agricultural loans"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 59,
+  "q": "What contribution of forest is estimated in Gross State Domestic Product of Chhattisgarh State for the year 2016-17?",
+  "options": [
+   "2.87%",
+   "2.31%",
+   "2.5%",
+   "1.95%",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Forestry share in GSDP"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 61,
+  "q": "Which pulse has recorded maximum production in Chhattisgarh State in the year 2015-16?",
+  "options": [
+   "Arahar",
+   "Mung",
+   "Urad",
+   "Gram",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Pulse production in Chhattisgarh"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 66,
+  "q": "What average annual growth rate at constant prices was fixed as target for Chhattisgarh State in Twelfth five year plan (for industry)?",
+  "options": [
+   "6.5 percent",
+   "8.13 percent",
+   "8.5 percent",
+   "7.5 percent",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Industry growth target 12th Plan"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 79,
+  "q": "What is the trend of contribution of service sector in State Gross Domestic Product (SGDP) of Chhattisgarh State at constant prices during the period 2011-12 to 2016-17?",
+  "options": [
+   "Decreasing",
+   "Increasing",
+   "Constant",
+   "Erratic",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Service sector trend in SGDP"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 81,
+  "q": "What is share of direct taxes in total tax-revenue of Chhattisgarh State in the 2016-17 Budget?",
+  "options": [
+   "68.56%",
+   "56.68%",
+   "31.44%",
+   "44.31%",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Direct tax share in state budget"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 83,
+  "q": "Which is not included in 'National Agricultural Development Yojana'?",
+  "options": [
+   "Soil Test Lab",
+   "Fertilizer's Quality Control Lab",
+   "Agricultural Tools Test Lab",
+   "Agricultural Engineering",
+   "None of these"
+  ],
+  "format": "negative",
+  "topic": "CG_ECO",
+  "subtopic": "Rashtriya Krishi Vikas Yojana components"
+ },
+ {
+  "year": 2017,
+  "paper": 1,
+  "n": 84,
+  "q": "What percentage of gross income of C.G. State Mandi Board is deposited annually in 'Farmer Welfare Fund'?",
+  "options": [
+   "5%",
+   "10%",
+   "12%",
+   "14%",
+   "None of these"
+  ],
+  "format": "direct",
+  "topic": "CG_ECO",
+  "subtopic": "Mandi Board Farmer Welfare Fund"
+ }
+]
